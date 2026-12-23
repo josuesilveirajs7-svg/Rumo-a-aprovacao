@@ -14791,3 +14791,230 @@ C|czk|A confirmação de Zika em uma gestante só deve gerar acompanhamento espe
 C|ctr|O índice de Breteau considera o número de recipientes positivos em relação a cem imóveis pesquisados.|1|Diferente do predial, que conta imóveis positivos.
 C|ctr|A Qdenga e a Butantan-DV têm em comum o esquema de dose única.|0|A Qdenga exige duas doses, com intervalo de três meses.
 `);
+
+;
+/* reforço: troca os certo/errado fáceis por questões novas; mantém múltipla escolha antiga até fechar 100 */
+function NOVO(n,txt){const T=TOPICOS[n],BC={G:'FGV',F:'FCC',R:'Cesgranrio',V:'Vunesp'};let k=0;
+const novas=txt.trim().split('\n').map((l,i)=>{const p=l.split('|'),x={id:3000+i,dif:true,t:p[1]};
+if(p[0]==='M'){Object.assign(x,{f:'ME',b:BC[p[2]],e:p[3],o:p.slice(4,9),c:p[9],pos:(k++*3+n)%5})}else Object.assign(x,{f:'CE',b:'Cebraspe',e:p[2],v:p[3]==='1',c:p[4]});return x});
+const antigas=T.questoes.filter(q=>q.f==='ME').slice(0,Math.max(0,100-novas.length));
+T.chave+='_h2';T.questoes=mistura(antigas.concat(novas),sorteio(n*977+29))}
+
+;
+NOVO(1,`
+C|porques|Em “Não se sabe o motivo por que o processo foi arquivado”, a expressão destacada pode ser substituída por “porque” sem prejuízo à correção.|0|Equivale a “pelo qual”: separado.
+C|porques|No período “Arquivaram o processo, e ninguém disse por quê”, o acento se justifica pela posição do “quê” antes de pausa forte.|1|Fim de período.
+C|porques|Em “Saiu cedo porque queria evitar o trânsito”, o “porque” introduz oração com valor explicativo ou causal e está corretamente grafado.|1|Conjunção.
+C|porques|Na frase “Os caminhos porque andamos eram íngremes”, a grafia está de acordo com a norma-padrão.|0|“Por que” = pelos quais.
+C|porques|Em “Há um porquê para cada decisão”, o vocábulo é substantivo e admite plural.|1|Os porquês.
+C|porques|Em “Por que, se havia prazo, não recorreram?”, deveria ser empregado “por quê”, em razão da vírgula que se segue.|0|O “que” não encerra a oração: a vírgula apenas intercala.
+C|porques|Em “Lutou porque os filhos estudassem”, é possível ler “porque” como conjunção final, equivalente a “para que”.|1|Uso final, literário.
+C|hifen|Segundo o Acordo vigente, grafam-se corretamente “antirreligioso” e “contrarregra”.|1|Vogal + r: dobra.
+C|hifen|A grafia “autoobservação” está correta, pois o hífen só se emprega antes de h.|0|Vogais iguais: auto-observação.
+C|hifen|“Coautor”, “coobrigação” e “cooperar” escrevem-se sem hífen.|1|O prefixo co- aglutina-se.
+C|hifen|As formas “sub-região” e “sub-base” exigem hífen.|1|Sub- antes de r e b.
+C|hifen|Grafa-se “hiper-realista” pela mesma razão que se grafa “hipermercado”.|0|No primeiro, letras iguais (r-r); no segundo, sem hífen.
+C|hifen|Em “O acordo é um ante-projeto”, o hífen está corretamente empregado.|0|Anteprojeto.
+C|hifen|As palavras “pré-vestibular”, “pós-guerra” e “pró-reitor” mantêm o hífen porque o prefixo é tônico e acentuado.|1|Pré, pós, pró.
+C|hifen|“Mal-estar” e “mal-humorado” têm hífen, mas “malcriado” não.|1|Mal- com vogal, h ou l.
+C|hifen|Grafa-se “bem-vindo” com hífen e “benfeito” pode também ser escrito “bem-feito”.|1|Ambas registradas no VOLP.
+C|hifen|A locução “dia a dia”, seja como substantivo, seja como adjunto adverbial, escreve-se sem hífen.|1|Acordo de 1990.
+C|hifen|“Para-quedas” é a grafia atual, pois se manteve o hífen com a queda do acento.|0|Paraquedas.
+C|hifen|Em “super-homem” e “super-resistente”, o hífen decorre de regras diferentes.|1|H no primeiro; letras iguais no segundo.
+C|letras|Estão corretas as grafias “paralisar”, “analisar” e “catequizar”.|1|Catequese admite -izar.
+C|letras|Estão corretas as grafias “pesquizar”, “improvisar” e “alisar”.|0|Pesquisar.
+C|letras|Os substantivos “pretensão”, “ascensão” e “expansão” escrevem-se com s.|1|Pretender, ascender, expandir.
+C|letras|As formas “exceção”, “excessivo” e “excedente” estão corretas.|1|Atenção a xc.
+C|letras|“Ele quis que eu pusesse os documentos na mesa” apresenta grafia correta das formas verbais.|1|Querer e pôr usam s.
+C|letras|Grafam-se com j as formas “gorjeta”, “berinjela” e “jiboia”.|1|Grafia oficial.
+C|letras|A sequência “enxaqueca, mexerica, encharcar” contém erro de grafia.|0|Todas corretas: encharcar vem de charco.
+C|letras|“Obsessão”, “obcecado” e “ascensorista” estão corretamente grafadas.|1|Obsessão x obcecado.
+C|paron|Em “O juiz deferiu o pedido e diferiu o julgamento”, os verbos estão corretamente empregados.|1|Deferir: conceder; diferir: adiar.
+C|paron|Em “Foi pego em fragrante delito”, o parônimo está adequado.|0|Flagrante.
+C|paron|“Vultoso orçamento” e “rosto vultuoso” exemplificam o uso correto dos parônimos.|1|Vultoso: grande; vultuoso: inchado.
+C|paron|Em “A testemunha infligiu as regras do tribunal”, o verbo está correto.|0|Infringiu.
+C|paron|Em “O iminente jurista foi homenageado”, há troca de parônimo.|1|Eminente.
+C|paron|Em “A sessão de direitos autorais foi registrada em cartório”, o termo está bem empregado.|0|Cessão.
+C|paron|Em “Ratificou o relatório para corrigir os erros encontrados”, o verbo está adequado ao sentido.|0|Retificou.
+C|paron|Em “O conserto da peça atrasou o concerto da orquestra”, os homônimos estão corretos.|1|Reparo x apresentação.
+C|expr|Em “A medida veio ao encontro dos anseios dos servidores, que a repudiaram”, a expressão é coerente com o contexto.|0|Repúdio pede “de encontro a”.
+C|expr|Em “Há cerca de dez anos não há concurso para o cargo”, a grafia está correta.|1|Haver: tempo decorrido.
+C|expr|Em “Daqui há dois meses sairá o edital”, o emprego de “há” está correto.|0|Daqui a.
+C|expr|Em “Se não houver quórum, a sessão será adiada”, o emprego separado está correto.|1|Caso não haja.
+C|expr|Em “Não faz outra coisa senão estudar”, “senão” poderia ser grafado “se não”.|0|Equivale a “a não ser”.
+C|expr|Em “Falou acerca do orçamento”, a expressão equivale a “sobre o”.|1|Acerca de.
+C|expr|Em “Ficou afim de saber o resultado”, a grafia está correta na norma-padrão para indicar finalidade.|0|A fim de.
+C|expr|Em “Onde você pretende chegar com esse argumento?”, a norma-padrão recomenda “aonde”.|1|Chegar a.
+M|porques|G|Assinale a alternativa que preenche correta e respectivamente: “___ tanto alarde? Ninguém entende o ___ da pressa, nem ___ ela surgiu.”|Por que, porquê, por que|Porque, porquê, porque|Por que, por quê, porque|Por quê, porquê, por que|Porque, por quê, por que|Pergunta; substantivo; pergunta indireta.
+M|porques|F|Assinale a frase em que há erro no emprego dos porquês.|Não revelou o motivo porque saiu.|Ela saiu cedo porque estava cansada.|Você saiu cedo por quê?|Revele o porquê de sua saída.|Por que motivo ela saiu cedo?|Motivo pelo qual: por que.
+M|hifen|G|Assinale a alternativa em que todas as palavras estão corretamente grafadas.|micro-ondas, antessala, infraestrutura|microondas, ante-sala, infraestrutura|micro-ondas, antessala, infra-estrutura|micro-ondas, ante-sala, inter-estadual|microondas, antessala, semi-círculo|Vogais iguais separam; diferentes juntam.
+M|hifen|F|Assinale a alternativa em que há erro quanto ao uso do hífen.|auto-estrada, extraoficial|anti-inflamatório, sobre-humano|ultrassom, semiaberto|inter-relação, superproteção|neoliberal, contra-ataque|Autoestrada.
+M|hifen|R|O prefixo recebe hífen em todos os elementos da série:|ex-aluno, vice-diretor, além-mar|co-piloto, pré-sal, sem-terra|super-mercado, ex-marido, pós-doc|sub-item, recém-nascido, ex-chefe|anti-aéreo, vice-rei, aquém-mar|Ex, vice, além.
+M|letras|V|Assinale a alternativa em que todas as palavras estão corretas.|beneficente, meritíssimo, asterisco|beneficiente, meritíssimo, asterístico|beneficente, meretíssimo, asterisco|beneficente, meritíssimo, asterístico|beneficiente, meretíssimo, asterisco|Clássicas de prova.
+M|letras|G|Assinale a série em que todas devem ser completadas com “ç”.|exce__ão, inten__ão, deten__ão|exten__ão, inten__ão, preten__ão|ascen__ão, exce__ão, suspen__ão|compreen__ão, isen__ão, obten__ão|diver__ão, reten__ão, aten__ão|Derivados de ter pedem ç.
+M|letras|F|Há palavra grafada incorretamente em:|análise, paralisação, catalizador, pesquisa|civilizar, realizar, organizar, suavizar|pobreza, nobreza, clareza, firmeza|burguesa, camponesa, marquesa, chinesa|poetisa, profetisa, sacerdotisa, papisa|Catalisador.
+M|paron|G|Assinale a alternativa que preenche correta e respectivamente: “O réu cumpriu o ___ de prisão; o deputado perdeu o ___; o diretor agiu com ___ na decisão.”|mandado, mandato, discrição|mandato, mandado, discrição|mandado, mandato, descrição|mandato, mandato, descrição|mandado, mandado, discrição|Discrição = reserva.
+M|paron|F|O termo destacado está empregado corretamente em:|O surto <b>emergiu</b> após meses de calma.|A lei <b>proscreve</b> que todos votem.|O atleta <b>despercebeu</b> o sinal.|Houve <b>descriminação</b> racial no caso.|A carga foi <b>soada</b> pelo navio.|Emergir: vir à tona.
+M|paron|R|Assinale a frase sem erro de parônimo ou homônimo.|A polícia interceptou a remessa.|O fiscal autuou o empregado no cargo.|A empresa comprimiu o contrato.|O réu foi absorvido pelo júri.|A ação prescreveu, e o juiz proscreveu multa.|Interceptar: interromper no caminho.
+M|expr|G|Assinale o período inteiramente correto.|Mal chegou, soube que o chefe estava de mau humor.|Mau chegou, soube que o chefe estava de mal humor.|Mal chegou, soube que o chefe estava de mal humor.|Mau chegou, soube que o chefe estava de mau humor.|Mal chegou, soube que o chefe estava mau informado.|Mal x bem; mau x bom.
+M|expr|F|“Não saímos ___ chovia; ___ havia outro caminho, ___ o de sempre.”|porque – tampouco – senão|por que – tão pouco – se não|porque – tão pouco – senão|porquê – tampouco – se não|porque – tampouco – se não|Tampouco: também não.
+M|expr|V|Há erro em:|Ela está meia cansada com a situação.|Vieram menos pessoas que o esperado.|Segue anexa a planilha solicitada.|É proibida a entrada de estranhos.|Elas mesmas redigiram o ofício.|Advérbio: meio cansada.
+M|expr|G|Assinale a frase em que “a” e “há” estão corretamente empregados.|A sede fica a dois quarteirões, e há anos não muda.|A sede fica há dois quarteirões, e a anos não muda.|Há muito não o vejo; volto daqui há um mês.|Estamos a três dias sem sistema, há espera do técnico.|O prazo termina há cinco dias da posse, a meses marcada.|Distância: a; tempo decorrido: há.
+M|letras|F|Assinale a alternativa em que há palavra grafada incorretamente.|beneficência, prazeirosamente, umbigo|cabeleireiro, caranguejo, mortadela|asterisco, mendigo, privilégio|empecilho, salsicha, supérfluo|espontaneidade, hombridade, lagarto|Prazerosamente.
+C|letras|Em “Houve uma paralização dos serviços”, o substantivo está corretamente grafado.|0|Paralisação.
+C|expr|Em “O relatório ficou a par das expectativas”, para indicar equivalência, a norma recomenda “ao par”.|0|A par: ciente; ao par é uso cambial; aqui caberia “à altura”.
+C|paron|As palavras “sessão”, “seção” e “cessão” são homófonas de sentidos distintos.|1|Reunião, divisão, ato de ceder.
+C|porques|Em “Explique por que o sistema falhou”, há interrogação indireta, o que justifica a grafia separada.|1|Por que motivo.
+C|hifen|Grafa-se “subumano” ou “sub-humano”, ambas as formas sendo registradas.|1|VOLP registra as duas.
+`);
+
+;
+NOVO(2,`
+C|prop|Os vocábulos “ínterim”, “protótipo” e “ômega” são acentuados pela mesma regra.|1|Proparoxítonas.
+C|prop|Está correta a grafia “rúbrica”, acentuada por ser proparoxítona.|0|Rubrica é paroxítona.
+C|prop|“Ávaro” e “íbero”, assim acentuados, seguem a norma quanto à prosódia.|0|Avaro e ibero são paroxítonas.
+C|dit|As palavras “vácuo”, “níveis” e “história” recebem acento por serem paroxítonas terminadas em ditongo.|1|Ditongo crescente ou oral.
+C|par|“Hífen” e “hifens” recebem, ambas, acento gráfico.|0|Paroxítona em -ens não se acentua.
+C|par|“Tórax”, “bíceps” e “ímã” são paroxítonas acentuadas em razão da terminação.|1|X, ps, ã.
+C|par|“Item” e “itens” não são acentuadas graficamente.|1|Paroxítonas em -em, -ens.
+C|par|“Vírus” e “bônus” acentuam-se por serem paroxítonas terminadas em us.|1|Regra.
+C|oxi|“Também”, “parabéns” e “armazém” seguem a mesma regra de acentuação.|1|Oxítonas em -em, -ens.
+C|oxi|“Tupi” e “caju” deveriam ser acentuadas por serem oxítonas.|0|Oxítonas em i, u não levam acento.
+C|oxi|Em “entregá-lo-ei”, o acento em “entregá” justifica-se pela regra das oxítonas.|1|Cada segmento é analisado.
+C|mono|“Pôr” (verbo) e “por” (preposição) distinguem-se pelo acento diferencial.|1|Mantido.
+C|mono|“Nós” e “nos” têm a mesma classe e diferem apenas na grafia.|0|Reto x oblíquo, tônico x átono.
+C|mono|“Trás”, “mês” e “pó” são acentuados como monossílabos tônicos.|1|A, e, o.
+C|aberto|“Herói” conserva o acento, mas “heroico” o perdeu.|1|Só oxítonas e monossílabos.
+C|aberto|“Destrói”, “anéis” e “chapéu” perderam o acento com o Acordo Ortográfico.|0|São oxítonas: mantêm.
+C|aberto|“Méier” e “destróier” continuam acentuadas, embora tenham ditongo aberto em paroxítona.|1|Paroxítonas terminadas em r.
+C|hiato|Em “saúde”, “país” e “baú”, acentua-se o i ou o u tônico que forma hiato.|1|Sozinhos ou com s.
+C|hiato|“Juiz” e “raiz” levam acento porque o i forma hiato com a vogal anterior.|0|Seguido de z, não se acentua.
+C|hiato|“Rainha” e “moinho” não são acentuadas porque o i é seguido de nh.|1|Regra.
+C|hiato|Em “Piauí”, o acento permanece porque o i, após ditongo, está em posição final de oxítona.|1|Exceção à queda após ditongo.
+C|hiato|“Feiúra” e “bocaiúva” conservam o acento na grafia atual.|0|Paroxítonas após ditongo: perderam.
+C|sem|“Enjoo”, “voo” e “creem” já não recebem acento circunflexo.|1|Acordo.
+C|sem|“Para” (verbo parar) voltou a exigir acento diferencial após o Acordo.|0|Perdeu: ele para.
+C|sem|“Polo” e “pelo” já não têm acento diferencial.|1|Acordo.
+C|dif|Em “Eles mantém o sigilo”, a forma verbal está correta.|0|Mantêm.
+C|dif|Em “Ele retém documentos e eles retêm cópias”, o emprego dos acentos está correto.|1|Singular agudo; plural circunflexo.
+C|dif|“Vêem”, do verbo ver, mantém o circunflexo para distinguir-se de “vêm”.|0|Veem, sem acento.
+C|dif|Em “Ontem ele não pode vir”, a ausência de acento torna a frase incorreta se o sentido for passado.|1|Pôde.
+C|dif|“Fôrma” admite, facultativamente, o acento circunflexo.|1|Facultativo.
+C|dit|“Ideia” e “assembleia” continuam acentuadas por terminarem em ditongo.|0|Ditongo aberto em paroxítona perdeu.
+C|prop|“Lâmpada”, “médico” e “pêssego” recebem acento pela mesma razão, embora difiram no tipo de acento.|1|Timbre define agudo ou circunflexo.
+C|sem|O trema foi abolido das palavras portuguesas, permanecendo em nomes estrangeiros e derivados.|1|Müller, mülleriano.
+C|oxi|“Ruim” é acentuada graficamente por ser oxítona.|0|Sem acento.
+C|par|“Látex” e “éden” são paroxítonas acentuadas; no plural, “edens” perde o acento.|1|Terminação -ens.
+M|prop|G|Assinale a alternativa em que todas as palavras são proparoxítonas corretamente grafadas.|lêvedo, aerólito, ínterim|rúbrica, álibi, ímpar|récorde, ínterim, êxodo|pudíco, ávido, côncavo|ibérico, látex, álcool|Rubrica e recorde são paroxítonas.
+M|hiato|F|Assinale o par em que as duas palavras são acentuadas pela mesma regra.|saída e egoísmo|juízes e táxi|baú e você|heróis e heroína|país e lápis|Hiato.
+M|aberto|R|Assinale a alternativa em que todas estão corretas segundo o Acordo vigente.|plateia, heroico, anzóis|platéia, heroico, anzóis|plateia, heróico, anzois|assembléia, jiboia, papéis|colmeia, apóio, herói|Paroxítonas perderam o acento.
+M|dit|V|Assinale a palavra acentuada por regra diferente das demais.|saúde|água|relógio|série|mágoa|Saúde é hiato.
+M|par|G|Assinale o grupo em que a mesma regra justifica o acento de todas.|fácil, móvel, útil|hífen, álbum, itens|júri, café, lápis|até, armazém, fênix|órfã, sofá, ímã|Paroxítonas em L.
+M|dif|F|Assinale a frase com acentuação correta.|Eles têm razão, e ele também tem.|Ele vêm cedo, e eles vêm tarde.|Os dados contém erros graves.|Ela pôde hoje o que não póde ontem.|Eles detém o poder na comissão.|Têm (plural).
+M|sem|R|Assinale a alternativa em que há erro de acentuação.|O enjôo da viagem passou.|Eles leem o edital.|A jiboia dormia.|O voo atrasou.|Ela para o carro.|Enjoo sem acento.
+M|oxi|V|São acentuadas pela regra das oxítonas:|ninguém, atrás, cipó|ninguém, táxi, cipó|até, juízes, maracujá|avô, nível, através|também, ímpar, sofás|Oxítonas em em, a, o.
+M|hiato|G|Assinale a alternativa em que nenhuma palavra deve receber acento.|juiz, rainha, cairmos|juizes, rainha, ruim|raiz, faisca, Coimbra|saude, ainda, paul|bau, moinho, triunfo|Cairmos: i seguido de r na mesma sílaba.
+M|mono|F|Assinale a frase em que o monossílabo está acentuado indevidamente.|Ele pôs o livro na mesa e tú saíste.|Há três pás no depósito.|Dê-me só um mês de prazo.|O réu nos pediu dó e fé.|Não vá pôr tudo a perder.|Tu não se acentua.
+C|prop|“Álibi” e “déficit” são acentuadas como proparoxítonas na grafia adotada em português.|1|Formas registradas.
+C|par|“Ciúme” é acentuada pela regra das paroxítonas terminadas em e.|0|Regra do hiato.
+C|hiato|“Ruins” e “Itaú” seguem a mesma regra de acentuação.|0|Ruins não tem acento; Itaú, hiato.
+C|hiato|“Conteúdo” e “balaústre” acentuam-se pela regra do hiato.|1|U tônico sozinho na sílaba.
+C|aberto|“Coronéis” e “ideia” diferem quanto ao acento porque a primeira é oxítona e a segunda, paroxítona.|1|Regra do Acordo.
+C|oxi|“Após”, “através” e “convés” são oxítonas terminadas em a, e, o seguidas de s.|1|Regra.
+C|dif|“Ele provém de família humilde” e “eles provêm do interior” estão corretos.|1|Derivados de vir.
+C|dif|“Ela vê” e “elas vêem” apresentam acentuação correta.|0|Veem.
+C|par|“Órgão” e “bênção” têm o til como único acento gráfico indicador da tonicidade.|0|Têm acento agudo ou circunflexo na sílaba tônica.
+C|sem|“Averigue” (presente do subjuntivo) não leva trema nem acento na grafia atual.|1|Acordo.
+C|dit|“Cárie” pode ser lida como proparoxítona aparente, o que não altera o acento.|1|Ditongo final.
+C|mono|“Quê” leva acento quando substantivado ou em fim de frase.|1|Tônico.
+M|prop|F|Assinale a sequência em que há erro de acentuação.|ídolo, rúbrica, êxito|câmara, pétala, ônibus|árvore, hipódromo, sílaba|lógica, médico, público|último, próximo, máximo|Rubrica.
+M|par|R|Assinale a opção em que as duas palavras NÃO deveriam receber acento.|ítem, hífens|ímã, órfão|bíceps, fórceps|álbuns, médiuns|dócil, amável|Item e hifens.
+M|hiato|V|Recebem acento pela regra do hiato:|viúva, juíza, egoísta|viúva, série, egoísta|juíza, herói, café|saúde, água, país|baía, vácuo, baú|I e u tônicos isolados.
+M|aberto|G|Perdeu o acento com o Acordo Ortográfico:|paranoia|chapéus|lençóis|pastéis|troféu|Paroxítona.
+M|dif|F|Assinale a alternativa correta quanto ao acento diferencial.|Ele quis pôr a pasta por aí.|Ele quis por a pasta pôr aí.|O time pára para ouvir.|O pêlo do gato caiu.|A pêra estava madura.|Pôr verbo.
+M|oxi|V|Assinale o item em que a forma verbal com pronome está corretamente acentuada.|parti-lo|partí-lo|vende-lo (infinitivo)|amá-los-ia e pedí-los|compo-lo (infinitivo)|Parti: i oxítono não se acentua.
+M|sem|G|Assinale a grafia correta segundo o Acordo vigente.|feiura, baiuca|feiúra, baiúca|feiúra, baiuca|enjôo, vôo|idéia, joia|Após ditongo em paroxítona.
+M|dit|R|Assinale a alternativa em que todas seguem a regra das paroxítonas terminadas em ditongo.|árduo, pônei, órgão|árduo, saída, órgão|série, baú, jóquei|série, café, jóquei|pônei, ímpar, ânsia|Ditongo final.
+M|par|F|Assinale o plural corretamente acentuado.|hífen: hifens|hífen: hífens|abdômen: abdômens|íon: íon-es|látex: latéx|Sem acento no plural.
+M|mono|V|Assinale a frase correta.|Nós demos a ele o que pôde pagar.|Nos demos a ele o que pode pagar ontem.|Ele dá, mas não dê-mos.|Tu vês o nú da questão.|Ele pós a mesa cedo.|Nós tônico; pôde passado.
+M|hiato|G|Assinale a palavra corretamente grafada.|raízes|raíz|juíz|raínha|cauíla|Juiz e raiz: sem acento; no plural, com.
+M|prop|F|A mudança do acento altera a classe ou o sentido em:|secretária / secretaria|árvore / árvores|lógico / lógica|último / última|rápido / rápida|Substantivos distintos.
+`);
+
+;
+NOVO(3,`
+C|subs|Em “O julgar precede o condenar”, os termos destacados pelo artigo funcionam como substantivos.|1|Derivação imprópria.
+C|subs|Em “um grama de ouro” e “a grama do jardim”, o gênero distingue os sentidos.|1|Heterônimos pelo gênero.
+C|subs|O plural de “cidadão” é “cidadãos”, e o de “escrivão” é “escrivãos”.|0|Escrivães.
+C|subs|“Guarda-civil” faz o plural “guardas-civis”, e “guarda-roupa”, “guarda-roupas”.|1|Substantivo+adjetivo x verbo+substantivo.
+C|subs|O plural de “pé de moleque” é “pés de molequeS”, com ambos os substantivos flexionados.|0|Pés de moleque.
+C|subs|Em “abaixo-assinado”, o plural é “abaixos-assinados”.|0|Abaixo-assinados.
+C|adj|Em “velho amigo” e “amigo velho”, a posição do adjetivo altera o sentido.|1|Antigo x idoso.
+C|adj|O plural de “camisa verde-oliva” é “camisas verdes-olivas”.|0|Invariável: verde-oliva.
+C|adj|“Surdo-mudo” faz o feminino plural “surdas-mudas”.|1|Exceção em que os dois variam.
+C|adj|Em “saias azul-marinho”, o adjetivo composto permanece invariável.|1|Azul-marinho e azul-celeste.
+C|adj|“Ótimo” e “péssimo” são superlativos absolutos sintéticos de “bom” e “mau”.|1|Formas irregulares.
+C|adj|Em “Este é mais bom que belo”, o emprego de “mais bom” contraria a norma.|0|Comparando qualidades do mesmo ser, é correto.
+C|art|Em “Ambos os candidatos recorreram”, o artigo é obrigatório após “ambos” antes de substantivo.|1|Regra.
+C|art|Em “Conheço o autor cujo o livro você citou”, o artigo após “cujo” é aceitável.|0|Cujo não admite artigo.
+C|art|Em “Todo servidor deve votar” e “Todo o servidor foi reformado”, o sentido de “todo” é o mesmo.|0|Qualquer x inteiro.
+C|art|A presença do artigo em “Um mil reais” é recomendada pela norma-padrão.|0|Mil reais.
+C|num|Grafa-se “o artigo nono” e “o artigo dez” na leitura de textos legais.|1|Ordinal até o nono.
+C|num|O ordinal de 80 é “octogésimo”, e o de 600, “sexcentésimo” ou “seiscentésimo”.|1|Formas registradas.
+C|num|Em “A obra custou dois milhões e meio de reais; os dois milhões foram pagos”, “milhão” é palavra masculina.|1|Os milhões de pessoas.
+C|adv|Em “Elas estavam meio preocupadas”, “meio” é advérbio e, por isso, invariável.|1|Um pouco.
+C|adv|Em “Compraram caro os terrenos”, “caro” é adjetivo que concorda com “terrenos”.|0|Advérbio: invariável.
+C|adv|Em “Muito bem”, “muito” intensifica um adjetivo.|0|Intensifica o advérbio “bem”.
+C|adv|Em “Realmente, o resultado surpreendeu”, o advérbio incide sobre a frase inteira.|1|Modalizador.
+C|adv|Em “Chegou mais preparado” e “Fez mais questões”, “mais” é advérbio nas duas ocorrências.|0|No segundo, pronome indefinido.
+C|adv|Em “Não vi ninguém ali”, há um advérbio de negação e um de lugar.|1|Não e ali.
+C|interj|Em “Psiu! Estão estudando”, a interjeição exprime pedido de silêncio.|1|Apelo.
+C|interj|Locuções como “Meu Deus!” e “Ora bolas!” têm valor de interjeição.|1|Locuções interjetivas.
+C|pron|Em “Todo mundo sabe o que fez”, o “o” é artigo definido.|0|Pronome demonstrativo (aquilo).
+C|pron|Em “Algum candidato faltou” e “Candidato algum faltou”, o sentido de “algum” é o mesmo.|0|Posposto, vira negativo.
+C|pron|Em “Certas pessoas sabem coisas certas”, a primeira ocorrência é pronome indefinido e a segunda, adjetivo.|1|A posição muda a classe.
+C|pron|Em “Que dia bonito!”, “que” é pronome com valor exclamativo.|1|Determinante.
+C|pron|Em “A sala onde estudo é silenciosa”, “onde” é pronome relativo.|1|Retoma sala.
+C|pron|Em “Perguntei onde estava o edital”, “onde” é pronome relativo.|0|Advérbio interrogativo.
+M|adj|G|Assinale a frase em que a palavra destacada é adjetivo.|O réu falou de modo <b>claro</b>.|O réu falou <b>claro</b> no depoimento.|<b>Claro</b> que o réu falou.|O <b>claro</b> da manhã surgiu.|<b>Claro</b>, respondeu o réu.|Caracteriza “modo”.
+M|adv|F|Em “Só ele só ficou só”, considerando o primeiro “só” anteposto a “ele”, é correto afirmar que:|o primeiro indica exclusão e o último é adjetivo|os três são adjetivos e concordam com “ele”|os três são advérbios e, portanto, invariáveis|o primeiro é adjetivo e o último é advérbio|o primeiro é substantivo e o último, pronome|Primeiro: somente; último: sozinho.
+M|pron|R|Assinale a frase em que “que” é pronome relativo.|O parecer que entregaram estava incompleto.|Disseram que o parecer estava incompleto.|Que incompleto estava o parecer!|Fale baixo, que o parecer chegou.|Tenho que entregar o parecer hoje.|Retoma parecer.
+M|subs|V|Assinale a alternativa em que os plurais estão corretos.|couves-flores, beija-flores, públicos-alvo|couve-flores, beijas-flores, públicos-alvos|couves-flor, beijas-flor, público-alvos|couves-flores, beijas-flores, público-alvos|couve-flores, beija-flores, públicos-alvos|Verbo não varia.
+M|subs|G|Assinale o substantivo sobrecomum.|a vítima|o estudante|a capivara|o colega|a pianista|Um só gênero para ambos os sexos.
+M|art|F|Há mudança de sentido pela retirada do artigo em:|Ele é o candidato. / Ele é candidato.|Visitei a minha mãe. / Visitei minha mãe.|Falei com o Pedro. / Falei com Pedro.|Todos os dois vieram. / Ambos vieram.|Vi o seu carro. / Vi seu carro.|Único x um entre outros.
+M|num|R|Assinale a grafia correta por extenso.|1.015: mil e quinze|1.200: mil, duzentos|300º: trecentésimo terceiro|70º: setuagésimo nono|1/12: um doze avo|Conjunção entre milhar e dezena.
+M|interj|V|A palavra destacada é interjeição em:|<b>Viva!</b> A lista saiu.|Espero que ele <b>viva</b> bem.|A cor é muito <b>viva</b>.|Deu um <b>viva</b> ao time.|Ele <b>viva</b>va a rua.|Exprime alegria.
+M|adv|G|Assinale a opção em que a palavra em destaque exprime circunstância de modo.|Respondeu <b>depressa</b> à banca.|Respondeu <b>ontem</b> à banca.|<b>Talvez</b> responda à banca.|Respondeu <b>bastante</b>.|<b>Lá</b> ele respondeu.|Modo.
+M|pron|F|Em “Este relatório é o que pedi; o seu ficou na gaveta”, a sequência correta das classes de “este”, “o” e “seu” é:|demonstrativo, demonstrativo, possessivo|demonstrativo, artigo, possessivo|indefinido, artigo, demonstrativo|possessivo, demonstrativo, indefinido|demonstrativo, pessoal oblíquo, relativo|“o que pedi” = aquilo que; “o seu” = o (relatório).
+C|subs|O plural de “mal-estar” é “males-estar”.|0|Mal-estares.
+C|subs|“O cônjuge” e “a testemunha” são substantivos sobrecomuns.|1|Gênero gramatical único.
+C|subs|“Alface” e “dó” (pena) são, na norma-padrão, respectivamente feminino e masculino.|1|A alface; o dó.
+C|adj|Em “um funcionário alto” e “um alto funcionário”, o adjetivo mantém o mesmo sentido.|0|Estatura x cargo.
+C|adj|O adjetivo correspondente à locução “de chuva” é “pluvial”, e o de “de rio”, “fluvial”.|1|Locuções adjetivas.
+C|num|Em “Ambos os dois saíram”, a redundância é recomendada pela norma formal.|0|Evita-se.
+C|adv|Em “Ela fala alto”, “alto” é advérbio e não se flexiona.|1|Adjetivo adverbializado.
+C|adv|Palavras como “eis”, “até” (inclusão) e “apenas” são tratadas como denotativas por parte da gramática.|1|Não são advérbios típicos.
+C|pron|Em “Cada um fez o seu”, “cada um” é pronome indefinido.|1|Locução pronominal.
+C|pron|Em “Este é o homem cujas ideias admiro”, “cujas” concorda com o possuidor.|0|Com a coisa possuída.
+C|interj|A interjeição é palavra variável em gênero e número.|0|Invariável.
+C|art|O artigo pode substantivar outras classes de palavras, como em “o sim” e “um não”.|1|Derivação imprópria.
+M|subs|F|Assinale o par em que a mudança de gênero altera o significado.|o capital / a capital|o menino / a menina|o aluno / a aluna|o gato / a gata|o doutor / a doutora|Dinheiro x cidade.
+M|subs|R|Assinale o coletivo corretamente empregado.|uma alcateia de lobos|uma alcateia de peixes|um cardume de abelhas|uma récua de navios|um enxame de cães|Alcateia: lobos.
+M|adj|G|A locução adjetiva está corretamente substituída em:|amor de filho: filial|olhar de águia: equino|luz da lua: solar|água de chuva: fluvial|força de leão: bovina|Filial.
+M|adj|V|Há superlativo absoluto sintético em:|O parecer foi paupérrimo.|O parecer foi muito pobre.|Foi o mais pobre de todos.|O parecer foi pobre, pobre.|Foi mais pobre que o anterior.|Paupérrimo.
+M|adv|F|“O juiz, sem dúvida, agiu corretamente ontem.” Há no período, pela ordem, expressões que indicam:|afirmação, modo e tempo|dúvida, modo e tempo|negação, lugar e tempo|afirmação, intensidade e modo|dúvida, tempo e modo|“Sem dúvida” afirma.
+M|art|G|Assinale a frase em que “um” é numeral.|Pedi um dia, não dois.|Um dia você entenderá.|Encontrei um servidor novo.|Fez um calor terrível.|Era um tal de reclamar.|Oposição a dois.
+M|num|V|Assinale a leitura correta.|Século XV: século quinze|Papa João XXIII: vigésimo terceiro|Artigo 5º: artigo cinco|Luís XV: Luís décimo quinto|Capítulo IV: capítulo quatro|Até décimo, ordinal; depois, cardinal.
+M|pron|G|Há pronome indefinido em:|Bastantes servidores faltaram.|Os servidores faltaram bastante.|Os servidores estão bastante cansados.|Faltou o servidor bastante citado.|Os servidores dormiram bastante.|Determina substantivo: varia.
+M|interj|R|Assinale a associação correta entre interjeição e sentido.|Oxalá!: desejo|Arre!: saudação|Psiu!: alegria|Ufa!: medo|Olá!: silêncio|Desejo.
+M|subs|F|É substantivo abstrato o destacado em:|A <b>saída</b> do servidor surpreendeu.|A <b>saída</b> de emergência travou.|A <b>cadeira</b> quebrou.|O <b>cofre</b> foi arrombado.|O <b>ar</b> está poluído.|Ato de sair; na segunda, é o local.
+M|adj|R|Assinale o plural correto do adjetivo composto.|clínicas médico-cirúrgicas|clínicas médicas-cirúrgicas|clínicas médicas-cirúrgica|tintas verdes-garrafas|ternos cinzas-claros|Só o último elemento varia.
+M|adv|V|Assinale o grau do advérbio em “Cheguei cedíssimo”.|superlativo absoluto sintético|superlativo absoluto analítico|comparativo de superioridade|superlativo relativo|diminutivo afetivo|Sufixo -íssimo.
+M|pron|F|Em “Nada me disseram sobre aquilo”, há, pela ordem, pronomes:|indefinido, pessoal oblíquo e demonstrativo|indefinido, reflexivo e indefinido|pessoal reto, oblíquo e demonstrativo|demonstrativo, possessivo e relativo|indefinido, pessoal reto e relativo|Nada, me, aquilo.
+M|num|G|Assinale a alternativa que contém numeral multiplicativo.|Recebeu o triplo do previsto.|Recebeu um terço do previsto.|Ficou em terceiro lugar.|Recebeu três parcelas.|Uma centena compareceu.|Triplo.
+M|art|R|O emprego do artigo está de acordo com a norma-padrão em:|Vivi em Portugal e visitei a França.|Vivi no Portugal e visitei a França.|Li ambos relatórios antes da sessão.|O juiz cujo o voto venceu saiu.|Conheço a Sua Excelência de perto.|Portugal rejeita artigo.
+M|subs|V|Assinale o plural correto.|guardas-noturnos e quebra-mares|guarda-noturnos e quebras-mares|guardas-noturno e quebra-mar|guarda-noturno e quebras-mar|guardas-noturnos e quebras-mares|Guarda (substantivo) varia; quebra (verbo) não.
+M|adv|R|“Muito” é pronome indefinido em:|Há muito trabalho pendente.|Trabalhou muito ontem.|O trabalho é muito bom.|Muito bem, disse o chefe.|Ele chegou muito tarde.|Determina substantivo.
+M|adj|F|Assinale o gentílico corretamente relacionado.|soteropolitano: Salvador|fluminense: cidade do Rio de Janeiro|potiguar: Paraíba|capixaba: Goiás|barriga-verde: Paraná|Salvador.
+M|interj|G|Assinale o período em que há locução interjetiva.|Valha-me Deus, o prazo venceu!|Deus valha os que estudam.|O prazo venceu, disse Deus.|Ele pediu a Deus que valesse.|Venceu o prazo ontem cedo.|Valha-me Deus.
+`);

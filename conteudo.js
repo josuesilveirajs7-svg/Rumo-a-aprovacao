@@ -9344,108 +9344,108 @@ r=>{const p=U(r,[50,60,70,80,90]),q=U(r,[30,40,60,70,75]);const N=p*q,D=10000,x=
 ;
 
 ;
-TOPICOS[301].chave+='2';
+TOPICOS[301].chave+='3';
 DIFICIL(301,`
 M|cpu|G|Sobre os componentes da CPU, analise: I. A ULA executa operações lógicas e aritméticas. II. A unidade de controle decodifica instruções e coordena os demais componentes. III. Os registradores mantêm dados após o desligamento. Está correto o que se afirma em:|I e II, apenas|I, apenas|II e III, apenas|I e III, apenas|I, II e III|Registradores são voláteis.
-M|cpu|F|No ciclo de instrução, a sequência típica é:|busca, decodificação, execução e gravação do resultado|decodificação, busca, gravação e execução|execução, busca, decodificação e gravação|busca, execução, decodificação e gravação|gravação, busca, execução e decodificação|A instrução é buscada na memória antes de ser interpretada.
+M|cpu|F|No ciclo de instrução, a sequência típica é:|busca, decodificação, execução e gravação do resultado|busca, execução, decodificação e gravação|decodificação, busca do operando, gravação e execução da instrução|busca, decodificação, gravação do resultado e somente então a execução|decodificação, busca da instrução, execução e gravação na memória|A instrução é buscada na memória antes de ser interpretada.
 M|cpu|R|O registrador que guarda o endereço da próxima instrução a ser buscada é o:|contador de programa|registrador de instrução|acumulador|registrador de estado (flags)|registrador de dados da memória|O de instrução guarda a instrução atual.
-M|cpu|V|Comparando dois processadores de arquiteturas diferentes, é correto afirmar que:|frequência maior em GHz não garante, sozinha, desempenho maior|o de maior GHz é sempre mais rápido|o número de núcleos é irrelevante|a cache não afeta o desempenho|GHz mede capacidade de armazenamento|Instruções por ciclo, núcleos e cache também pesam.
-M|cpu|G|Um programa que roda em uma única linha de execução é executado em um processador de 8 núcleos. É mais provável que:|não use os 8 núcleos ao mesmo tempo para essa linha de execução|fique 8 vezes mais rápido automaticamente|divida cada instrução entre os 8 núcleos|não possa ser executado|dobre a frequência do processador|Paralelismo depende de o programa ser dividido em threads.
-M|cpu|F|A tecnologia de multithreading simultâneo, como o Hyper-Threading, permite que:|um núcleo físico seja visto como dois processadores lógicos|um núcleo vire dois núcleos físicos|a frequência do processador dobre|a RAM seja duplicada|dois sistemas rodem sem sistema operacional|O ganho é real, mas não equivale a dobrar os núcleos.
-M|cpu|R|Sobre as arquiteturas CISC e RISC, é correto:|RISC usa conjunto reduzido de instruções mais simples, comum em processadores ARM|CISC usa apenas instruções de um ciclo|RISC tem instruções mais complexas que CISC|ARM é exemplo clássico de CISC|as duas diferem apenas no número de núcleos|x86 é o exemplo tradicional de CISC.
+M|cpu|V|Comparando dois processadores de arquiteturas diferentes, é correto afirmar que:|frequência maior não garante, sozinha, desempenho maior|o de maior frequência executa sempre mais instruções por segundo|o desempenho depende apenas do número de núcleos e da frequência|a cache amplia só a capacidade do disco|a comparação em GHz é válida sempre que o número de núcleos for igual|Instruções por ciclo, núcleos e cache também pesam.
+M|cpu|G|Um programa que roda em uma única linha de execução é executado em um processador de 8 núcleos. É mais provável que:|ela não ocupe os 8 núcleos ao mesmo tempo|ela seja dividida automaticamente entre os 8 núcleos pelo processador|o ganho de desempenho se aproxime de 8 vezes em relação a um núcleo|os outros núcleos ficam bloqueados|a frequência dos núcleos ociosos seja somada à do núcleo em uso|Paralelismo depende de o programa ser dividido em threads.
+M|cpu|F|A tecnologia de multithreading simultâneo, como o Hyper-Threading, permite que:|um núcleo físico apareça como dois processadores lógicos|um núcleo físico passe a ter duas unidades de controle e o dobro de desempenho|dois núcleos físicos viram um só lógico|a frequência de cada núcleo seja dobrada quando houver duas tarefas na fila|a cache de último nível seja duplicada para atender às duas linhas de execução|O ganho é real, mas não equivale a dobrar os núcleos.
+M|cpu|R|Sobre as arquiteturas CISC e RISC, é correto:|a abordagem RISC, comum em chips ARM, usa instruções mais simples|a abordagem CISC, comum em chips ARM, executa toda instrução em um único ciclo|a abordagem RISC tem instruções mais complexas e, por isso, programas menores|as arquiteturas x86 usuais em PCs são exemplos clássicos do projeto RISC puro|as duas abordagens diferem apenas pelo número de núcleos presentes no chip|x86 é o exemplo tradicional de CISC.
 M|cpu|V|O barramento que indica a posição de memória a ser lida ou gravada é o:|de endereços|de dados|de controle|de energia|serial universal|Sua largura limita quanta memória pode ser endereçada.
-M|cpu|G|Um sistema operacional de 32 bits, sem extensões especiais, instalado em computador com 8 GB de RAM:|consegue endereçar no máximo cerca de 4 GB|usa os 8 GB normalmente|usa 16 GB por memória virtual física|não inicializa em nenhuma hipótese|converte-se em 64 bits automaticamente|2 elevado a 32 bytes correspondem a 4 GB.
+M|cpu|G|Um sistema operacional de 32 bits, sem extensões especiais, instalado em computador com 8 GB de RAM:|não aproveita mais que cerca de 4 GB|aproveita os 8 GB sem qualquer limite|aproveita os 8 GB, desde que a memória virtual seja desativada pelo usuário|não aproveita mais que cerca de 2 GB, por dividir o total entre dois núcleos|passa a operar em 64 bits se os módulos instalados somarem 8 GB|2 elevado a 32 bytes correspondem a 4 GB.
 M|cpu|F|O coprocessador especializado em executar muitos cálculos semelhantes em paralelo, usado em gráficos e IA, é a:|GPU|ULA|BIOS|unidade de controle|controladora SATA|A GPU tem muitos núcleos simples.
-M|mem|R|Ao comparar SRAM e DRAM, assinale o correto:|a SRAM é mais rápida e cara, usada em cache; a DRAM precisa de atualização periódica e forma a RAM principal|a DRAM é usada em cache por ser mais rápida|a SRAM precisa de refresh constante e a DRAM não|ambas são não voláteis|a SRAM é um tipo de ROM|Macete: D de DRAM pede recarga o tempo todo.
-M|mem|V|Um computador fica muito lento ao abrir vários programas, com uso intenso e constante do disco. A causa mais provável é:|falta de RAM, levando à paginação frequente em memória virtual|excesso de memória ROM|monitor com baixa resolução|teclado com defeito|cache L1 grande demais|O disco é muito mais lento que a RAM.
-M|mem|G|O firmware responsável pelos testes iniciais da máquina e por iniciar o carregamento do sistema é, nos computadores atuais, geralmente:|o UEFI, sucessor da BIOS tradicional|o gerenciador de arquivos|a memória virtual|o driver de vídeo|a tabela de partições|O UEFI traz recursos como a inicialização segura.
-M|mem|F|A sigla POST, na inicialização do computador, refere-se ao:|autoteste de hardware feito ao ligar|envio de dados a um servidor web|protocolo de correio eletrônico|processo de desfragmentação|salvamento automático de arquivos|Power-On Self Test.
-M|mem|R|Sobre as memórias cache L1, L2 e L3, em geral:|L1 é a menor e mais rápida; L3 é a maior e mais lenta das três|L3 é a mais rápida|L1 é a maior|as três têm a mesma velocidade|a cache fica no disco rígido|Quanto mais perto do núcleo, menor e mais veloz.
-M|mem|V|A memória ROM se caracteriza por:|ser não volátil e guardar instruções básicas, como firmware|perder os dados ao desligar|ser a principal memória de trabalho dos programas|ser mais rápida que os registradores|armazenar os documentos do usuário|Variações como a flash permitem regravação.
-M|mem|G|A instalação de um segundo módulo de RAM compatível em configuração dual channel tende a:|aumentar a largura de banda entre memória e processador|dobrar a frequência do processador|transformar a RAM em não volátil|eliminar a cache|dobrar a capacidade do SSD|Os dois canais trabalham em paralelo.
+M|mem|R|Ao comparar SRAM e DRAM, assinale o correto:|a DRAM precisa de refresh e é usada como memória principal|a DRAM é usada nas caches L1 e L2 por ter menor tempo de acesso|a SRAM exige refresh; a DRAM, não|a SRAM mantém os dados após o desligamento, ao contrário da DRAM|a DRAM tem maior custo por bit, o que limita sua capacidade nos PCs|Macete: D de DRAM pede recarga o tempo todo.
+M|mem|V|Um computador fica muito lento ao abrir vários programas, com uso intenso e constante do disco. A causa mais provável é:|falta de RAM, com paginação intensa em disco|memória ROM insuficiente para os programas|cache L1 cheia, o que obriga o processador a gravar os programas no disco|fragmentação da memória ROM causada pela abertura simultânea de programas|placa de vídeo integrada, que transfere os programas da RAM para o SSD|O disco é muito mais lento que a RAM.
+M|mem|G|O firmware responsável pelos testes iniciais da máquina e por iniciar o carregamento do sistema é, nos computadores atuais, geralmente:|a UEFI, sucessora da antiga BIOS|o MBR, gravado no processador|o kernel, armazenado de forma permanente na memória cache da placa-mãe|o driver de chipset, carregado da memória RAM antes de o computador ligar|a GPT, programa que testa a memória e substitui o sistema operacional|O UEFI traz recursos como a inicialização segura.
+M|mem|F|A sigla POST, na inicialização do computador, refere-se ao:|autoteste do hardware ao ligar|método de envio de dados de formulários durante a inicialização pela rede|carregamento do núcleo do sistema operacional para a memória principal|carga do núcleo do sistema na RAM|verificação de vírus no setor de inicialização feita pelo antivírus|Power-On Self Test.
+M|mem|R|Sobre as memórias cache L1, L2 e L3, em geral:|a L1 é a menor e a mais rápida das três|a L3 é a mais rápida, por ser compartilhada entre os núcleos do processador|a L1 é a maior, pois atende primeiro os pedidos feitos pelo processador|a L2 é mais lenta que a RAM|as três têm a mesma velocidade e diferem apenas quanto à capacidade|Quanto mais perto do núcleo, menor e mais veloz.
+M|mem|V|A memória ROM se caracteriza por:|é não volátil e guarda firmware|é volátil e guarda as instruções usadas apenas durante a inicialização|é a memória dos programas abertos|é uma cache não volátil situada entre o processador e a memória principal|é não volátil e, por isso, mais rápida que os registradores da CPU|Variações como a flash permitem regravação.
+M|mem|G|A instalação de um segundo módulo de RAM compatível em configuração dual channel tende a:|aumentar a largura de banda da memória|dobrar a frequência efetiva de cada um dos módulos de memória instalados|reduzir à metade a capacidade útil, pois um módulo espelha o conteúdo do outro|tornar a memória principal não volátil enquanto houver dois módulos|dobrar o desempenho de qualquer programa, ainda que limitado pelo processador|Os dois canais trabalham em paralelo.
 M|mem|F|Sobre capacidades de armazenamento, na base binária usada pelo Windows, 1 TB corresponde a:|1024 GB|1000 MB|1024 MB|8000 GB|100 GB|Fabricantes usam base 1000; o Windows exibe base 1024.
 M|mem|R|Um arquivo de 40 MB, transmitido a 80 megabits por segundo, em condições ideais, leva:|4 segundos|0,5 segundo|2 segundos|32 segundos|40 segundos|40 MB x 8 = 320 Mb; 320 ÷ 80 = 4 s.
-M|arm|V|Sobre SSD e HD, assinale o correto:|o SSD não tem partes móveis e oferece tempo de acesso menor que o HD|o HD não possui partes móveis|o SSD é volátil|o SSD deve ser desfragmentado com frequência|o HD grava em chips de memória flash|No SSD, o sistema usa o comando TRIM, não a desfragmentação tradicional.
-M|arm|G|A desfragmentação de um HD tem como objetivo:|reorganizar as partes dos arquivos para que fiquem contíguas|apagar vírus|aumentar a capacidade física|fazer cópia de segurança|converter o HD em SSD|Menos deslocamento da cabeça de leitura.
-M|arm|F|Na formatação rápida de um disco:|a estrutura do sistema de arquivos é recriada, mas os dados podem ainda ser recuperáveis|os dados são destruídos fisicamente|o disco é sobrescrito várias vezes|os vírus de firmware são sempre removidos|a capacidade física é reduzida|Por isso não basta para descarte seguro.
+M|arm|V|Sobre SSD e HD, assinale o correto:|o SSD não tem partes móveis e responde mais rápido|o SSD grava magneticamente, em discos, com tempo de acesso menor que o do HD|o SSD exige desfragmentação mais frequente que o HD para manter o desempenho|o SSD perde os dados ao ser desligado|o HD tem menor tempo de acesso, mas o SSD oferece maior capacidade por real|No SSD, o sistema usa o comando TRIM, não a desfragmentação tradicional.
+M|arm|G|A desfragmentação de um HD tem como objetivo:|reunir os fragmentos de cada arquivo|recuperar setores danificados fisicamente e ampliar a capacidade nominal|remover arquivos duplicados e temporários para liberar espaço em disco|criar uma cópia compactada dos arquivos em outra partição do mesmo disco|reorganizar as partições para converter o sistema de arquivos em uso|Menos deslocamento da cabeça de leitura.
+M|arm|F|Na formatação rápida de um disco:|os dados podem continuar recuperáveis|os dados são sobrescritos com zeros em todos os setores, sem recuperação|os dados são preservados e apenas os programas instalados são removidos|somente os programas são removidos|os dados são cifrados com uma chave descartada ao fim do procedimento|Por isso não basta para descarte seguro.
 M|arm|R|São exemplos, respectivamente, de mídia óptica, magnética e de memória flash:|DVD, HD e pendrive|pendrive, DVD e HD|HD, pendrive e Blu-ray|SSD, fita e CD|CD, SSD e fita|Fita magnética também é magnética.
-M|arm|V|No RAID 1, com dois discos iguais:|os dados são espelhados e a capacidade útil equivale à de um disco|os dados são divididos sem redundância|a capacidade útil é a soma dos dois|há paridade distribuída em três discos|não há tolerância a falha|RAID 0 divide; RAID 1 espelha.
-M|arm|G|Sobre RAID 0, assinale o correto:|melhora o desempenho dividindo os dados, mas a falha de um disco compromete o conjunto|espelha os dados em dois discos|exige no mínimo três discos com paridade|substitui o backup|reduz pela metade a capacidade útil|RAID 0 não tem redundância.
-M|arm|F|O RAID 5 caracteriza-se por:|exigir ao menos três discos e distribuir a paridade entre eles|usar apenas dois discos espelhados|não tolerar falha alguma|concentrar os dados em um único disco|dispensar controladora ou software|Suporta a falha de um disco.
+M|arm|V|No RAID 1, com dois discos iguais:|a capacidade útil é a de um só disco|os blocos são divididos entre os dois discos para acelerar a gravação|a capacidade útil é a soma dos discos|a falha de um disco exige restaurar um backup para voltar a ler os dados|um arquivo excluído em um disco continua disponível no outro disco|RAID 0 divide; RAID 1 espelha.
+M|arm|G|Sobre RAID 0, assinale o correto:|a falha de um disco compromete o conjunto|os dados são espelhados, o que acelera a leitura e protege contra falhas|a capacidade útil cai à metade para guardar a paridade no segundo disco|são exigidos ao menos três discos para distribuir os blocos e a paridade|a redundância obtida dispensa a realização de cópias de segurança|RAID 0 não tem redundância.
+M|arm|F|O RAID 5 caracteriza-se por:|distribui paridade entre três ou mais discos|exige ao menos quatro discos e mantém paridade dupla em todos eles|concentra toda a paridade em um disco dedicado, com mínimo de dois discos|espelha os dados aos pares e depois os divide entre os pares formados|tolera a falha simultânea de quaisquer dois discos do conjunto|Suporta a falha de um disco.
 M|arm|R|A interface que permite a um SSD comunicar-se por PCI Express, com taxas muito superiores às do SATA, usa o protocolo:|NVMe|IDE|PS/2|VGA|FireWire|SSD NVMe costuma vir no formato M.2, mas nem todo M.2 é NVMe.
-M|arm|V|Sobre armazenamento em nuvem, é correto:|os arquivos ficam em servidores remotos acessados pela rede, podendo ser sincronizados entre dispositivos|os arquivos ficam só na RAM local|dispensa qualquer conexão para sincronizar|impede o compartilhamento|é um tipo de memória ROM|Alguns serviços permitem uso off-line com sincronização posterior.
+M|arm|V|Sobre armazenamento em nuvem, é correto:|permite sincronizar arquivos entre aparelhos|mantém os arquivos apenas no dispositivo e guarda na rede somente seus nomes|dispensa backup, pois exclusões feitas no aparelho não chegam ao servidor|exige que todos os aparelhos estejam na mesma rede local para sincronizar|exige todos na mesma rede local|Alguns serviços permitem uso off-line com sincronização posterior.
 M|per|G|Assinale a opção que contém SOMENTE dispositivos de entrada:|teclado, mouse, scanner e microfone|teclado, monitor e mouse|scanner, impressora e webcam|microfone, caixa de som e joystick|mouse, projetor e leitor biométrico|Monitor, impressora, projetor e caixa de som são de saída.
-M|per|F|É exemplo de dispositivo de entrada e saída:|monitor sensível ao toque|mouse óptico|caixa de som comum|scanner de mesa|projetor multimídia|Recebe o toque e exibe a imagem.
+M|per|F|É exemplo de dispositivo de entrada e saída:|tela sensível ao toque|mouse óptico com sensor de alta resolução|caixa de som com controle de volume|scanner de mesa com alimentador automático|projetor multimídia com entrada HDMI|Recebe o toque e exibe a imagem.
 M|per|R|O dispositivo que converte um documento impresso em imagem digital, permitindo depois o reconhecimento de texto por OCR, é o:|scanner|plotter|modem|no-break|projetor|OCR é o software que reconhece os caracteres.
 M|per|V|A impressora indicada para grandes desenhos técnicos, como plantas de engenharia, é a:|plotter|matricial|térmica de cupom|de crachá|laser de mesa|Trabalha com grandes formatos.
 M|per|G|A impressora que utiliza toner e cilindro fotossensível é a:|laser|jato de tinta|matricial|térmica direta|de sublimação|O toner é um pó fixado por calor.
-M|per|F|Para emitir formulários com várias vias carbonadas, a impressora adequada é a:|matricial, por ser de impacto|laser|jato de tinta|térmica|plotter|O impacto marca as vias de baixo.
+M|per|F|Para emitir formulários com várias vias carbonadas, a impressora adequada é a:|matricial|laser monocromática|jato de tinta contínua|térmica direta|laser com impressão frente e verso|O impacto marca as vias de baixo.
 M|per|R|A porta que transmite áudio e vídeo digitais em um único cabo é a:|HDMI|VGA|PS/2|RJ-11|serial RS-232|DisplayPort também transmite os dois.
-M|per|V|Sobre o USB, é correto:|permite conectar periféricos com o computador ligado e pode fornecer energia a eles|exige desligar o computador para qualquer conexão|não transporta energia|serve apenas para impressoras|o conector USB-C garante sempre a mesma velocidade|O formato do conector não define a versão nem a velocidade.
+M|per|V|Sobre o USB, é correto:|permite conexão a quente e fornece energia|exige reiniciar a cada conexão|transmite dados, mas a energia deve vir sempre de uma fonte própria|garante a mesma velocidade em todo conector de formato USB-C|limita cada porta a um único dispositivo, mesmo com o uso de hubs|O formato do conector não define a versão nem a velocidade.
 M|per|G|O equipamento que mantém o computador ligado por algum tempo na falta de energia é o:|no-break|estabilizador|filtro de linha|cooler|transformador de vídeo|Estabilizador e filtro não têm bateria.
-M|per|F|Um driver é:|o software que permite ao sistema operacional comunicar-se com um dispositivo|uma peça física de encaixe da placa|um tipo de memória volátil|um antivírus do hardware|um cabo de alta velocidade|Sem driver adequado, o periférico pode não funcionar direito.
+M|per|F|Um driver é:|software que faz o SO conversar com o dispositivo|firmware gravado na ROM da placa-mãe que substitui o sistema operacional|programa de usuário que converte arquivos para o formato do periférico|adaptador físico do conector|serviço que mantém o periférico protegido contra programas maliciosos|Sem driver adequado, o periférico pode não funcionar direito.
 M|cpu|R|O componente que interliga processador, memória e placas de expansão é a:|placa-mãe|fonte de alimentação|placa de vídeo|unidade óptica|controladora de teclado|O chipset gerencia parte dessa comunicação.
-M|cpu|V|O superaquecimento do processador costuma levar a:|redução automática da frequência para proteger o componente|aumento permanente de desempenho|ampliação da memória cache|conversão da RAM em ROM|formatação do disco|É o chamado thermal throttling.
-M|mem|G|A bateria da placa-mãe tem como função principal manter:|o relógio e as configurações de firmware com o computador desligado|o conteúdo da RAM por vários dias|os arquivos do SSD|o monitor ligado em falta de energia|a cache do processador|Se descarregar, data e hora podem se perder.
-M|mem|F|No modo de hibernação do sistema operacional:|o conteúdo da RAM é gravado em disco e o computador pode ser desligado totalmente|a RAM continua energizada e nada vai para o disco|todos os programas são encerrados sem salvar estado|apenas o monitor é apagado|o disco é formatado|Na suspensão, a RAM continua alimentada.
+M|cpu|V|O superaquecimento do processador costuma levar a:|redução automática da frequência|aumento automático da tensão para manter o desempenho dos núcleos|transferência dos cálculos para a memória cache até o resfriamento|gravação do conteúdo dos registradores na memória ROM do sistema|desativação permanente dos núcleos que ultrapassarem a temperatura|É o chamado thermal throttling.
+M|mem|G|A bateria da placa-mãe tem como função principal manter:|o relógio e ajustes do firmware|o conteúdo da memória RAM enquanto o computador está desligado|a energia das portas USB para manter os periféricos reconhecidos|o sistema operacional carregado para agilizar a próxima partida|os dados da cache do processador entre um desligamento e outro|Se descarregar, data e hora podem se perder.
+M|mem|F|No modo de hibernação do sistema operacional:|a RAM é gravada em disco antes de desligar|a RAM segue energizada em baixo consumo e nada é gravado em disco|os programas são todos encerrados|o processador para, mas a memória precisa continuar alimentada|o conteúdo da RAM é enviado à cache, que não depende de energia|Na suspensão, a RAM continua alimentada.
 M|arm|R|Sistema de arquivos do Windows que oferece permissões de acesso e aceita arquivos maiores que 4 GB:|NTFS|FAT32|FAT16|ISO 9660|PS/2|O FAT32 limita cada arquivo a pouco menos de 4 GB.
 M|arm|V|Um usuário não consegue copiar um vídeo de 6 GB para um pendrive com 32 GB livres. A causa mais provável é:|o pendrive estar formatado em FAT32|o pendrive ser volátil|o vídeo exceder a capacidade total|a porta USB não transportar dados de vídeo|o NTFS limitar arquivos a 4 GB|O limite é por arquivo.
-M|per|G|A resolução 1920 x 1080 indica:|a quantidade de pixels na horizontal e na vertical|o tamanho da tela em polegadas|a taxa de atualização|o consumo de energia|o número de cores|É o padrão Full HD.
-M|per|F|A taxa de atualização de um monitor, como 144 Hz, expressa:|quantas vezes por segundo a imagem é atualizada|a quantidade de pixels|o número de cores|o brilho máximo|a diagonal da tela|Hz é ciclos por segundo.
-C|cpu|A ULA e a unidade de controle são partes do processador.|1|São unidades centrais da CPU.
+M|per|G|A resolução 1920 x 1080 indica:|pixels na horizontal e na vertical|pontos por polegada na horizontal e na vertical|largura e altura em milímetros|quadros por segundo e linhas atualizadas|cores exibidas em cada linha e coluna|É o padrão Full HD.
+M|per|F|A taxa de atualização de um monitor, como 144 Hz, expressa:|atualizações da imagem por segundo|tempo de resposta de um pixel em milissegundos|número de pixels acesos a cada quadro|cores exibidas por segundo|ciclos por segundo do processador de vídeo|Hz é ciclos por segundo.
+C|cpu|A ULA é a parte do processador que busca as instruções e coordena os demais componentes.|0|Essa é a função da unidade de controle.
 C|cpu|O aumento do número de núcleos acelera na mesma proporção qualquer programa.|0|Depende da paralelização.
-C|cpu|Os registradores estão no topo da hierarquia de memória em velocidade.|1|Ficam dentro da CPU.
+C|cpu|Na hierarquia de memória, a cache L1 é mais rápida que os registradores.|0|Os registradores são o topo.
 C|cpu|O barramento de dados é o que define, sozinho, a quantidade de endereços possíveis.|0|É o barramento de endereços.
 C|cpu|Processadores ARM, comuns em celulares, seguem a abordagem RISC.|1|Privilegiam eficiência energética.
-C|cpu|Um sistema de 64 bits permite endereçar mais memória que um de 32 bits.|1|O espaço de endereçamento é muito maior.
+C|cpu|Um sistema operacional de 32 bits não executa programas de 64 bits, mas um de 64 bits costuma executar os de 32.|1|Há compatibilidade apenas em um sentido.
 C|mem|A memória virtual é tão rápida quanto a RAM, pois usa o mesmo circuito.|0|Usa o armazenamento secundário.
-C|mem|A memória cache é gerenciada de modo transparente, sem o usuário escolher o que guardar nela.|1|O hardware faz o controle.
+C|mem|O usuário escolhe, pelo sistema operacional, quais arquivos ficam guardados na memória cache do processador.|0|A cache é gerida pelo hardware.
 C|mem|A memória flash é não volátil e pode ser apagada e regravada eletricamente.|1|É a base de SSDs e pendrives.
-C|mem|Na suspensão, um corte total de energia sem bateria pode causar perda do que não foi salvo.|1|O estado está na RAM.
+C|mem|Na hibernação, a falta total de energia causa a perda do estado dos programas abertos.|0|Na hibernação o estado está gravado em disco.
 C|mem|A RAM é classificada como memória secundária.|0|É memória principal.
 C|mem|Aumentar a RAM sempre aumenta a frequência do processador.|0|São grandezas independentes.
 C|mem|O UEFI oferece recurso de inicialização segura para barrar carregadores não autorizados.|1|Secure Boot.
 C|arm|O HD armazena dados magneticamente em discos giratórios.|1|Há cabeças de leitura e gravação.
-C|arm|O SSD é mais resistente a impactos que o HD por não ter partes mecânicas móveis.|1|Não há prato nem cabeça.
+C|arm|O TRIM é a desfragmentação periódica que o SSD exige para reunir os blocos de cada arquivo.|0|TRIM informa blocos livres; não reúne arquivos.
 C|arm|O RAID 1 dispensa a realização de cópias de segurança.|0|Exclusões e ataques são espelhados também.
 C|arm|Um DVD comum de camada simples armazena mais que um Blu-ray.|0|Cerca de 4,7 GB contra 25 GB.
 C|arm|O TRIM informa ao SSD quais blocos não estão mais em uso.|1|Ajuda a manter o desempenho.
 C|arm|A lixeira do Windows recebe normalmente os arquivos excluídos de um pendrive.|0|Em geral são apagados diretamente.
 C|arm|Particionar um disco cria novos discos físicos.|0|São divisões lógicas.
-C|arm|Arquivos excluídos com Shift+Delete não passam pela lixeira.|1|A exclusão é direta.
+C|arm|Arquivos excluídos com Shift+Delete podem ser recuperáveis enquanto o espaço que ocupavam não for sobrescrito.|1|A exclusão apenas libera o espaço; em SSD com TRIM a chance cai.
 C|per|A impressora multifuncional reúne funções de entrada e de saída.|1|Digitaliza e imprime.
 C|per|A webcam é um dispositivo de saída.|0|É de entrada.
-C|per|O modem converte sinais para permitir a comunicação pela rede da operadora.|1|Modula e demodula.
+C|per|O roteador é, por definição, o equipamento que modula e demodula o sinal da operadora.|0|Essa é a função do modem.
 C|per|O plug and play permite ao sistema reconhecer e configurar dispositivos conectados.|1|Reduz a configuração manual.
 C|per|O estabilizador fornece energia por bateria durante quedas de luz.|0|Isso é função do no-break.
 C|per|A conexão VGA transmite sinal de vídeo digital e áudio.|0|É analógica e só de vídeo.
 C|per|O Bluetooth é uma tecnologia sem fio de curto alcance usada em periféricos.|1|Fones, mouses e teclados.
-C|per|DPI, em um mouse, relaciona-se à sensibilidade do movimento.|1|Mais DPI, mais deslocamento do cursor para o mesmo movimento.
+C|per|Em um mouse, um DPI maior faz o ponteiro percorrer mais pixels para o mesmo deslocamento físico.|1|DPI é a sensibilidade do sensor.
 C|per|A impressora térmica direta usa cartuchos de tinta líquida.|0|O calor marca o papel sensível.
-M|cpu|G|A lei de Moore, frequentemente citada em provas, refere-se à tendência histórica de:|o número de transistores em um chip dobrar em intervalos de cerca de dois anos|a frequência dobrar todo mês|o preço da energia cair pela metade a cada ano|a RAM tornar-se não volátil|o HD superar o SSD em velocidade|É uma observação empírica, não uma lei física.
+M|cpu|G|A lei de Moore, frequentemente citada em provas, refere-se à tendência histórica de:|transistores por chip dobrarem a cada cerca de dois anos|frequência dos processadores dobrar a cada seis meses|consumo de energia dos chips cair à metade a cada ano|capacidade dos discos magnéticos dobrar a cada dez anos|preço de um computador dobrar a cada nova geração|É uma observação empírica, não uma lei física.
 M|cpu|F|O conjunto de chips da placa-mãe que coordena a comunicação entre processador e demais componentes é o:|chipset|cooler|jumper|soquete de energia|gabinete|Define recursos e compatibilidades da placa.
 M|mem|R|Considere: I. RAM é memória principal e volátil. II. SSD é armazenamento secundário e não volátil. III. Cache é armazenamento secundário. Está correto:|I e II, apenas|I, apenas|III, apenas|II e III, apenas|I, II e III|Cache é memória de alta velocidade próxima ao processador.
-M|mem|V|Ao salvar um documento que estava sendo digitado, os dados:|são copiados da RAM para o armazenamento persistente|passam da ROM para a cache|vão do SSD para os registradores e somem|permanecem apenas na RAM|são gravados na BIOS|Antes de salvar, o trabalho está na memória volátil.
-M|arm|G|A velocidade de um HD mecânico é influenciada, entre outros fatores, por:|rotação dos discos, medida em RPM|quantidade de núcleos da GPU|resolução do monitor|taxa de atualização da tela|DPI do mouse|7200 RPM tende a ser mais rápido que 5400 RPM.
+M|mem|V|Ao salvar um documento que estava sendo digitado, os dados:|vão da RAM para o armazenamento persistente|passam da memória ROM para a memória cache|vão dos registradores diretamente para a ROM|são movidos do armazenamento para a memória RAM|ficam gravados na cache até o desligamento|Antes de salvar, o trabalho está na memória volátil.
+M|arm|G|A velocidade de um HD mecânico é influenciada, entre outros fatores, por:|rotação dos discos, medida em RPM|número de blocos apagáveis, medido em TBW|quantidade de células por bit armazenado|frequência de atualização, medida em Hz|densidade, em DPI|7200 RPM tende a ser mais rápido que 5400 RPM.
 M|arm|F|Uma empresa quer continuar operando se um disco do servidor falhar. Entre as opções, NÃO atende a esse objetivo:|RAID 0|RAID 1|RAID 5|RAID 6|RAID 10|RAID 0 não tem redundância.
-M|arm|R|O RAID 6 difere do RAID 5 porque:|usa paridade dupla e tolera a falha de dois discos|não usa paridade|espelha apenas dois discos|não tolera falhas|exige um único disco|Exige no mínimo quatro discos.
+M|arm|R|O RAID 6 difere do RAID 5 porque:|tem paridade dupla e suporta duas falhas|dispensa paridade e usa espelhamento em pares|exige três discos e suporta uma única falha|concentra a paridade em um disco dedicado|divide os dados sem qualquer redundância|Exige no mínimo quatro discos.
 M|per|V|A tecnologia que lê marcas preenchidas em cartões de resposta é a:|OMR|OCR|MICR|NFC|GPS|OCR reconhece caracteres; MICR lê tinta magnética, como em cheques.
 M|per|G|A leitura de caracteres impressos com tinta magnética na parte inferior de cheques usa:|MICR|OMR|QR Code|Bluetooth|HDMI|MICR: reconhecimento de caracteres em tinta magnética.
 M|per|F|O pagamento por aproximação utiliza comunicação:|NFC|VGA|SATA|PS/2|IDE|Campo de proximidade, a poucos centímetros.
 M|per|R|A taxa de transferência de 5 Gbps corresponde aproximadamente, em bytes por segundo, a:|625 MB/s|5.000 MB/s|40 GB/s|62,5 MB/s|5 MB/s|5.000 Mb ÷ 8 = 625 MB, sem contar perdas do protocolo.
-M|mem|G|Um pendrive anunciado com 64 GB aparece no Windows com cerca de 59,6 GB. Isso ocorre principalmente porque:|o fabricante usa base 1000 e o sistema calcula em base 1024|o pendrive veio com vírus|a RAM reserva o espaço restante|o USB consome parte da capacidade|o FAT32 apaga 4 GB|64 x 10^9 ÷ 1024^3 ≈ 59,6.
-M|cpu|V|O clock de um processador de 3 GHz indica:|cerca de 3 bilhões de ciclos por segundo|3 bilhões de bytes armazenados|3 mil instruções por minuto|3 núcleos físicos|3 milhões de pixels|Um ciclo não equivale necessariamente a uma instrução.
-M|arm|G|O backup na regra 3-2-1 consiste em:|três cópias, em dois tipos de mídia, com uma fora do local|três mídias iguais no mesmo armário|duas cópias e um antivírus|um RAID de três discos|três senhas e dois usuários|RAID não conta como backup.
-C|cpu|A memória cache pode estar integrada ao próprio processador.|1|É o caso das caches modernas.
+M|mem|G|Um pendrive anunciado com 64 GB aparece no Windows com cerca de 59,6 GB. Isso ocorre principalmente porque:|o fabricante conta em base 1000 e o sistema, em 1024|o sistema de arquivos reserva cerca de 7% para a paridade dos blocos|a porta USB consome parte do espaço|parte dos setores é reservada pela memória RAM do computador|o FAT32 limita a 59,6 GB o volume de qualquer dispositivo|64 x 10^9 ÷ 1024^3 ≈ 59,6.
+M|cpu|V|O clock de um processador de 3 GHz indica:|cerca de 3 bilhões de ciclos por segundo|exatamente 3 bilhões de instruções por segundo|3 bilhões de bytes transferidos por segundo|3 milhões de ciclos por segundo em cada núcleo|3 bilhões de operações por programa aberto|Um ciclo não equivale necessariamente a uma instrução.
+M|arm|G|O backup na regra 3-2-1 consiste em:|3 cópias, 2 mídias e 1 fora do local|3 mídias, 2 senhas e 1 antivírus atualizado|3 cópias na mesma mídia, 2 vezes por dia, com 1 responsável|3 cópias, todas na mesma mídia|3 nuvens sincronizadas, 2 usuários e 1 computador|RAID não conta como backup.
+C|cpu|Parte do armazenamento pode ser usada como memória virtual, muito mais lenta que a RAM, quando esta se esgota.|1|É o arquivo de paginação.
 C|cpu|A GPU integrada costuma compartilhar parte da RAM do sistema.|1|Não tem memória de vídeo dedicada.
 C|cpu|O soquete da placa-mãe aceita qualquer processador de qualquer fabricante.|0|A compatibilidade depende do soquete e do chipset.
 C|mem|A ROM é usada como memória de trabalho para os programas abertos.|0|Essa é a RAM.
 C|mem|Um arquivo de paginação grande substitui com o mesmo desempenho a RAM faltante.|0|O armazenamento é bem mais lento.
-C|mem|Um kilobyte, na notação binária tradicional, equivale a 1024 bytes.|1|2 elevado a 10.
+C|mem|Pela notação binária da IEC, 1 KiB equivale a 1024 bytes, enquanto o prefixo k do SI indica 1000.|1|KiB e kB são unidades distintas.
 C|mem|Um byte é formado por 8 bits.|1|Unidade básica de medida.
 C|arm|Armazenamento SSD dispensa completamente cópias de segurança.|0|SSDs também falham.
 C|arm|Uma unidade de fita magnética tem acesso sequencial.|1|Muito usada em arquivamento.
-C|arm|O sistema de arquivos exFAT permite arquivos maiores que 4 GB em pendrives.|1|Foi criado para mídias removíveis.
+C|arm|Um pendrive em FAT32 pode ter vários gigabytes livres e, ainda assim, recusar um único arquivo de 5 GB.|1|O limite por arquivo é de 4 GB.
 C|per|Um projetor é dispositivo de saída.|1|Exibe a imagem.
 C|per|O leitor biométrico é dispositivo de entrada.|1|Capta a digital.
 C|per|Uma impressora de rede precisa obrigatoriamente estar ligada por cabo USB a cada computador.|0|É acessada pela rede.
@@ -9453,229 +9453,229 @@ C|per|A tela multitoque recebe comandos e exibe informações.|1|Entrada e saíd
 `);
 
 ;
-TOPICOS[302].chave+='2';
+TOPICOS[302].chave+='3';
 DIFICIL(302,`
 M|so|G|Sobre o sistema operacional, analise: I. Gerencia processos, memória e dispositivos. II. É um software de aplicação, como um editor de texto. III. Oferece a interface entre usuário, programas e hardware. Está correto:|I e III, apenas|I, apenas|II, apenas|II e III, apenas|I, II e III|O sistema operacional é software básico.
 M|so|F|O núcleo do sistema operacional, responsável pelo controle direto do hardware, é o:|kernel|shell|driver de impressora|gerenciador de janelas|assistente de instalação|O shell é a camada de interação com o núcleo.
 M|so|R|No Linux, o interpretador de comandos que recebe o que o usuário digita é chamado de:|shell|kernel|boot loader|daemon|partição swap|Bash é um exemplo de shell.
 M|so|V|A capacidade de o sistema alternar a execução entre vários programas abertos chama-se:|multitarefa|multiusuário|multiplataforma|fragmentação|virtualização de rede|Multiusuário trata de vários usuários.
 M|so|G|No Linux, o comando que lista o conteúdo de um diretório é:|ls|cd|pwd|rm|chmod|cd muda de diretório; pwd mostra o atual.
-M|so|F|No Linux, o comando chmod serve para:|alterar permissões de arquivos e diretórios|alterar o dono do arquivo|listar processos|copiar arquivos|mostrar o manual de um comando|Para o dono usa-se chown.
+M|so|F|No Linux, o comando chmod serve para:|alterar permissões de acesso|trocar o proprietário|alterar o grupo ao qual o usuário pertence|mover o arquivo para outro diretório|compactar o arquivo preservando os atributos|Para o dono usa-se chown.
 M|so|R|No Linux, o comando que copia o arquivo a.txt para b.txt é:|cp a.txt b.txt|mv a.txt b.txt|rm a.txt b.txt|ln a.txt b.txt|cat b.txt a.txt|mv move ou renomeia.
 M|so|V|No Linux, o diretório mais alto da hierarquia, do qual derivam os demais, é representado por:|barra (/)|C:\\|barra invertida|til (~)|ponto duplo|O til representa o diretório pessoal.
-M|so|G|A permissão rwxr-x--- indica que:|o dono lê, grava e executa; o grupo lê e executa; os demais nada podem|todos podem ler e executar|o grupo pode gravar|os demais podem apenas ler|o dono não pode executar|Os três blocos são dono, grupo e outros.
+M|so|G|A permissão rwxr-x--- indica que:|o dono tem tudo; o grupo lê e executa|o dono lê e grava; o grupo lê; os demais executam|todos podem ler e executar|o grupo tem tudo; os demais apenas leem e executam|o dono executa; o grupo grava; os demais leem|Os três blocos são dono, grupo e outros.
 M|so|F|No Windows, a ferramenta que permite encerrar um programa que parou de responder é o:|Gerenciador de Tarefas|Explorador de Arquivos|Bloco de Notas|Limpeza de Disco|Painel de acessibilidade|Ctrl + Shift + Esc o abre diretamente.
 M|so|R|O recurso do Windows que permite voltar arquivos de sistema e configurações a um momento anterior é:|a Restauração do Sistema|a Desfragmentação|a Lixeira|o Gerenciador de Dispositivos|o Agendador de Tarefas|Não substitui o backup de documentos pessoais.
-M|so|V|Um periférico recém-instalado não funciona. A ferramenta do Windows adequada para verificar seu driver é o:|Gerenciador de Dispositivos|Gerenciador de Tarefas|Editor de Registro apenas|Bloco de Notas|Calculadora|Permite atualizar ou desinstalar drivers.
+M|so|V|Um periférico recém-instalado não funciona. A ferramenta do Windows adequada para verificar seu driver é o:|Gerenciador de Dispositivos|Gerenciador de Tarefas, aba de inicialização|Gerenciamento de Disco, lista de volumes|Visualizador de Eventos, log de aplicativos|Monitor de Recursos, aba de memória|Permite atualizar ou desinstalar drivers.
 M|so|G|O sistema de arquivos tradicionalmente usado em instalações Linux é o:|ext4|NTFS|FAT16|APFS|exFAT|APFS é da Apple; NTFS, do Windows.
 M|so|F|Sobre o Android, é correto:|usa o kernel Linux|é baseado no kernel do Windows|só roda em computadores de mesa|é um aplicativo, e não um sistema operacional|não permite instalar aplicativos|É voltado a dispositivos móveis.
-M|lic|R|Sobre software livre e software gratuito, é correto:|software gratuito não é necessariamente livre, pois pode não permitir acesso ao código|todo gratuito é livre|software livre não pode ser vendido|livre e proprietário são sinônimos|todo software livre dispensa licença|Livre refere-se a liberdades, não a preço.
-M|lic|V|Entre as liberdades essenciais do software livre está:|estudar o funcionamento do programa e adaptá-lo, com acesso ao código-fonte|usar somente em um computador|redistribuir apenas mediante autorização do fabricante|executar por 30 dias|ver o código sem poder alterá-lo|São quatro liberdades, numeradas de 0 a 3.
-M|lic|G|A cláusula de copyleft, presente na licença GPL, determina que:|versões modificadas distribuídas mantenham as mesmas liberdades|o código modificado vire proprietário|o programa não possa ser copiado|o uso seja pago|o autor perca a autoria|Impede que derivados fechem o código.
+M|lic|R|Sobre software livre e software gratuito, é correto:|um programa gratuito pode não ser livre|todo programa gratuito dá acesso ao código para estudo e alteração|um programa livre não pode ser vendido por quem o redistribui|todo programa de código visível é, por isso, software livre|programa livre não tem autor|Livre refere-se a liberdades, não a preço.
+M|lic|V|Entre as liberdades essenciais do software livre está:|estudar e adaptar o programa, com o código-fonte|executar o programa apenas para finalidades não comerciais|redistribuir só com autorização|examinar o código-fonte sem permissão para modificá-lo|modificar o programa, desde que a versão fique privada para sempre|São quatro liberdades, numeradas de 0 a 3.
+M|lic|G|A cláusula de copyleft, presente na licença GPL, determina que:|derivados distribuídos mantenham as mesmas liberdades|derivados possam ser distribuídos sob qualquer licença proprietária|toda modificação, mesmo não distribuída, seja publicada|o autor original renuncie à autoria ao liberar o código|a redistribuição seja sempre gratuita, sem cobrança de cópia|Impede que derivados fechem o código.
 M|lic|F|Um programa distribuído gratuitamente, sem código-fonte e com restrições de modificação, é classificado como:|freeware|software livre|domínio público necessariamente|copyleft|open source|Freeware diz respeito ao preço.
 M|lic|R|A licença que acompanha um computador novo, vinculada àquele equipamento pelo fabricante, costuma ser chamada de:|OEM|GPL|shareware|freemium|BSD|Em regra não é transferível a outra máquina.
-M|arq|V|Sobre extensões de arquivos, assinale a correspondência correta:|.odt é documento de texto; .ods é planilha; .odp é apresentação|.ods é texto; .odt é planilha|.odp é imagem|.xlsx é apresentação|.pptx é banco de dados|São os formatos abertos usados pelo LibreOffice.
-M|arq|G|Renomear foto.jpg para foto.pdf, sem converter o conteúdo:|apenas troca a extensão e pode fazer o arquivo não abrir corretamente|converte a imagem em PDF|comprime o arquivo|criptografa o arquivo|duplica o conteúdo|A conversão exige um programa.
-M|arq|F|No Windows, não é permitido usar em nomes de arquivos o caractere:|asterisco (*)|hífen|sublinhado|parênteses|acento agudo|São proibidos \\ / : * ? " < >.
+M|arq|V|Sobre extensões de arquivos, assinale a correspondência correta:|.odt é texto, .ods é planilha e .odp é apresentação|.odt é planilha, .ods é texto e .odg é apresentação de slides|.odp é documento de texto, .odt é apresentação e .odb é planilha|.ods é apresentação, .odp é planilha e .odt é banco de dados|.odg é texto, .odf é planilha e .ods é apresentação de slides|São os formatos abertos usados pelo LibreOffice.
+M|arq|G|Renomear foto.jpg para foto.pdf, sem converter o conteúdo:|troca só a extensão, sem converter o conteúdo|converte a imagem em PDF de uma única página, preservando a resolução|compacta a imagem e a torna legível pelos leitores de PDF|é impedido pelo Windows, que bloqueia a troca de extensões|cria uma cópia em PDF e mantém o JPG original na mesma pasta|A conversão exige um programa.
+M|arq|F|No Windows, não é permitido usar em nomes de arquivos o caractere:|asterisco (*)|hífen (-)|sublinhado (_)|cerquilha (#)|e comercial (&)|São proibidos \\ / : * ? " < >.
 M|arq|R|Em uma mesma pasta do Windows, é possível manter ao mesmo tempo:|relatorio.docx e relatorio.pdf|Relatorio.txt e relatorio.txt|dois arquivos chamados dados.xlsx|duas subpastas chamadas Fotos|uma pasta e outra pasta de mesmo nome|Extensões diferentes formam nomes diferentes; maiúsculas não distinguem.
-M|arq|V|Um atalho do Windows, ao ser excluído:|é removido sem apagar o arquivo para o qual aponta|apaga também o arquivo original|formata a pasta de destino|desinstala o programa|move o original para a Lixeira|O atalho é apenas uma referência.
+M|arq|V|Um atalho do Windows, ao ser excluído:|o arquivo apontado permanece|o arquivo apontado vai junto para a Lixeira|o arquivo apontado é movido para a Área de Trabalho|o programa associado é desinstalado|a pasta de origem passa a ficar oculta|O atalho é apenas uma referência.
 M|arq|G|Ao arrastar um arquivo do disco C: para um pendrive, sem teclas, o Windows:|copia o arquivo|move o arquivo|cria apenas um atalho|apaga o original|compacta o arquivo|Entre unidades diferentes, o padrão é copiar.
 M|arq|F|Para forçar a MOVIMENTAÇÃO ao arrastar um arquivo para outra unidade, mantém-se pressionada a tecla:|Shift|Ctrl|Alt|Tab|Windows|Ctrl força a cópia.
-M|arq|R|A compactação de arquivos no formato ZIP:|reduz o tamanho quando possível e permite reunir vários arquivos em um|sempre reduz à metade|impede qualquer acesso futuro|altera o conteúdo de forma irreversível|só funciona com texto|Arquivos já comprimidos, como JPG, reduzem pouco.
-M|arq|V|A pesquisa por *.docx no Explorador de Arquivos retorna:|todos os arquivos com extensão docx|arquivos cujo nome começa com docx|apenas pastas|todos os arquivos, sem filtro|somente o último documento aberto|O asterisco é curinga para qualquer sequência.
-M|arq|G|A pesquisa por rel?.txt, com curingas, encontra:|rel1.txt, pois o ponto de interrogação representa um caractere|relatorio.txt obrigatoriamente|rel.docx|qualquer arquivo txt|somente arquivos com ponto de interrogação no nome|O asterisco representaria vários.
+M|arq|R|A compactação de arquivos no formato ZIP:|reúne arquivos e pode reduzir o tamanho|reduz todos os arquivos a cerca da metade do tamanho|descarta detalhes das imagens para ganhar espaço|cifra sempre o conteúdo|impede abrir os itens sem antes excluir o pacote|Arquivos já comprimidos, como JPG, reduzem pouco.
+M|arq|V|A pesquisa por *.docx no Explorador de Arquivos retorna:|os arquivos com extensão .docx|os arquivos cujo nome começa por “docx”|os arquivos cujo nome contém um asterisco|as pastas de documentos|todos os documentos, inclusive .odt e .pdf|O asterisco é curinga para qualquer sequência.
+M|arq|G|A pesquisa por rel?.txt, com curingas, encontra:|rel1.txt, mas não rel10.txt|rel1.txt e rel10.txt, mas não rel.pdf|relatorio.txt e reliquia.txt|qualquer arquivo iniciado por “rel”|apenas um arquivo chamado literalmente “rel?.txt”|O asterisco representaria vários.
 M|atl|F|No Windows, a combinação que alterna entre janelas abertas é:|Alt + Tab|Ctrl + Tab em qualquer janela do sistema|Windows + L|Alt + F4|Ctrl + Esc|Ctrl + Tab alterna abas dentro de um programa.
 M|atl|R|O atalho que fecha a janela ou o programa ativo é:|Alt + F4|Ctrl + F5|Alt + Esc apenas|Windows + F|Shift + F10|Na área de trabalho, Alt + F4 abre as opções de desligar.
 M|atl|V|Para renomear o arquivo selecionado no Explorador de Arquivos, pressiona-se:|F2|F5|F1|F12|F3|F5 atualiza; F1 abre a ajuda.
 M|atl|G|O atalho que minimiza todas as janelas e mostra a área de trabalho é:|Windows + D|Windows + E|Windows + R|Windows + L|Windows + I|Windows + I abre as Configurações.
 M|atl|F|O atalho que abre a caixa Executar é:|Windows + R|Windows + E|Ctrl + R|Alt + R|Windows + D|Permite abrir programas pelo nome.
-M|atl|R|Para capturar uma área escolhida da tela no Windows atual, usa-se:|Windows + Shift + S|Ctrl + Alt + Del|Alt + Tab|Windows + L|Ctrl + P|Abre a Ferramenta de Captura.
-M|atl|V|O atalho Ctrl + Z, no Explorador de Arquivos, em regra:|desfaz a última operação, como mover ou renomear|fecha a pasta|esvazia a Lixeira|formata a unidade|abre nova janela|Ctrl + Y refaz.
+M|atl|R|Para capturar uma área escolhida da tela no Windows atual, usa-se:|Windows + Shift + S|Ctrl + Shift + Esc|Alt + Print Screen|Windows + Print Screen|Ctrl + Alt + Print Screen|Abre a Ferramenta de Captura.
+M|atl|V|O atalho Ctrl + Z, no Explorador de Arquivos, em regra:|desfaz a última operação, como mover ou renomear|refaz a última operação que havia sido desfeita|restaura todo o conteúdo que está na Lixeira|fecha a janela ativa sem salvar as alterações|volta para a pasta visitada anteriormente|Ctrl + Y refaz.
 M|atl|G|O atalho que seleciona todos os itens de uma pasta é:|Ctrl + A|Ctrl + T|Ctrl + S|Alt + A|Ctrl + E apenas|No Windows em português, é Ctrl + A.
 M|atl|F|O atalho que abre as Configurações do Windows é:|Windows + I|Windows + C|Ctrl + I|Alt + I|Windows + P|Windows + P escolhe o modo de projeção.
-M|so|V|Sobre a máquina virtual, é correto:|permite executar um sistema operacional convidado sobre o sistema hospedeiro|exige um segundo computador físico|só existe em servidores Linux|substitui a necessidade de memória RAM|é um tipo de vírus|O hipervisor gerencia os recursos.
-M|so|G|O dual boot consiste em:|instalar dois sistemas e escolher qual iniciar ao ligar o computador|executar dois sistemas ao mesmo tempo sem virtualização|usar dois monitores|duplicar o disco em tempo real|ligar dois processadores|Só um sistema roda de cada vez.
+M|so|V|Sobre a máquina virtual, é correto:|roda um sistema convidado sobre um hospedeiro|exige uma segunda máquina física ligada em rede|substitui o sistema hospedeiro enquanto está aberta|usa memória própria, sem consumir a RAM do computador|exige o mesmo sistema do hospedeiro|O hipervisor gerencia os recursos.
+M|so|G|O dual boot consiste em:|escolher, na partida, qual dos dois sistemas iniciar|rodar dois sistemas ao mesmo tempo, um em cada núcleo|instalar um sistema dentro de uma janela do outro|espelhar o sistema em um segundo disco para falhas|estender a área de trabalho para um segundo monitor|Só um sistema roda de cada vez.
 M|arq|F|Um documento precisa ser enviado mantendo a mesma aparência em diferentes computadores. O formato mais indicado é:|PDF|DOCX|TXT|XLSX|BMP|O PDF preserva o layout.
-C|so|O Linux distingue letras maiúsculas de minúsculas em nomes de arquivos.|1|a.txt e A.txt são diferentes.
+C|so|No Linux, os nomes “Nota.txt” e “nota.txt” não podem coexistir no mesmo diretório.|0|O Linux diferencia maiúsculas de minúsculas.
 C|so|O kernel do Linux, sozinho, é o que se chama de distribuição.|0|A distribuição reúne kernel, programas e ferramentas.
 C|so|Ubuntu, Debian e Fedora são distribuições Linux.|1|Todas usam o kernel Linux.
-C|so|O usuário root possui privilégios administrativos no Linux.|1|É o superusuário.
+C|so|No Linux, o root pode alterar as permissões de arquivos que pertencem a outros usuários.|1|Root tem privilégios administrativos.
 C|so|No Linux, o comando rm envia o arquivo à lixeira, de onde pode ser restaurado.|0|Remove diretamente.
 C|so|O comando pwd mostra o caminho do diretório atual.|1|Print working directory.
-C|so|O comando grep busca linhas que correspondem a um padrão.|1|Muito usado com redirecionamento.
+C|so|No Linux, o comando find é o indicado para mostrar as linhas de um texto que contêm certo padrão.|0|Essa é a função do grep.
 C|so|No Linux, o comando mkdir remove diretórios.|0|Cria diretórios.
 C|so|O Windows é distribuído como software livre.|0|É proprietário.
 C|so|Um driver incompatível pode causar mau funcionamento do dispositivo.|1|É o intermediário com o hardware.
-C|so|O sistema operacional é carregado do armazenamento para a memória RAM na inicialização.|1|É o boot.
+C|so|Um software livre pode ser vendido, e quem o compra pode redistribuí-lo gratuitamente.|1|As liberdades incluem redistribuir.
 C|so|A desfragmentação é indicada como manutenção periódica de SSDs.|0|No SSD usa-se o TRIM.
 C|so|No Windows, contas de usuário padrão têm as mesmas permissões de um administrador.|0|São mais restritas.
 C|so|O macOS é o sistema operacional dos computadores da Apple.|1|O iOS é o do iPhone.
-C|so|O modo de segurança do Windows inicia com um conjunto mínimo de drivers e serviços.|1|Serve para diagnóstico.
+C|so|O modo de segurança do Windows carrega todos os drivers de terceiros para facilitar o diagnóstico.|0|Carrega o mínimo de drivers.
 C|so|Atualizações do sistema operacional costumam corrigir falhas de segurança.|1|Mantê-las em dia é recomendado.
 C|so|Um processo é um programa armazenado no disco que ainda não foi executado.|0|Processo é programa em execução.
 C|lic|Software proprietário é necessariamente pago.|0|Há proprietários gratuitos.
-C|lic|Software livre pode ser comercializado.|1|A liberdade não se refere a preço.
-C|lic|A licença BSD é mais permissiva que a GPL quanto a derivados fechados.|1|Não impõe copyleft.
+C|lic|A licença de um software livre proíbe que se cobre por cópias do programa.|0|Liberdade não é sinônimo de gratuidade.
+C|lic|A licença BSD exige que todo trabalho derivado seja distribuído com o código-fonte aberto.|0|É permissiva; a exigência é do copyleft.
 C|lic|LibreOffice é um exemplo de suíte de escritório livre.|1|Alternativa ao Microsoft Office.
 C|lic|Uma versão demo oferece, em regra, todos os recursos por tempo ilimitado.|0|Há limitações.
 C|lic|Acesso ao código-fonte é condição para as liberdades de estudar e modificar.|1|Sem ele, não há como.
 C|lic|Instalar uma cópia pirata é permitido se o uso for apenas pessoal.|0|Viola a licença.
 C|arq|A extensão de um arquivo ajuda o sistema a escolher o programa que o abrirá.|1|Há associação por extensão.
 C|arq|Arquivos apagados de uma unidade de rede costumam ir para a Lixeira do computador do usuário.|0|Em regra são excluídos direto.
-C|arq|Uma pasta pode conter arquivos e outras pastas.|1|Forma uma árvore.
+C|arq|No Windows, dois arquivos de mesmo nome podem coexistir na mesma pasta se as extensões forem diferentes.|1|O nome completo inclui a extensão.
 C|arq|O caminho relativo sempre começa pela letra da unidade.|0|Isso é o caminho absoluto.
 C|arq|Arquivos ocultos deixam de ocupar espaço em disco.|0|Apenas não são exibidos.
 C|arq|O atributo somente leitura impede que o arquivo seja copiado.|0|Pode ser copiado.
 C|arq|Os formatos PNG e JPG são usados para imagens.|1|PNG comprime sem perdas.
 C|arq|O formato TXT preserva negrito, fontes e cores.|0|É texto puro.
 C|arq|Um arquivo CSV guarda dados tabulares em texto, com separadores.|1|Abre em planilhas.
-C|arq|Esvaziar a Lixeira libera o espaço, embora os dados possam ser recuperáveis por ferramentas especiais.|1|O espaço é apenas marcado como livre.
+C|arq|Um arquivo excluído de um pendrive pelo Explorador, em regra, não passa pela Lixeira do computador.|1|Mídias removíveis não usam a Lixeira.
 C|atl|Ctrl + C e Ctrl + V, respectivamente, copiam e colam.|1|Atalhos básicos.
 C|atl|Windows + L encerra a sessão e fecha todos os programas.|0|Apenas bloqueia.
 C|atl|Ctrl + X recorta o item selecionado.|1|Ele é movido quando colado.
-C|atl|F5 atualiza o conteúdo da janela no Explorador de Arquivos.|1|Também no navegador.
+C|atl|No Explorador de Arquivos, F2 atualiza o conteúdo e F5 renomeia o item selecionado.|0|É o inverso.
 C|atl|Shift + Delete envia o arquivo à Lixeira sem confirmar.|0|Exclui sem passar pela Lixeira.
-C|atl|Ctrl + Shift + N cria uma nova pasta no Explorador de Arquivos.|1|No navegador, o mesmo atalho abre janela anônima.
+C|atl|No Explorador de Arquivos, Ctrl + Shift + N cria uma pasta, enquanto Ctrl + N abre uma nova janela.|1|São comandos diferentes.
 C|atl|Windows + seta para a esquerda encaixa a janela na metade esquerda da tela.|1|Recurso Snap.
-C|atl|Alt + Enter sobre um arquivo abre suas propriedades.|1|No Explorador de Arquivos.
+C|atl|Alt + Enter sobre um arquivo o exclui sem passar pela Lixeira.|0|Abre as propriedades.
 C|atl|Windows + V abre o histórico da área de transferência, se o recurso estiver ativado.|1|Permite colar itens anteriores.
-C|atl|Ctrl + W costuma fechar a janela ou a aba ativa.|1|No Explorador e no navegador.
+C|atl|Ctrl + W costuma minimizar todas as janelas abertas.|0|Fecha a janela ou aba ativa.
 C|atl|Ctrl + Alt + Del formata o computador.|0|Abre opções de segurança.
 C|atl|Ctrl + clique permite selecionar itens não adjacentes.|1|Shift seleciona intervalo.
-C|atl|Shift + clique seleciona um intervalo contínuo de itens.|1|Do primeiro ao último clicado.
+C|atl|No Explorador, Shift + clique seleciona apenas o primeiro e o último itens clicados.|0|Seleciona o intervalo inteiro.
 M|so|R|No Linux, o diretório onde normalmente ficam os arquivos de configuração do sistema é o:|/etc|/home|/tmp|/dev|/bin|/home guarda as pastas dos usuários.
 M|so|V|No Linux, o comando que executa outro comando com privilégios administrativos é o:|sudo|ls|cat|pwd|echo|Exige que o usuário esteja autorizado.
 M|so|G|No Linux, o comando mv relatorio.txt antigo.txt, na mesma pasta:|renomeia o arquivo|cria uma cópia mantendo os dois|apaga os dois|compacta o arquivo|muda as permissões|mv serve para mover e renomear.
-M|arq|F|Um arquivo de 2 GB precisa ser enviado, mas o e-mail limita o anexo a 25 MB. A solução adequada é:|armazená-lo na nuvem e enviar o link de compartilhamento|mudar a extensão para .txt|colocá-lo na Lixeira e anexar|renomeá-lo com nome curto|criar um atalho e anexar o atalho|O atalho não leva o conteúdo.
+M|arq|F|Um arquivo de 2 GB precisa ser enviado, mas o e-mail limita o anexo a 25 MB. A solução adequada é:|guardar na nuvem e enviar o link|compactar em ZIP, o que garante caber em 25 MB|trocar a extensão para .txt antes de anexar|anexar um atalho que aponte para o arquivo local|enviar o caminho da pasta do próprio computador|O atalho não leva o conteúdo.
 M|atl|R|No Windows, para alternar o modo de exibição em vários monitores, como duplicar ou estender, usa-se:|Windows + P|Windows + D|Windows + L|Ctrl + P|Alt + F4|Muito usado com projetor.
-M|atl|V|A tecla Print Screen, no comportamento tradicional do Windows:|copia a imagem da tela para a área de transferência|imprime diretamente na impressora|apaga a tela|fecha a janela|salva sempre um PDF|A configuração pode abrir a Ferramenta de Captura.
-M|lic|G|Uma empresa usa um programa livre, modifica-o e o utiliza apenas internamente, sem distribuir. Pela GPL:|não é obrigada a publicar o código modificado|deve publicá-lo em até 30 dias|perde o direito de uso|precisa pagar royalties|deve torná-lo proprietário e vender|A obrigação surge na distribuição.
+M|atl|V|A tecla Print Screen, no comportamento tradicional do Windows:|copia a tela para a área de transferência|envia a tela diretamente à impressora padrão|grava a tela em PDF na pasta Documentos|inicia a gravação de vídeo da tela inteira|abre o histórico da área de transferência|A configuração pode abrir a Ferramenta de Captura.
+M|lic|G|Uma empresa usa um programa livre, modifica-o e o utiliza apenas internamente, sem distribuir. Pela GPL:|não precisa publicar o que não distribuiu|precisa publicar o código modificado em 30 dias|precisa pedir autorização aos autores originais|perde o direito de usar o programa|precisa relicenciar a versão como proprietária|A obrigação surge na distribuição.
 C|so|O Gerenciador de Tarefas mostra o uso de CPU e de memória.|1|Na aba de desempenho.
 C|so|O Painel de Controle e as Configurações do Windows permitem ajustar o sistema.|1|Convivem nas versões atuais.
 C|so|O Linux não possui interface gráfica.|0|Há vários ambientes gráficos.
 C|so|Desinstalar um programa é o mesmo que excluir o seu atalho.|0|O programa continua instalado.
-C|arq|Ao copiar um arquivo para uma pasta que já tem outro com o mesmo nome, o Windows avisa o usuário.|1|Permite substituir, ignorar ou manter os dois.
+C|arq|Ao copiar um arquivo para pasta que já tem outro de mesmo nome, o Windows substitui o antigo sem avisar.|0|Ele pergunta ou oferece opções.
 C|arq|A extensão .exe identifica, no Windows, arquivo executável.|1|Cuidado com anexos desse tipo.
 C|arq|Arquivos .mp4 são, em regra, documentos de texto.|0|São de áudio e vídeo.
 C|atl|Ctrl + P, em muitos programas, abre a impressão.|1|Atalho comum.
-C|atl|Windows + Tab abre a Visão de Tarefas.|1|Mostra as janelas abertas.
+C|atl|O atalho Windows + Tab abre a Visão de Tarefas, que mostra as janelas abertas.|1|Alt + Tab apenas alterna entre elas.
 `);
 
 ;
-TOPICOS[303].chave+='2';
+TOPICOS[303].chave+='3';
 DIFICIL(303,`
-M|fmt|G|No Word, um usuário quer que todos os títulos de capítulo mudem de fonte de uma só vez. O caminho mais eficiente é:|aplicar um estilo de título e modificar o estilo|selecionar e formatar cada título|usar o pincel em cada um|trocar a fonte padrão do corpo do texto|inserir caixas de texto|Alterar o estilo atualiza todos os trechos que o usam.
-M|fmt|F|Para aplicar a mesma formatação a vários trechos separados com o Pincel de Formatação, deve-se:|dar duplo clique no pincel e clicar nos trechos, pressionando Esc ao final|clicar uma vez e selecionar todos juntos|usar Ctrl + P|clicar três vezes no texto de origem|salvar o documento antes de cada uso|O duplo clique mantém o pincel ativo.
+M|fmt|G|No Word, um usuário quer que todos os títulos de capítulo mudem de fonte de uma só vez. O caminho mais eficiente é:|aplicar um estilo de título e depois modificá-lo|selecionar o primeiro título e copiar sua fonte para os demais com Ctrl + C|alterar a fonte do estilo Normal, que alcança somente os títulos|usar Localizar e Substituir para trocar o texto de cada título|inserir os títulos no cabeçalho e formatar o cabeçalho uma vez|Alterar o estilo atualiza todos os trechos que o usam.
+M|fmt|F|Para aplicar a mesma formatação a vários trechos separados com o Pincel de Formatação, deve-se:|dar duplo clique no pincel, aplicar e teclar Esc|clicar uma vez no pincel e depois arrastar sobre cada um dos trechos|selecionar os trechos com Ctrl e, só depois, clicar na origem|clicar com o botão direito no pincel e escolher a formatação|manter Shift pressionado enquanto clica uma única vez no pincel|O duplo clique mantém o pincel ativo.
 M|fmt|R|O espaçamento entre linhas e o espaçamento antes e depois do parágrafo são ajustados nas opções de:|Parágrafo|Fonte|Layout de tabela apenas|Revisão|Referências|São propriedades do parágrafo.
-M|fmt|V|O recuo deslocado, usado em referências bibliográficas, caracteriza-se por:|a primeira linha ficar mais à esquerda que as demais|apenas a primeira linha avançar à direita|todas as linhas centralizadas|texto em duas colunas|parágrafo sem margem|Também chamado de deslocamento.
-M|fmt|G|No Word, a tecla Enter e a combinação Shift + Enter diferem porque Shift + Enter:|insere uma quebra de linha sem iniciar novo parágrafo|insere nova página|cria nova seção|apaga o parágrafo|insere tabulação|A formatação de parágrafo se mantém.
-M|fmt|F|A combinação usada para impedir que duas palavras se separem no fim da linha é inserir um espaço:|não separável, com Ctrl + Shift + Espaço|duplo|com Alt + Enter|com Ctrl + Enter|com Shift + Tab|Mantém os termos juntos.
+M|fmt|V|O recuo deslocado, usado em referências bibliográficas, caracteriza-se por:|a primeira linha ficar mais à esquerda que as demais|a primeira linha avançar à direita em relação às demais linhas|todas as linhas recuarem igualmente das duas margens do texto|a última linha recuar à direita em relação às linhas acima|o parágrafo inteiro invadir a margem esquerda da página|Também chamado de deslocamento.
+M|fmt|G|No Word, a tecla Enter e a combinação Shift + Enter diferem porque Shift + Enter:|quebra a linha sem abrir novo parágrafo|abre novo parágrafo com a mesma formatação do anterior|insere uma quebra de página no ponto em que está o cursor|cria uma nova seção contínua a partir da linha seguinte|move o parágrafo inteiro um nível abaixo na lista|A formatação de parágrafo se mantém.
+M|fmt|F|A combinação usada para impedir que duas palavras se separem no fim da linha é inserir um espaço:|não separável, com Ctrl + Shift + Espaço|opcional, com Ctrl + Hífen|não separável, com Shift + Enter|duplo, com Ctrl + Enter|opcional, com Alt + Shift + Espaço|Mantém os termos juntos.
 M|fmt|R|O alinhamento que distribui o texto de modo uniforme entre as margens esquerda e direita é o:|justificado|centralizado|à esquerda|à direita|deslocado|Ajusta os espaços entre palavras.
 M|fmt|V|No Word em português, o atalho Ctrl + N aplica:|negrito|novo documento|itálico|sublinhado|numeração|Novo documento é Ctrl + O.
 M|fmt|G|No Word em português, o atalho para centralizar o parágrafo é:|Ctrl + E|Ctrl + C|Ctrl + J|Ctrl + Q|Ctrl + G|Ctrl + J justifica; Ctrl + Q alinha à esquerda; Ctrl + G, à direita.
 M|fmt|F|Em um documento, a expressão H2O deve ter o 2 rebaixado. Usa-se o formato:|subscrito|sobrescrito|tachado|versalete|oculto|Sobrescrito eleva, como em m².
-M|pag|R|Para que cada capítulo tenha cabeçalho com texto próprio, é preciso:|separar em seções e desativar "Vincular ao Anterior"|usar apenas quebras de página|digitar o texto no corpo|criar vários estilos de fonte|usar colunas|Sem desvincular, o cabeçalho se repete.
+M|pag|R|Para que cada capítulo tenha cabeçalho com texto próprio, é preciso:|criar seções e desativar “Vincular ao Anterior”|inserir quebras de página e editar o cabeçalho de cada página|criar seções e manter ativada a opção “Vincular ao Anterior”|ativar “Primeira Página Diferente” uma única vez no documento|ativar “Diferentes em Páginas Pares e Ímpares” em cada capítulo|Sem desvincular, o cabeçalho se repete.
 M|pag|V|A opção que permite à capa não exibir o cabeçalho das demais páginas é:|Primeira Página Diferente|Páginas Pares e Ímpares Diferentes|Quebra de Coluna|Ocultar Texto|Margem Espelho|Fica nas opções de cabeçalho e rodapé.
 M|pag|G|Em um documento para impressão frente e verso, encadernado, a opção de margens indicada é:|margens espelho|margens estreitas|orientação paisagem|duas colunas|recuo negativo|As margens internas e externas se invertem.
 M|pag|F|A orientação paisagem significa que a página:|tem a largura maior que a altura|tem a altura maior que a largura|é impressa em duas colunas|tem margens zero|é impressa só em cores|Retrato é o oposto.
-M|pag|R|A quebra de seção do tipo "próxima página":|inicia nova seção na página seguinte|inicia nova seção na mesma página|apenas pula uma linha|cria nova coluna|encerra o documento|A contínua mantém a mesma página.
+M|pag|R|A quebra de seção do tipo "próxima página":|abre nova seção na página seguinte|abre nova seção na mesma página, logo abaixo|abre nova página sem criar uma seção nova|abre nova seção somente na próxima página par|encerra as colunas e continua na mesma página|A contínua mantém a mesma página.
 M|pag|V|O comando Ctrl + Enter, no Word, insere:|quebra de página|quebra de linha|quebra de seção contínua|novo documento|nota de rodapé|Evita vários Enter seguidos.
-M|rec|G|Na mala direta, o documento principal é combinado com:|uma fonte de dados, como uma lista em planilha|um antivírus|um modelo de slide|a lixeira|o histórico do navegador|Gera cartas, etiquetas e e-mails personalizados.
+M|rec|G|Na mala direta, o documento principal é combinado com:|uma fonte de dados, como uma planilha|um segundo documento com o mesmo texto|um modelo de slide com campos fixos|uma macro que redige cada destinatário|um arquivo PDF com as etiquetas prontas|Gera cartas, etiquetas e e-mails personalizados.
 M|rec|F|Um sumário automático não mostrou um título recém-criado, já com estilo de título. A ação correta é:|atualizar o campo do sumário|digitar o título manualmente no sumário|fechar sem salvar|apagar o documento|mudar a fonte do título|F9 atualiza o campo selecionado.
 M|rec|R|A nota que aparece no final da página, ligada a um número no texto, é a:|nota de rodapé|nota de fim|legenda|referência cruzada|marca d'água|A nota de fim vai para o final do documento ou da seção.
-M|rec|V|Para que o texto "ver Tabela 3" se atualize se a numeração mudar, usa-se:|referência cruzada a uma legenda|texto digitado à mão|hiperlink para a internet|comentário|autocorreção|Exige atualização dos campos.
+M|rec|V|Para que o texto "ver Tabela 3" se atualize se a numeração mudar, usa-se:|referência cruzada a uma legenda|hiperlink para o texto “Tabela 3”|nota de rodapé vinculada à tabela|indicador digitado dentro da legenda|campo de mala direta com o número|Exige atualização dos campos.
 M|rec|G|O recurso que numera automaticamente figuras e tabelas é:|Inserir Legenda|Inserir Comentário|Contagem de Palavras|Pincel de Formatação|Dicionário de Sinônimos|Permite depois gerar índice de ilustrações.
-M|rec|F|Com o Controle de Alterações ligado, um trecho excluído:|fica marcado até que a exclusão seja aceita ou rejeitada|some sem deixar vestígios|é enviado à Lixeira do Windows|transforma-se em comentário obrigatoriamente|bloqueia o documento|A marcação pode ser ocultada da tela.
-M|rec|R|A marca d'água no Word é:|uma imagem ou texto esmaecido atrás do conteúdo das páginas|um tipo de senha|uma nota de rodapé|um formato de arquivo|um estilo de tabela|Ex.: RASCUNHO ou CONFIDENCIAL.
+M|rec|F|Com o Controle de Alterações ligado, um trecho excluído:|fica marcado até ser aceito ou rejeitado|é apagado de imediato e anotado apenas em um comentário|é movido para um documento separado de revisões do autor|fica oculto e só pode ser visto ao desligar o controle|é removido em definitivo na primeira vez que se salva|A marcação pode ser ocultada da tela.
+M|rec|R|A marca d'água no Word é:|imagem ou texto esmaecido ao fundo|texto pequeno no fim de cada página|caixa de texto sobre o conteúdo|assinatura digital visível|cor aplicada à borda da página|Ex.: RASCUNHO ou CONFIDENCIAL.
 M|rec|V|O recurso Localizar e Substituir é aberto, no Word em português, por:|Ctrl + U|Ctrl + F apenas|Ctrl + S|Ctrl + H apenas|Ctrl + R|No Word em português, Ctrl + U substitui e Ctrl + L localiza.
-M|rec|G|Para converter um texto separado por ponto e vírgula em linhas e colunas, usa-se:|Converter Texto em Tabela|Mala Direta|Classificar|Colunas|Marca d'água|O separador é escolhido na caixa.
+M|rec|G|Para converter um texto separado por ponto e vírgula em linhas e colunas, usa-se:|Converter Texto em Tabela|Inserir Planilha do Excel|Classificar por Delimitador|Layout em Colunas|Mesclar e Centralizar|O separador é escolhido na caixa.
 M|rec|F|Para repetir a primeira linha de uma tabela em todas as páginas, usa-se:|Repetir Linhas de Cabeçalho|Mesclar Células|Dividir Tabela|Nota de rodapé|Congelar Painéis|Congelar Painéis é do Excel.
-M|rec|R|O formato padrão dos documentos do Word atual é:|.docx|.doc|.odt|.rtf|.pdf|.doc é o formato antigo.
-M|atl|V|No Word em português, Ctrl + B:|salva o documento|aplica negrito|imprime|abre documento|fecha o programa|F12 abre "Salvar como".
+M|rec|R|O formato padrão dos documentos do Word atual é:|.docx|.dotx|.docm|.odt|.rtf|.doc é o formato antigo.
+M|atl|V|No Word em português, Ctrl + B:|salva o documento|aplica negrito à seleção|abre a caixa de impressão|seleciona todo o texto|abre um documento novo|F12 abre "Salvar como".
 M|atl|G|No Word em português, o atalho que seleciona o documento inteiro é:|Ctrl + T|Ctrl + A|Ctrl + S|Ctrl + D|Ctrl + M|Ctrl + A abre um documento.
 M|atl|F|A tecla que aciona a verificação de ortografia e gramática no Word é:|F7|F5|F2|F1|F12|F5 abre "Ir para".
-M|atl|R|Ctrl + Home, no Word:|leva o cursor ao início do documento|leva ao início da linha apenas|seleciona tudo|fecha o documento|insere página inicial|Home sozinho vai ao início da linha.
-M|atl|V|Um clique triplo dentro de um parágrafo:|seleciona o parágrafo inteiro|seleciona só a palavra|seleciona o documento|apaga o parágrafo|aplica negrito|O duplo clique seleciona a palavra.
+M|atl|R|Ctrl + Home, no Word:|leva o cursor ao início do documento|leva o cursor ao início da linha atual|leva ao topo da janela visível|seleciona do cursor até o começo|volta à última posição editada|Home sozinho vai ao início da linha.
+M|atl|V|Um clique triplo dentro de um parágrafo:|seleciona o parágrafo inteiro|seleciona apenas a frase|seleciona apenas a linha|seleciona o documento todo|seleciona a página atual|O duplo clique seleciona a palavra.
 M|fmt|G|A alternância entre maiúsculas e minúsculas de um texto selecionado pode ser feita com:|Shift + F3|Ctrl + F3|Alt + F4|Shift + F7|Ctrl + F5|Shift + F7 abre o dicionário de sinônimos.
-M|rec|F|A Autocorreção do Word permite:|substituir automaticamente o que se digita por texto definido|traduzir o computador|bloquear o teclado|criar cópias de segurança na nuvem|converter em planilha|Útil para erros comuns e abreviações.
+M|rec|F|A Autocorreção do Word permite:|trocar o que se digita por um texto definido|traduzir o documento enquanto o texto é digitado|corrigir a formatação conforme a ABNT sem intervenção|substituir imagens repetidas por uma única cópia|bloquear a digitação de palavras fora do dicionário|Útil para erros comuns e abreviações.
 C|fmt|O pincel de formatação copia o texto e a formatação juntos.|0|Copia apenas a formatação.
 C|fmt|Estilos de título são usados pelo Word para montar o painel de navegação.|1|E o sumário.
 C|fmt|O recurso tachado apaga definitivamente o texto marcado.|0|Só risca o texto.
-C|fmt|É possível criar listas com vários níveis usando a tecla Tab.|1|Shift + Tab volta um nível.
+C|fmt|Em uma lista de vários níveis, a tecla Tab promove o item ao nível superior, e Shift + Tab o rebaixa.|0|É o inverso.
 C|fmt|A régua permite ajustar recuos e tabulações.|1|Pelos marcadores.
 C|fmt|Justificar o texto altera o número de palavras do documento.|0|Só ajusta o espaçamento.
 C|fmt|A fonte e o tamanho são formatações de caractere.|1|Grupo Fonte.
 C|fmt|Numerar uma lista manualmente faz o Word renumerar tudo ao inserir itens.|0|Isso ocorre na numeração automática.
-C|pag|Margens podem ser diferentes em seções distintas do mesmo documento.|1|Cada seção tem seu layout.
+C|pag|No Word, a alteração das margens vale obrigatoriamente para o documento inteiro, mesmo havendo seções.|0|Cada seção pode ter margens próprias.
 C|pag|A numeração de página inserida no rodapé precisa ser digitada em cada página.|0|É um campo automático.
 C|pag|É possível dividir apenas um trecho do documento em duas colunas.|1|O Word insere quebras de seção.
-C|pag|O cabeçalho ocupa a área da margem superior.|1|O rodapé, a inferior.
+C|pag|O texto do cabeçalho é digitado no corpo do documento e repetido com Ctrl + Enter em cada página.|0|Há área própria de cabeçalho.
 C|pag|O tamanho de papel A4 não pode ser alterado no Word.|0|Há várias opções.
 C|pag|A visualização de impressão permite conferir o layout antes de imprimir.|1|Fica na tela de impressão.
-C|pag|A impressão de um intervalo como 2-4;7 imprime as páginas 2, 3, 4 e 7.|1|Hífen é intervalo.
+C|pag|Na caixa de impressão, o intervalo 2-4;7 imprime somente as páginas 2, 4 e 7.|0|Imprime 2, 3, 4 e 7.
 C|rec|Comentários são impressos obrigatoriamente com o texto.|0|Pode-se ocultá-los.
 C|rec|Aceitar uma alteração controlada incorpora a mudança ao texto.|1|Rejeitar a descarta.
 C|rec|O Word permite salvar o documento diretamente em PDF.|1|Em Salvar como ou Exportar.
 C|rec|A mala direta pode gerar etiquetas e envelopes.|1|Além de cartas.
 C|rec|Um hiperlink no Word só pode apontar para páginas da internet.|0|Pode apontar para locais do documento, arquivos e e-mail.
-C|rec|A contagem de palavras pode considerar apenas o trecho selecionado.|1|Mostra na barra de status.
+C|rec|A contagem de palavras do Word não permite contar apenas o trecho selecionado.|0|Permite.
 C|rec|O sumário automático dispensa o uso de estilos ou níveis de tópico.|0|Depende deles.
 C|rec|A proteção por senha pode impedir a abertura de um documento.|1|Criptografa o arquivo.
 C|rec|Células mescladas transformam várias células em uma.|1|Recurso de tabela.
 C|rec|O Word Online permite coautoria de um documento salvo na nuvem.|1|Várias pessoas editam ao mesmo tempo.
 C|rec|A classificação de parágrafos em ordem alfabética não existe no Word.|0|Há o botão Classificar.
 C|rec|O índice remissivo é montado a partir de entradas marcadas no texto.|1|Depois é inserido onde se quiser.
-C|rec|Um modelo (.dotx) serve de base para criar novos documentos.|1|Mantém estilos e conteúdo padrão.
+C|rec|Ao abrir um modelo .dotx com duplo clique, o usuário edita o próprio modelo, e não um documento novo.|0|Abre um documento baseado nele.
 C|atl|Ctrl + Z desfaz a última ação no Word.|1|Ctrl + R refaz ou repete em português.
 C|atl|No Word em português, Ctrl + I aplica itálico.|1|Ctrl + S sublinha.
 C|atl|No Word em português, Ctrl + P abre a impressão.|1|Mesmo padrão de outros programas.
 C|atl|Delete apaga o caractere à esquerda do cursor.|0|À direita; Backspace, à esquerda.
-C|atl|Ctrl + seta para a direita move o cursor palavra por palavra.|1|Com Shift, seleciona.
+C|atl|No Word, Ctrl + seta para baixo move o cursor palavra por palavra para a direita.|0|Move por parágrafo.
 C|atl|A tecla Insert pode alternar entre inserir e sobrescrever, se a opção estiver habilitada.|1|Nas opções do Word.
-M|fmt|R|Para alterar o espaço entre os caracteres de um título, usa-se:|as opções avançadas de Fonte, em espaçamento expandido ou condensado|o espaçamento entre linhas|o recuo à direita|as margens da página|a tabulação decimal|É diferente do espaçamento de linhas.
-M|fmt|V|Uma tabulação decimal serve para:|alinhar números pela vírgula decimal|centralizar o título|criar numeração automática|somar valores|dividir a página|Útil em listas de preços.
+M|fmt|R|Para alterar o espaço entre os caracteres de um título, usa-se:|o espaçamento expandido, em Fonte|o espaçamento entre linhas, em Parágrafo|o alinhamento justificado, em Parágrafo|a escala de zoom, na guia Exibir|a tabulação central, na régua|É diferente do espaçamento de linhas.
+M|fmt|V|Uma tabulação decimal serve para:|alinhar números pela vírgula|centralizar valores na tabulação|arredondar valores digitados|converter pontos em vírgulas|somar a coluna de números|Útil em listas de preços.
 M|pag|G|Para começar um capítulo sempre em página ímpar, usa-se a quebra de seção:|página ímpar|contínua|de coluna|de linha|de texto automática|O Word acrescenta página em branco se precisar.
-M|pag|F|As linhas órfãs e viúvas são:|linhas isoladas no início ou no fim de página, que o controle do parágrafo evita|erros de ortografia|células vazias de tabela|seções sem cabeçalho|notas sem número|O controle fica nas opções de Parágrafo.
-M|pag|R|A opção "Manter com o próximo" serve para:|impedir que um título fique separado do parágrafo seguinte por quebra de página|juntar dois documentos|mesclar células|repetir o cabeçalho|unir duas seções|Fica em quebras de linha e de página.
-M|rec|V|Os indicadores (bookmarks) do Word permitem:|marcar um ponto ou trecho para referências e navegação|contar palavras|criptografar o arquivo|desenhar gráficos|corrigir ortografia|Podem ser alvo de referências cruzadas.
-M|rec|G|Para comparar duas versões de um documento e ver as diferenças, usa-se:|Comparar, na guia Revisão|Mala Direta|Pincel de Formatação|Classificar|Quebra de Seção|Gera marcas de revisão.
-M|fmt|F|A aplicação de capitular em um parágrafo:|aumenta a primeira letra, ocupando várias linhas|coloca todo o texto em maiúsculas|numera as linhas|cria uma coluna|insere uma nota|Comum em revistas.
-M|atl|R|No Word, F12:|abre a caixa Salvar como|abre a ajuda|verifica ortografia|fecha o programa|atualiza o sumário|F9 atualiza campos.
-M|atl|V|Para copiar um texto arrastando com o mouse, mantém-se pressionada a tecla:|Ctrl|Alt|Tab|Esc|F1|Sem Ctrl, o texto é movido.
+M|pag|F|As linhas órfãs e viúvas são:|linhas isoladas no começo ou fim de página|títulos separados do parágrafo que os segue|parágrafos sem estilo definido no documento|linhas quebradas com Shift + Enter no texto|palavras hifenizadas entre duas páginas|O controle fica nas opções de Parágrafo.
+M|pag|R|A opção "Manter com o próximo" serve para:|manter o título junto do parágrafo seguinte|manter todas as linhas do parágrafo na mesma página|repetir o título no alto de cada página seguinte|unir o parágrafo ao seguinte, sem marca entre eles|aplicar ao próximo parágrafo o estilo do atual|Fica em quebras de linha e de página.
+M|rec|V|Os indicadores (bookmarks) do Word permitem:|marcar pontos para referência e navegação|destacar trechos com cor, como marca-texto|registrar quem alterou cada parágrafo|gerar automaticamente o índice remissivo|salvar a página em que o arquivo foi fechado|Podem ser alvo de referências cruzadas.
+M|rec|G|Para comparar duas versões de um documento e ver as diferenças, usa-se:|Comparar, na guia Revisão|Combinar Mala Direta|Controlar Alterações, ligado depois|Exibir Lado a Lado, que marca as diferenças|Verificar Documento, em Informações|Gera marcas de revisão.
+M|fmt|F|A aplicação de capitular em um parágrafo:|amplia a primeira letra por várias linhas|passa a primeira palavra para maiúsculas|recua apenas a primeira linha do parágrafo|numera o capítulo com algarismos romanos|aplica versalete à primeira linha inteira|Comum em revistas.
+M|atl|R|No Word, F12:|abre a caixa Salvar como|salva sem abrir nenhuma caixa|abre a caixa Localizar e Substituir|verifica a ortografia do documento|alterna a visualização de impressão|F9 atualiza campos.
+M|atl|V|Para copiar um texto arrastando com o mouse, mantém-se pressionada a tecla:|Ctrl|Alt|Shift|Windows|Caps Lock|Sem Ctrl, o texto é movido.
 C|fmt|O alinhamento é uma formatação de parágrafo.|1|Vale para o parágrafo inteiro.
 C|fmt|Limpar formatação remove o texto selecionado.|0|Mantém o texto.
-C|fmt|O versalete exibe letras minúsculas como maiúsculas menores.|1|Versalete.
+C|fmt|O versalete transforma todo o trecho em maiúsculas de mesmo tamanho, como a opção TODAS EM MAIÚSCULAS.|0|As minúsculas viram maiúsculas menores.
 C|fmt|O realce de texto muda a cor do fundo do trecho, como um marca-texto.|1|Grupo Fonte.
 C|fmt|O espaçamento 1,5 refere-se à distância entre palavras.|0|Entre linhas.
 C|fmt|Um estilo pode reunir fonte, tamanho e formato de parágrafo.|1|Aplica tudo de uma vez.
-C|pag|A quebra de coluna envia o texto seguinte para a próxima coluna.|1|Útil em layouts.
+C|pag|A quebra de coluna envia o texto seguinte obrigatoriamente para o início da próxima página.|0|Vai para a próxima coluna.
 C|pag|Cabeçalhos diferentes em páginas pares e ímpares são impossíveis no Word.|0|Há opção própria.
 C|pag|A numeração de páginas pode usar algarismos romanos.|1|Em Formatar Números de Página.
 C|pag|O zoom altera o tamanho da fonte impressa.|0|Só a exibição.
 C|pag|O modo Layout de Impressão mostra o documento de forma próxima à impressa.|1|Modo padrão.
 C|rec|A tabela do Word aceita fórmulas simples, como soma.|1|Na guia de layout da tabela.
-C|rec|O dicionário de sinônimos é acionado por Shift + F7.|1|Atalho próprio.
+C|rec|No Word, o dicionário de sinônimos é acionado pela tecla F7 sozinha.|0|F7 é ortografia; sinônimos é Shift + F7.
 C|rec|O corretor marca como erro todas as palavras grafadas corretamente fora de contexto.|0|Nem sempre detecta o erro de contexto.
 C|rec|Inserir uma imagem com disposição "quadrado" faz o texto contorná-la.|1|Quebra automática de texto.
 C|rec|Uma caixa de texto permite posicionar texto livremente na página.|1|Objeto flutuante.
 C|rec|A nota de fim e a nota de rodapé usam obrigatoriamente a mesma posição.|0|Posições distintas.
 C|rec|O Word permite restringir a edição de um documento.|1|Na guia Revisão.
 C|rec|Salvamento automático contínuo exige, em regra, arquivo guardado na nuvem.|1|OneDrive ou SharePoint.
-C|atl|Ctrl + End leva o cursor ao fim do documento.|1|Atalho de navegação.
+C|atl|Ctrl + End leva o cursor apenas ao fim da linha atual.|0|Vai ao fim do documento.
 C|atl|A tecla Backspace apaga o caractere à direita do cursor.|0|À esquerda.
 C|atl|Ctrl + F6 alterna entre documentos abertos do Word.|1|Atalho de janela.
-C|atl|No Word em português, Ctrl + B salva o documento.|1|Atalho próprio da versão.
+C|atl|No Word em português, Ctrl + B aplica negrito ao texto selecionado.|0|Negrito é Ctrl + N.
 C|atl|Clicar na margem esquerda, ao lado de uma linha, seleciona a linha.|1|A barra de seleção.
 `);
 
 ;
-TOPICOS[304].chave+='2';
+TOPICOS[304].chave+='3';
 DIFICIL(304,`
 M|ref|G|A fórmula =$B2*C$1 está em D2 e é copiada para E4. Em E4 ela fica:|=$B4*D$1|=$C4*D$1|=$B4*C$1|=$B2*D$3|=$C2*D$1|Coluna +1 e linha +2 só alteram as partes sem cifrão.
 M|ref|F|A fórmula =A1+B1, em C1, é recortada (Ctrl+X) e colada em C5. Em C5 ela fica:|=A1+B1|=A5+B5|=$A$5+$B$5|=C1+C1|=A5+B1|Ao recortar e colar, as referências não se ajustam.
 M|ref|R|A fórmula =SOMA(A$1:A3), em B3, é copiada para B6. Em B6 fica:|=SOMA(A$1:A6)|=SOMA(A$4:A6)|=SOMA(A$1:A3)|=SOMA(A4:A6)|=SOMA(A$1:A$6)|Só o limite relativo desce três linhas: soma acumulada.
-M|ref|V|Na fórmula =Vendas!B3, o trecho Vendas! indica:|a planilha onde está a célula referenciada|o nome de uma função|uma referência absoluta|um comentário|um operador de texto|O ponto de exclamação separa planilha e célula.
-M|ref|G|Ao pressionar F4 uma vez sobre a referência A1, durante a edição da fórmula, obtém-se:|$A$1|A$1|$A1|A1!|#A1|Novos toques alternam para A$1, $A1 e A1.
+M|ref|V|Na fórmula =Vendas!B3, o trecho Vendas! indica:|a planilha em que está a célula|uma função definida pelo usuário|uma referência absoluta à coluna|um intervalo nomeado da pasta|a pasta de trabalho externa|O ponto de exclamação separa planilha e célula.
+M|ref|G|Ao pressionar F4 uma vez sobre a referência A1, durante a edição da fórmula, obtém-se:|$A$1|A$1|$A1|A1|$A$1:$A$1|Novos toques alternam para A$1, $A1 e A1.
 M|ref|F|Quantas células há no intervalo B2:E7?|24|20|18|28|12|4 colunas vezes 6 linhas.
 M|ref|R|A fórmula =SOMA(A1:A3;C1) soma:|as células A1, A2, A3 e C1|apenas A1, A3 e C1|todas as células de A1 até C1|as células A1 até C3|somente A1 e C1|Dois pontos é intervalo; ponto e vírgula une argumentos.
 M|fun|V|Com A1=5, A2="ok", A3 vazia e A4=10, o resultado de =CONT.NÚM(A1:A4) é:|2|3|4|15|1|CONT.NÚM conta apenas números.
@@ -9684,14 +9684,14 @@ M|fun|F|Com A1=6, A2=texto "x", A3=0 e A4=12, o resultado de =MÉDIA(A1:A4) é:|
 M|fun|R|Com B1=4, B2=9, B3=2, B4=7, o resultado de =MAIOR(B1:B4;2) é:|7|9|4|2|22|É o segundo maior valor.
 M|fun|V|Com B1=4, B2=9, B3=2, B4=7, o resultado de =MENOR(B1:B4;2) é:|4|2|7|9|6|Segundo menor.
 M|fun|G|Com B1=4, B2=9, B3=2, B4=7, o resultado de =MED(B1:B4) é:|5,5|5|7|4|6,5|Ordenados 2, 4, 7, 9: média de 4 e 7.
-M|fun|F|Em A1 há 6,5. A fórmula =SE(A1>=7;"Aprovado";SE(A1>=5;"Recuperação";"Reprovado")) retorna:|Recuperação|Aprovado|Reprovado|VERDADEIRO|6,5|Falha no primeiro teste e passa no segundo.
+M|fun|F|Em A1 há 6,5. A fórmula =SE(A1>=7;"Aprovado";SE(A1>=5;"Recuperação";"Reprovado")) retorna:|Recuperação|Aprovado|Reprovado|FALSO|#VALOR!|Falha no primeiro teste e passa no segundo.
 M|fun|R|Com A1=10 e B1=0, o resultado de =SE(OU(A1>5;B1>5);A1+B1;A1*B1) é:|10|0|15|5|VERDADEIRO|Basta uma condição verdadeira no OU.
 M|fun|V|Com A1=3 e A2=8, =SE(NÃO(E(A1>2;A2<5));"X";"Y") retorna:|X|Y|FALSO|11|#VALOR!|E é falso, pois A2<5 falha; NÃO inverte.
 M|fun|G|Com A1:A5 = 10, 20, 30, 40, 50, o resultado de =SOMASE(A1:A5;">=30") é:|120|150|90|70|3|30+40+50.
 M|fun|F|Com A1:A5 = 10, 20, 30, 40, 50, o resultado de =CONT.SE(A1:A5;"<30") é:|2|3|30|60|1|Apenas 10 e 20.
 M|fun|R|Com nomes em A1:A3 (Ana, Bia, Ana) e valores em B1:B3 (5, 8, 7), =SOMASE(A1:A3;"Ana";B1:B3) resulta em:|12|20|2|13|5|Soma os valores das linhas com Ana.
-M|fun|V|Na fórmula =PROCV(D1;A1:C10;3;FALSO), o número 3 indica:|a coluna do intervalo de onde vem o resultado|a linha a ser procurada|a quantidade de resultados|a terceira planilha|o número de casas decimais|FALSO exige correspondência exata.
-M|fun|G|A função PROCV tem como limitação:|procurar o valor na primeira coluna do intervalo e retornar de colunas à direita|procurar apenas números|não aceitar referências absolutas|só funcionar em uma planilha|retornar sempre a soma|Para procurar à esquerda usam-se ÍNDICE e CORRESP ou PROCX.
+M|fun|V|Na fórmula =PROCV(D1;A1:C10;3;FALSO), o número 3 indica:|a coluna do intervalo com o resultado|a linha do intervalo com o resultado|a quantidade de colunas a retornar|a ocorrência desejada do valor|a coluna da planilha, contada desde A|FALSO exige correspondência exata.
+M|fun|G|A função PROCV tem como limitação:|busca na primeira coluna e devolve à direita|busca em qualquer coluna e devolve à esquerda|busca apenas números em ordem crescente|devolve sempre todas as ocorrências do valor|não funciona entre planilhas diferentes|Para procurar à esquerda usam-se ÍNDICE e CORRESP ou PROCX.
 M|fun|F|Quando o PROCV com correspondência exata não encontra o valor, retorna:|#N/D|#DIV/0!|#NOME?|#REF!|0|N/D: não disponível.
 M|fun|R|A fórmula =ARRED(8,455;1) resulta em:|8,5|8,4|8,46|8|9|A segunda casa, 5, faz arredondar para cima.
 M|fun|V|A fórmula =INT(-3,2) resulta em:|-4|-3|3|-3,2|4|INT arredonda para o inteiro inferior.
@@ -9705,53 +9705,53 @@ M|ope|R|O resultado de =(10-2)*3^2/4 é:|18|144|16|36|10|8*9/4.
 M|ope|V|O resultado de =50%*200+10 é:|110|105|210|60|100,5|50% de 200 mais 10.
 M|ope|G|O operador usado para concatenar textos em uma fórmula é:|&|+|%|$|;|Ex.: ="Nota "&A1.
 M|ope|F|A fórmula =5<>5 retorna:|FALSO|VERDADEIRO|0 como texto|#VALOR!|10|<> significa diferente.
-M|ope|R|A célula exibe ########. A causa mais comum é:|a coluna estar estreita para mostrar o número ou a data|erro de divisão|função escrita errada|referência excluída|senha na planilha|Basta alargar a coluna.
-M|ope|V|O erro #NOME? costuma indicar:|nome de função digitado incorretamente ou texto sem aspas|divisão por zero|referência inválida por exclusão|valor não encontrado|coluna estreita|O Excel não reconhece o nome.
+M|ope|R|A célula exibe ########. A causa mais comum é:|coluna estreita para o número ou a data|divisão por zero na fórmula da célula|nome de função escrito de forma errada|referência a uma célula que foi excluída|texto digitado em célula de formato numérico|Basta alargar a coluna.
+M|ope|V|O erro #NOME? costuma indicar:|nome de função digitado de forma errada|divisor vazio ou igual a zero|referência excluída da planilha|valor procurado que não existe|coluna estreita para o resultado|O Excel não reconhece o nome.
 M|ope|G|Ao excluir uma linha cuja célula era usada em uma fórmula, é provável surgir o erro:|#REF!|#N/D|#NOME?|#DIV/0!|#NULO!|A referência deixou de existir.
 M|ope|F|A fórmula ="10"&"5" resulta em:|105|15|50|#VALOR!|10 5 com espaço|& junta os textos.
 M|rec|R|Para manter a linha de títulos visível durante a rolagem, usa-se:|Congelar Painéis|Mesclar e Centralizar|Classificar|Área de Impressão|Validação de Dados|No Word, o equivalente nas tabelas é repetir cabeçalho.
 M|rec|V|Para permitir que uma célula aceite apenas itens de uma lista suspensa, usa-se:|Validação de Dados|Formatação Condicional|Filtro|Congelar Painéis|Atingir Meta|Restringe a entrada.
-M|rec|G|Para destacar em vermelho automaticamente as notas abaixo de 5, usa-se:|Formatação Condicional|Validação de Dados|Classificar|Tabela Dinâmica|Mesclar Células|O formato muda conforme o valor.
+M|rec|G|Para destacar em vermelho automaticamente as notas abaixo de 5, usa-se:|Formatação Condicional|Validação de Dados|Filtro Avançado|Teste de Hipóteses|Formatar como Tabela|O formato muda conforme o valor.
 M|rec|F|O recurso mais adequado para resumir milhares de vendas por vendedor e por mês é a:|Tabela Dinâmica|Mesclagem de células|Quebra de texto|Formatação de número|Proteção de planilha|Agrupa e totaliza sem alterar a origem.
 M|rec|R|Para exibir a participação percentual de cada categoria em um total, o gráfico mais indicado é o de:|pizza|dispersão|linhas|radar|ações|Linhas mostram evolução no tempo.
 M|rec|V|Para mostrar a evolução de vendas ao longo de doze meses, é mais indicado o gráfico de:|linhas|pizza|rosca|mapa de árvore|explosão solar|Destaca tendência.
 M|rec|G|Arrastando a alça de preenchimento de A1:A2 com os valores 2 e 4, a próxima célula recebe:|6|2|4|8|5|O Excel segue o passo da série.
 M|rec|F|A ferramenta que descobre qual valor de entrada faz uma fórmula atingir um resultado desejado é:|Atingir Meta|Classificar|Filtro Avançado apenas|Consolidar formato|Quebrar Texto|Teste de hipóteses.
-M|fun|V|A fórmula =HOJE() retorna:|a data atual, atualizada quando a planilha recalcula|a data de criação do arquivo|a data e a hora fixas|o dia da semana em texto|a última data digitada|AGORA() inclui a hora.
+M|fun|V|A fórmula =HOJE() retorna:|a data atual, a cada recálculo|a data em que o arquivo foi criado|a data e a hora, fixadas na digitação|o número do dia dentro do ano|a data da última gravação do arquivo|AGORA() inclui a hora.
 M|fun|G|Com A1=17 e A2=5, =MOD(A1;A2) resulta em:|2|3|3,4|12|85|17 = 5x3 + 2.
-M|fun|F|A fórmula =SEERRO(A1/B1;"sem dado"), com B1=0, exibe:|sem dado|#DIV/0!|0|A1|FALSO|SEERRO substitui o erro.
+M|fun|F|A fórmula =SEERRO(A1/B1;"sem dado"), com B1=0, exibe:|sem dado|#DIV/0!|0|VERDADEIRO|#VALOR!|SEERRO substitui o erro.
 M|fun|R|Com A1:A4 = 3, 3, 5, 9, o resultado de =MODO(A1:A4) é:|3|5|4|9|20|Valor mais frequente.
 M|fun|V|=RAIZ(81)+RAIZ(16) resulta em:|13|97|36|5|10|9+4.
-C|ref|Em $C5, a coluna é fixa e a linha é relativa.|1|Referência mista.
+C|ref|Em $C5, a linha é fixa e a coluna é relativa.|0|O $ fixa a coluna C.
 C|ref|Copiar e colar uma fórmula com referências relativas mantém as referências originais.|0|Elas se ajustam.
 C|ref|A referência $A$1 não muda quando a fórmula é copiada.|1|Referência absoluta.
 C|ref|O intervalo A:A representa a coluna A inteira.|1|Aceito em funções.
 C|ref|Toda fórmula do Excel começa, convencionalmente, com o sinal de igual.|1|Sem ele, vira texto.
 C|ref|Não é possível referenciar uma célula de outra pasta de trabalho.|0|É possível, com o nome do arquivo entre colchetes.
-C|ref|Ao inserir uma linha no meio de um intervalo somado, o Excel tende a expandir o intervalo.|1|A fórmula se ajusta.
+C|ref|Ao inserir uma linha no meio do intervalo de uma SOMA, o intervalo não se altera, e a nova linha fica fora do total.|0|O intervalo se expande.
 C|fun|A função MÉDIA considera as células vazias como zero.|0|Ignora as vazias.
 C|fun|=SOMA(A1;A5) soma todas as células de A1 até A5.|0|Soma apenas A1 e A5.
 C|fun|A função MÁXIMO retorna o maior número de um intervalo.|1|MÍNIMO, o menor.
 C|fun|A função E só retorna VERDADEIRO se todas as condições forem verdadeiras.|1|Basta uma falsa para dar falso.
 C|fun|A função OU retorna FALSO quando apenas uma condição é verdadeira.|0|Retorna verdadeiro.
-C|fun|CONT.SE permite usar curingas, como asterisco, em critérios de texto.|1|Ex.: "A*".
-C|fun|PROCH procura um valor na primeira linha de um intervalo.|1|É a versão horizontal.
+C|fun|A função CONT.SE não aceita curingas em critérios de texto.|0|Aceita * e ?.
+C|fun|PROCH procura um valor na primeira coluna de um intervalo e retorna um dado da mesma linha.|0|Procura na primeira linha.
 C|fun|ARRED(2,345;2) e TRUNCAR(2,345;2) produzem sempre o mesmo resultado.|0|2,35 e 2,34.
 C|fun|A função SOMASES permite somar com mais de um critério.|1|Versão com múltiplas condições.
 C|fun|A função CONCATENAR e o operador & podem juntar textos.|1|Mesma finalidade.
 C|fun|MAIÚSCULA converte o texto para letras maiúsculas.|1|MINÚSCULA faz o inverso.
 C|ope|A multiplicação tem precedência sobre a adição.|1|Regra matemática.
-C|ope|=-3^2 no Excel resulta em 9.|1|No Excel a negação vem antes da potência.
+C|ope|No Excel, a fórmula =-3^2 resulta em -9.|0|A negação é aplicada antes: resulta 9.
 C|ope|O sinal ; separa argumentos de funções no Excel em português.|1|Padrão brasileiro.
 C|ope|Formatar uma célula com zero casas decimais altera o valor armazenado.|0|Muda só a exibição.
 C|ope|Datas são armazenadas pelo Excel como números.|1|Permite calcular diferenças.
 C|ope|Um número digitado como texto é sempre somado pela função SOMA em um intervalo.|0|SOMA ignora textos no intervalo.
 C|ope|O erro #VALOR! pode surgir ao multiplicar um número por um texto.|1|Tipo de argumento inadequado.
-C|rec|O filtro oculta linhas que não atendem ao critério, sem excluí-las.|1|Basta limpar o filtro.
+C|rec|O filtro exclui definitivamente as linhas que não atendem ao critério.|0|Apenas oculta.
 C|rec|Classificar apenas uma coluna sem expandir a seleção pode embaralhar os registros.|1|As outras colunas não acompanham.
 C|rec|Ao mesclar células com dados, o Excel mantém o conteúdo de todas.|0|Fica só o da célula superior esquerda.
 C|rec|A Tabela Dinâmica altera os dados originais ao resumir.|0|Só os lê.
-C|rec|A Tabela Dinâmica precisa ser atualizada quando os dados de origem mudam.|1|Comando Atualizar.
+C|rec|A Tabela Dinâmica é recalculada automaticamente a cada digitação nos dados de origem.|0|Precisa ser atualizada.
 C|rec|Um gráfico se atualiza quando os dados de origem são alterados.|1|Permanece vinculado.
 C|rec|A formatação condicional altera o valor das células.|0|Só a aparência.
 C|rec|É possível proteger uma planilha contra alterações com senha.|1|Guia Revisão.
@@ -9759,62 +9759,62 @@ C|rec|Uma pasta de trabalho pode conter várias planilhas.|1|São as guias.
 C|rec|O formato padrão das pastas de trabalho atuais é .xlsx.|1|Com macros, .xlsm.
 C|rec|Arquivos .xlsx armazenam macros normalmente.|0|Precisa ser .xlsm.
 C|rec|Ctrl + setas navega até a borda da região de dados.|1|Atalho de navegação.
-C|rec|A tecla F2 permite editar o conteúdo da célula ativa.|1|Edição na própria célula.
-C|rec|Alt + Enter insere uma quebra de linha dentro da célula.|1|Durante a edição.
+C|rec|No Excel, F4 abre a célula ativa para edição.|0|F2 edita; F4 alterna referências.
+C|rec|Na edição de uma célula, Ctrl + Enter insere uma quebra de linha dentro dela.|0|A quebra é Alt + Enter.
 C|rec|A Área de Impressão define o que será impresso da planilha.|1|Layout da Página.
 C|ref|Nomear um intervalo permite usar o nome nas fórmulas.|1|Ex.: =SOMA(Vendas).
-C|ref|A referência R$5 fixa a linha 5.|1|A coluna R continua relativa.
+C|ref|A referência R$5 fixa a coluna R e deixa a linha livre.|0|Fixa a linha 5.
 C|ope|=10/2*5 resulta em 1.|0|Da esquerda para a direita: 25.
 C|fun|=SE(10>5;"a";"b") retorna b.|0|Retorna a.
 M|fun|G|Com A1:A3 = 2, 4, 6 e B1:B3 = 10, 20, 30, =SOMARPRODUTO(A1:A3;B1:B3) resulta em:|280|72|60|12|360|20 + 80 + 180.
-M|fun|F|Para buscar um código em uma coluna e devolver o nome de uma coluna à esquerda, pode-se usar:|ÍNDICE combinado com CORRESP|PROCV com índice negativo|PROCH|CONT.SE|SOMASE|PROCV não retorna colunas à esquerda.
+M|fun|F|Para buscar um código em uma coluna e devolver o nome de uma coluna à esquerda, pode-se usar:|ÍNDICE com CORRESP|PROCV com índice -1|PROCH com FALSO|CONT.SE com curinga|SOMASE com intervalo invertido|PROCV não retorna colunas à esquerda.
 M|fun|R|Com A1=45, =SE(A1>50;"alto";SE(A1>40;"médio";"baixo")) retorna:|médio|alto|baixo|45|FALSO|45 não supera 50, mas supera 40.
-M|ref|V|A fórmula =B1*(1+$E$1), copiada para baixo, serve para:|aplicar a mesma taxa fixa de E1 a valores de linhas diferentes|aplicar taxas diferentes a um valor fixo|somar toda a coluna E|fixar o valor de B1|contar linhas|B1 varia; E1 permanece.
-C|fun|A função CONT.VALORES conta também células com texto.|1|Conta não vazias.
+M|ref|V|A fórmula =B1*(1+$E$1), copiada para baixo, serve para:|aplicar a taxa fixa de E1 a cada linha|aplicar a cada linha a taxa da linha seguinte|aplicar ao valor fixo de B1 taxas diferentes|somar as taxas acumuladas da coluna E|travar o valor de B1 e variar a coluna E|B1 varia; E1 permanece.
+C|fun|A função CONT.NÚM conta todas as células não vazias, inclusive as que contêm texto.|0|Conta só números; CONT.VALORES conta não vazias.
 C|fun|A função DIAS ou a subtração de datas permite saber o intervalo em dias.|1|Datas são números.
 C|ope|O erro #N/D indica sempre divisão por zero.|0|Indica valor não disponível.
 C|rec|A opção Colar Especial permite colar apenas os valores de fórmulas.|1|Sem levar a fórmula.
 C|rec|O recurso Remover Duplicatas elimina linhas repetidas do intervalo.|1|Guia Dados.
-C|fun|O PROCV com último argumento VERDADEIRO exige a primeira coluna ordenada para resultado confiável.|1|Correspondência aproximada.
+C|fun|O PROCV com último argumento VERDADEIRO faz correspondência exata e dispensa ordenação.|0|Faz correspondência aproximada e exige ordenação.
 `);
 
 ;
-TOPICOS[305].chave+='2';
+TOPICOS[305].chave+='3';
 DIFICIL(305,`
 M|est|G|Para que todos os slides recebam o logotipo da empresa na mesma posição, o recurso mais adequado é o:|Slide Mestre|Painel de Animação|Classificador de Slides|Modo de Leitura|Teste de Intervalos|O que está no mestre se repete nos layouts.
-M|est|F|Sobre o Slide Mestre e os layouts, é correto:|o mestre define o padrão geral e cada layout organiza os espaços reservados de um tipo de slide|cada slide precisa de um mestre próprio|layout é uma transição|o mestre é o primeiro slide exibido|alterar o mestre não afeta os slides|Os layouts herdam do mestre.
+M|est|F|Sobre o Slide Mestre e os layouts, é correto:|o mestre dá o padrão geral; o layout, a disposição|o layout dá o padrão geral; o mestre vale para um único slide|o mestre guarda as transições; o layout guarda as animações|o mestre e o layout são o mesmo recurso, com nomes diferentes|o mestre organiza um slide; o layout altera todos os arquivos|Os layouts herdam do mestre.
 M|est|R|O conjunto coordenado de cores, fontes e efeitos aplicado à apresentação chama-se:|tema|transição|layout de impressão|anotação|intervalo|Fica na guia Design.
-M|est|V|O modo que mostra miniaturas de todos os slides, facilitando reordená-los, é o de:|Classificação de Slides|Apresentação de Slides|Anotações|Leitura|Slide Mestre|Basta arrastar as miniaturas.
+M|est|V|O modo que mostra miniaturas de todos os slides, facilitando reordená-los, é o de:|Classificação de Slides|Exibição de Leitura|Estrutura de Tópicos|Anotações|Slide Mestre|Basta arrastar as miniaturas.
 M|est|G|O recurso que permite agrupar slides em partes nomeadas de uma apresentação longa é:|Seções|Hiperlinks|Comentários|Transições|Gatilhos|Facilita organizar e mover blocos.
 M|est|F|Para inserir um novo slide no PowerPoint em português, usa-se o atalho:|Ctrl + M|Ctrl + N|Ctrl + O|Ctrl + I|Ctrl + S|Ctrl + O cria nova apresentação.
 M|est|R|Para duplicar o slide selecionado no painel de miniaturas, usa-se:|Ctrl + D|Ctrl + G|Ctrl + B|F5|Ctrl + W|Cria uma cópia logo abaixo.
-M|est|V|As anotações do orador:|servem de apoio a quem apresenta e podem não aparecer para o público|são projetadas obrigatoriamente em todos os slides|substituem o título|são um tipo de transição|apagam-se ao salvar|No Modo do Apresentador só o orador as vê.
-M|est|G|O modo do apresentador permite:|ver notas, próximo slide e cronômetro em uma tela enquanto o público vê apenas o slide|editar o mestre durante a exibição para o público|transmitir o áudio para a internet obrigatoriamente|imprimir ao vivo|converter em planilha|Requer, em regra, dois monitores.
-M|efe|F|A diferença entre transição e animação é que:|a transição atua na passagem entre slides; a animação, em objetos dentro do slide|a animação atua entre slides e a transição em textos|são sinônimos|a transição só se aplica a imagens|a animação não tem duração|Guias próprias para cada uma.
-M|efe|R|São categorias de animação no PowerPoint:|entrada, ênfase, saída e trajetórias de animação|início, meio e fim apenas|abertura e fechamento|texto, imagem e tabela|claro e escuro|Cada uma tem efeitos próprios.
+M|est|V|As anotações do orador:|apoiam o apresentador sem aparecer ao público|aparecem no rodapé dos slides durante a exibição|substituem o texto dos slides na impressão de folhetos|são lidas em voz alta automaticamente na exibição|ficam disponíveis apenas depois de salvar em .ppsx|No Modo do Apresentador só o orador as vê.
+M|est|G|O modo do apresentador permite:|mostrar notas e próximo slide só ao apresentador|exibir as notas na tela do público e ocultá-las do apresentador|controlar a apresentação por outro arquivo aberto ao lado|mostrar ao público o próximo slide ao lado do atual|gravar automaticamente a narração de quem apresenta|Requer, em regra, dois monitores.
+M|efe|F|A diferença entre transição e animação é que:|a transição age entre slides; a animação, em objetos|a transição age em objetos; a animação, entre os slides|a transição só tem som; a animação só tem movimento|a transição ocorre ao clique; a animação é sempre automática|a transição se aplica ao mestre; a animação, ao layout|Guias próprias para cada uma.
+M|efe|R|São categorias de animação no PowerPoint:|entrada, ênfase, saída e trajetórias|entrada, transição, saída e ênfase|início, meio, fim e repetição|surgir, esmaecer, empurrar e cortar|mestre, layout, objeto e texto|Cada uma tem efeitos próprios.
 M|efe|V|Para que um objeto comece a animação junto com o anterior, a opção de início é:|Com o Anterior|Ao Clicar|Após o Anterior|Atraso|Repetir|Após o Anterior espera o término.
 M|efe|G|Para mudar a ordem em que os objetos são animados, usa-se o:|Painel de Animação|Slide Mestre|Painel de Seções apenas|Painel de Comentários|Seletor de temas|Permite arrastar os efeitos.
 M|efe|F|Um efeito disparado somente quando se clica em determinada figura usa o recurso de:|Gatilho|Transição|Tema|Cronômetro|Folheto|O disparador é o objeto escolhido.
-M|efe|R|A transição que procura suavizar o movimento de objetos entre dois slides semelhantes é a:|Transformar|Cortar|Persianas|Empurrar|Dissolver|Disponível nas versões recentes.
-M|ex|V|Para iniciar a apresentação a partir do slide atual, usa-se:|Shift + F5|F5|Ctrl + F5|Alt + F4|F7|F5 começa do primeiro.
-M|ex|G|Durante a apresentação, pressionar a tecla B (ou ponto):|deixa a tela preta temporariamente|encerra a apresentação|imprime o slide|volta ao início|ativa a caneta|W deixa a tela branca.
-M|ex|F|Durante a apresentação, para ir diretamente ao slide 7, deve-se:|digitar 7 e pressionar Enter|pressionar F7|pressionar Ctrl + 7|pressionar Alt + 7|pressionar Esc e 7|Atalho de navegação.
-M|ex|R|O recurso "Ocultar Slide" faz com que o slide:|permaneça no arquivo, mas seja pulado na apresentação|seja excluído definitivamente|fique em branco|vire anotação|seja impresso duas vezes|Útil para material de reserva.
-M|ex|V|Para que a apresentação rode sozinha em um estande, repetindo-se, configura-se:|avanço automático com tempos e repetição contínua até Esc|somente avanço por clique|modo de edição|impressão de folhetos|anotações do orador|Fica em Configurar Apresentação.
+M|efe|R|A transição que procura suavizar o movimento de objetos entre dois slides semelhantes é a:|Transformar|Esmaecer|Revelar|Empurrar|Morfologia 3D por objeto|Disponível nas versões recentes.
+M|ex|V|Para iniciar a apresentação a partir do slide atual, usa-se:|Shift + F5|F5|Alt + F5|Ctrl + F5|Shift + F7|F5 começa do primeiro.
+M|ex|G|Durante a apresentação, pressionar a tecla B (ou ponto):|deixa a tela preta por um tempo|deixa a tela branca por um tempo|volta ao primeiro slide|encerra a apresentação|aciona a caneta de anotação|W deixa a tela branca.
+M|ex|F|Durante a apresentação, para ir diretamente ao slide 7, deve-se:|digitar 7 e pressionar Enter|pressionar F7 durante a exibição|pressionar Ctrl + 7 e Esc|digitar 7 e pressionar Tab|pressionar Shift + 7|Atalho de navegação.
+M|ex|R|O recurso "Ocultar Slide" faz com que o slide:|fique no arquivo, mas seja pulado|seja apagado ao salvar o arquivo|apareça em branco para o público|saia também das miniaturas|seja exibido apenas na impressão|Útil para material de reserva.
+M|ex|V|Para que a apresentação rode sozinha em um estande, repetindo-se, configura-se:|tempos de avanço e repetição até Esc|transição contínua e layout em branco|avanço ao clique e exibição em janela|salvamento em .potx com folhetos|animação de ênfase em todos os slides|Fica em Configurar Apresentação.
 M|ex|G|O recurso que grava o tempo gasto em cada slide durante um ensaio é:|Testar Intervalos|Painel de Animação|Revisor de texto|Classificador|Compactar Mídia|Os tempos podem virar avanço automático.
-M|fmt|F|Uma apresentação salva como .ppsx:|abre diretamente no modo de apresentação|abre somente como texto|é um modelo de design|é uma planilha|não pode conter animações|.potx é modelo.
+M|fmt|F|Uma apresentação salva como .ppsx:|abre direto no modo de apresentação|é um modelo para novas apresentações|não pode mais ser editada em programa algum|guarda somente as imagens dos slides|exige senha para ser exibida|.potx é modelo.
 M|fmt|R|O formato de modelo de apresentação do PowerPoint é:|.potx|.pptx|.ppsx|.pptm|.pdf|.pptm aceita macros.
 M|fmt|V|Para enviar a apresentação a quem não tem o programa, preservando o visual estático, é indicado:|exportar em PDF|salvar como .potx|enviar só as anotações|renomear para .txt|salvar como .pptm|Animações não se mantêm no PDF.
 M|fmt|G|Para imprimir vários slides por página, com espaço para o público anotar, escolhe-se:|Folhetos|Anotações|Estrutura de Tópicos|Slide Mestre|Apresentação|Com três slides por página há linhas ao lado.
-M|fmt|F|A impressão no leiaute "Anotações" produz:|um slide por página com as notas do orador|nove slides por página|apenas o texto dos títulos|somente imagens|o mestre em branco|Útil como roteiro.
-M|est|R|O modo de Estrutura de Tópicos exibe principalmente:|os textos de títulos e marcadores dos slides|somente imagens|as transições|as fórmulas|o código do arquivo|Bom para revisar o roteiro.
+M|fmt|F|A impressão no leiaute "Anotações" produz:|um slide por página, com as notas|três slides por página, com linhas|as notas de todos os slides em uma página|apenas o texto dos tópicos|os comentários ao lado de cada miniatura|Útil como roteiro.
+M|est|R|O modo de Estrutura de Tópicos exibe principalmente:|títulos e tópicos em forma de texto|miniaturas em grade dos slides|notas do orador em tela cheia|objetos agrupados por camada|animações numeradas por slide|Bom para revisar o roteiro.
 M|efe|V|Aplicar a mesma transição a todos os slides é feito pelo comando:|Aplicar a Todos|Duplicar Slide|Testar Intervalos|Ocultar Slide|Novo Slide|Na guia Transições.
-M|ex|G|Um hiperlink ou botão de ação em um slide permite:|saltar para outro slide, arquivo ou página durante a apresentação|apenas mudar a cor do fundo|apagar o slide|bloquear o teclado|alterar o tema automaticamente|Funciona no modo de exibição.
+M|ex|G|Um hiperlink ou botão de ação em um slide permite:|saltar a outro slide, arquivo ou página|inserir um slide novo durante a exibição|alterar o layout do slide exibido|iniciar a gravação da tela do público|trocar o tema apenas daquele slide|Funciona no modo de exibição.
 M|fmt|F|Para reduzir o tamanho de um arquivo com vídeos inseridos, usa-se:|Compactar Mídia|Testar Intervalos|Slide Mestre|Classificação de Slides|Ocultar Slide|Fica nas informações do arquivo.
-M|est|V|No PowerPoint, um elemento SmartArt serve para:|representar visualmente listas, processos e hierarquias|criar fórmulas de planilha|programar macros|proteger com senha|imprimir etiquetas|Converte tópicos em diagrama.
+M|est|V|No PowerPoint, um elemento SmartArt serve para:|representar listas, processos e hierarquias|gerar gráficos a partir de planilhas|aplicar efeitos artísticos a fotos|criar tabelas com fórmulas|animar a passagem entre slides|Converte tópicos em diagrama.
 M|fmt|R|O formato aberto de apresentações usado pelo LibreOffice Impress é:|.odp|.odt|.ods|.pptx|.odg|.odg é o de desenho.
 M|ex|V|A tecla que encerra a apresentação de slides é:|Esc|Enter|Espaço|F5|Tab|Espaço e Enter avançam.
-M|ex|G|Durante a apresentação, para voltar ao slide anterior, pode-se usar:|seta para a esquerda ou Backspace|barra de espaço|Enter|F5|tecla N|N, Enter e espaço avançam.
+M|ex|G|Durante a apresentação, para voltar ao slide anterior, pode-se usar:|seta para a esquerda ou Backspace|Enter ou barra de espaço|Page Down ou seta para a direita|Esc ou tecla B|Tab ou Ctrl + Enter|N, Enter e espaço avançam.
 M|fmt|F|É possível exportar a apresentação como vídeo, em formato como:|MP4|DOCX|XLSX|TXT|ZIP apenas|Mantém tempos e animações.
 M|est|G|Para acrescentar número de slide e data em todos os slides, usa-se:|Cabeçalho e Rodapé|Painel de Animação|Testar Intervalos|Compactar Mídia|Modo de Leitura|Há opção para não mostrar no slide de título.
 C|est|O layout define a disposição dos espaços reservados no slide.|1|Ex.: Título e Conteúdo.
@@ -9823,17 +9823,17 @@ C|est|Espaços reservados são áreas pré-definidas para texto, imagem ou gráf
 C|est|É possível reutilizar slides de outra apresentação.|1|Recurso próprio em Novo Slide.
 C|est|O PowerPoint permite inserir áudio e vídeo nos slides.|1|Guia Inserir.
 C|est|Excluir o layout em uso por um slide é sempre permitido.|0|Não se exclui layout em uso.
-C|est|O tamanho dos slides pode ser alterado entre proporções como 4:3 e 16:9.|1|Na guia Design.
+C|est|No PowerPoint, a proporção dos slides é fixa em 16:9 e não pode ser mudada para 4:3.|0|Pode ser alterada.
 C|est|Comentários podem ser inseridos nos slides para colaboração.|1|Guia Revisão.
 C|est|O verificador ortográfico também funciona no PowerPoint.|1|F7.
 C|est|Um gráfico inserido no PowerPoint não pode ter seus dados editados.|0|Abre uma planilha de dados.
-C|efe|Um mesmo objeto pode receber mais de uma animação.|1|Botão Adicionar Animação.
+C|efe|Cada objeto de um slide admite apenas uma animação; a segunda substitui a primeira.|0|Pode receber várias.
 C|efe|A duração de uma transição pode ser ajustada.|1|Na guia Transições.
 C|efe|Transições só podem avançar por clique do mouse.|0|Podem avançar após um tempo.
 C|efe|A animação de saída faz o objeto aparecer no slide.|0|Faz desaparecer.
-C|efe|A animação de ênfase destaca um objeto já visível.|1|Ex.: girar ou crescer.
+C|efe|A animação de ênfase faz surgir na tela um objeto que ainda não estava visível.|0|Isso é entrada.
 C|efe|É possível associar som a uma transição.|1|Opção Som.
-C|ex|F5 inicia a apresentação desde o primeiro slide.|1|Atalho padrão.
+C|ex|Shift + F5 inicia a apresentação sempre pelo primeiro slide.|0|Inicia do slide atual.
 C|ex|Durante a apresentação não é possível rabiscar sobre o slide.|0|Há caneta e marca-texto, com Ctrl + P.
 C|ex|Slides ocultos são apagados quando o arquivo é salvo.|0|Permanecem.
 C|ex|É possível criar uma apresentação personalizada com apenas alguns slides.|1|Apresentações Personalizadas.
@@ -9844,38 +9844,38 @@ C|fmt|O PowerPoint Online permite edição colaborativa.|1|Com arquivo na nuvem.
 C|fmt|O formato .pptx pode ser aberto pelo LibreOffice Impress.|1|Há compatibilidade, com possíveis diferenças.
 C|fmt|É possível salvar um slide como imagem.|1|PNG ou JPG.
 C|fmt|A extensão .pptx permite executar macros.|0|É preciso .pptm.
-C|fmt|Folhetos com nove slides por página são uma opção de impressão.|1|Há 1, 2, 3, 4, 6 e 9.
+C|fmt|A impressão de folhetos admite no máximo quatro slides por página.|0|Admite até nove.
 C|est|Ctrl + Z desfaz ações no PowerPoint.|1|Como nos demais programas.
 C|est|A guia Design permite alterar o plano de fundo dos slides.|1|Formatar Tela de Fundo.
-C|efe|O Pincel de Animação copia efeitos de um objeto para outro.|1|Grupo Animação Avançada.
+C|efe|O Pincel de Animação copia a formatação de fonte de um objeto para outro.|0|Copia animações.
 C|ex|Gravar a apresentação permite registrar narração.|1|Recurso de gravação.
 C|fmt|A proteção por senha está disponível para apresentações.|1|Criptografar com senha.
 C|est|O alinhamento de objetos pode ser auxiliado por guias e linhas de grade.|1|Guia Exibir.
-M|est|R|Um usuário alterou a fonte dos títulos no Slide Mestre, mas um slide não mudou. A causa mais provável é:|o título daquele slide recebeu formatação manual própria|o mestre não altera fontes|o slide está em modo de leitura|a transição bloqueia a fonte|o arquivo é .pptx|Redefinir o slide restaura o padrão.
+M|est|R|Um usuário alterou a fonte dos títulos no Slide Mestre, mas um slide não mudou. A causa mais provável é:|o título recebeu formatação manual própria|o mestre só afeta slides criados depois da mudança|o mestre não controla fontes, apenas cores|o slide está oculto na apresentação|a mudança exige salvar como modelo .potx|Redefinir o slide restaura o padrão.
 M|est|V|O comando que devolve um slide ao posicionamento e à formatação padrão do layout é:|Redefinir|Duplicar|Ocultar|Testar Intervalos|Compactar|Na guia Página Inicial.
-M|est|G|Para que um texto longo não ultrapasse a caixa, o PowerPoint pode:|ajustar automaticamente o texto reduzindo o tamanho da fonte|apagar o excesso|criar um documento do Word|mudar o tema|ocultar o slide|É o AutoAjuste.
-M|efe|F|Três marcadores devem aparecer um de cada vez, a cada clique. Deve-se aplicar:|animação de entrada por parágrafo, com início Ao Clicar|transição em cada marcador|um tema diferente|ocultar slide|um hiperlink|A animação atua em objetos e parágrafos.
-M|efe|R|A opção "Após o Anterior" faz a animação:|iniciar automaticamente quando a anterior termina|iniciar ao mesmo tempo que a anterior|esperar um clique|não ser executada|repetir sem fim|Encadeia os efeitos.
+M|est|G|Para que um texto longo não ultrapasse a caixa, o PowerPoint pode:|reduzir a fonte para o texto caber|criar animação que role o texto|cortar o excesso na exibição|ampliar o slide para 16:9|mover o texto para as anotações|É o AutoAjuste.
+M|efe|F|Três marcadores devem aparecer um de cada vez, a cada clique. Deve-se aplicar:|entrada por parágrafo, Ao Clicar|entrada por parágrafo, Com o Anterior|ênfase no objeto todo, Ao Clicar|transição por parágrafo, Após o Anterior|saída por parágrafo, Ao Clicar|A animação atua em objetos e parágrafos.
+M|efe|R|A opção "Após o Anterior" faz a animação:|começar quando a anterior termina|começar junto com a anterior|aguardar um clique extra|repetir a animação anterior|adiar tudo para o próximo slide|Encadeia os efeitos.
 M|ex|V|Durante a apresentação, a tecla W:|exibe uma tela branca|encerra a exibição|abre o Word|volta ao primeiro slide|ativa o som|B deixa preta.
 M|ex|G|Para que a plateia veja a apresentação no projetor enquanto o orador vê as notas no notebook, o Windows deve estar com a projeção em:|Estender|Duplicar|Somente tela do computador|Desconectar|Modo avião|Ao duplicar, as duas telas mostram o mesmo.
-M|fmt|F|Para que fontes incomuns apareçam corretamente em outro computador, pode-se:|incorporar as fontes no arquivo ao salvar|renomear o arquivo|usar somente transições|ocultar os slides|salvar como .txt|Opção nas configurações de salvamento.
+M|fmt|F|Para que fontes incomuns apareçam corretamente em outro computador, pode-se:|incorporar as fontes ao salvar|salvar no formato .potx|compactar as mídias do arquivo|converter os textos em tópicos|aplicar o mesmo tema no mestre|Opção nas configurações de salvamento.
 M|fmt|R|O formato .pptm se diferencia do .pptx por:|permitir armazenar macros|abrir direto em apresentação|ser um modelo|ser somente leitura|não aceitar imagens|O m vem de macro.
-M|est|V|O zoom de resumo, seção ou slide permite:|criar navegação visual entre partes da apresentação|ampliar a resolução do projetor|imprimir em tamanho maior|comprimir imagens|proteger o arquivo|Disponível nas versões recentes.
+M|est|V|O zoom de resumo, seção ou slide permite:|navegar visualmente entre partes|ampliar a tela durante a exibição|resumir o texto de cada slide|agrupar os slides ocultos|gerar folhetos com o sumário|Disponível nas versões recentes.
 C|est|Uma apresentação pode usar imagens como plano de fundo dos slides.|1|Formatar Tela de Fundo.
-C|est|O Slide Mestre é acessado pela guia Exibir.|1|Modos de exibição mestres.
+C|est|O Slide Mestre é acessado pela guia Design.|0|É pela guia Exibir.
 C|est|A mudança de tema apaga todo o conteúdo dos slides.|0|Muda só a aparência.
 C|est|É possível mover um slide arrastando sua miniatura.|1|No painel lateral.
 C|est|Tabelas não podem ser inseridas em slides.|0|Há comando próprio.
 C|efe|A animação pode ser configurada para repetir.|1|Nas opções de tempo.
-C|efe|Uma transição é aplicada ao slide que está entrando.|1|Define como ele aparece.
+C|efe|A transição definida em um slide é o efeito usado quando se sai dele para o próximo.|0|Aplica-se à entrada do slide.
 C|efe|Trajetórias de animação movem o objeto por um caminho.|1|Linhas, arcos ou desenho livre.
 C|efe|Remover a animação apaga o objeto do slide.|0|O objeto permanece.
 C|ex|A barra de espaço avança para a próxima animação ou slide.|1|Assim como Enter.
 C|ex|A tecla Esc pausa a apresentação sem sair dela.|0|Encerra.
-C|ex|Alt + F5 inicia a exibição no modo do apresentador.|1|Atalho próprio.
+C|ex|Alt + F5 inicia a apresentação a partir do slide atual, sem o modo do apresentador.|0|Alt + F5 abre o modo do apresentador.
 C|ex|Um botão de ação pode levar ao último slide exibido.|1|Entre as opções de ação.
 C|fmt|Imprimir em preto e branco é uma opção disponível.|1|Também em escala de cinza.
-C|fmt|O formato .ppsx pode ser aberto no PowerPoint para edição.|1|Abrindo de dentro do programa.
+C|fmt|Um arquivo .ppsx não pode mais ser aberto no PowerPoint para edição.|0|Pode, abrindo pelo programa.
 C|fmt|Exportar como PDF mantém o vídeo reproduzindo no documento.|0|Fica estático.
 C|fmt|Arquivos com muitas imagens de alta resolução tendem a ficar maiores.|1|Há compactação de imagens.
 C|est|O corretor do PowerPoint permite definir o idioma do texto.|1|Guia Revisão.
@@ -9884,93 +9884,93 @@ C|est|A ordem de sobreposição de objetos pode ser alterada.|1|Trazer para fren
 C|ex|Com avanço automático, o clique deixa necessariamente de funcionar.|0|Os dois podem ficar ativos.
 C|fmt|Uma apresentação pode ser compartilhada por link quando está na nuvem.|1|OneDrive ou SharePoint.
 C|est|Cada slide pode ter somente uma caixa de texto.|0|Não há esse limite.
-C|efe|A ordem das animações aparece numerada nos objetos quando a guia Animações está ativa.|1|Indicadores numéricos.
+C|efe|A ordem das animações de um slide não pode ser alterada depois de criadas.|0|Pode ser reordenada no Painel.
 C|est|Hiperlinks podem ser inseridos em textos e imagens.|1|Ctrl + K.
 C|ex|Durante a exibição, o menu do botão direito permite ver todos os slides.|1|Ou a tecla G.
-C|fmt|O modelo .potx é indicado para padronizar apresentações de uma empresa.|1|Serve de base.
+C|fmt|O formato .potx destina-se a apresentações que abrem direto em modo de exibição.|0|Isso é .ppsx; .potx é modelo.
 `);
 
 ;
-TOPICOS[306].chave+='2';
+TOPICOS[306].chave+='3';
 DIFICIL(306,`
 M|tip|G|Uma empresa interliga os computadores de um único prédio e, depois, conecta essa rede à de uma filial em outro país. As redes são classificadas, respectivamente, como:|LAN e WAN|WAN e LAN|PAN e MAN|MAN e PAN|LAN e PAN|Alcance local e de longa distância.
 M|tip|F|A rede formada por um celular e um fone Bluetooth é um exemplo de:|PAN|LAN|MAN|WAN|SAN|Rede pessoal, de curtíssimo alcance.
 M|tip|R|A rede que abrange uma cidade, interligando várias redes locais, é a:|MAN|PAN|LAN|WLAN|SAN|Metropolitan Area Network.
-M|tip|V|Na topologia em estrela:|todos os nós se ligam a um equipamento central, cuja falha afeta a rede|cada nó se liga a dois vizinhos|há um único cabo compartilhado com terminadores|todos se ligam diretamente a todos|não há equipamento central|A falha de um cabo afeta só aquele nó.
+M|tip|V|Na topologia em estrela:|os nós se ligam a um equipamento central|cada nó se liga somente aos dois vizinhos|todos compartilham um único cabo terminado|cada par de nós tem um enlace próprio|os nós se ligam em níveis, sem ponto comum|A falha de um cabo afeta só aquele nó.
 M|tip|G|A topologia em que há caminhos múltiplos entre os nós, aumentando a redundância, é a:|malha|barramento|anel simples|estrela|árvore sem redundância|Na malha completa todos se conectam a todos.
-M|tip|F|Na arquitetura cliente-servidor:|servidores oferecem serviços e recursos que os clientes solicitam|todos os computadores têm sempre o mesmo papel|não há servidor|o cliente armazena os dados de todos|só funciona sem internet|Na ponto a ponto, os pares acumulam os dois papéis.
+M|tip|F|Na arquitetura cliente-servidor:|servidores oferecem serviços que os clientes pedem|clientes e servidores têm sempre o mesmo papel|cada cliente precisa armazenar o banco inteiro|o servidor só responde quando há um único cliente|a comunicação dispensa protocolos entre as partes|Na ponto a ponto, os pares acumulam os dois papéis.
 M|tip|R|Sobre os modos de transmissão, o walkie-talkie é exemplo de:|half-duplex|full-duplex|simplex|multicast|broadcast|Os dois falam, um de cada vez.
-M|eq|V|Sobre hub e switch, é correto:|o switch encaminha os quadros à porta do destinatário; o hub repete o sinal para todas as portas|o hub é mais inteligente que o switch|os dois usam endereços IP para rotear|o switch repete tudo a todos sempre|o hub elimina colisões|O switch aprende os endereços MAC.
+M|eq|V|Sobre hub e switch, é correto:|o switch envia à porta de destino; o hub, a todas|o hub envia à porta de destino; o switch, a todas|o switch opera na camada física; o hub, na de rede|o hub separa redes IP; o switch apenas amplifica|ambos escolhem rotas entre redes pelo endereço IP|O switch aprende os endereços MAC.
 M|eq|G|O equipamento que escolhe o caminho dos pacotes entre redes diferentes, com base em endereços IP, é o:|roteador|hub|repetidor|patch panel|conector RJ-45|Atua na camada de rede.
-M|eq|F|O ponto de acesso (access point) tem a função de:|permitir que dispositivos sem fio se conectem à rede cabeada|armazenar arquivos|filtrar vírus em anexos|converter sinal elétrico em papel|fornecer energia ao prédio|Cria a célula Wi-Fi.
+M|eq|F|O ponto de acesso (access point) tem a função de:|ligar dispositivos sem fio à rede cabeada|atribuir endereços públicos aos domínios|modular o sinal da linha da operadora|filtrar mensagens indesejadas de e-mail|traduzir nomes de sites em endereços IP|Cria a célula Wi-Fi.
 M|eq|R|O meio de transmissão imune a interferência eletromagnética e indicado para longas distâncias é a:|fibra óptica|par trançado sem blindagem|cabo coaxial|onda de rádio|linha telefônica|Transmite luz, não sinal elétrico.
 M|eq|V|O conector normalmente usado em cabos de rede de par trançado é o:|RJ-45|RJ-11|HDMI|VGA|BNC|RJ-11 é o do telefone.
 M|eq|G|O equipamento que apenas regenera o sinal para ampliar o alcance é o:|repetidor|roteador|firewall|servidor DNS|switch de camada 3|Não toma decisão de rota.
 M|pro|F|Um usuário digita o endereço de um site e o navegador não o encontra, mas acessa o site pelo número IP. A falha provável está no:|DNS|DHCP|SMTP|FTP|POP3|O DNS traduz nomes em IP.
 M|pro|R|Um computador recém-conectado recebe automaticamente endereço IP, máscara e gateway. O protocolo responsável é o:|DHCP|DNS|HTTP|SNMP|ICMP|Configuração dinâmica.
-M|pro|V|Sobre os protocolos de e-mail, assinale o correto:|SMTP envia; POP3 e IMAP permitem receber|POP3 envia; SMTP recebe|IMAP serve apenas para enviar|HTTP é o único usado para correio|FTP é o protocolo de envio|IMAP mantém as mensagens sincronizadas no servidor.
+M|pro|V|Sobre os protocolos de e-mail, assinale o correto:|SMTP envia; POP3 e IMAP recebem|POP3 envia; SMTP e IMAP recebem|IMAP envia; SMTP e POP3 recebem|SMTP e POP3 enviam; IMAP recebe|FTP envia; SMTP e IMAP recebem|IMAP mantém as mensagens sincronizadas no servidor.
 M|pro|G|Um usuário quer ler o mesmo e-mail no celular e no computador, mantendo as pastas sincronizadas. O protocolo mais adequado é:|IMAP|POP3|SMTP|FTP|DHCP|POP3 tende a baixar para um dispositivo.
 M|pro|F|O HTTPS difere do HTTP principalmente por:|criptografar a comunicação com o uso de TLS|ser mais antigo|não usar a porta de rede|dispensar servidor|garantir que o conteúdo do site é verdadeiro|A criptografia não certifica a honestidade do site.
 M|pro|R|A porta padrão do HTTPS é:|443|80|21|25|110|80 é HTTP; 21, FTP; 25, SMTP; 110, POP3.
-M|pro|V|Sobre TCP e UDP, é correto:|o TCP é orientado à conexão e confirma a entrega; o UDP prioriza rapidez, sem garantia|o UDP garante a ordem dos pacotes|o TCP não retransmite perdas|ambos são da camada de aplicação|o UDP é sempre mais confiável|Transmissões ao vivo costumam usar UDP.
-M|pro|G|Um endereço IPv4 possui:|32 bits, escritos como quatro números de 0 a 255|128 bits em hexadecimal|48 bits|64 bits|16 bits|IPv6 tem 128 bits; o endereço MAC, 48.
-M|pro|F|É um endereço IPv4 inválido:|192.168.300.1|10.0.0.1|172.16.5.20|8.8.8.8|127.0.0.1|Cada número vai até 255.
+M|pro|V|Sobre TCP e UDP, é correto:|o TCP confirma a entrega; o UDP não garante|o UDP confirma a entrega; o TCP não garante|o TCP dispensa conexão; o UDP a exige|ambos retransmitem os pacotes perdidos|o UDP ordena os dados; o TCP não os numera|Transmissões ao vivo costumam usar UDP.
+M|pro|G|Um endereço IPv4 possui:|32 bits|48 bits|64 bits|128 bits|16 bits|IPv6 tem 128 bits; o endereço MAC, 48.
+M|pro|F|É um endereço IPv4 inválido:|192.168.300.1|172.16.254.1|10.255.255.255|223.0.113.200|8.8.4.4|Cada número vai até 255.
 M|pro|R|O endereço 127.0.0.1 refere-se:|à própria máquina (loopback)|ao roteador da operadora|a um servidor público de DNS|à rede inteira|ao endereço de broadcast|Também chamado de localhost.
-M|pro|V|É uma faixa de endereços IPv4 privados:|192.168.0.0 a 192.168.255.255|8.0.0.0 a 8.255.255.255|200.0.0.0 a 200.255.255.255|1.0.0.0 a 1.255.255.255|150.0.0.0 a 150.255.255.255|Outras: 10.x e 172.16 a 172.31.
+M|pro|V|É uma faixa de endereços IPv4 privados:|192.168.0.0 a 192.168.255.255|172.0.0.0 a 172.255.255.255|192.0.0.0 a 192.255.255.255|100.0.0.0 a 100.255.255.255|168.192.0.0 a 168.192.255.255|Outras: 10.x e 172.16 a 172.31.
 M|pro|G|O endereço físico gravado na placa de rede é o:|MAC|IP|DNS|URL|SSID|Tem 48 bits.
 M|pro|F|O comando usado para testar se um host responde na rede é o:|ping|dir|chmod|copy|format|Usa o protocolo ICMP.
-M|pro|R|A sequência de camadas do modelo TCP/IP, de cima para baixo, é:|aplicação, transporte, internet e acesso à rede|física, enlace, rede e sessão|aplicação, sessão, física e transporte|internet, aplicação, enlace e física|transporte, aplicação, internet e rede|O OSI tem sete camadas.
+M|pro|R|A sequência de camadas do modelo TCP/IP, de cima para baixo, é:|aplicação, transporte, internet e acesso à rede|aplicação, internet, transporte e acesso à rede|transporte, aplicação, internet e acesso à rede|aplicação, sessão, transporte e enlace|internet, transporte, aplicação e acesso à rede|O OSI tem sete camadas.
 M|int|V|A rede privada de uma organização que usa as tecnologias da internet é a:|intranet|extranet|internet|darknet|PAN|A extranet abre acesso controlado a externos.
 M|int|G|Uma empresa permite que fornecedores acessem, com senha, parte da sua rede interna. Trata-se de:|extranet|intranet restrita a empregados|rede ponto a ponto|rede PAN|servidor de impressão|Extensão controlada da intranet.
-M|int|F|A VPN é usada principalmente para:|criar um túnel criptografado sobre uma rede pública|aumentar a velocidade contratada|substituir o antivírus|transformar IP privado em endereço físico|eliminar a necessidade de senha|Muito usada no trabalho remoto.
+M|int|F|A VPN é usada principalmente para:|criar um túnel cifrado sobre rede pública|aumentar a velocidade contratada no provedor|filtrar páginas impróprias na rede local|distribuir endereços IP entre as estações|converter nomes de domínio em endereços|Muito usada no trabalho remoto.
 M|int|R|Sobre internet e World Wide Web, é correto:|a web é um dos serviços que funcionam sobre a internet|são exatamente a mesma coisa|a internet é um site da web|a web existe sem a internet global e é a sua infraestrutura|o e-mail é a própria web|A internet é a infraestrutura.
-M|int|V|Na URL https://www.orgao.gov.br/editais/2026.pdf, o trecho www.orgao.gov.br é o:|nome do host, ou domínio|protocolo|caminho do arquivo|nome do arquivo|parâmetro de consulta|https é o protocolo; /editais/ é o caminho.
+M|int|V|Na URL https://www.orgao.gov.br/editais/2026.pdf, o trecho www.orgao.gov.br é o:|nome do host no domínio|protocolo de acesso|caminho do recurso|nome do arquivo|porta de comunicação|https é o protocolo; /editais/ é o caminho.
 M|int|G|O domínio terminado em .gov.br indica, em regra:|órgão do governo brasileiro|empresa comercial estrangeira|organização militar dos EUA|instituição de ensino estrangeira|pessoa física|.com.br é comercial; .org.br, organização.
 M|int|F|Um plano de 100 Mbps, em condições ideais, baixa em um segundo aproximadamente:|12,5 MB|100 MB|800 MB|1,25 MB|10 GB|Divide-se por 8.
-M|tip|R|O nome que identifica uma rede Wi-Fi é o:|SSID|MAC|DNS|WPA|IP|É o que aparece na lista de redes.
+M|tip|R|O nome que identifica uma rede Wi-Fi é o:|SSID|WPA3|MAC|DHCP|BSS|É o que aparece na lista de redes.
 M|eq|V|Para proteger uma rede Wi-Fi doméstica, o padrão mais indicado entre os abaixo é:|WPA3|WEP|rede aberta|WPS como única proteção|ocultar o SSID sem senha|WEP é considerado inseguro.
 M|pro|G|A transferência de arquivos entre cliente e servidor é função típica do protocolo:|FTP|SMTP|DNS|DHCP|ARP|File Transfer Protocol.
 C|tip|A Wi-Fi é uma tecnologia de rede local sem fio.|1|WLAN.
 C|tip|Na topologia em barramento, o rompimento do cabo principal não afeta a rede.|0|Pode interrompê-la.
 C|tip|Em uma rede ponto a ponto, os computadores podem compartilhar recursos sem servidor dedicado.|1|Os pares atuam como cliente e servidor.
 C|tip|A transmissão de TV aberta é exemplo de comunicação simplex.|1|Sentido único.
-C|tip|Full-duplex permite enviar e receber simultaneamente.|1|Como o telefone.
+C|tip|Na transmissão half-duplex, os dois lados enviam e recebem ao mesmo tempo.|0|Alternam; simultâneo é full-duplex.
 C|tip|Bluetooth tem alcance superior ao de uma WAN.|0|É de curto alcance.
 C|eq|O roteador doméstico pode reunir funções de switch e de ponto de acesso.|1|Equipamento multifunção.
-C|eq|O modem é o equipamento que conecta a rede local ao meio da operadora.|1|Faz a adaptação do sinal.
+C|eq|O modem tem como função principal distribuir endereços IP privados às estações da rede local.|0|Isso é o DHCP, em geral no roteador; o modem modula o sinal.
 C|eq|A fibra óptica conduz sinais elétricos.|0|Conduz luz.
 C|eq|O par trançado tem os fios torcidos para reduzir interferências.|1|É a razão do nome.
 C|eq|O sinal Wi-Fi em 5 GHz tende a atravessar paredes melhor que o de 2,4 GHz.|0|O de 2,4 GHz alcança mais.
 C|pro|O IPv6 foi criado, entre outras razões, pela escassez de endereços IPv4.|1|Amplia o espaço de endereçamento.
 C|pro|Um endereço IPv6 possui 128 bits.|1|Escrito em hexadecimal.
 C|pro|O DNS distribui endereços IP automaticamente às máquinas.|0|Isso é o DHCP.
-C|pro|O NAT permite que vários dispositivos com IP privado compartilhem um IP público.|1|Tradução de endereços.
+C|pro|O NAT é o serviço que traduz nomes de domínio em endereços IP.|0|Isso é o DNS.
 C|pro|O protocolo SSH permite acesso remoto com comunicação criptografada.|1|O Telnet não criptografa.
 C|pro|O gateway padrão é o caminho para alcançar redes externas.|1|Geralmente o roteador.
 C|pro|O HTTP é um protocolo da camada física.|0|É de aplicação.
-C|pro|O IP é um protocolo da camada de internet do modelo TCP/IP.|1|Cuida do endereçamento.
+C|pro|No modelo TCP/IP, o IP é um protocolo da camada de transporte.|0|É da camada de internet.
 C|int|A intranet precisa obrigatoriamente estar acessível a qualquer pessoa na internet.|0|É de acesso restrito.
 C|int|A intranet pode oferecer correio, páginas e formulários internos.|1|Usa tecnologias web.
 C|int|Download é o envio de um arquivo do computador para o servidor.|0|Isso é upload.
 C|int|Uma URL identifica a localização de um recurso na web.|1|Uniform Resource Locator.
 C|int|O provedor de acesso é quem fornece a conexão do usuário à internet.|1|ISP.
 C|int|A navegação anônima torna o usuário invisível para o provedor.|0|Só evita registros locais.
-C|int|A computação em nuvem depende, em regra, de acesso à rede.|1|Os recursos são remotos.
+C|int|O protocolo ARP traduz um nome de domínio para o endereço IPv4 correspondente.|0|ARP relaciona IP a MAC.
 C|int|Streaming exige baixar o arquivo inteiro antes de iniciar a reprodução.|0|Reproduz enquanto recebe.
 C|int|VoIP permite chamadas de voz pela rede IP.|1|Voz sobre IP.
 C|int|A Internet das Coisas conecta objetos do cotidiano à rede.|1|IoT.
-C|tip|A SAN é uma rede dedicada a armazenamento.|1|Storage Area Network.
+C|tip|A sigla SAN designa uma rede sem fio de alcance pessoal, como a formada por fones e relógio.|0|Isso é PAN; SAN é rede de armazenamento.
 C|eq|Um switch comum interliga equipamentos de uma mesma rede local.|1|Opera com endereços MAC.
 C|pro|O protocolo ARP relaciona um endereço IPv4 ao endereço MAC na rede local.|1|Resolução de endereços.
 C|pro|O POP3 usa criptografia em qualquer configuração.|0|Depende do uso de TLS.
 C|int|Um cookie é um programa executável que o site instala no computador.|0|É um pequeno arquivo de dados.
 C|tip|A latência mede o atraso na comunicação.|1|Diferente da largura de banda.
-C|pro|A máscara 255.255.255.0 reserva os três primeiros octetos para a rede.|1|Equivale a /24.
-M|tip|F|Na topologia em anel:|cada nó se conecta a dois vizinhos, formando um circuito fechado|há um concentrador central|todos se ligam a todos|há um cabo linear com terminadores|não há conexão física|A informação percorre o anel.
+C|pro|A máscara 255.255.255.0 reserva os três últimos octetos para identificar os hosts.|0|Reserva só o último para hosts.
+M|tip|F|Na topologia em anel:|cada nó se liga a dois vizinhos, em circuito|cada nó se liga a todos os demais, em malha|os nós dependem de um concentrador central|os nós compartilham um barramento com dois fins|os nós se organizam em árvore a partir da raiz|A informação percorre o anel.
 M|eq|R|O modem roteador de casa distribui endereços IP aos aparelhos. Essa função é a de um servidor:|DHCP|DNS raiz|FTP|de e-mail|web|Vem embutido no equipamento.
-M|pro|V|Sobre endereços IP fixos e dinâmicos:|o dinâmico pode mudar a cada conexão ou renovação; o fixo permanece o mesmo|o dinâmico nunca muda|o fixo é sempre privado|o dinâmico só existe no IPv6|são o mesmo que MAC|Servidores costumam usar fixo.
+M|pro|V|Sobre endereços IP fixos e dinâmicos:|o dinâmico pode mudar; o fixo se mantém|o fixo muda a cada conexão; o dinâmico não|o dinâmico só existe em redes com IPv6|o fixo é sempre privado; o dinâmico, público|o dinâmico é definido de fábrica na placa|Servidores costumam usar fixo.
 M|pro|G|O protocolo usado para gerenciar e monitorar equipamentos de rede é o:|SNMP|SMTP|POP3|FTP|HTTP|Simple Network Management Protocol.
-M|int|F|A diferença entre download e upload é que:|o download traz dados para o dispositivo; o upload os envia dele|o upload é sempre mais rápido|o download só funciona em Wi-Fi|são sinônimos|o upload apaga o arquivo original|Sentidos opostos.
+M|int|F|A diferença entre download e upload é que:|download traz dados; upload os envia|download envia dados; upload os traz|download é sempre mais lento que upload|upload só ocorre em redes locais|download exige IP fixo; upload, não|Sentidos opostos.
 M|int|R|O modelo em que arquivos são trocados diretamente entre os usuários, como no BitTorrent, é o:|ponto a ponto (P2P)|cliente-servidor puro|simplex|intranet|DNS|Cada par também distribui.
 M|pro|V|O comando que mostra o caminho percorrido pelos pacotes até um destino, no Windows, é:|tracert|ipconfig|ping|dir|netuser|ipconfig mostra a configuração IP.
 M|pro|G|Para ver o endereço IP configurado no Windows, pelo terminal, usa-se:|ipconfig|ls|chmod|tracert apenas|format|No Linux, usa-se ip ou ifconfig.
@@ -9980,18 +9980,18 @@ C|eq|O cabo coaxial possui um condutor central envolto por isolante e malha.|1|U
 C|eq|Um repetidor Wi-Fi amplia a área de cobertura.|1|Retransmite o sinal.
 C|eq|O hub envia os dados apenas à porta de destino.|0|Envia a todas.
 C|pro|O FTP é usado para resolver nomes de domínio.|0|Isso é DNS.
-C|pro|A porta 80 é a padrão do HTTP.|1|443 é do HTTPS.
+C|pro|A porta 80 é a padrão do HTTPS, e a 443, a do HTTP.|0|É o inverso.
 C|pro|O UDP confirma o recebimento de cada datagrama.|0|Não há confirmação.
 C|pro|O TLS é usado para proteger comunicações, como no HTTPS.|1|Sucessor do SSL.
 C|pro|O endereço MAC é atribuído pelo DNS.|0|Vem da placa de rede.
-C|int|Deep web é a parte da web não indexada pelos buscadores comuns.|1|Inclui áreas protegidas por login.
+C|int|Deep web é sinônimo de dark web, pois ambas reúnem apenas conteúdo ilegal.|0|Deep web é o não indexado, em geral lícito.
 C|int|Toda a deep web é ilegal.|0|Há e-mails e bancos, por exemplo.
 C|int|A extranet é totalmente aberta ao público.|0|O acesso é controlado.
 C|int|Um servidor web armazena e entrega páginas aos navegadores.|1|Modelo cliente-servidor.
 C|int|HTML é a linguagem de marcação usada em páginas web.|1|HyperText Markup Language.
 C|eq|A placa de rede permite ao computador conectar-se à rede.|1|Com ou sem fio.
 C|tip|O compartilhamento de impressora é um recurso típico de rede local.|1|Vários usam o mesmo equipamento.
-C|pro|O protocolo ICMP é usado por utilitários como o ping.|1|Mensagens de controle.
+C|pro|O ICMP, usado pelo ping, é um protocolo de envio de correio eletrônico.|0|É protocolo de controle e diagnóstico.
 C|int|Uma rede 5G é uma tecnologia de telefonia móvel.|1|Quinta geração.
 C|pro|O IPv4 e o IPv6 são diretamente compatíveis sem nenhum mecanismo de transição.|0|Exigem mecanismos como pilha dupla.
 C|tip|Largura de banda indica a capacidade de transmissão do canal.|1|Medida em bits por segundo.
@@ -9999,13 +9999,13 @@ C|eq|O firewall pode estar presente no roteador.|1|Filtragem na borda.
 `);
 
 ;
-TOPICOS[307].chave+='2';
+TOPICOS[307].chave+='3';
 DIFICIL(307,`
-M|nav|G|Um site atualizou a página, mas o navegador continua exibindo a versão antiga. A ação mais indicada é:|recarregar ignorando o cache, com Ctrl + F5|limpar os favoritos|abrir o gerenciador de senhas|mudar a página inicial|imprimir a página|O cache guarda cópias locais.
-M|nav|F|Os cookies são:|pequenos arquivos com dados que os sites gravam no navegador, como preferências e sessão|programas antivírus|extensões obrigatórias|cópias completas do site|senhas do sistema operacional|Permitem manter o usuário identificado.
-M|nav|R|A navegação anônima ou privativa:|não mantém no dispositivo o histórico e os cookies após fechar as janelas|esconde o acesso do provedor|impede o site de ver o IP|bloqueia todos os vírus|criptografa o disco|Downloads e favoritos salvos permanecem.
+M|nav|G|Um site atualizou a página, mas o navegador continua exibindo a versão antiga. A ação mais indicada é:|recarregar ignorando o cache (Ctrl + F5)|limpar apenas o histórico de navegação|abrir o gerenciador de favoritos|restaurar a última guia fechada|excluir a lista de downloads|O cache guarda cópias locais.
+M|nav|F|Os cookies são:|arquivos com dados que sites gravam no navegador|programas que os sites instalam no sistema|cópias integrais das páginas já visitadas|certificados que autenticam o servidor|extensões que bloqueiam anúncios intrusivos|Permitem manter o usuário identificado.
+M|nav|R|A navegação anônima ou privativa:|não guarda histórico nem cookies ao fechar|oculta do provedor os sites acessados|impede que os sites identifiquem o usuário|bloqueia a execução de arquivos maliciosos|apaga os arquivos baixados ao fechar|Downloads e favoritos salvos permanecem.
 M|nav|V|Um programa acrescentado ao navegador para ampliar suas funções é chamado de:|extensão|cookie|cache|favorito|histórico|Também chamada de complemento.
-M|nav|G|Para remover rastros de navegação em um computador compartilhado, o usuário deve:|limpar os dados de navegação, como histórico, cookies e cache|apenas fechar a aba|apagar a área de trabalho|desligar o monitor|mudar o papel de parede|E sair das contas acessadas.
+M|nav|G|Para remover rastros de navegação em um computador compartilhado, o usuário deve:|limpar histórico, cookies e cache|apagar somente a lista de favoritos|desinstalar e reinstalar o navegador|minimizar as janelas antes de sair|desligar o monitor após o uso|E sair das contas acessadas.
 M|nav|F|São exemplos somente de navegadores:|Chrome, Firefox e Edge|Google, Bing e Yahoo|Outlook, Thunderbird e Chrome|Windows, Linux e Safari|Word, Opera e Excel|Google e Bing são buscadores.
 M|nav|R|O cadeado exibido junto ao endereço indica que:|a conexão com o site é criptografada|o site é certamente confiável e honesto|não há anúncios|o computador está sem vírus|o conteúdo é oficial do governo|Sites falsos também podem usar HTTPS.
 M|atl|V|O atalho que abre uma nova guia no navegador é:|Ctrl + T|Ctrl + N|Ctrl + W|Ctrl + R|Ctrl + J|Ctrl + N abre nova janela.
@@ -10014,39 +10014,39 @@ M|atl|F|O atalho que abre o histórico nos principais navegadores é:|Ctrl + H|C
 M|atl|R|O atalho que adiciona a página atual aos favoritos é:|Ctrl + D|Ctrl + F|Ctrl + B apenas|Ctrl + S|Ctrl + P|Ctrl + S salva a página.
 M|atl|V|Para localizar uma palavra na página aberta, usa-se:|Ctrl + F|Ctrl + H|Ctrl + G somente|F5|F11|F11 alterna tela cheia.
 M|atl|G|O atalho que abre uma janela anônima no Chrome é:|Ctrl + Shift + N|Ctrl + Shift + A|Ctrl + N|Alt + N|Ctrl + Shift + Delete|No Firefox é Ctrl + Shift + P.
-M|atl|F|Ctrl + Shift + Delete, nos navegadores, abre:|a limpeza de dados de navegação|o Gerenciador de Tarefas|a impressão|os favoritos|uma guia anônima|Atalho de privacidade.
+M|atl|F|Ctrl + Shift + Delete, nos navegadores, abre:|limpeza de dados de navegação|gerenciador de tarefas do sistema|lista de downloads recentes|exclusão permanente do arquivo|janela anônima de navegação|Atalho de privacidade.
 M|bus|R|Para pesquisar a expressão exata no Google, usa-se:|a expressão entre aspas|o sinal de menos|o asterisco no fim de cada palavra|parênteses vazios|letras maiúsculas|As aspas exigem a sequência.
 M|bus|V|A busca edital -vestibular retorna páginas:|com "edital" e sem "vestibular"|com as duas palavras|somente sobre vestibular|com a subtração de resultados numéricos|de ambos, priorizando vestibular|O menos exclui o termo.
 M|bus|G|Para buscar apenas em um site específico, usa-se o operador:|site:|filetype:|inurl:?|define:|related:|Ex.: site:gov.br edital.
-M|bus|F|Para encontrar somente arquivos PDF sobre licitação, a busca adequada é:|licitação filetype:pdf|licitação site:pdf|licitação -pdf|"pdf" site:licitação|licitação link:pdf|filetype filtra o formato.
+M|bus|F|Para encontrar somente arquivos PDF sobre licitação, a busca adequada é:|licitação filetype:pdf|licitação site:pdf|"licitação.pdf" intitle|licitação -pdf|licitação related:pdf|filetype filtra o formato.
 M|bus|R|O operador OR, em uma pesquisa, retorna páginas que:|contenham um termo ou o outro|contenham obrigatoriamente os dois|não contenham nenhum|tenham os termos juntos|sejam somente imagens|Precisa estar em maiúsculas no Google.
-M|bus|V|Sobre um buscador como o Google, é correto:|indexa páginas e apresenta resultados ordenados por critérios próprios|é um navegador|garante a veracidade do que lista|só mostra sites oficiais|acessa qualquer página protegida por senha|Resultados patrocinados também aparecem.
-M|ema|G|João envia e-mail a Ana (Para), Bia (Cc) e Caio (Cco). É correto:|Ana e Bia não veem que Caio recebeu|Caio não recebe a mensagem|Bia não vê Ana|Ana vê todos, inclusive Caio|Caio não vê Ana|O Cco fica oculto dos demais.
+M|bus|V|Sobre um buscador como o Google, é correto:|indexa páginas e as ordena por critérios|mostra todo o conteúdo existente na web|ordena os resultados pela data de criação|garante a veracidade do que é exibido|pesquisa em tempo real cada servidor|Resultados patrocinados também aparecem.
+M|ema|G|João envia e-mail a Ana (Para), Bia (Cc) e Caio (Cco). É correto:|Ana e Bia não veem que Caio recebeu|Caio não consegue ver o endereço de Ana|Bia não aparece para Ana como copiada|todos veem os três nomes no cabeçalho|João não consegue saber a quem enviou|O Cco fica oculto dos demais.
 M|ema|F|Nas condições acima (Ana em Para, Bia em Cc, Caio em Cco), se Ana usar "Responder a todos", a resposta irá para:|João e Bia|João, Bia e Caio|apenas João|apenas Caio|Bia e Caio|Caio não aparece para Ana.
 M|ema|R|Ao encaminhar uma mensagem com anexo, em regra:|o anexo segue junto|o anexo é sempre removido|a mensagem volta ao remetente|os destinatários originais recebem de novo|não se pode mudar o texto|Ao responder, o anexo normalmente não volta.
-M|ema|V|Em um endereço como maria@empresa.com.br, o trecho após o @ indica:|o domínio do serviço de e-mail|o nome do usuário|o protocolo|a senha|o assunto|Antes do @ vem o usuário.
+M|ema|V|Em um endereço como maria@empresa.com.br, o trecho após o @ indica:|o domínio do serviço|o nome do usuário|o protocolo de envio|a pasta da caixa|o servidor DNS|Antes do @ vem o usuário.
 M|ema|G|Mensagem em massa não solicitada é chamada de:|spam|cookie|cache|backup|plugin|Deve ser marcada como lixo.
-M|ema|F|Uma diferença entre webmail e cliente de e-mail é que o webmail:|é acessado pelo navegador, sem instalar um programa específico|funciona somente sem internet|não permite anexos|usa apenas FTP|é um antivírus|Outlook e Thunderbird são clientes instaláveis.
-M|ema|R|Para enviar um arquivo maior que o limite de anexo, o usuário pode:|compartilhar um link de armazenamento em nuvem|enviar em Cco|mudar o assunto|usar Responder a todos|escrever o nome do arquivo no corpo|O link evita o limite.
-M|ema|V|O SMTP é o protocolo usado para:|enviar mensagens de correio eletrônico|navegar em páginas|traduzir nomes|atribuir IP|acessar arquivos locais|Recebimento: POP3 ou IMAP.
-M|nav|G|O recurso de sincronização do navegador permite:|levar favoritos, senhas e histórico entre dispositivos com a mesma conta|aumentar a velocidade do provedor|bloquear o sistema operacional|dispensar senhas na internet|converter sites em programas|Depende de login.
+M|ema|F|Uma diferença entre webmail e cliente de e-mail é que o webmail:|é acessado pelo navegador|funciona sem conexão sempre|usa obrigatoriamente POP3|guarda tudo no computador|não permite enviar anexos|Outlook e Thunderbird são clientes instaláveis.
+M|ema|R|Para enviar um arquivo maior que o limite de anexo, o usuário pode:|enviar um link de nuvem|trocar a extensão do arquivo|usar o campo Cco no envio|responder ao próprio e-mail|marcar como alta prioridade|O link evita o limite.
+M|ema|V|O SMTP é o protocolo usado para:|enviar mensagens|baixar mensagens|sincronizar pastas|cifrar os anexos|filtrar o spam|Recebimento: POP3 ou IMAP.
+M|nav|G|O recurso de sincronização do navegador permite:|levar favoritos e senhas entre dispositivos|copiar arquivos do disco para outro aparelho|manter as mesmas guias em qualquer navegador|guardar as páginas para uso sem conexão|replicar os programas instalados no sistema|Depende de login.
 M|nav|F|O gerenciador de downloads do navegador abre com:|Ctrl + J|Ctrl + D|Ctrl + H|Ctrl + E|Ctrl + P|Lista os arquivos baixados.
-M|nav|R|Um pop-up é:|uma janela ou aba aberta por um site, muitas vezes com anúncio|um tipo de vírus obrigatoriamente|o histórico|um protocolo|o certificado do site|Navegadores podem bloqueá-los.
+M|nav|R|Um pop-up é:|janela aberta por um site|cookie de um terceiro|barra fixa de favoritos|extensão do navegador|página salva no cache|Navegadores podem bloqueá-los.
 C|nav|Limpar o cache apaga os favoritos.|0|São dados distintos.
-C|nav|O histórico registra as páginas visitadas.|1|Pode ser apagado.
+C|nav|O histórico do navegador guarda apenas as páginas que o usuário adicionou aos favoritos.|0|Registra as páginas visitadas.
 C|nav|A navegação anônima impede que a empresa monitore o tráfego da rede.|0|A rede ainda vê os acessos.
-C|nav|Arquivos baixados em uma janela anônima permanecem no computador.|1|Só os rastros do navegador somem.
+C|nav|Arquivos baixados em uma janela anônima são apagados automaticamente quando ela é fechada.|0|Permanecem no computador.
 C|nav|Extensões de origem duvidosa podem capturar dados do usuário.|1|Instale apenas de fontes confiáveis.
 C|nav|O navegador pode armazenar senhas, caso o usuário autorize.|1|Gerenciador embutido.
 C|nav|O Internet Explorer é o navegador padrão atual do Windows.|0|É o Edge.
 C|nav|A página inicial pode ser configurada pelo usuário.|1|Nas configurações.
 C|nav|Favoritos guardam uma cópia completa e permanente da página.|0|Guardam o endereço.
 C|nav|Cookies de terceiros podem ser usados para rastrear a navegação entre sites.|1|Há opção de bloqueio.
-C|atl|F5 recarrega a página atual.|1|Também Ctrl + R.
+C|atl|Nos navegadores, F5 abre uma nova janela anônima.|0|F5 recarrega.
 C|atl|Ctrl + W fecha a guia ativa.|1|Atalho padrão.
 C|atl|Ctrl + Tab alterna entre as guias.|1|Avança para a próxima.
 C|atl|F11 alterna o modo de tela cheia.|1|Na maioria dos navegadores.
-C|atl|Ctrl + L posiciona o cursor na barra de endereço.|1|Útil para digitar outro endereço.
+C|atl|Ctrl + L abre a lista de downloads do navegador.|0|Leva à barra de endereço.
 C|atl|Ctrl + sinal de mais diminui o zoom.|0|Aumenta.
 C|atl|Alt + seta para a esquerda volta à página anterior.|1|Navegação.
 C|bus|A ordem dos resultados de busca prova qual informação é verdadeira.|0|É ranqueamento, não verificação.
@@ -10055,10 +10055,10 @@ C|bus|Buscadores permitem filtrar resultados por data.|1|Ferramentas de pesquisa
 C|bus|Todo conteúdo da internet é encontrado pelos buscadores.|0|Há a parte não indexada.
 C|bus|A pesquisa por imagem permite usar uma foto como consulta.|1|Busca reversa.
 C|bus|DuckDuckGo é um buscador.|1|Enfatiza privacidade.
-C|ema|O campo Cc significa cópia carbono e é visível aos destinatários.|1|Todos veem.
+C|ema|O campo Cc oculta dos demais destinatários os endereços nele incluídos.|0|Quem oculta é o Cco.
 C|ema|O campo Cco é útil para proteger os endereços em envios a muitas pessoas.|1|Oculta a lista.
 C|ema|Uma mensagem sem assunto não pode ser enviada.|0|Pode, embora não seja recomendado.
-C|ema|O IMAP mantém as mensagens no servidor e sincroniza o estado entre dispositivos.|1|Lidas, pastas etc.
+C|ema|O IMAP baixa as mensagens e, por padrão, as remove do servidor, o que impede a sincronização.|0|IMAP mantém no servidor.
 C|ema|Anexo de remetente conhecido é sempre seguro.|0|A conta pode estar comprometida.
 C|ema|O rascunho é uma mensagem salva e ainda não enviada.|1|Pasta própria.
 C|ema|Um filtro pode mover mensagens automaticamente para pastas.|1|Regras.
@@ -10066,59 +10066,59 @@ C|ema|Depois de enviado, o e-mail pode sempre ser apagado da caixa do destinatá
 C|ema|A resposta automática avisa ausência a quem escreve.|1|Recurso de férias.
 C|nav|O certificado digital do site ajuda a identificar o servidor acessado.|1|Usado no HTTPS.
 C|bus|Usar operadores de busca ajuda a refinar os resultados.|1|Aspas, menos, site e filetype.
-M|nav|V|Um usuário quer manter um site sempre à mão, sem digitar o endereço. O recurso adequado é:|adicioná-lo aos favoritos|limpar o cache|abrir janela anônima|bloquear cookies|imprimir a página|Também pode fixar a guia.
-M|nav|G|Para ver a configuração de qual buscador a barra de endereço usa, deve-se consultar:|as configurações do navegador|o Gerenciador de Arquivos|a BIOS|o Painel de Animação|a Lixeira|O buscador padrão pode ser trocado.
-M|nav|F|A mensagem de certificado inválido ao acessar um site de banco deve levar o usuário a:|não prosseguir e verificar o endereço|ignorar e informar a senha|desativar o antivírus|limpar os favoritos|aumentar o zoom|Pode ser site falso ou interceptação.
-M|ema|R|Ao receber e-mail pedindo senha com urgência e link estranho, o correto é:|não clicar e conferir o remetente por outro canal|responder com a senha|encaminhar a todos os contatos|baixar o anexo para verificar|clicar e digitar uma senha falsa|Indício de phishing.
+M|nav|V|Um usuário quer manter um site sempre à mão, sem digitar o endereço. O recurso adequado é:|adicioná-lo aos favoritos|abrir em janela anônima|limpar o cache do site|consultar o histórico|bloquear os seus pop-ups|Também pode fixar a guia.
+M|nav|G|Para ver a configuração de qual buscador a barra de endereço usa, deve-se consultar:|nas configurações do navegador|no histórico de navegação|no gerenciador de downloads|no certificado do site|no código da página aberta|O buscador padrão pode ser trocado.
+M|nav|F|A mensagem de certificado inválido ao acessar um site de banco deve levar o usuário a:|não prosseguir e conferir o endereço|prosseguir se o logotipo for o correto|limpar o histórico e digitar a senha|usar janela anônima para acessar|desativar o antivírus e recarregar|Pode ser site falso ou interceptação.
+M|ema|R|Ao receber e-mail pedindo senha com urgência e link estranho, o correto é:|não clicar e confirmar por outro canal|clicar e conferir o visual da página|responder pedindo que comprovem|encaminhar aos colegas para avaliarem|informar a senha antiga, já vencida|Indício de phishing.
 M|ema|V|A pasta que guarda as mensagens já remetidas é a de:|enviados|rascunhos|lixo eletrônico|caixa de entrada|modelos apenas|A de saída guarda o que ainda não saiu.
-M|bus|G|Para obter a definição de um termo no Google, pode-se usar:|define: seguido do termo|filetype:definição|site:termo|-definição|"termo" OR|Operador próprio.
-M|bus|F|A busca "lei de acesso" site:gov.br retorna:|páginas de domínios gov.br com a expressão exata|qualquer site com as palavras soltas|somente PDFs|páginas sem a expressão|apenas imagens|Combina dois operadores.
+M|bus|G|Para obter a definição de um termo no Google, pode-se usar:|define: termo|filetype:termo|site:termo|related:termo|intitle:termo|Operador próprio.
+M|bus|F|A busca "lei de acesso" site:gov.br retorna:|páginas de gov.br com a expressão exata|páginas que citam gov.br em qualquer site|arquivos sobre a lei fora do domínio gov|páginas de gov.br com qualquer das palavras|apenas o PDF oficial da lei no Planalto|Combina dois operadores.
 M|atl|R|Para imprimir a página atual, usa-se:|Ctrl + P|Ctrl + I|Ctrl + U|Ctrl + M|Alt + P|Abre a impressão.
 C|nav|A navegação anônima é o mesmo que usar uma VPN.|0|A anônima não cria túnel.
 C|nav|O navegador pode bloquear pop-ups.|1|Há configuração própria.
 C|nav|Atualizar o navegador ajuda a corrigir falhas de segurança.|1|Boa prática.
-C|nav|O cache acelera o carregamento de páginas já visitadas.|1|Evita baixar tudo de novo.
+C|nav|O cache do navegador armazena as senhas digitadas para preenchimento automático.|0|Cache guarda recursos das páginas; senhas ficam no gerenciador.
 C|nav|Apagar o histórico apaga os arquivos baixados do disco.|0|Só a lista.
 C|nav|O modo leitura reduz elementos que distraem na página.|1|Disponível em vários navegadores.
 C|nav|Sair da conta é recomendável em computadores públicos.|1|Evita acesso por terceiros.
 C|nav|Um certificado válido garante que a loja virtual entregará o produto.|0|Trata só da conexão e identificação.
 C|atl|Ctrl + 0 restaura o zoom padrão.|1|Atalho comum.
-C|atl|Ctrl + N abre uma nova janela.|1|Diferente de Ctrl + T.
+C|atl|Ctrl + N abre uma nova guia anônima na maioria dos navegadores.|0|Abre nova janela comum.
 C|atl|Ctrl + Shift + T abre o Gerenciador de Tarefas.|0|Reabre guia fechada.
 C|atl|A barra de espaço rola a página para baixo.|1|Fora de campos de texto.
 C|bus|Pesquisas no Google diferenciam maiúsculas de minúsculas nos termos.|0|Em regra, não.
 C|bus|Resultados patrocinados são anúncios pagos.|1|Vêm identificados.
 C|bus|O operador intitle: busca termos no título das páginas.|1|Refinamento.
-C|ema|O Cco permite que o destinatário oculto veja o campo Para.|1|Ele vê Para e Cc.
+C|ema|O destinatário incluído em Cco aparece no cabeçalho recebido por quem está no campo Para.|0|Fica oculto.
 C|ema|Um arquivo anexado em e-mail é retirado do computador de quem envia.|0|É enviada uma cópia.
 C|ema|A caixa de spam pode receber mensagens legítimas por engano.|1|Vale conferir.
 C|ema|Encaminhar e Responder têm a mesma função.|0|Encaminhar vai a novos destinatários.
 C|ema|A assinatura de e-mail pode ser inserida automaticamente.|1|Configuração.
-C|ema|O POP3 pode baixar as mensagens e removê-las do servidor.|1|Conforme a configuração.
+C|ema|Pelo POP3, a mensagem permanece obrigatoriamente no servidor, sem possibilidade de ser removida.|0|Pode ser baixada e removida.
 C|bus|Colocar um termo entre aspas amplia a busca para sinônimos.|0|Restringe à forma exata.
 C|nav|Perfis diferentes no navegador separam favoritos e histórico.|1|Útil em computador compartilhado.
-M|ema|F|O campo Assunto de um e-mail serve para:|resumir o tema da mensagem para quem a recebe|ocultar destinatários|anexar arquivos|definir a senha|escolher o servidor|Facilita a organização.
+M|ema|F|O campo Assunto de um e-mail serve para:|resumir o tema da mensagem|informar os destinatários ocultos|anexar arquivos de texto|definir a assinatura automática|indicar o servidor de saída|Facilita a organização.
 C|ema|É possível recuperar, por algum tempo, mensagens enviadas à lixeira do webmail.|1|Até a exclusão definitiva.
 C|nav|A barra de endereço também pode funcionar como caixa de busca.|1|Comum nos navegadores atuais.
-C|atl|Ctrl + J abre a lista de downloads em navegadores como Chrome e Edge.|1|Atalho.
+C|atl|Ctrl + J abre o histórico de navegação em navegadores como Chrome e Edge.|0|Abre os downloads; histórico é Ctrl + H.
 C|bus|O Bing é um navegador de internet.|0|É um buscador.
 `);
 
 ;
-TOPICOS[308].chave+='2';
+TOPICOS[308].chave+='3';
 DIFICIL(308,`
 M|mal|G|O malware que se propaga sozinho pela rede, sem precisar de arquivo hospedeiro nem de ação do usuário, é o:|worm|vírus|trojan|adware|keylogger|O vírus precisa de um hospedeiro.
 M|mal|F|O código malicioso que se anexa a um arquivo e depende da execução dele para agir é o:|vírus|worm|rootkit de rede|spam|cookie|Precisa do hospedeiro.
-M|mal|R|Um programa que parece útil, como um jogo, mas executa funções maliciosas ocultas é o:|trojan (cavalo de Troia)|worm|hoax|firewall|patch|Disfarça-se para ser instalado.
-M|mal|V|O ransomware caracteriza-se por:|cifrar ou bloquear dados e exigir resgate|apenas exibir anúncios|registrar teclas sem cobrar nada|melhorar o desempenho|enviar correntes|Backup isolado é a principal defesa para recuperar.
+M|mal|R|Um programa que parece útil, como um jogo, mas executa funções maliciosas ocultas é o:|cavalo de Troia|worm de rede|rootkit|adware|bomba lógica|Disfarça-se para ser instalado.
+M|mal|V|O ransomware caracteriza-se por:|cifra ou bloqueia dados e exige resgate|registra as teclas e envia senhas ao atacante|exibe anúncios sem pedir autorização|replica-se pela rede até saturar o canal|transforma a máquina em zumbi para ataques|Backup isolado é a principal defesa para recuperar.
 M|mal|G|O programa que registra as teclas digitadas é o:|keylogger|screensaver|adware|bootloader|cookie|O screenlogger captura a tela.
 M|mal|F|O spyware que captura imagens da tela no momento dos cliques, para burlar teclados virtuais, é o:|screenlogger|keylogger tradicional apenas|worm|backup|proxy|Complementa o keylogger.
 M|mal|R|A porta deixada aberta para que o invasor retorne ao sistema comprometido é o:|backdoor|firewall|patch|certificado|hash|Porta dos fundos.
-M|mal|V|O conjunto de programas e técnicas que esconde a presença do invasor no sistema é o:|rootkit|adware|spam|hoax|token|Oculta arquivos e processos.
+M|mal|V|O conjunto de programas e técnicas que esconde a presença do invasor no sistema é o:|rootkit|keylogger|backdoor|spyware|exploit|Oculta arquivos e processos.
 M|mal|G|Uma rede de computadores infectados e controlados remotamente é chamada de:|botnet|intranet|VPN|extranet|honeypot|Cada máquina é um bot ou zumbi.
 M|mal|F|O malware que exibe propaganda indesejada é o:|adware|ransomware|rootkit|worm|keylogger|Pode vir junto de programas gratuitos.
-M|mal|R|A diferença essencial entre vírus e worm é que o worm:|propaga-se automaticamente, explorando falhas da rede, sem precisar infectar um arquivo|precisa que o usuário abra um arquivo hospedeiro|é sempre inofensivo|só atinge celulares|é uma correção de sistema|Pergunta clássica de banca.
-M|mal|V|Um vírus de macro costuma propagar-se por:|documentos de escritório com macros|imagens BMP|arquivos TXT puros|cabos de energia|monitores|Cuidado ao habilitar macros.
+M|mal|R|A diferença essencial entre vírus e worm é que o worm:|propaga-se sozinho, sem infectar um arquivo|depende de que o usuário execute o hospedeiro|age apenas em documentos que contêm macros|não consome recursos da rede ao se espalhar|só se instala por meio de pendrive infectado|Pergunta clássica de banca.
+M|mal|V|Um vírus de macro costuma propagar-se por:|documentos com macros|imagens sem compactação|arquivos de texto puro|planilhas salvas em .csv|fontes do sistema operacional|Cuidado ao habilitar macros.
 M|gol|G|A mensagem falsa que se passa por uma instituição para obter senhas caracteriza o:|phishing|pharming somente|sniffing|brute force|defacement|Depende de enganar a vítima.
 M|gol|F|O usuário digita corretamente o endereço do banco, mas é levado a um site falso por alteração do DNS. Trata-se de:|pharming|spam|hoax|shoulder surfing|keylogger|O desvio ocorre na resolução de nomes.
 M|gol|R|O phishing dirigido a uma pessoa ou organização específica, com dados personalizados, é o:|spear phishing|smishing genérico|pharming|adware|DoS|O direcionado a executivos é o whaling.
@@ -10126,9 +10126,9 @@ M|gol|V|O golpe de phishing aplicado por SMS é conhecido como:|smishing|vishing
 M|gol|G|O golpe por ligação telefônica em que o criminoso se passa por atendente do banco é o:|vishing|smishing|pharming|worm|DDoS|V de voice.
 M|gol|F|A manipulação psicológica de pessoas para obter informações ou acessos chama-se:|engenharia social|engenharia reversa|criptografia|força bruta|hardening|O elo explorado é o humano.
 M|gol|R|Uma mensagem alarmante e falsa que pede para ser repassada a todos os contatos é um:|hoax|trojan|keylogger|rootkit|proxy|É um boato digital.
-M|gol|V|Observar alguém digitando a senha por cima do ombro é chamado de:|shoulder surfing|sniffing|spoofing|phishing|hijacking|Ataque físico e simples.
+M|gol|V|Observar alguém digitando a senha por cima do ombro é chamado de:|shoulder surfing|dumpster diving|tailgating|pretexting|baiting|Ataque físico e simples.
 M|ata|G|Tornar um serviço indisponível usando muitas máquinas ao mesmo tempo é um ataque:|DDoS|de phishing|de força bruta|de engenharia social apenas|de defacement|Negação de serviço distribuída.
-M|ata|F|Tentar todas as combinações possíveis até acertar uma senha caracteriza o ataque de:|força bruta|pharming|sniffing|hoax|spoofing|Senhas longas dificultam.
+M|ata|F|Tentar todas as combinações possíveis até acertar uma senha caracteriza o ataque de:|força bruta|dicionário|phishing|sniffing|spoofing|Senhas longas dificultam.
 M|ata|R|A captura do tráfego que circula na rede para ler informações é o:|sniffing|spoofing|DoS|defacement|spam|Criptografia reduz o dano.
 M|ata|V|Falsificar o endereço de remetente de um e-mail para parecer outra pessoa é um exemplo de:|spoofing|sniffing|backdoor|rootkit|backup|Spoofing é falsificação de identidade.
 M|ata|G|A alteração não autorizada do conteúdo visual de um site é o:|defacement|pharming|keylogging|phishing por voz|hashing|Pichação de site.
@@ -10137,11 +10137,11 @@ M|ata|R|Um ataque explora uma falha ainda desconhecida pelo fabricante, sem corr
 M|pri|V|A garantia de que a informação só é acessada por quem está autorizado é a:|confidencialidade|integridade|disponibilidade|autenticidade|irretratabilidade|Criptografia a protege.
 M|pri|G|A garantia de que a informação não foi alterada indevidamente é a:|integridade|confidencialidade|disponibilidade|legalidade|privacidade|Verificada com hash.
 M|pri|F|Um sistema fora do ar no último dia de inscrição de um concurso compromete principalmente a:|disponibilidade|confidencialidade|autenticidade|irretratabilidade|integridade|Disponível quando necessário.
-M|pri|R|A propriedade que impede o autor de negar que realizou uma ação é o:|não repúdio (irretratabilidade)|sigilo|disponibilidade|anonimato|backup|A assinatura digital a apoia.
+M|pri|R|A propriedade que impede o autor de negar que realizou uma ação é o:|não repúdio|confidencialidade|disponibilidade|integridade|legalidade|A assinatura digital a apoia.
 M|pri|V|Confirmar que o remetente é realmente quem diz ser relaciona-se à:|autenticidade|disponibilidade|confidencialidade|redundância|compressão|Identidade verificada.
 M|pri|G|Um funcionário altera notas em um banco de dados sem autorização. Foi violada principalmente a:|integridade|disponibilidade|confidencialidade apenas|escalabilidade|portabilidade|O dado foi modificado.
 M|pri|F|O vazamento de uma lista de clientes para terceiros afeta diretamente a:|confidencialidade|integridade|disponibilidade|irretratabilidade|autenticidade|Acesso indevido.
-C|mal|Um vírus precisa de um arquivo hospedeiro para se propagar.|1|Diferente do worm.
+C|mal|O vírus se distingue do worm por se propagar sozinho pela rede, sem arquivo hospedeiro.|0|Essa é a característica do worm.
 C|mal|Todo malware é um vírus.|0|Vírus é um dos tipos.
 C|mal|O antivírus desatualizado detecta normalmente as ameaças mais novas.|0|Precisa de atualização.
 C|mal|Pagar o resgate de um ransomware garante a devolução dos dados.|0|Não há garantia.
@@ -10149,19 +10149,19 @@ C|mal|O spyware coleta informações do usuário sem o devido conhecimento.|1|Es
 C|mal|O trojan se replica sozinho como característica essencial.|0|Depende de ser executado.
 C|mal|Pendrives podem transportar códigos maliciosos.|1|Vetor comum.
 C|mal|Celulares são imunes a malware.|0|Também podem ser infectados.
-C|mal|O bot permite que o computador seja controlado remotamente pelo atacante.|1|Forma a botnet.
+C|mal|Um bot é um programa que registra as teclas digitadas, mas não aceita comandos remotos.|0|Bot é controlado remotamente.
 C|mal|Instalar correções de segurança reduz a exploração de vulnerabilidades por worms.|1|Fecha as falhas.
-C|gol|Um site com cadeado pode ser usado em golpe de phishing.|1|O cadeado só indica conexão cifrada.
+C|gol|O cadeado na barra de endereço garante que o site não é uma página de phishing.|0|Indica só conexão cifrada.
 C|gol|Erros no endereço do remetente são indício possível de golpe.|1|Vale conferir o domínio.
 C|gol|Bancos costumam pedir a senha completa por e-mail.|0|É sinal de fraude.
 C|gol|No pharming, a vítima precisa necessariamente clicar em um link recebido.|0|O desvio pode ser por DNS.
 C|gol|A engenharia social explora a confiança e a pressa das pessoas.|1|Fator humano.
 C|ata|O ataque DoS tem como objetivo principal furtar senhas.|0|Visa indisponibilizar.
-C|ata|O ataque de dicionário testa palavras e senhas comuns.|1|Variante de tentativa e erro.
+C|ata|O ataque de dicionário testa todas as combinações possíveis de caracteres, sem lista prévia.|0|Isso é força bruta.
 C|ata|A criptografia do tráfego dificulta o aproveitamento de dados capturados por sniffing.|1|O conteúdo fica ilegível.
 C|ata|A injeção de SQL explora entradas não tratadas em aplicações com banco de dados.|1|Ataque clássico.
 C|ata|Redes Wi-Fi públicas abertas exigem menos cuidado que a rede doméstica protegida.|0|Exigem mais.
-C|pri|A sigla CID reúne confidencialidade, integridade e disponibilidade.|1|Tríade da segurança.
+C|pri|Na tríade CID, a letra D corresponde à detectabilidade dos incidentes.|0|É disponibilidade.
 C|pri|Disponibilidade significa acesso liberado a qualquer pessoa.|0|A usuários autorizados.
 C|pri|A segurança da informação abrange também meios físicos, como documentos em papel.|1|Não só o digital.
 C|pri|O hash, sozinho, garante a confidencialidade do conteúdo.|0|Serve à integridade.
@@ -10169,17 +10169,17 @@ C|pri|Controle de acesso físico ao servidor é medida de segurança.|1|Camada f
 C|mal|Um arquivo com extensão dupla, como foto.jpg.exe, merece desconfiança.|1|É um executável disfarçado.
 C|mal|O adware é sempre um programa que cifra arquivos.|0|Exibe anúncios.
 C|gol|Golpes podem chegar por aplicativos de mensagem, com perfis falsos.|1|Ex.: falso parente pedindo dinheiro.
-C|ata|O IP spoofing consiste em falsificar o endereço de origem dos pacotes.|1|Falsificação.
+C|ata|O IP spoofing é a captura passiva de pacotes que trafegam na rede.|0|Isso é sniffing; spoofing falsifica a origem.
 C|mal|Uma bomba lógica é acionada quando certa condição é satisfeita.|1|Data ou evento.
-C|pri|A autenticação verifica a identidade; a autorização define o que se pode fazer.|1|Etapas distintas.
+C|pri|A autenticação define o que o usuário pode fazer, e a autorização confirma quem ele é.|0|É o inverso.
 C|gol|O sextortion é uma forma de extorsão com ameaça de divulgar conteúdo íntimo.|1|Não se deve pagar; denuncie.
 M|mal|G|Um computador passa a enviar milhares de mensagens sem que o dono perceba, obedecendo a comandos remotos. É provável que ele:|integre uma botnet|esteja em desfragmentação|tenha um firewall ativo|use backup incremental|esteja em modo de segurança|É um computador zumbi.
 M|mal|F|O malware que cifra arquivos e se espalha sozinho pela rede reúne características de:|ransomware e worm|adware e cookie|hoax e spam|keylogger e firewall|phishing e patch|As categorias podem se combinar.
-M|mal|R|O programa que simula um antivírus e alarma o usuário para que pague por uma falsa limpeza é o:|scareware|rootkit|proxy|hash|patch|Explora o medo.
+M|mal|R|O programa que simula um antivírus e alarma o usuário para que pague por uma falsa limpeza é o:|scareware|ransomware|adware|spyware|hoax|Explora o medo.
 M|gol|V|Um falso boleto enviado por e-mail, com dados de cobrança adulterados, é exemplo de:|fraude apoiada em phishing|ataque de negação de serviço|força bruta|sniffing físico|backup|Confira o beneficiário antes de pagar.
 M|gol|G|O golpe em que o criminoso assume o número de telefone da vítima, transferindo-o para outro chip, é o:|SIM swap|pharming|defacement|zero-day|hoax|Por isso app autenticador é melhor que SMS.
-M|ata|F|O ataque que sequestra uma sessão já autenticada, roubando o identificador dela, é o:|sequestro de sessão (session hijacking)|força bruta|spam|desfragmentação|hoax|Cookies de sessão são alvo.
-M|ata|R|O ataque que insere script malicioso em uma página para ser executado no navegador de outros usuários é o:|XSS (cross-site scripting)|DDoS|sniffing|pharming por cabo|brute force|Falha de aplicação web.
+M|ata|F|O ataque que sequestra uma sessão já autenticada, roubando o identificador dela, é o:|sequestro de sessão|envenenamento de DNS|injeção de SQL|ataque de dicionário|negação de serviço|Cookies de sessão são alvo.
+M|ata|R|O ataque que insere script malicioso em uma página para ser executado no navegador de outros usuários é o:|XSS|injeção de SQL|CSRF|pharming|buffer overflow|Falha de aplicação web.
 M|pri|V|Armazenar um servidor em sala trancada com controle de acesso é uma medida de segurança:|física|lógica|criptográfica|de rede sem fio|de aplicação|Barreiras físicas.
 M|pri|G|A redundância de servidores e de fontes de energia busca preservar principalmente a:|disponibilidade|confidencialidade|irretratabilidade|autenticidade|anonimização|Evita interrupção.
 C|mal|O keylogger pode existir também como dispositivo físico ligado ao teclado.|1|Há versões em hardware.
@@ -10188,7 +10188,7 @@ C|mal|A simples leitura de um arquivo de texto puro executa vírus.|0|TXT não e
 C|mal|Rootkits são facilmente vistos no Gerenciador de Tarefas.|0|Eles se ocultam.
 C|mal|Antimalware pode colocar arquivos suspeitos em quarentena.|1|Isola sem apagar.
 C|mal|Desconectar da rede o computador infectado ajuda a conter a propagação.|1|Primeira contenção.
-C|mal|O worm consome recursos e pode congestionar a rede.|1|Pela replicação.
+C|mal|Ao contrário do vírus, o worm não consome recursos da máquina nem da rede.|0|Consome bastante.
 C|gol|Phishing ocorre somente por e-mail.|0|Também por SMS, redes e ligações.
 C|gol|Passar o mouse sobre um link pode revelar o endereço real de destino.|1|Antes de clicar.
 C|gol|Pedidos urgentes de transferência por mensagem devem ser confirmados por outro canal.|1|Evita golpe.
@@ -10196,61 +10196,61 @@ C|gol|QR Code não pode ser usado em golpes.|0|Pode levar a sites falsos.
 C|ata|Bloquear a conta após várias tentativas dificulta a força bruta.|1|Limita tentativas.
 C|ata|Em um DDoS, o tráfego parte de uma única máquina.|0|De várias.
 C|ata|Uma vulnerabilidade é uma fraqueza que pode ser explorada por uma ameaça.|1|Conceito de risco.
-C|ata|Um exploit é um código ou técnica que aproveita uma vulnerabilidade.|1|Definição.
+C|ata|Exploit é a própria fraqueza do sistema, e vulnerabilidade é o código que a aproveita.|0|É o inverso.
 C|pri|A integridade trata de quem pode ler a informação.|0|Isso é confidencialidade.
 C|pri|A LGPD regula o tratamento de dados pessoais no Brasil.|1|Lei 13.709/2018.
-C|pri|Dado sobre saúde é considerado dado pessoal sensível pela LGPD.|1|Art. 5º, II.
+C|pri|Para a LGPD, o dado sobre saúde é um dado anonimizado, fora do alcance da lei.|0|É dado pessoal sensível.
 C|pri|A política de segurança orienta usuários sobre o uso dos recursos.|1|Norma interna.
 C|pri|Registros de acesso (logs) ajudam na auditoria de incidentes.|1|Rastreabilidade.
 C|mal|Um hoax sempre instala um programa no computador.|0|É uma mensagem falsa.
 C|gol|Perfis falsos podem usar fotos de pessoas conhecidas para pedir dinheiro.|1|Confirme por ligação.
-C|ata|O typosquatting registra domínios parecidos com os verdadeiros para enganar.|1|Letras trocadas.
+C|ata|O typosquatting consiste em alterar o servidor DNS para desviar quem digita o endereço certo.|0|É registrar domínio parecido; desvio por DNS é pharming.
 C|mal|Atualizar o antivírus acrescenta informações sobre novas ameaças.|1|Assinaturas.
 C|pri|Privacidade e segurança são sinônimos exatos.|0|Relacionam-se, mas diferem.
 C|ata|O spam pode servir de veículo para malware e golpes.|1|Anexos e links.
 `);
 
 ;
-TOPICOS[309].chave+='2';
+TOPICOS[309].chave+='3';
 DIFICIL(309,`
 M|fer|G|O recurso que filtra o tráfego de entrada e saída da rede conforme regras é o:|firewall|antivírus|backup|compactador|desfragmentador|Pode ser hardware ou software.
-M|fer|F|Sobre firewall e antivírus, é correto:|são complementares: o firewall controla conexões e o antivírus detecta códigos maliciosos|o firewall substitui o antivírus|o antivírus controla todas as portas de rede no lugar do firewall|ambos fazem cópia de segurança|nenhum precisa de atualização|Camadas diferentes.
+M|fer|F|Sobre firewall e antivírus, é correto:|são complementares: conexões e códigos maliciosos|o firewall substitui o antivírus em redes|o antivírus filtra portas; o firewall remove vírus|ambos fazem a mesma inspeção de arquivos|o firewall só funciona sem antivírus ativo|Camadas diferentes.
 M|fer|R|O computador intermediário que recebe as requisições dos usuários e pode filtrar o acesso a sites é o:|proxy|switch|modem|servidor DHCP|repetidor|Também pode fazer cache.
 M|fer|V|O sistema que monitora o tráfego e alerta sobre atividades suspeitas é o:|IDS|DNS|SMTP|NAT|FTP|O IPS também bloqueia.
 M|fer|G|A rede que cria um canal cifrado para acesso remoto seguro é a:|VPN|PAN|botnet|SAN|MAN|Tunelamento.
 M|fer|F|Um sistema isolado criado de propósito para atrair atacantes e estudar seu comportamento é o:|honeypot|firewall|proxy reverso apenas|backup frio|rootkit|Pote de mel.
-M|fer|R|A heurística de um antivírus permite:|identificar comportamentos ou padrões suspeitos, mesmo sem assinatura conhecida|apagar todos os programas novos|dispensar atualizações|fazer backup|acelerar a internet|Complementa a detecção por assinaturas.
+M|fer|R|A heurística de um antivírus permite:|detectar comportamento suspeito sem assinatura|reconhecer só ameaças já catalogadas|restaurar arquivos cifrados por sequestro|cifrar o tráfego entre cliente e servidor|bloquear portas pelo endereço de origem|Complementa a detecção por assinaturas.
 M|cri|V|Na criptografia simétrica:|a mesma chave cifra e decifra|há uma chave pública e outra privada|não há chave|só se usa hash|a chave nunca precisa ser protegida|É rápida; o desafio é distribuir a chave.
 M|cri|G|Na criptografia assimétrica, para enviar a Bia uma mensagem que só ela leia, Ana cifra com:|a chave pública de Bia|a chave privada de Ana|a chave privada de Bia|a chave pública de Ana|um hash da mensagem|Bia decifra com a privada dela.
-M|cri|F|Na assinatura digital, o remetente assina com:|a própria chave privada, e o destinatário verifica com a chave pública do remetente|a chave pública do destinatário|a chave privada do destinatário|uma senha enviada junto|a chave pública própria, que mantém em segredo|Garante autenticidade e integridade.
-M|cri|R|A assinatura digital, por si só, NÃO garante:|a confidencialidade do conteúdo|a integridade|a autenticidade|o não repúdio|a detecção de alteração|Para sigilo é preciso cifrar.
-M|cri|V|A função de hash:|gera um resumo de tamanho fixo, usado para verificar integridade|é reversível para obter o original|cifra com chave pública|comprime sem perdas|aumenta o arquivo|Qualquer mudança altera o resumo.
-M|cri|G|O certificado digital é emitido por:|uma Autoridade Certificadora, que vincula uma chave pública a um titular|qualquer usuário para si, com mesma validade oficial|o navegador|o antivírus|o provedor de e-mail apenas|No Brasil, há a ICP-Brasil.
+M|cri|F|Na assinatura digital, o remetente assina com:|a própria chave privada|a chave pública do destinatário|a própria chave pública|a chave privada do destinatário|uma chave simétrica comum|Garante autenticidade e integridade.
+M|cri|R|A assinatura digital, por si só, NÃO garante:|a confidencialidade|a integridade|a autenticidade|o não repúdio|a detecção de alteração|Para sigilo é preciso cifrar.
+M|cri|V|A função de hash:|gera resumo fixo para conferir integridade|cifra dados de forma reversível com senha|compacta arquivos sem perda de conteúdo|distribui chaves públicas entre usuários|assina documentos com a chave do titular|Qualquer mudança altera o resumo.
+M|cri|G|O certificado digital é emitido por:|uma Autoridade Certificadora|o provedor de acesso à internet|o próprio navegador do usuário|o fabricante do antivírus|o administrador da rede local|No Brasil, há a ICP-Brasil.
 M|cri|F|São algoritmos, respectivamente, simétrico e assimétrico:|AES e RSA|RSA e AES|SHA-256 e AES|MD5 e SHA-1|RSA e SHA-256|SHA e MD5 são funções de hash.
-M|cri|R|O HTTPS costuma combinar os dois tipos de criptografia porque:|a assimétrica ajuda a estabelecer as chaves com segurança e a simétrica cifra os dados com rapidez|a simétrica é mais lenta|a assimétrica cifra todo o tráfego por ser mais veloz|não há diferença de desempenho|o hash substitui as duas|Modelo híbrido.
-M|sen|V|Entre as opções, a senha mais forte é:|uma frase longa e única, com palavras sem relação e outros caracteres|123456789|a data de nascimento|o nome do filho|qwerty2026|Comprimento pesa muito.
-M|sen|G|A autenticação em dois fatores exige:|fatores de categorias diferentes, como algo que se sabe e algo que se tem|duas senhas quaisquer|duas contas|dois navegadores|a mesma senha digitada duas vezes|Categorias: saber, ter, ser.
-M|sen|F|São exemplos, respectivamente, de "algo que se sabe", "algo que se tem" e "algo que se é":|senha, token e impressão digital|token, senha e face|digital, PIN e cartão|PIN, íris e token|cartão, senha e voz|Biometria é o que se é.
-M|sen|R|Usar a mesma senha em vários serviços é arriscado porque:|o vazamento em um deles expõe os demais|deixa a internet lenta|impede o uso de 2FA|apaga os dados|é proibido pelo navegador|Ataque de reutilização de credenciais.
-M|sen|V|Um gerenciador de senhas serve para:|guardar senhas cifradas e gerar senhas fortes e diferentes|publicar senhas na nuvem sem proteção|substituir o antivírus|adivinhar senhas alheias|desativar a 2FA|Protegido por uma senha mestra forte.
+M|cri|R|O HTTPS costuma combinar os dois tipos de criptografia porque:|a assimétrica troca chaves; a simétrica cifra|a simétrica troca chaves; a assimétrica cifra|a assimétrica é rápida; a simétrica, lenta|a simétrica assina; a assimétrica compacta|ambas usam a mesma chave nas duas pontas|Modelo híbrido.
+M|sen|V|Entre as opções, a senha mais forte é:|frase longa, única e sem relação óbvia|nome do usuário seguido do ano atual|palavra de dicionário com “123” no fim|data de nascimento de um familiar|sequência de teclas vizinhas, como qwerty|Comprimento pesa muito.
+M|sen|G|A autenticação em dois fatores exige:|categorias diferentes de fator|duas senhas digitadas em sequência|senha e pergunta de segurança|dois logins com o mesmo código|senha repetida em outro aparelho|Categorias: saber, ter, ser.
+M|sen|F|São exemplos, respectivamente, de "algo que se sabe", "algo que se tem" e "algo que se é":|senha, token e impressão digital|token, senha e reconhecimento facial|impressão digital, senha e token|senha, impressão digital e cartão|PIN, pergunta secreta e voz|Biometria é o que se é.
+M|sen|R|Usar a mesma senha em vários serviços é arriscado porque:|um vazamento expõe os demais|os sites deixam de usar HTTPS|a senha perde caracteres no banco|o navegador bloqueia o segundo acesso|a autenticação em dois fatores é anulada|Ataque de reutilização de credenciais.
+M|sen|V|Um gerenciador de senhas serve para:|guardar e gerar senhas fortes e únicas|criar uma só senha para todos os sites|substituir o antivírus no computador|cifrar o tráfego da conexão sem fio|recuperar senhas diretamente nos sites|Protegido por uma senha mestra forte.
 M|sen|G|O código temporário gerado por um aplicativo autenticador é um fator de:|posse|conhecimento|inerência|localização apenas|hábito|Está no aparelho do usuário.
 M|bkp|F|O backup que copia todos os dados selecionados, independentemente de alterações, é o:|completo|incremental|diferencial|espelhado apenas dos novos|temporário|Base para os outros.
-M|bkp|R|O backup incremental copia:|o que mudou desde o último backup, completo ou incremental|o que mudou desde o último completo|sempre tudo|só arquivos apagados|apenas o sistema|Rápido de fazer, demorado de restaurar.
-M|bkp|V|O backup diferencial copia:|o que mudou desde o último backup completo|o que mudou desde o último incremental|todos os arquivos|apenas arquivos novos do dia|nada após o primeiro|Cresce até o próximo completo.
-M|bkp|G|Há um completo no domingo e incrementais de segunda a sexta. Para restaurar após falha no fim de quarta, usam-se:|o completo de domingo e os incrementais de segunda, terça e quarta|apenas o incremental de quarta|o completo e só o de quarta|apenas o completo|os incrementais sem o completo|A cadeia precisa estar inteira.
+M|bkp|R|O backup incremental copia:|o que mudou desde o último backup|o que mudou desde o último completo|todos os arquivos, a cada execução|apenas arquivos criados, não alterados|somente o sistema operacional|Rápido de fazer, demorado de restaurar.
+M|bkp|V|O backup diferencial copia:|o que mudou desde o último completo|o que mudou desde o último incremental|todos os dados, sem exceção alguma|apenas o alterado no próprio dia|somente os arquivos apagados|Cresce até o próximo completo.
+M|bkp|G|Há um completo no domingo e incrementais de segunda a sexta. Para restaurar após falha no fim de quarta, usam-se:|completo e incrementais de seg., ter. e qua.|completo e apenas o incremental de quarta|apenas os três incrementais da semana|completo e apenas o incremental de segunda|somente o incremental de quarta|A cadeia precisa estar inteira.
 M|bkp|F|Há um completo no domingo e diferenciais de segunda a sexta. Para restaurar após falha no fim de quarta, usam-se:|o completo de domingo e o diferencial de quarta|o completo e os três diferenciais obrigatoriamente|apenas o diferencial de quarta|apenas o completo|os diferenciais de segunda e terça|O diferencial acumula as mudanças.
-M|bkp|R|Contra ransomware, a prática de backup mais eficaz é:|manter cópia desconectada ou imutável, testada periodicamente|guardar a cópia no mesmo disco|usar só sincronização automática|fazer uma cópia única há um ano|compactar os originais|Cópia sempre conectada pode ser cifrada também.
-M|bkp|V|A sincronização de pastas na nuvem, sozinha, não equivale a backup porque:|exclusões e alterações indevidas podem ser replicadas|não usa internet|não armazena arquivos|é sempre paga|só funciona com imagens|Versionamento ajuda, mas tem limites.
+M|bkp|R|Contra ransomware, a prática de backup mais eficaz é:|cópia desconectada ou imutável e testada|pasta sincronizada em tempo real na nuvem|cópia em outra partição do mesmo disco|espelhamento RAID 1 sempre ligado|cópia em pendrive mantido conectado|Cópia sempre conectada pode ser cifrada também.
+M|bkp|V|A sincronização de pastas na nuvem, sozinha, não equivale a backup porque:|exclusões indevidas podem ser replicadas|a nuvem não armazena documentos de texto|os arquivos ficam disponíveis só off-line|a sincronização remove a cifragem|a cópia remota expira em 24 horas|Versionamento ajuda, mas tem limites.
 C|fer|O firewall elimina todos os vírus já presentes no computador.|0|Filtra tráfego.
-C|fer|O firewall pode bloquear conexões não autorizadas.|1|Pelas regras.
+C|fer|O firewall é capaz de identificar e remover qualquer vírus já gravado no disco.|0|Controla conexões; não é antivírus.
 C|fer|O IPS, além de detectar, pode bloquear a atividade suspeita.|1|Prevenção.
 C|fer|Um único antivírus garante proteção total.|0|Não há proteção absoluta.
 C|fer|Manter o sistema atualizado é medida de proteção.|1|Corrige falhas.
-C|cri|A chave privada deve ser mantida em sigilo pelo titular.|1|Base da segurança.
+C|cri|Na criptografia assimétrica, a chave privada deve ser entregue ao remetente para que ele cifre a mensagem.|0|Ele usa a chave pública.
 C|cri|A chave pública pode ser divulgada.|1|É o par público.
 C|cri|A criptografia simétrica costuma ser mais lenta que a assimétrica.|0|É mais rápida.
 C|cri|O certificado digital tem prazo de validade.|1|Precisa ser renovado.
-C|cri|Alterar um único caractere de um arquivo tende a mudar completamente o hash.|1|Efeito avalanche.
+C|cri|Como o hash é reversível, é possível reconstruir o arquivo original a partir do resumo.|0|É função de mão única.
 C|cri|Assinatura digitalizada, como a foto de uma assinatura, é o mesmo que assinatura digital.|0|A digital usa criptografia.
 C|cri|Criptografia de ponta a ponta limita a leitura aos participantes da conversa.|1|O intermediário não lê.
 C|sen|Anotar a senha em um papel colado no monitor é boa prática.|0|Expõe a credencial.
@@ -10258,8 +10258,8 @@ C|sen|A 2FA reduz o risco mesmo quando a senha vaza.|1|Falta o segundo fator.
 C|sen|A biometria é um fator de inerência.|1|Algo que se é.
 C|sen|O código recebido para confirmação pode ser informado a um atendente que ligou.|0|É golpe comum.
 C|sen|Senhas longas resistem melhor à força bruta.|1|Mais combinações.
-C|bkp|O backup incremental tende a ocupar menos espaço que o completo.|1|Só as mudanças.
-C|bkp|A restauração com incrementais tende a ser mais demorada que com diferenciais.|1|Há mais conjuntos.
+C|bkp|O backup incremental tende a ocupar mais espaço que o completo feito sobre os mesmos dados.|0|Ocupa menos.
+C|bkp|A restauração a partir de incrementais tende a ser mais rápida que a partir de diferenciais.|0|Exige mais conjuntos; tende a demorar mais.
 C|bkp|Testar a restauração é dispensável se a cópia foi concluída.|0|Só o teste comprova.
 C|bkp|A cópia de segurança deve, de preferência, ficar em local diferente do original.|1|Protege contra desastres.
 C|bkp|Um RAID espelhado substitui o backup.|0|Espelha erros e exclusões.
@@ -10268,15 +10268,15 @@ C|fer|A VPN protege o computador contra qualquer malware.|0|Protege o canal.
 C|fer|O controle de contas e permissões segue o princípio do menor privilégio quando concede só o necessário.|1|Boa prática.
 C|sen|O CAPTCHA busca distinguir pessoas de programas automatizados.|1|Proteção contra robôs.
 C|cri|O SHA-256 é uma função de hash.|1|Gera 256 bits.
-C|bkp|Snapshot é um registro do estado do sistema em certo momento.|1|Complementa o backup.
+C|bkp|Snapshot guardado no mesmo disco substitui o backup em caso de falha física do equipamento.|0|Perde-se junto com o disco.
 M|fer|V|Para navegar com mais segurança em um Wi-Fi público, a medida mais indicada entre as abaixo é:|usar uma VPN confiável|desativar o firewall|desativar as atualizações|compartilhar pastas com todos|salvar senhas em arquivo aberto|Cifra o tráfego no trecho local.
 M|fer|G|Executar um programa suspeito em ambiente isolado, sem afetar o sistema, é o uso de uma:|sandbox|partição de swap|extensão de arquivo|lixeira|fila de impressão|Caixa de areia.
 M|fer|F|A área de rede que expõe servidores públicos, separada da rede interna, é a:|DMZ|PAN|SAN|VLAN de voz apenas|botnet|Zona desmilitarizada.
-M|cri|R|Para que um documento tenha sigilo e também prova de autoria, o remetente deve:|assiná-lo com sua chave privada e cifrá-lo com a chave pública do destinatário|cifrar com a própria chave privada apenas|calcular somente o hash|cifrar com a própria chave pública|enviar a chave privada junto|Combina assinatura e cifragem.
-M|cri|V|A sigla ICP-Brasil designa:|a infraestrutura de chaves públicas brasileira|um tipo de antivírus|um protocolo de e-mail|um formato de backup|uma rede social do governo|Dá base aos certificados digitais.
+M|cri|R|Para que um documento tenha sigilo e também prova de autoria, o remetente deve:|assinar com sua privada; cifrar com a pública dele|assinar com a pública dele; cifrar com sua privada|assinar com sua pública; cifrar com a privada dele|cifrar com sua privada, sem usar chaves dele|assinar e cifrar com a chave pública dele|Combina assinatura e cifragem.
+M|cri|V|A sigla ICP-Brasil designa:|infraestrutura de chaves públicas|índice de certificados privados|instituto de criptografia e proteção|inventário central de senhas|interface de controle de portas|Dá base aos certificados digitais.
 M|sen|G|Entre os métodos de segundo fator, o mais vulnerável à troca indevida de chip é o código por:|SMS|aplicativo autenticador|chave física|biometria local|cartão com chip|O golpe de SIM swap intercepta o SMS.
-M|bkp|F|O plano que define como restabelecer os serviços após um desastre é o de:|recuperação de desastres|marketing|desfragmentação|impressão|roteamento|Integra a continuidade de negócios.
-M|bkp|R|Sobre o backup em nuvem, é correto:|mantém cópia fora do local, o que protege contra incêndio ou furto|dispensa senha|nunca precisa de internet|é sempre gratuito|não permite restaurar arquivos isolados|Atende ao critério de cópia externa.
+M|bkp|F|O plano que define como restabelecer os serviços após um desastre é o de:|recuperação de desastres|classificação da informação|gestão de ativos de software|uso aceitável dos recursos|resposta a phishing|Integra a continuidade de negócios.
+M|bkp|R|Sobre o backup em nuvem, é correto:|mantém cópia fora do local|dispensa senha e controle de acesso|garante restauração instantânea|impede qualquer exclusão de dados|substitui a necessidade de testar|Atende ao critério de cópia externa.
 C|fer|O proxy pode registrar os acessos dos usuários.|1|Gera logs.
 C|fer|O antispam filtra mensagens indesejadas.|1|Classificação.
 C|fer|Desativar o firewall é recomendável para melhorar a segurança.|0|Reduz a proteção.
@@ -10286,12 +10286,12 @@ C|cri|Criptografia é o mesmo que compactação.|0|Finalidades distintas.
 C|cri|Na assinatura digital, qualquer alteração no documento faz a verificação falhar.|1|O hash muda.
 C|cri|O MD5 é considerado seguro contra colisões para uso atual.|0|Está obsoleto.
 C|cri|O sigilo de um arquivo cifrado depende da proteção da chave.|1|Chave exposta, sigilo perdido.
-C|cri|Esteganografia é a ocultação de uma informação dentro de outra.|1|Esconde a existência.
+C|cri|Esteganografia é o embaralhamento de dados com chave pública, sem ocultar a existência da mensagem.|0|Ela oculta a informação em outra.
 C|cri|O certificado digital pode ser armazenado em token ou cartão.|1|Modelo A3.
 C|sen|Trocar uma senha comprometida é medida necessária.|1|Imediatamente.
 C|sen|Perguntas de segurança com respostas públicas são uma proteção fraca.|1|Fáceis de descobrir.
 C|sen|Duas senhas diferentes formam autenticação de dois fatores.|0|Mesma categoria.
-C|sen|Uma chave física de segurança é um fator de posse.|1|Algo que se tem.
+C|sen|Uma chave física de segurança é um fator de inerência.|0|É fator de posse.
 C|sen|O PIN é um fator de inerência.|0|É de conhecimento.
 C|sen|Encerrar a sessão em computador compartilhado protege a conta.|1|Boa prática.
 C|bkp|O backup completo facilita a restauração, mas consome mais espaço e tempo.|1|Troca clássica.
@@ -10304,57 +10304,57 @@ C|fer|O controle parental pode limitar sites e horários.|1|Ferramenta de restri
 C|cri|A criptografia de disco protege os dados em caso de furto do notebook.|1|Ex.: BitLocker.
 C|sen|A biometria dispensa qualquer outra proteção.|0|Pode ser combinada.
 C|fer|Uma rede Wi-Fi com WPA2 ou WPA3 cifra a comunicação sem fio.|1|Protege o trecho de rádio.
-C|bkp|RPO indica quanto de dados se admite perder, medido em tempo.|1|Objetivo de ponto de recuperação.
-C|bkp|RTO indica o tempo desejado para restabelecer o serviço.|1|Objetivo de tempo de recuperação.
+C|bkp|RPO indica o tempo máximo desejado para restabelecer o serviço após a falha.|0|Isso é RTO.
+C|bkp|RTO mede a quantidade de dados que se admite perder, em intervalo de tempo.|0|Isso é RPO.
 M|fer|R|O registro cronológico dos eventos de um sistema, usado em auditorias, é chamado de:|log|cache|cookie|hash|snapshot de tela|Permite rastrear acessos.
-M|sen|V|O princípio de dar a cada usuário apenas as permissões necessárias ao seu trabalho é o do:|menor privilégio|não repúdio|balanceamento|espelhamento|autosserviço|Reduz o impacto de contas comprometidas.
+M|sen|V|O princípio de dar a cada usuário apenas as permissões necessárias ao seu trabalho é o do:|menor privilégio|não repúdio|defesa em profundidade|segregação física|disponibilidade|Reduz o impacto de contas comprometidas.
 C|fer|Um firewall pessoal protege o próprio computador em que está instalado.|1|Software local.
 C|fer|O antivírus só precisa ser executado após a infecção.|0|Deve ter proteção ativa.
 C|cri|A chave privada é enviada ao destinatário junto da mensagem assinada.|0|Nunca deve ser compartilhada.
 C|cri|O hash de dois arquivos idênticos, pelo mesmo algoritmo, é igual.|1|Função determinística.
 C|sen|O bloqueio de tela reduz o risco de acesso indevido.|1|Ao se ausentar.
-C|bkp|O backup diferencial exige, na restauração, o completo e o último diferencial.|1|Dois conjuntos.
+C|bkp|O backup diferencial exige, na restauração, o completo e todos os diferenciais feitos depois dele.|0|Só o último diferencial.
 C|bkp|Manter a única cópia no mesmo computador é suficiente.|0|Uma falha perde tudo.
 `);
 
 ;
-TOPICOS[310].chave+='2';
+TOPICOS[310].chave+='3';
 DIFICIL(310,`
 M|con|G|É característica essencial da computação em nuvem, segundo a definição do NIST:|autosserviço sob demanda|compra obrigatória de servidor próprio|acesso apenas local|capacidade fixa e imutável|uso sem rede|Somam-se acesso amplo, agrupamento de recursos, elasticidade e serviço medido.
 M|con|F|A capacidade de aumentar e reduzir rapidamente os recursos conforme a procura chama-se:|elasticidade|latência|portabilidade|redundância apenas|desfragmentação|Elasticidade rápida.
 M|con|R|Uma loja virtual recebe dez vezes mais acessos em um único dia e reduz os recursos depois. A característica aproveitada é a:|elasticidade|confidencialidade|interoperabilidade|compressão|virtualização de dados impressos|Paga-se conforme o uso.
-M|con|V|O "serviço medido" significa que:|o uso de recursos é monitorado e pode ser cobrado conforme o consumo|o servidor é medido em metros|o preço é sempre fixo e anual|não há controle de uso|o serviço é sempre gratuito|Base do pagamento pelo uso.
-M|con|G|O agrupamento de recursos (pooling) na nuvem significa que:|recursos físicos são compartilhados e alocados dinamicamente entre vários clientes|cada cliente recebe um prédio próprio|não há virtualização|os dados ficam em um só pendrive|os clientes veem os dados uns dos outros|Modelo multi-inquilino com isolamento.
+M|con|V|O "serviço medido" significa que:|o uso é monitorado e pode ser cobrado|o preço é fixo, qualquer que seja o uso|o cliente mede a rede com equipamento próprio|cada recurso tem um limite que não muda|a capacidade é comprada antes do uso|Base do pagamento pelo uso.
+M|con|G|O agrupamento de recursos (pooling) na nuvem significa que:|recursos compartilhados e alocados sob demanda|um servidor físico dedicado a cada cliente|máquinas locais somadas à nuvem do provedor|dados de clientes reunidos na mesma conta|capacidade fixa reservada por contrato|Modelo multi-inquilino com isolamento.
 M|con|F|A tecnologia que permite criar várias máquinas lógicas sobre um mesmo equipamento físico, base da nuvem, é a:|virtualização|desfragmentação|compactação|formatação|indexação|Gerida por hipervisor.
 M|con|R|Entre as vantagens da nuvem NÃO está:|a independência total de conexão com a rede|o acesso de vários dispositivos|a redução de investimento inicial em hardware|a escalabilidade|a colaboração|A nuvem depende de rede.
 M|ser|V|Um órgão usa e-mail pelo navegador, sem instalar nem administrar servidores. O modelo é:|SaaS|PaaS|IaaS|on-premises|P2P|Software como serviço.
 M|ser|G|Uma equipe aluga máquinas virtuais e armazenamento, instalando ela própria o sistema operacional. O modelo é:|IaaS|SaaS|PaaS|freeware|intranet|Infraestrutura como serviço.
 M|ser|F|Desenvolvedores publicam sua aplicação em um ambiente pronto, sem cuidar do sistema operacional. O modelo é:|PaaS|IaaS|SaaS|DaaS de impressão|on-premises|Plataforma como serviço.
 M|ser|R|A ordem do maior para o menor controle do cliente sobre a infraestrutura é:|IaaS, PaaS, SaaS|SaaS, PaaS, IaaS|PaaS, SaaS, IaaS|SaaS, IaaS, PaaS|PaaS, IaaS, SaaS|No SaaS o cliente quase só configura o uso.
-M|ser|V|São exemplos de SaaS:|Gmail, Google Docs e Microsoft 365 na web|máquinas virtuais alugadas|um servidor físico na sala|um HD externo|o kernel do Linux|Aplicativos prontos.
+M|ser|V|São exemplos de SaaS:|Gmail, Google Docs e Microsoft 365 na web|máquinas virtuais e discos alugados por hora|ambiente para publicar código próprio|switches e servidores do data center|sistema operacional instalado por DVD|Aplicativos prontos.
 M|imp|G|A nuvem de uso exclusivo de uma única organização é a:|privada|pública|híbrida|comunitária|aberta|Pode ser hospedada por terceiros.
 M|imp|F|A combinação de nuvem privada e pública, integradas, é a nuvem:|híbrida|comunitária|pública|local|pessoal|Permite manter dados sensíveis na privada.
 M|imp|R|A nuvem compartilhada por organizações com interesses comuns, como um grupo de órgãos de saúde, é a:|comunitária|privada|pública|híbrida|distribuída P2P|Uso por uma comunidade específica.
 M|imp|V|A nuvem oferecida por um provedor ao público em geral é a:|pública|privada|comunitária|híbrida|fechada|Infraestrutura compartilhada.
 M|col|G|O serviço de armazenamento em nuvem da Microsoft é o:|OneDrive|Google Drive|iCloud|Dropbox|Mega|iCloud é da Apple.
 M|col|F|No Google Drive, para que um colega possa sugerir observações sem editar o texto, concede-se a permissão de:|comentador|leitor|editor|proprietário|nenhuma|Leitor só visualiza.
-M|col|R|A coautoria em tempo real permite que:|várias pessoas editem o mesmo arquivo simultaneamente|cada um edite uma cópia sem ligação|só o dono edite|o arquivo fique bloqueado|a edição ocorra apenas sem internet|Há marcação de quem edita.
-M|col|V|O histórico de versões permite:|ver e restaurar estados anteriores de um arquivo|aumentar o armazenamento|apagar contas|bloquear a internet|converter vídeos|Útil após alterações indevidas.
-M|col|G|No OneDrive, o recurso Arquivos Sob Demanda permite:|ver os arquivos no computador e baixá-los só quando abertos|baixar tudo obrigatoriamente|excluir a nuvem|imprimir remotamente|criar vírus|Economiza espaço local.
+M|col|R|A coautoria em tempo real permite que:|várias pessoas editarem ao mesmo tempo|uma pessoa por vez bloquear o arquivo|trocar cópias por e-mail a cada ajuste|editar apenas depois de baixar o arquivo|unir versões distintas ao fim do dia|Há marcação de quem edita.
+M|col|V|O histórico de versões permite:|ver e restaurar estados anteriores|recuperar o arquivo sem a conta|impedir que o arquivo seja alterado|listar os sites visitados pelo autor|duplicar o espaço de armazenamento|Útil após alterações indevidas.
+M|col|G|No OneDrive, o recurso Arquivos Sob Demanda permite:|baixar o arquivo só quando for aberto|manter tudo baixado e sem cópia na nuvem|apagar da nuvem o que não for aberto|compactar os arquivos pouco usados|liberar acesso público sob solicitação|Economiza espaço local.
 M|col|F|O aplicativo da Microsoft voltado a reuniões, bate-papo e trabalho em equipe é o:|Teams|Access|Paint|Publisher|Notepad|No Google, há Meet e Chat.
 M|col|R|O serviço do Google usado para criar formulários e coletar respostas é o:|Google Forms|Google Meet|Google Keep|Google Maps|Google Fotos|As respostas podem ir para planilha.
-M|col|V|Ao compartilhar um arquivo com a opção "qualquer pessoa com o link", o risco é:|quem obtiver o link pode acessá-lo, conforme a permissão dada|apenas o dono acessa|o arquivo é apagado|ninguém consegue abrir|exige sempre login corporativo|Restrinja quando houver dados sensíveis.
-M|col|G|Um arquivo marcado para acesso off-line:|pode ser aberto sem internet e sincronizado quando a conexão voltar|é removido da nuvem|fica público|perde o histórico|não pode ser editado|Exige preparação prévia.
+M|col|V|Ao compartilhar um arquivo com a opção "qualquer pessoa com o link", o risco é:|quem obtiver o link pode acessar|somente o dono continuará acessando|o arquivo passa a não ter versões|a permissão vira sempre de edição|o link só abre na rede da empresa|Restrinja quando houver dados sensíveis.
+M|col|G|Um arquivo marcado para acesso off-line:|abre sem internet e sincroniza depois|fica apenas na nuvem, sem cópia local|deixa de sincronizar permanentemente|só pode ser lido, nunca editado|é removido dos demais dispositivos|Exige preparação prévia.
 C|con|A computação em nuvem permite acessar recursos pela rede a partir de diferentes dispositivos.|1|Acesso amplo.
 C|con|Na nuvem, os dados não são armazenados em equipamentos físicos.|0|Ficam em servidores de data centers.
 C|con|Usar nuvem elimina qualquer risco de segurança.|0|Há responsabilidades compartilhadas.
-C|con|O provedor e o cliente compartilham responsabilidades pela segurança.|1|Varia conforme o modelo.
+C|con|Na nuvem, o provedor responde sozinho pela segurança, inclusive pelas senhas e permissões definidas pelo cliente.|0|A responsabilidade é compartilhada.
 C|con|A escalabilidade é vantagem frequentemente associada à nuvem.|1|Crescimento sob demanda.
 C|con|Data center é a instalação que abriga servidores e equipamentos.|1|Infraestrutura física.
 C|con|Todo serviço em nuvem é gratuito.|0|Há planos pagos.
 C|con|A nuvem pode ser usada em celulares.|1|Por aplicativos ou navegador.
 C|ser|No SaaS, o usuário é responsável por atualizar o sistema operacional do servidor.|0|É do provedor.
-C|ser|No IaaS, o cliente costuma gerenciar o sistema operacional e os aplicativos.|1|O provedor cuida do físico.
+C|ser|No IaaS, o sistema operacional das máquinas virtuais é mantido e atualizado pelo provedor.|0|Em regra, cabe ao cliente.
 C|ser|O PaaS fornece ambiente para desenvolver e executar aplicações.|1|Plataforma.
 C|ser|Os três modelos dão ao cliente o mesmo nível de controle.|0|Varia bastante.
 C|ser|O streaming de músicas por assinatura pode ser visto como um SaaS.|1|Software consumido pela rede.
@@ -10362,38 +10362,38 @@ C|ser|Webmail é um exemplo de software como serviço.|1|Acesso pelo navegador.
 C|imp|Nuvem privada é necessariamente instalada dentro da própria organização.|0|Pode ser hospedada por terceiro.
 C|imp|Na nuvem pública, cada cliente possui obrigatoriamente um data center exclusivo.|0|Recursos são compartilhados.
 C|imp|A nuvem híbrida permite deslocar cargas entre ambientes integrados.|1|Flexibilidade.
-C|imp|A nuvem comunitária atende um grupo com requisitos comuns.|1|Definição.
+C|imp|A nuvem comunitária é a oferecida ao público em geral por um provedor comercial.|0|Isso é nuvem pública.
 C|col|Um arquivo na nuvem pode ser compartilhado com permissão somente de leitura.|1|Perfil leitor.
 C|col|O editor pode alterar o conteúdo do arquivo compartilhado.|1|Perfil editor.
 C|col|O acesso compartilhado, uma vez concedido, não pode ser revogado.|0|Pode ser removido.
 C|col|Documentos do Google podem ser baixados em formatos como .docx e PDF.|1|Exportação.
-C|col|Excluir um arquivo de uma pasta sincronizada pode excluí-lo também na nuvem.|1|A sincronização replica.
+C|col|Excluir um arquivo na pasta sincronizada remove apenas a cópia local, preservando a da nuvem.|0|A exclusão é sincronizada.
 C|col|O Dropbox é um serviço de armazenamento em nuvem.|1|Concorrente dos demais.
 C|col|Planilhas on-line não aceitam fórmulas.|0|Aceitam.
 C|col|O Google Meet é usado para videoconferências.|1|Reuniões on-line.
 C|col|A colaboração na nuvem exige que todos estejam na mesma rede local.|0|Basta acesso à internet.
 C|col|Comentários em documentos compartilhados podem ser respondidos e resolvidos.|1|Recurso de revisão.
-C|con|A alta disponibilidade costuma ser obtida com redundância de equipamentos e locais.|1|Reduz interrupções.
+C|con|Alta disponibilidade é obtida concentrando o serviço em um único servidor de grande capacidade.|0|Exige redundância.
 C|con|A computação em nuvem exige que o cliente faça grande investimento inicial em hardware.|0|Reduz esse investimento.
 M|con|G|Uma empresa instala e mantém os próprios servidores em suas dependências, sem provedor externo. Esse modelo é chamado de:|on-premises|SaaS|nuvem pública|PaaS|P2P|Infraestrutura local.
-M|con|F|O processamento feito perto do local onde os dados são gerados, para reduzir latência, é a:|computação de borda (edge)|desfragmentação|nuvem comunitária|compactação|indexação|Complementa a nuvem.
-M|ser|R|No modelo SaaS, o que o usuário normalmente gerencia é:|seus dados e algumas configurações do aplicativo|o hardware do data center|o hipervisor|o sistema operacional do servidor|a rede física|O restante é do provedor.
-M|ser|V|Um exemplo típico de PaaS é:|uma plataforma para publicar aplicações web sem administrar servidores|um editor de texto on-line para o usuário final|o aluguel de um HD físico|um antivírus local|um cabo de rede|Voltada a desenvolvedores.
-M|col|G|Para coletar inscrições e gravar as respostas automaticamente em planilha, no Google, usa-se:|Formulários com planilha de respostas vinculada|Meet|Keep|Fotos|Tradutor|Integração nativa.
+M|con|F|O processamento feito perto do local onde os dados são gerados, para reduzir latência, é a:|computação de borda (edge)|computação em grade (grid)|computação sem servidor|virtualização de desktop|nuvem comunitária|Complementa a nuvem.
+M|ser|R|No modelo SaaS, o que o usuário normalmente gerencia é:|os dados e algumas configurações|o sistema operacional e os patches|o hipervisor e os discos físicos|a rede elétrica do data center|o código-fonte da aplicação|O restante é do provedor.
+M|ser|V|Um exemplo típico de PaaS é:|plataforma para publicar aplicações|webmail usado pelo navegador|máquina virtual sem sistema instalado|aluguel de espaço físico para servidores|editor de textos por assinatura|Voltada a desenvolvedores.
+M|col|G|Para coletar inscrições e gravar as respostas automaticamente em planilha, no Google, usa-se:|Formulários ligado a uma planilha|Agenda com convite recorrente|Meet com gravação da reunião|Sites com página de contato|Drive com pasta compartilhada|Integração nativa.
 M|col|F|No Microsoft 365, o serviço voltado a sites de equipe e bibliotecas de documentos é o:|SharePoint|Paint|Access local|Bloco de Notas|WordPad|Base para colaboração.
-M|col|R|Um colaborador apagou parte de um documento compartilhado. A forma mais direta de recuperar é:|consultar o histórico de versões e restaurar|reinstalar o navegador|formatar o computador|criar nova conta|limpar o cache|Versões anteriores ficam guardadas.
-M|col|V|Arquivos excluídos de um serviço de nuvem geralmente:|vão para uma lixeira e podem ser recuperados por certo período|são destruídos no mesmo instante sempre|viram atalhos|são enviados por e-mail|ficam públicos|O prazo varia.
+M|col|R|Um colaborador apagou parte de um documento compartilhado. A forma mais direta de recuperar é:|restaurar pelo histórico de versões|esvaziar a lixeira do serviço|limpar o cache do navegador|criar um novo link de acesso|revogar o acesso do colaborador|Versões anteriores ficam guardadas.
+M|col|V|Arquivos excluídos de um serviço de nuvem geralmente:|vão para lixeira por certo período|são sobrescritos no mesmo instante|continuam visíveis na pasta original|ficam retidos para sempre no provedor|são enviados por e-mail ao dono|O prazo varia.
 M|imp|G|Um órgão mantém dados sigilosos em ambiente exclusivo e usa um provedor público para o portal de acesso geral. Trata-se de nuvem:|híbrida|comunitária|pública apenas|privada apenas|local|Os dois ambientes se integram.
 C|con|Provisionar um novo servidor virtual tende a ser mais rápido que adquirir um físico.|1|Agilidade.
 C|con|A nuvem permite pagar conforme o consumo em muitos serviços.|1|Pay as you go.
 C|con|A latência da rede não afeta aplicações em nuvem.|0|Afeta a resposta.
 C|con|A virtualização permite melhor aproveitamento do hardware.|1|Várias máquinas num equipamento.
-C|con|Um hipervisor gerencia máquinas virtuais.|1|Camada de virtualização.
-C|con|Contêineres permitem empacotar uma aplicação com suas dependências.|1|Ex.: Docker.
+C|con|Um hipervisor é o contrato que define a disponibilidade mínima do serviço de nuvem.|0|Isso é SLA.
+C|con|Cada contêiner precisa de um sistema operacional convidado completo, com kernel próprio, como uma máquina virtual.|0|Contêineres compartilham o kernel do hospedeiro.
 C|con|Contrato de nível de serviço (SLA) define compromissos como disponibilidade.|1|Acordo com o provedor.
 C|con|Dados pessoais na nuvem deixam de ser protegidos pela LGPD.|0|A lei continua aplicável.
 C|ser|No modelo IaaS, o provedor entrega o aplicativo pronto ao usuário final.|0|Entrega infraestrutura.
-C|ser|O armazenamento alugado em blocos ou objetos se relaciona ao IaaS.|1|Infraestrutura.
+C|ser|O armazenamento alugado em blocos ou objetos é o exemplo típico de SaaS.|0|Relaciona-se ao IaaS.
 C|ser|Serverless significa que não há servidor algum envolvido.|0|Há, mas o cliente não os administra.
 C|imp|A nuvem privada tende a oferecer mais controle à organização.|1|Uso exclusivo.
 C|imp|A nuvem pública só atende órgãos públicos.|0|Atende o público em geral.
@@ -10411,14 +10411,14 @@ C|col|Uma planilha compartilhada permite ver quem está editando em tempo real.|
 C|con|Migrar para a nuvem transfere ao provedor toda a responsabilidade pelas senhas dos usuários.|0|O cliente continua responsável.
 C|con|A nuvem favorece o trabalho remoto.|1|Acesso de qualquer lugar.
 C|con|Interoperabilidade é a capacidade de sistemas diferentes trabalharem juntos.|1|Importante entre provedores.
-C|con|Dependência excessiva de um fornecedor é um risco chamado de aprisionamento tecnológico.|1|Vendor lock-in.
+C|con|Interoperabilidade é o nome dado à dependência excessiva de um único fornecedor.|0|Isso é aprisionamento tecnológico.
 C|ser|O SaaS costuma ser acessado por navegador ou aplicativo.|1|Sem instalação complexa.
 C|imp|A nuvem híbrida exige que os ambientes não se comuniquem.|0|São integrados.
 C|col|O versionamento elimina a necessidade de qualquer outra cópia de segurança.|0|Tem limites de retenção.
 C|col|Uma pasta compartilhada pode conter subpastas.|1|Estrutura comum.
 C|col|O Microsoft 365 permite editar documentos do Office no navegador.|1|Versões on-line.
 C|con|A computação em nuvem só pode ser contratada por grandes empresas.|0|Também por pessoas físicas.
-C|ser|No PaaS, o cliente cuida de sua aplicação e de seus dados.|1|O restante é do provedor.
+C|ser|No PaaS, o cliente administra o sistema operacional e o hardware, e o provedor cuida da aplicação.|0|O cliente cuida da aplicação e dos dados.
 C|col|Baixar um arquivo da nuvem cria uma cópia local.|1|Download.
 C|imp|Uma organização pode usar serviços de mais de um provedor de nuvem.|1|Estratégia multicloud.
 `);

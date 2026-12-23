@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo','Vigilância e epidemiologia','Saneamento e educação em saúde']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo','Vigilância e epidemiologia','Saneamento e educação em saúde','Imunização e biossegurança']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -15562,6 +15562,186 @@ C|amb|Reorientar os serviços de saúde significa dar mais espaço à promoção
 C|amb|Moradia precária e adensada pode aumentar a exposição a vetores e a doenças respiratórias.|1|Determinante.
 C|amb|A Carta de Ottawa resultou de conferência realizada em 1986.|1|Primeira conferência de promoção.
 C|amb|A preservação ambiental não guarda relação com o surgimento de zoonoses.|0|Desequilíbrios favorecem.
+`);
+
+;
+T(1107,'imu=Imunidade e vacinas=Tipos e respostas.;;cal=Calendário=Esquemas de 2026.;;frio=PNI e rede de frio=Conservação e conduta.;;bio=Biossegurança=EPI, NR 32 e inseticidas.;;res=Resíduos e acidentes=Grupos e condutas.',[['Rede de frio: temperatura, conservação e pegadinhas','rDVi9IccSss'],['EPI do Agente de Combate às Endemias','e0VTJD1nKhM']],`
+A vacina induz imunidade ativa.|A vacina induz imunidade passiva.|imu
+A febre amarela tem dose aos 9 meses.|A febre amarela tem dose ao nascer.|cal
+Vacinas ficam entre 2 e 8 °C.|Vacinas ficam congeladas na porta.|frio
+Agulhas não devem ser recapeadas.|Agulhas devem ser recapeadas com as mãos.|bio
+Perfurocortante é grupo E.|Perfurocortante é grupo D.|res`,
+`## Imunidade
+| Tipo | Como se adquire | Exemplo |
+| ativa natural | adoecendo | ter sarampo |
+| ativa artificial | vacina | tríplice viral |
+| passiva natural | da mãe para o filho | placenta e leite |
+| passiva artificial | anticorpos prontos | soro e imunoglobulina |
+A **ativa** demora, mas gera **memória**. A **passiva** é imediata e **temporária**.
+| Vacina | Exemplos | Cuidado |
+| atenuada (agente vivo enfraquecido) | BCG, rotavírus, febre amarela, tríplice viral, varicela | em regra, não na gestação nem em imunossupressão grave |
+| inativada ou de partes | VIP, hepatite B, dTpa, influenza, pneumocócica, meningocócica, raiva | costuma precisar de mais doses ou reforço |
+**Imunidade coletiva:** com muitos imunizados, o agente circula menos e protege também quem não pode se vacinar.
+## Programa Nacional de Imunizações
+Criado em **1973**. A **Lei 6.259/1975** organiza a vigilância epidemiológica e o programa. As vacinas do calendário são gratuitas no SUS.
+## Calendário de 2026 (principais)
+| Idade | Vacinas |
+| ao nascer | BCG e hepatite B |
+| 2 meses | penta, VIP, rotavírus, pneumocócica 20 |
+| 3 meses | meningocócica C |
+| 4 meses | penta, VIP, rotavírus, pneumocócica |
+| 5 meses | meningocócica C |
+| 6 meses | penta, VIP; influenza e covid-19 conforme esquema |
+| 9 meses | febre amarela |
+| 12 meses | tríplice viral, pneumocócica (reforço), meningocócica ACWY |
+| 15 meses | DTP e VIP (1º reforço), tríplice viral (2ª), varicela |
+| 4 anos | DTP e VIP (2º reforço), febre amarela (reforço) |
+| adulto | dT a cada 10 anos; tríplice viral: 2 doses até 29 anos, 1 dose de 30 a 59 |
+| gestante | dTpa a partir da 20ª semana; VSR a partir da 28ª; influenza |
+**Novidades:** pneumocócica **20-valente**, reforço de 12 meses com **meningocócica ACWY**, poliomielite só com vacina **inativada**.
+= Atraso não reinicia o esquema: em regra, completam-se as doses que faltam.
+## Rede de frio
+Cadeia que mantém os imunobiológicos na temperatura certa do produtor até a aplicação. Na sala de vacina: **+2 °C a +8 °C**.
+- Registrar temperatura no início e no fim do trabalho.
+- Não guardar alimentos, bebidas ou material de laboratório junto.
+- Não usar a porta da geladeira para vacinas.
+- Houve excursão de temperatura: **separar, identificar, manter refrigerado, comunicar** e aguardar avaliação. Não descartar por conta própria.
+Vale também para a **vacina antirrábica animal** das campanhas.
+## Biossegurança
+Conjunto de ações para **prevenir, reduzir ou eliminar riscos** ao trabalhador, às pessoas, aos animais e ao ambiente.
+| Risco | Exemplo no trabalho do ACE |
+| físico | calor, sol, ruído do nebulizador |
+| químico | inseticidas e larvicidas |
+| biológico | mordidas, material de animais, esgoto |
+| ergonômico | peso, longas caminhadas |
+| acidente | quedas, cães, choque |
+**NR 6:** o empregador fornece o EPI **de graça**, adequado e com Certificado de Aprovação, treina e substitui; o trabalhador usa, guarda, conserva e avisa quando estragar.
+**NR 32 (serviços de saúde):** proíbe **recapear** e **desconectar manualmente** agulhas, comer nos postos de trabalho e usar adornos; prevê vacinação do trabalhador.
+**EPC** protege o grupo (ex.: ventilação); **EPI** protege a pessoa.
+**Higiene das mãos:** água e sabão quando há sujeira visível; preparação alcoólica quando não há. **Luva não substitui** a higiene.
+### Inseticidas
+Ler o rótulo, preparar em local ventilado, não comer nem fumar, usar máscara, luvas, óculos e roupa de mangas longas, lavar o uniforme separado e tomar banho após a aplicação. **Organofosforados e carbamatos** inibem a colinesterase: salivação, suor, pupilas contraídas, vômito e fraqueza. Diante de intoxicação: afastar, retirar a roupa, lavar e buscar socorro com o **rótulo**.
+**Antirrábica pré-exposição** é indicada a quem tem risco permanente, como quem vacina ou captura animais.
+## Resíduos de serviços de saúde
+**RDC 222/2018.**
+| Grupo | Conteúdo |
+| A | biológico (risco de infecção) |
+| B | químico |
+| C | radioativo |
+| D | comum |
+| E | perfurocortante |
+Perfurocortante vai para **coletor rígido**, sem encher além do limite marcado.
+## Acidente com material biológico
+Lavar com **água e sabão** (mucosa: água ou soro em abundância), **não** espremer nem usar produto cáustico, comunicar e procurar atendimento **imediato**: a profilaxia do HIV deve começar o quanto antes, até **72 horas**. Registrar a **CAT** quando cabível e notificar no SINAN.
+= Mordida durante o serviço é acidente de trabalho **e** exposição de risco para raiva.`,'💉','IMUNIZAÇÃO E BIOSSEGURANÇA','Vacina é ativa, soro é passivo. Geladeira de 2 a 8. Agulha não se recapeia.','🛡️|Imunidade|ativa e passiva','📅|Calendário|2026','❄️|Rede de frio|2 a 8 °C','🧤|EPI|de graça, com CA','☠️|Inseticida|rótulo e banho','🗑️|Resíduos|A B C D E','🩸|Acidente|lavar e correr');
+DIFICIL(1107,`
+M|imu|G|Uma pessoa mordida por cão raivoso recebe soro e vacina no mesmo dia. A proteção conferida por cada um é, respectivamente:|passiva imediata e ativa com memória|ativa imediata e passiva duradoura|passiva duradoura e passiva imediata|ativa natural e passiva natural|ativa em ambos, com tempos diferentes|Soro traz anticorpos prontos.
+M|imu|F|Um lactente protegido por anticorpos recebidos pela placenta tem imunidade:|passiva natural|ativa natural|ativa artificial|passiva artificial|celular adquirida por vacina|Vem da mãe.
+M|imu|V|Uma gestante e um homem em quimioterapia intensa pedem vacinação. Entre as vacinas abaixo, a que em regra se deve evitar em ambos é a:|tríplice viral|hepatite B|dT|influenza inativada|meningocócica conjugada|Vírus vivo atenuado.
+M|imu|C|A alta cobertura vacinal protege também um paciente que não pode ser vacinado porque:|reduz a circulação do agente na comunidade|transfere anticorpos pelo convívio diário|transforma a vacina atenuada em inativada|elimina a necessidade de vigilância epidemiológica no território do município|torna o agente incapaz de sofrer mutações|Imunidade coletiva.
+C|imu|A imunidade passiva é imediata, porém temporária, por não gerar memória imunológica.|1|Anticorpos prontos.
+C|imu|A vacina produz imunidade passiva, pois introduz no corpo anticorpos prontos.|0|Induz imunidade ativa.
+C|imu|Vacinas atenuadas são, em regra, contraindicadas na gestação.|1|Agente vivo.
+C|imu|Vacinas inativadas podem causar a doença que pretendem prevenir, por conterem o agente vivo.|0|Não há agente vivo.
+C|imu|Adoecer e se recuperar pode gerar imunidade ativa natural.|1|Memória.
+C|imu|A resposta a um reforço vacinal costuma ser mais rápida e intensa que a da primeira dose, pela existência de células de memória.|1|Resposta secundária.
+C|imu|Os anticorpos maternos podem interferir na resposta a vacinas atenuadas injetáveis aplicadas muito cedo, o que influencia a idade indicada.|1|Neutralizam o vírus vacinal.
+C|imu|A BCG é voltada principalmente à prevenção das formas graves de tuberculose na infância.|1|Meníngea e miliar.
+C|imu|O soro antiofídico é exemplo de imunização passiva artificial.|1|Anticorpos prontos.
+C|imu|A imunidade coletiva dispensa a vacinação de quem pode ser vacinado.|0|Depende da alta cobertura.
+M|cal|G|Pelo calendário de 2026, a criança recebe na maternidade:|BCG e hepatite B|penta e poliomielite inativada|tríplice viral e varicela|febre amarela e rotavírus|meningocócica C e influenza|Ao nascer.
+M|cal|F|Aos 12 meses, o reforço contra a meningite meningocócica passou a ser feito com a vacina:|meningocócica ACWY|meningocócica C|pneumocócica 10|penta|meningocócica B|Mudança recente.
+M|cal|V|Uma gestante na 30ª semana, sem vacinas nesta gravidez, tem indicação, entre outras, de:|dTpa e vacina contra o VSR|tríplice viral e febre amarela|varicela e BCG|rotavírus e varicela|tetraviral e BCG|Inativadas na gestação.
+M|cal|C|Um adulto de 24 anos sem registro de tríplice viral deve receber:|duas doses|uma dose|três doses|nenhuma dose|quatro doses|De 12 a 29 anos.
+M|cal|G|A dose de reforço contra febre amarela, para quem foi vacinado aos 9 meses, ocorre aos:|4 anos|12 meses|15 meses|9 anos|20 anos|Calendário.
+C|cal|A pneumocócica 20-valente integra o calendário infantil de 2026, com início aos 2 meses.|1|Substituição gradual.
+C|cal|A vacina oral contra poliomielite continua sendo usada como reforço na rotina.|0|Usa-se a inativada.
+C|cal|A pentavalente substitui, na maternidade, a dose de hepatite B aplicada ao nascer.|0|Ao nascer é a monovalente.
+C|cal|O reforço da dT no adulto é recomendado a cada 10 anos.|1|Rotina.
+C|cal|O atraso em uma dose obriga, em regra, a reiniciar todo o esquema.|0|Completam-se as doses.
+C|cal|A dTpa na gestação é indicada a partir da 20ª semana, em cada gravidez.|1|Protege o recém-nascido.
+C|cal|A criança vacinada pela primeira vez contra influenza aos 7 meses recebe dose única nesse ano.|0|Duas doses, com 30 dias.
+M|frio|F|O refrigerador da sala de vacina marcou 12 °C após queda de energia. A primeira conduta é:|separar, identificar, refrigerar e comunicar|descartar de imediato todos os frascos e solicitar outro lote|congelar os frascos para compensar o calor|usar as doses antes das demais no mesmo dia|manter tudo como estava e não registrar|Aguarda avaliação.
+M|frio|V|Na abertura da sala, o termômetro indica momento 5 °C, máxima 7 °C e mínima -1 °C. A leitura correta é que:|houve exposição abaixo da faixa e é preciso comunicar e avaliar|está tudo normal, pois vale apenas a temperatura do momento|só a máxima importa para decidir sobre o uso das vacinas|a média das três está na faixa, então nada se registra|todos os frascos devem ser jogados fora imediatamente|A mínima mostra o desvio.
+M|frio|C|Assinale a prática correta na conservação de vacinas:|registrar a temperatura no início e no fim do trabalho|guardar lanches no mesmo refrigerador para estabilizar a temperatura|colocar os frascos mais usados na porta|desligar o equipamento durante a noite|abrir o refrigerador a cada nova pergunta|Monitoramento.
+M|frio|G|Sobre o marco legal das imunizações, a Lei 6.259/1975:|trata da vigilância epidemiológica e do Programa Nacional de Imunizações|criou o Sistema Único de Saúde e os conselhos de saúde|regulamenta apenas o gerenciamento de resíduos hospitalares|instituiu o piso salarial dos agentes de endemias|limita a vacinação gratuita no sistema público às crianças com menos de 5 anos de idade|Base legal do PNI.
+C|frio|A rede de frio abrange conservação e transporte dos imunobiológicos até a aplicação.|1|Cadeia completa.
+C|frio|A porta do refrigerador é o local preferencial para vacinas, por facilitar o acesso.|0|Varia muito a temperatura.
+C|frio|A vacina antirrábica animal usada em campanhas também exige conservação refrigerada.|1|Imunobiológico.
+C|frio|Excursão de temperatura deve ser registrada e comunicada para avaliação do lote.|1|Protocolo.
+C|frio|Congelar uma vacina que deve ficar entre 2 e 8 °C não altera sua qualidade.|0|Pode inativar.
+C|frio|O PNI antecede a Constituição de 1988.|1|1973.
+C|frio|Frascos sob suspeita de alteração de temperatura podem ser usados normalmente enquanto se aguarda o parecer.|0|Ficam separados e sem uso.
+C|frio|Caixas térmicas usadas em campanhas precisam ter a temperatura acompanhada.|1|Mantém a cadeia.
+M|bio|G|Sobre o EPI, segundo a NR 6, é obrigação do empregador:|fornecer gratuitamente, treinar e substituir quando preciso|descontar do salário o valor do equipamento entregue|fornecer o equipamento apenas quando o trabalhador fizer um pedido por escrito|permitir modelos sem certificação, se forem mais baratos|transferir ao trabalhador a compra e a manutenção|Com CA.
+M|bio|F|Após coletar sangue de um animal, o profissional deve, com a agulha usada:|descartá-la sem recapear em coletor rígido|recapeá-la com as duas mãos antes do descarte|desconectá-la manualmente e jogar no lixo comum|dobrá-la e colocá-la em saco plástico branco|guardá-la no bolso até o fim do expediente|NR 32.
+M|bio|V|Um agente apresenta salivação, suor, pupilas contraídas e fraqueza após aplicar inseticida. O quadro sugere intoxicação por:|organofosforado ou carbamato|raticida anticoagulante|larvicida à base de Bti|cloro residual da água|soro antirrábico equino|Inibição da colinesterase.
+M|bio|C|A ventilação do local de preparo de produtos químicos é exemplo de:|proteção coletiva|proteção individual|medida de vigilância passiva|imunização passiva|controle social|EPC.
+C|bio|Biossegurança abrange a proteção do trabalhador, das pessoas, dos animais e do ambiente.|1|Conceito amplo.
+C|bio|O uso de luvas dispensa a higienização das mãos.|0|Não substitui.
+C|bio|Mãos visivelmente sujas devem ser lavadas com água e sabão.|1|Álcool não remove sujeira.
+C|bio|Cabe ao trabalhador usar o EPI para a finalidade prevista, conservá-lo e comunicar danos.|1|NR 6.
+C|bio|A NR 32 permite alimentar-se nos postos de trabalho, desde que com as mãos higienizadas.|0|É vedado.
+C|bio|O uniforme usado na aplicação de inseticida deve ser lavado junto com as roupas da família.|0|Separado.
+C|bio|Antes de usar um produto químico, deve-se ler o rótulo e as orientações de segurança.|1|Rótulo orienta.
+C|bio|A vacinação antirrábica pré-exposição interessa a quem vacina ou captura animais.|1|Risco permanente.
+C|bio|O calor e a exposição solar do trabalho de campo são riscos físicos.|1|Classificação.
+C|bio|Mordida de cão durante a visita é risco apenas ergonômico.|0|Acidente e risco biológico.
+M|res|G|Agulhas, lâminas e ampolas quebradas pertencem, segundo a RDC 222/2018, ao grupo:|E|A|B|C|D|Perfurocortantes.
+M|res|F|Frascos com sobras de substâncias químicas perigosas integram o grupo:|B|A|C|D|E|Químico.
+M|res|V|Um profissional sofre perfuração com agulha usada em paciente. A conduta inicial é:|lavar com água e sabão e buscar atendimento imediato|espremer o local com força e aplicar água sanitária|cobrir o ferimento e procurar ajuda na semana seguinte|fazer cortes para aumentar o sangramento da lesão|aguardar sintomas antes de comunicar o ocorrido|Profilaxia tem prazo.
+M|res|C|A profilaxia pós-exposição ao HIV deve ser iniciada o quanto antes e no máximo em:|72 horas|7 dias|15 dias|30 dias|6 horas|Prazo limite.
+C|res|O grupo A reúne resíduos com possível presença de agentes biológicos.|1|Risco de infecção.
+C|res|O grupo D corresponde aos resíduos radioativos.|0|D é comum; C é radioativo.
+C|res|Perfurocortantes devem ser descartados em recipiente rígido, sem ultrapassar o limite de enchimento.|1|Evita acidentes.
+C|res|Em respingo na mucosa dos olhos, indica-se lavar com água ou soro em abundância.|1|Mucosa.
+C|res|Aplicar substância cáustica no ferimento reduz o risco de infecção e é recomendado.|0|Lesa o tecido.
+C|res|O acidente de trabalho deve ser comunicado e registrado, mesmo que pareça leve.|1|Direito e vigilância.
+C|res|Uma seringa com agulha acoplada usada em animal deve ser separada manualmente para que só a agulha vá ao coletor rígido.|0|NR 32 veda a desconexão manual.
+M|imu|G|Uma criança recebeu imunoglobulina há poucas semanas. O adiamento da vacina tríplice viral se justifica porque os anticorpos recebidos podem:|neutralizar o vírus vacinal e reduzir a resposta|transformar a vacina atenuada em inativada antes de ela agir|causar a doença que a vacina pretende prevenir|tornar permanente a proteção passiva obtida|impedir a conservação adequada do frasco|Interferência.
+M|imu|F|Comparada à vacina, a imunoglobulina usada após uma exposição de risco tem a característica de:|agir de imediato, com efeito de curta duração|demorar semanas e gerar memória duradoura|estimular o organismo a produzir anticorpos próprios|proteger por toda a vida com uma única aplicação|conter o agente vivo com virulência reduzida|Passiva.
+M|imu|C|Um município com baixa cobertura vacinal volta a ter casos de uma doença já eliminada após a chegada de um viajante infectado. A explicação principal é:|o acúmulo de suscetíveis que permite a transmissão|a perda de eficácia de toda vacina após um ano|a conversão coletiva da imunidade ativa adquirida em imunidade apenas passiva|a proibição de vacinar pessoas que viajam|o excesso de imunidade coletiva na população|Suscetíveis.
+C|imu|Uma vacina conjugada une o polissacarídeo a uma proteína, o que melhora a resposta em crianças pequenas e gera memória.|1|Pneumo e meningo.
+C|imu|Febre baixa e dor no local após uma vacina contraindicam, em regra, as doses seguintes.|0|Eventos leves esperados.
+C|imu|Vacinas de toxoide, como as de tétano e difteria, usam a toxina inativada para induzir anticorpos.|1|Toxoide.
+C|imu|A imunidade obtida pelo soro dispensa a vacinação quando o protocolo indica as duas medidas.|0|Uma não substitui a outra.
+M|cal|F|Uma criança chega aos 4 meses sem nenhuma dose de rotavírus, já com 4 meses e 10 dias. O agente deve orientar que:|a equipe de vacinação avalie o limite de idade para essa vacina|todas as vacinas sejam adiadas até os 12 meses de idade|o rotavírus pode ser iniciado em qualquer idade da vida|o esquema geral deve ser recomeçado a partir da BCG|a vacina seja substituída pela febre amarela|O rotavírus tem limite de idade.
+M|cal|V|Aos 15 meses, o calendário de 2026 prevê, entre outras:|segunda dose da tríplice viral e varicela|primeira dose de febre amarela e BCG|primeira dose da pentavalente e da vacina contra o rotavírus|reforço de dT e influenza exclusiva|meningocócica C e hepatite B ao nascer|Calendário.
+M|cal|C|Uma puérpera não recebeu dTpa na gravidez. Sobre a oportunidade de vacinar, é correto que:|a unidade deve avaliar a aplicação no puerpério, o quanto antes|a dose fica proibida para sempre após o nascimento|deve-se aguardar dez anos a partir do parto|a vacina passa a ser a BCG para a mãe|somente o recém-nascido pode receber a dTpa, ainda dentro da maternidade|Protege indiretamente o recém-nascido.
+M|cal|G|Um idoso de 87 anos, ativo e que mora com a família, segundo o calendário de 2026:|tem indicação da pneumocócica 20-valente pela idade|só recebe essa vacina se estiver acamado|não recebe mais nenhuma vacina de rotina|deve tomar BCG no lugar da pneumocócica|só pode ser vacinado em hospital|A partir de 85 anos, todos.
+C|cal|Um homem de 45 anos sem comprovante de tríplice viral tem indicação de duas doses.|0|De 30 a 59, uma dose.
+C|cal|A vacina contra o VSR na gestação é indicada a partir da 28ª semana, para proteger o bebê nos primeiros meses.|1|Calendário.
+C|cal|A dose de hepatite B ao nascer deve ser aplicada preferencialmente nas primeiras horas de vida.|1|Previne transmissão vertical.
+C|cal|A criança que tomou a vacina de febre amarela aos 9 meses está com o esquema encerrado antes dos 4 anos, sem reforço previsto.|0|Há reforço aos 4 anos.
+C|cal|A meningocócica C é aplicada aos 3 e 5 meses, com reforço pela ACWY aos 12 meses.|1|Calendário.
+C|cal|O esquema de hepatite B incompleto em adulto deve ser completado, sem necessidade de repetir doses válidas.|1|Não se reinicia.
+C|cal|A dTpa tomada na primeira gestação dispensa nova dose nas gestações seguintes.|0|A cada gestação.
+M|frio|F|Durante uma campanha antirrábica em posto de rua, a conduta adequada com a caixa térmica é:|mantê-la à sombra, fechada e com temperatura acompanhada|deixá-la aberta ao sol para facilitar a retirada|encostar os frascos diretamente no gelo para que fiquem bem congelados|guardar água e lanche da equipe junto dos frascos|medir a temperatura somente ao voltar à unidade|Cadeia mantida.
+M|frio|V|Antes de colocar bobinas de gelo recém-saídas do congelador na caixa de vacinas, deve-se ambientá-las para:|evitar o congelamento dos imunobiológicos|aumentar a temperatura da caixa acima de 15 °C|esterilizar os frascos que ficam em contato|dispensar o uso de termômetro durante o dia|transformar a vacina em produto termoestável|Risco de congelar.
+M|frio|C|Faltará energia na unidade por tempo prolongado. A providência correta é:|acionar o plano de contingência e transferir os produtos em segurança|abrir o refrigerador várias vezes para verificar os frascos|levar todas as vacinas para a geladeira da residência do servidor mais próximo|aplicar todas as doses antes que a temperatura suba|desligar o termômetro para não registrar o desvio|Plano de contingência.
+C|frio|Na rede de frio, o excesso de abertura do refrigerador pode provocar variação de temperatura mesmo sem falha no aparelho.|1|Rotina.
+C|frio|Vacina com alumínio como adjuvante que sofreu congelamento pode ser aplicada depois de descongelar.|0|Perde estabilidade.
+C|frio|Alguns imunobiológicos são sensíveis à luz e exigem proteção durante a conservação e o uso.|1|Ex.: BCG.
+C|frio|Depois de aberto, um frasco multidose pode ser usado sem prazo, desde que refrigerado.|0|Há prazo após abertura.
+C|frio|O registro diário da temperatura serve de evidência para decidir sobre o lote após uma ocorrência.|1|Histórico.
+M|bio|G|Durante a nebulização, o agente nota que o respirador está com o filtro saturado. Ele deve:|interromper, sair da área e obter a troca do equipamento|terminar o quarteirão prendendo a respiração nas rajadas|usar um lenço úmido sobre o respirador e continuar|retirar o respirador para respirar melhor no local|trocar o filtro por algodão até o fim do turno|EPI íntegro é condição.
+M|bio|F|Na hierarquia das medidas de controle de riscos, a ordem correta de preferência é:|eliminar o risco, proteger o coletivo e, depois, o indivíduo|fornecer primeiro o EPI e só depois avaliar se o risco pode ser eliminado na fonte|treinar o trabalhador e dispensar as demais medidas|adotar EPI no lugar de qualquer proteção coletiva|esperar o primeiro acidente para definir a medida|EPI é complementar.
+M|bio|C|Um colega engole acidentalmente inseticida concentrado. Entre as condutas abaixo, é adequada:|acionar socorro e o centro de toxicologia com o rótulo|provocar vômito imediatamente em qualquer situação|oferecer leite e aguardar os sintomas passarem|dar bebida alcoólica para diluir o produto|deixar a pessoa dormir sozinha em local fechado|Não induzir vômito sem orientação.
+C|bio|O respirador contra vapores orgânicos e a máscara cirúrgica oferecem a mesma proteção na aplicação de inseticidas.|0|A cirúrgica não retém vapores.
+C|bio|Adornos como anéis e relógios podem reter contaminantes, e a NR 32 veda seu uso nos postos de trabalho abrangidos.|1|NR 32.
+C|bio|O Certificado de Aprovação indica que o equipamento pode ser comercializado e usado como EPI.|1|NR 6.
+C|bio|Sobras de calda de inseticida podem ser lançadas no ralo, por já estarem diluídas.|0|Contaminam o ambiente.
+M|res|G|Uma ampola de medicamento quebrada e uma luva suja de sangue devem ser segregadas, respectivamente, nos grupos:|E e A|A e E|B e D|D e B|C e A|Cortante e biológico.
+M|res|F|Sobre a segregação dos resíduos de serviços de saúde, ela deve ser feita:|no momento e no local em que o resíduo é gerado|apenas no abrigo externo, antes da coleta final|pela empresa de coleta, somente depois de concluído o transporte|ao final da semana, com todos os sacos juntos|somente quando o volume encher um contêiner|RDC 222.
+M|res|V|Após acidente com agulha, a indicação de profilaxia para o HIV depende principalmente:|da avaliação do tipo de exposição e do risco da fonte|da cor do coletor em que a agulha seria descartada|do tempo de serviço do profissional acidentado|da presença de febre no mesmo dia do acidente|da decisão do responsável pelo setor de gerenciamento de resíduos|Avaliação clínica.
+M|res|C|Sobre a hepatite B, o profissional vacinado que sofre acidente perfurante:|precisa informar o acidente para checagem da resposta à vacina|está dispensado de qualquer avaliação ou registro|deve repetir todas as vacinas do calendário infantil|só procura atendimento se surgir icterícia|fica imune também ao HIV e à hepatite C|Verifica anti-HBs.
+C|res|Não existe vacina contra hepatite C, o que reforça a prevenção de acidentes com perfurocortantes.|1|Sem vacina.
+C|res|A profilaxia pós-exposição ao HIV dura, em regra, 28 dias.|1|PEP.
+C|res|Resíduo químico perigoso pode ser descartado junto ao resíduo comum quando em pequena quantidade sem qualquer avaliação.|0|Grupo B.
+C|res|Os resíduos do grupo A são, em regra, acondicionados em saco identificado com o símbolo de risco biológico.|1|Identificação.
+C|res|Um coletor de perfurocortantes de papelão rígido pode ser esvaziado e reaproveitado.|0|Descartado fechado.
+C|res|A CAT é dispensável quando o acidente não gera afastamento do trabalho.|0|Deve ser emitida.
+C|res|Uma mordida de cão sofrida em visita domiciliar exige avaliação antirrábica além do registro do acidente.|1|Dupla providência.
 `);
 
 ;

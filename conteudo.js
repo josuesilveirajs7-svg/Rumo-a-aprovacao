@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -5556,6 +5556,100 @@ Para o **ACS**, também se deixar de morar na área ou tiver declarado endereço
 - Diz que o regime é sempre estatutário.
 - Calcula o piso com um salário mínimo.
 = ACE: ensino médio, curso de 40 horas, seleção pública, CLT em regra.`,'🦟','LEI DO ACE','Médio + 40 horas + seleção pública.','📜|Lei 11.350|só no SUS','🔎|Atribuições|vigiar e controlar','🎓|Requisitos|médio e curso','💼|Regime|CLT em regra','💰|Piso|2 mínimos','🏛️|EC 140|exclusiva de Estado');
+T(1102,'vet=Vetor=Aedes e ciclo.;;den=Dengue=Clínica e manejo.;;czk=Chikungunya, zika e outras=Diferenças.;;ctr=Controle=Vacina, tecnologias e vigilância.',[['Dengue para concursos de ACE e ACS','_TumLziY_Es'],['Dengue, zika ou chikungunya?','l74QWNTBe3M']],`
+O Aedes aegypti pica principalmente de dia.|O Aedes aegypti só pica de madrugada.|vet
+Somente a fêmea se alimenta de sangue.|O macho é o principal transmissor.|vet
+A dengue tem quatro sorotipos.|A dengue tem um único sorotipo.|den
+Na suspeita de dengue evitam-se anti-inflamatórios.|O ácido acetilsalicílico é indicado na dengue.|den
+A chikungunya é marcada por dor articular intensa.|A chikungunya raramente causa dor articular.|czk
+A zika pode causar malformações no feto.|A zika não atravessa a placenta.|czk
+A eliminação de criadouros é a medida central.|O fumacê dispensa eliminar criadouros.|ctr
+Ovitrampas monitoram a presença de ovos.|Ovitrampas capturam morcegos.|ctr`,
+`## Arbovirose é o quê
+Vírus transmitido por **artrópode**. Nas cidades, o principal vetor é o **Aedes aegypti**, que leva dengue, chikungunya e Zika e pode levar febre amarela. O **Aedes albopictus** prefere áreas com vegetação e é vetor secundário.
+## O mosquito
+- Corpo escuro com listras brancas; no tórax, desenho em forma de lira.
+- Hábito **diurno**, com picos no começo da manhã e no fim da tarde.
+- Só a **fêmea** pica: precisa de sangue para amadurecer os ovos.
+- Voa pouco, em geral perto de onde nasceu; o transporte de ovos e de pessoas infectadas leva o problema longe.
+## Ciclo de vida
+| Fase | Onde | Ponto de prova |
+| ovo | parede do recipiente, pouco acima da água | resiste **mais de um ano** seco |
+| larva | água | quatro estádios; fase em que se alimenta e cresce |
+| pupa | água | não se alimenta |
+| adulto | ambiente | emerge em cerca de 7 a 10 dias após a eclosão, se o clima favorecer |
+= Esvaziar o recipiente não basta: é preciso **esfregar** as bordas para tirar os ovos.
+## Dois períodos de incubação
+| Nome | Onde o vírus se multiplica | Duração aproximada |
+| extrínseco | no mosquito | 8 a 12 dias |
+| intrínseco | na pessoa | 4 a 10 dias na dengue |
+Depois de infectada, a fêmea transmite por toda a vida. Há também passagem do vírus para os ovos (transmissão vertical no vetor).
+## Dengue
+Vírus com **quatro sorotipos** (DENV-1 a 4). A infecção dá imunidade duradoura ao mesmo sorotipo e só temporária aos outros.
+| Fase | O que acontece |
+| febril | febre alta de 2 a 7 dias, cefaleia, dor atrás dos olhos, dor no corpo, manchas |
+| crítica | a febre cai; pode haver extravasamento de plasma e choque |
+| recuperação | o líquido é reabsorvido; cuidado com excesso de hidratação |
+**Caso suspeito:** quem vive ou esteve em área com transmissão, tem febre de 2 a 7 dias e **pelo menos dois** entre náusea ou vômito, exantema, dor muscular ou articular, cefaleia ou dor retro-orbital, petéquias ou prova do laço positiva, e leucopenia.
+### Sinais de alarme
+- dor abdominal intensa e contínua
+- vômitos persistentes
+- acúmulo de líquidos (ascite, derrame pleural ou pericárdico)
+- hipotensão postural ou desmaio
+- fígado aumentado mais de 2 cm abaixo da costela
+- sangramento de mucosa
+- letargia ou irritabilidade
+- hematócrito subindo
+### Classificação de risco
+| Grupo | Quem | Conduta geral |
+| A | sem alarme, sem condição especial | hidratação oral em casa |
+| B | sem alarme, com sangramento de pele, prova do laço positiva, comorbidade, condição especial ou risco social | exames e observação |
+| C | com sinal de alarme | hidratação venosa imediata e internação |
+| D | choque ou outro sinal de gravidade | emergência e leito de terapia intensiva |
+**Não usar** ácido acetilsalicílico nem anti-inflamatórios. Usam-se dipirona ou paracetamol, com orientação.
+### Exames
+- **NS1** e biologia molecular: nos primeiros dias (até o 5º).
+- **Sorologia IgM:** a partir do 6º dia.
+- A falta de exame **não** atrasa a hidratação.
+## Chikungunya
+Alfavírus. Febre alta de início súbito e **dor articular intensa**, muitas vezes com inchaço.
+| Fase | Duração |
+| aguda | até 14 dias |
+| pós-aguda | do 15º dia a 3 meses |
+| crônica | mais de 3 meses |
+## Zika
+Flavivírus. Febre baixa ou ausente, **manchas com coceira** desde o começo, olhos vermelhos sem pus. Transmite-se também por via **sexual** e da **gestante para o feto**, com risco de síndrome congênita (inclusive microcefalia). Associa-se à síndrome de Guillain-Barré.
+## Comparando
+| Sinal | Dengue | Chikungunya | Zika |
+| febre | alta | alta | baixa ou ausente |
+| dor articular | leve | **intensa** | leve a moderada |
+| coceira | leve | leve | **marcante** |
+| maior perigo | choque | dor crônica | feto |
+## Outras que caem
+- **Febre amarela:** no ciclo urbano, Aedes aegypti (sem registro no Brasil desde 1942); no silvestre, Haemagogus e Sabethes. Há vacina.
+- **Oropouche:** transmitida principalmente pelo **maruim** (Culicoides paraensis), não pelo Aedes.
+## Vacinas em 2026
+| Vacina | Situação |
+| dengue do SUS (Qdenga) | 10 a 14 anos, duas doses com intervalo de 3 meses |
+| Butantan-DV (dose única) | aprovada de 12 a 59 anos; aplicação **suspensa por precaução** em 8/6/2026, sem conclusão até dezembro |
+| chikungunya | aprovada pela Anvisa para 18 a 59 anos |
+## Controle do vetor
+- **Manejo ambiental:** eliminar, vedar, cobrir, escovar. É a base.
+- **Estratificação de risco:** prioriza os territórios.
+- **Ovitrampas:** armadilhas de ovos para monitorar.
+- **BRI-Aedes:** borrifação residual dentro de imóveis especiais, como escolas e unidades de saúde.
+- **Estações disseminadoras de larvicida:** a fêmea leva o larvicida a outros criadouros.
+- **Wolbachia:** bactéria que reduz a capacidade do mosquito de transmitir.
+- **Inseto estéril:** machos esterilizados reduzem a reprodução.
+- **Nebulização (UBV):** mata adultos em bloqueios; não elimina ovos nem larvas.
+## Notificação
+Dengue, chikungunya e Zika são de notificação compulsória. **Óbitos** suspeitos são de notificação **imediata** (até 24 horas).
+## Como a banca cobra
+- Diz que o mosquito só se cria em água suja.
+- Troca os vetores de Oropouche e de febre amarela silvestre.
+- Põe a queda da febre como sinal de cura na dengue.
+- Atribui a dor articular intensa à Zika.
+= Febre caiu e a barriga dói: atenção, é a fase crítica.`,'🦟','ARBOVIROSES','Chikungunya: junta. Zika: coceira e feto. Dengue: choque.','🥚|Ovo|resiste seco','☀️|Fêmea|pica de dia','🩸|Dengue|4 sorotipos','🚨|Alarme|dor na barriga','🦴|Chikungunya|articulações','👶|Zika|feto','🧽|Controle|esfregar e eliminar');
 
 ;
 const AP=(n,x)=>{const a=TOPICOS[n].teoria;LIVRO(n,x);TOPICOS[n].teoria=a+TOPICOS[n].teoria};
@@ -14668,4 +14762,108 @@ C|req|A rescisão unilateral por excesso de despesa é uma das hipóteses previs
 C|lei|A Lei 14.536/2023 retirou dos ACE a condição de profissionais de saúde.|0|Ela reconheceu essa condição.
 C|atr|As atividades assistidas do ACE pressupõem a estrutura de vigilância epidemiológica e ambiental e de atenção básica.|1|Art. 4º, § 2º.
 C|con|Estados e municípios podem pagar aos agentes incentivos e auxílios além do vencimento repassado pela União.|1|Art. 198, § 7º.
+`);
+
+;
+DIFICIL(1102,`
+M|vet|C|Sobre o Aedes aegypti, assinale a alternativa correta.|A fêmea é hematófaga e tem atividade predominantemente diurna|O macho transmite os vírus ao se alimentar de sangue|A espécie só se reproduz em água com esgoto|A atividade de picada é exclusivamente noturna|O adulto nasce diretamente do ovo, sem fase aquática|Só a fêmea suga sangue, sobretudo de dia.
+M|vet|G|A sequência correta do desenvolvimento do Aedes aegypti é:|ovo, larva, pupa e adulto|ovo, pupa, larva e adulto|larva, ovo, pupa e adulto|ovo, larva, adulto e pupa|ovo, ninfa e adulto|Metamorfose completa.
+M|vet|F|Um recipiente com ovos de Aedes é esvaziado e guardado seco. Meses depois volta a acumular água. É correto afirmar que:|os ovos podem eclodir, pois resistem à dessecação por longos períodos|os ovos morrem em poucos dias sem água|apenas larvas sobrevivem ao período seco|os ovos só eclodem em água do mar|o recipiente fica estéril após uma semana|Os ovos resistem por mais de um ano.
+M|vet|V|Para eliminar ovos aderidos a um reservatório de água, a medida mais adequada é:|esfregar as paredes internas e manter o reservatório vedado|apenas trocar a água sem limpar|colocar o recipiente à sombra|acrescentar sal somente na superfície|cobrir com tecido de trama larga|A escovação remove os ovos da parede.
+M|vet|C|Período de incubação extrínseco é o intervalo:|entre a ingestão do vírus pelo mosquito e a sua capacidade de transmiti-lo|entre a picada e o início dos sintomas na pessoa|entre a postura dos ovos e a eclosão|entre o início dos sintomas e a cura|entre a notificação e a investigação do caso|Ocorre no vetor, em geral de 8 a 12 dias.
+C|vet|O período de incubação intrínseco ocorre no organismo humano.|1|O extrínseco é o que ocorre no vetor.
+C|vet|Uma fêmea infectada transmite o vírus apenas na primeira picada após se infectar.|0|Permanece infectante por toda a vida.
+C|vet|Há transmissão vertical de vírus no vetor, da fêmea para parte de seus ovos.|1|Isso ajuda a manter o vírus entre as estações.
+M|vet|G|A fase do ciclo do Aedes que NÃO se alimenta e antecede o adulto é:|a pupa|a larva de primeiro estádio|a larva de quarto estádio|o ovo embrionado apenas|a ninfa terrestre|A pupa é aquática e não se alimenta.
+C|vet|A fase larvária do Aedes aegypti tem quatro estádios.|1|Do primeiro ao quarto estádio.
+C|vet|O Aedes aegypti deposita os ovos somente no fundo dos recipientes, submersos.|0|Os ovos são postos na parede, próximo à lâmina d'água.
+M|vet|F|Sobre o Aedes albopictus no Brasil, é correto afirmar que:|tem maior presença em áreas com vegetação e é considerado vetor secundário|é o único vetor urbano da dengue|não se reproduz em recipientes|transmite a leishmaniose visceral|é um tipo de flebotomíneo|O principal vetor urbano é o aegypti.
+C|vet|O Aedes aegypti pode se criar em água limpa acumulada em recipientes artificiais.|1|Pratos de planta, caixas d'água e pneus são exemplos.
+M|vet|R|O deslocamento da doença para bairros distantes ocorre, sobretudo, porque:|pessoas infectadas circulam e ovos são transportados em recipientes|o Aedes voa centenas de quilômetros por dia|o vírus é transmitido pelo ar|a água encanada carrega o vírus|o contato direto entre pessoas transmite a dengue|O mosquito voa pouco.
+M|den|C|O vírus da dengue apresenta:|quatro sorotipos, com imunidade duradoura apenas contra o sorotipo que causou a infecção|um sorotipo, com imunidade permanente|dois sorotipos, sem imunidade|quatro sorotipos, com imunidade cruzada permanente entre todos|cinco sorotipos exclusivos do Nordeste|A proteção cruzada é temporária.
+C|den|Uma pessoa pode ter dengue mais de uma vez ao longo da vida.|1|Há quatro sorotipos.
+M|den|G|A fase crítica da dengue costuma se iniciar:|no período de defervescência, quando a febre cai|no primeiro dia de febre|apenas depois de trinta dias|durante o período de incubação|somente quando as manchas desaparecem por completo|A queda da febre exige vigilância.
+C|den|O desaparecimento da febre na dengue garante que o paciente está fora de risco.|0|É quando pode começar o extravasamento de plasma.
+M|den|F|Paciente com suspeita de dengue relata dor abdominal intensa e contínua e vômitos persistentes. Ele apresenta:|sinais de alarme e deve receber atendimento imediato|quadro leve, com retorno em uma semana|sinais típicos apenas de Zika|indicação de anti-inflamatório em casa|sinais de recuperação|Ambos são sinais de alarme.
+M|den|V|NÃO é sinal de alarme da dengue:|dor retro-orbital|sangramento de mucosa|letargia ou irritabilidade|aumento progressivo do hematócrito|hipotensão postural|Dor atrás dos olhos é sintoma comum.
+M|den|C|Segundo o protocolo do Ministério da Saúde, um paciente com sinal de alarme e sem sinais de choque é classificado no grupo:|C|A|B|D|E|Grupo C: alarme presente.
+M|den|G|Gestante com suspeita de dengue, sem sinais de alarme ou gravidade, deve ser classificada, no mínimo, no grupo:|B|A|C|D|nenhum, pois gestantes não são classificadas|Condição especial leva ao grupo B.
+M|den|F|O paciente em choque por dengue pertence ao grupo:|D|A|B|C|A com retorno diário|Exige atendimento de emergência.
+C|den|Prova do laço positiva, sem sinais de alarme, coloca o paciente no grupo B.|1|Indica manifestação hemorrágica induzida.
+M|den|R|Na suspeita de dengue, devem ser evitados:|ácido acetilsalicílico e anti-inflamatórios|soro de reidratação oral|água e sucos|repouso|dipirona orientada por profissional|Aumentam o risco de sangramento.
+M|den|C|Para pesquisa do antígeno NS1, o período mais indicado é:|os primeiros dias de sintomas, até o quinto dia|após trinta dias|somente na convalescença|antes da exposição ao mosquito|apenas depois do décimo quinto dia|Depois, prefere-se a sorologia.
+M|den|G|A sorologia IgM para dengue é indicada preferencialmente:|a partir do sexto dia de sintomas|no primeiro dia|antes dos sintomas|apenas no óbito|somente após um ano|Os anticorpos demoram a surgir.
+C|den|A hidratação de um paciente com suspeita de dengue deve aguardar a confirmação laboratorial.|0|O manejo é clínico e imediato.
+M|den|F|A principal causa do choque na dengue grave é:|o extravasamento de plasma para fora dos vasos|a infecção bacteriana do sangue|a obstrução das vias aéreas pelo vírus|a falta de vitamina K alimentar|a desidratação causada apenas pela febre|Aumento da permeabilidade vascular.
+M|den|V|É definição compatível com caso suspeito de dengue:|febre de cinco dias com náusea e exantema em morador de área com transmissão|tosse crônica há dois meses sem febre|diarreia isolada sem febre há um mês|ferida de difícil cicatrização na perna|icterícia sem febre há um ano|Febre de 2 a 7 dias e dois sintomas.
+C|den|Na fase de recuperação da dengue ainda é preciso atenção ao excesso de líquidos.|1|O líquido extravasado é reabsorvido.
+C|den|Leucopenia é um dos achados que compõem a definição de caso suspeito de dengue.|1|Está na lista de manifestações.
+M|den|C|Morador relata ao ACE febre há três dias, manchas e, agora, sangramento na gengiva. A conduta do agente é:|encaminhar imediatamente à unidade de saúde e comunicar o caso|recomendar ácido acetilsalicílico|aguardar a febre passar|apenas aplicar larvicida no quintal e encerrar|orientar que volte a procurar ajuda em quinze dias|Sangramento de mucosa é sinal de alarme.
+C|den|Hipotensão postural e desmaio são sinais de alarme na dengue.|1|Indicam possível extravasamento.
+M|den|G|Assinale o conjunto formado apenas por sinais de alarme.|vômitos persistentes, ascite e aumento do fígado|cefaleia, mialgia e dor retro-orbital|coriza, tosse e dor de garganta|exantema, febre e dor articular|leucopenia, náusea e cansaço|Os demais são sintomas comuns ou de outras doenças.
+M|czk|C|A manifestação que mais caracteriza a chikungunya é:|dor articular intensa, frequentemente com edema|coceira sem febre|choque por extravasamento na maioria dos casos|icterícia com insuficiência renal|tosse persistente|A artralgia é a marca.
+M|czk|G|A fase crônica da chikungunya é caracterizada por sintomas que persistem por mais de:|3 meses|7 dias|14 dias|21 dias|30 dias|Aguda até 14 dias; pós-aguda até 3 meses.
+M|czk|F|Um paciente mantém dor nas articulações 40 dias após o início da chikungunya. Ele está na fase:|pós-aguda|aguda|crônica|de incubação|de recuperação completa|Do 15º dia a 3 meses.
+M|czk|V|Febre baixa ou ausente, exantema com coceira e conjuntivite não purulenta sugerem:|Zika|chikungunya|leptospirose|doença de Chagas|febre amarela|Quadro típico de Zika.
+M|czk|C|Além da picada do Aedes, a Zika pode ser transmitida:|por via sexual e da gestante para o feto|pelo contato com roedores|por água contaminada|por mordedura de cão|pelo consumo de carne de porco|Há transmissão sexual e vertical.
+C|czk|A infecção por Zika na gestação pode causar síndrome congênita, incluindo microcefalia.|1|Risco reconhecido desde 2015.
+M|czk|G|Complicação neurológica associada à infecção por Zika é a:|síndrome de Guillain-Barré|doença de Parkinson hereditária|hérnia de disco|epidermólise bolhosa|anemia falciforme|Associação descrita nos surtos.
+C|czk|A chikungunya é causada por um alfavírus, enquanto dengue e Zika são causadas por flavivírus.|1|Famílias virais diferentes.
+C|czk|A Zika costuma provocar febre mais alta e dor articular mais incapacitante que a chikungunya.|0|É o contrário.
+M|czk|F|O principal vetor da febre Oropouche é:|o maruim, Culicoides paraensis|o Aedes aegypti|o barbeiro|o flebotomíneo Lutzomyia|o carrapato-estrela|Não é transmitida principalmente pelo Aedes.
+M|czk|V|No ciclo silvestre da febre amarela no Brasil, os principais vetores são dos gêneros:|Haemagogus e Sabethes|Anopheles e Culex|Triatoma e Rhodnius|Lutzomyia e Culicoides|Amblyomma e Rhipicephalus|O Aedes aegypti é o vetor urbano.
+C|czk|O Brasil não registra febre amarela urbana desde a década de 1940.|1|O último registro é de 1942.
+C|czk|Os macacos transmitem a febre amarela diretamente às pessoas pelo contato.|0|A transmissão é por mosquitos; macacos são sentinelas.
+C|czk|A malária é uma arbovirose transmitida pelo Aedes aegypti.|0|É causada por protozoário e transmitida por Anopheles.
+M|ctr|C|A vacina contra dengue oferecida pelo SUS a crianças e adolescentes destina-se à faixa de:|10 a 14 anos|0 a 4 anos|4 a 9 anos apenas|15 a 59 anos em todo o país|60 anos ou mais|Qdenga, em duas doses.
+M|ctr|G|O esquema da vacina Qdenga aplicada no SUS é de:|duas doses, com intervalo de três meses|dose única|três doses, com intervalo anual|duas doses no mesmo dia|uma dose a cada seis meses|Duas doses.
+M|ctr|F|Em 2026, a situação da vacinação com a Butantan-DV é:|descontinuada temporariamente, por precaução, para investigação de eventos adversos|incluída para todas as idades sem restrição|proibida de forma definitiva por lei|restrita a gestantes|aplicada apenas em idosos|Suspensão anunciada em 8/6/2026.
+C|ctr|A Butantan-DV foi aprovada como vacina de dose única.|1|Esquema de uma dose.
+C|ctr|A existência de vacina contra dengue dispensa o controle do Aedes.|0|A vacina não protege contra Zika e chikungunya e não cobre todos.
+M|ctr|V|As ovitrampas servem principalmente para:|monitorar a presença e a distribuição do vetor pela coleta de ovos|tratar pessoas doentes|capturar roedores|medir o cloro da água|vacinar mosquitos|Ferramenta de vigilância entomológica.
+M|ctr|C|As estações disseminadoras de larvicida funcionam porque:|a fêmea entra em contato com o larvicida e o leva a outros criadouros|liberam fumaça que mata ovos em todo o bairro|distribuem antibiótico pela rede de água|esterilizam as pessoas do imóvel|atraem apenas machos para morrerem|Alcançam criadouros de difícil acesso.
+M|ctr|G|O método Wolbachia consiste em:|liberar mosquitos com uma bactéria que reduz a capacidade de transmitir vírus|aplicar inseticida residual nas ruas|soltar peixes em caixas d'água|vacinar a população contra a bactéria|liberar fêmeas geneticamente gigantes|A bactéria passa às gerações seguintes.
+M|ctr|F|A borrifação residual intradomiciliar (BRI-Aedes) é indicada principalmente para:|imóveis especiais e de grande circulação, como escolas e unidades de saúde|todas as ruas, por veículo|reservatórios de água potável|animais domésticos|alimentos armazenados|O produto permanece nas superfícies internas.
+M|ctr|V|A técnica do inseto estéril busca:|reduzir a população do vetor pela liberação de machos esterilizados|aumentar a longevidade das fêmeas|substituir a vacinação humana|eliminar roedores|tratar larvas com cloro|Acasalamentos deixam de gerar descendentes.
+M|ctr|C|Sobre a nebulização a ultrabaixo volume (UBV), é correto afirmar:|atinge mosquitos adultos e não elimina ovos nem larvas|substitui a eliminação de criadouros|destrói os ovos por até um ano|é aplicada dentro das caixas d'água|deve ser a primeira medida em qualquer situação|É complementar, em bloqueios.
+C|ctr|O uso indiscriminado de inseticidas pode favorecer a resistência do vetor.|1|Por isso o uso segue critérios técnicos.
+M|ctr|G|A medida prioritária no controle do Aedes é:|o manejo ambiental, com eliminação e vedação de criadouros|o fumacê diário|a distribuição de repelente a animais|o uso de antibiótico preventivo|o isolamento dos doentes em outro bairro|Atacar o criadouro.
+M|ctr|F|Ao encontrar uma caixa d'água destampada com larvas, a prioridade do ACE é:|viabilizar a limpeza e a vedação, aplicando larvicida quando indicado|apenas registrar e voltar no ano seguinte|jogar óleo na água de consumo|aplicar inseticida de nebulização dentro da caixa|multar o morador por conta própria|Corrigir o criadouro com método adequado à água.
+C|ctr|Os óbitos suspeitos por dengue são de notificação compulsória imediata.|1|Até 24 horas.
+C|ctr|Apenas casos confirmados em laboratório de dengue são notificados.|0|A suspeita já é notificada.
+M|ctr|V|A estratificação de risco intramunicipal é usada para:|priorizar os territórios que exigem ações mais intensas|definir o salário do agente|escolher quem pode ser vacinado contra raiva|calcular o IPTU por bairro|substituir a visita domiciliar|Orienta onde agir primeiro.
+M|ctr|C|De janeiro a outubro de 2026, segundo o Ministério da Saúde, os casos prováveis de dengue no Brasil, comparados ao mesmo período de 2025:|tiveram queda expressiva, de cerca de dois terços|dobraram|ficaram estáveis|subiram cerca de um terço|foram zerados|489,1 mil casos, queda de 67%.
+C|vet|Pneus, pratos de plantas e calhas obstruídas são criadouros potenciais do Aedes.|1|Acumulam água parada.
+C|vet|O mosquito adulto de Aedes aegypti costuma ter listras brancas sobre corpo escuro.|1|Traço de identificação.
+M|vet|G|Calor e chuva aumentam os casos de arboviroses principalmente porque:|aceleram o ciclo do vetor e multiplicam os criadouros|tornam o vírus transmissível pelo ar|eliminam a imunidade das vacinas do calendário|impedem a eclosão dos ovos|reduzem o número de picadas|Sazonalidade.
+M|vet|F|Entre as alternativas, assinale a que o ACE NÃO deve informar a um morador.|Basta trocar a água do bebedouro, sem esfregar, para eliminar os ovos|Caixas d'água devem permanecer bem vedadas|O mosquito pode se criar em água limpa|Calhas precisam ser desobstruídas|Pneus devem ser guardados em local coberto|Os ovos ficam aderidos e exigem escovação.
+M|den|R|A principal via de transmissão da dengue é:|a picada da fêmea de Aedes infectada|o aperto de mão|o consumo de alimentos crus|gotículas respiratórias|a água de piscina|Há vias raras, como transfusão e vertical.
+C|den|Diarreia e dor de garganta são sinais de alarme da dengue.|0|Não integram a lista.
+C|den|Crianças pequenas e idosos são condições que exigem atenção especial na classificação de risco da dengue.|1|Entram, em regra, no grupo B ou superior.
+C|den|Pacientes do grupo A podem ser acompanhados em casa com hidratação oral e orientação sobre sinais de alarme.|1|Com retorno conforme orientação.
+M|czk|C|Comparando dengue, chikungunya e Zika, é correto associar:|chikungunya a dor articular crônica|Zika a choque como evolução usual|dengue a transmissão sexual como via principal|chikungunya a maruim|Zika a mordedura de morcego|A cronicidade articular é da chikungunya.
+C|czk|A vacina contra chikungunya já teve registro concedido pela Anvisa.|1|Indicação de 18 a 59 anos.
+C|czk|Existe antiviral específico de uso rotineiro que cura a dengue, a Zika e a chikungunya.|0|O tratamento é de suporte.
+M|ctr|G|Uma ação de bloqueio de transmissão diante de casos em um quarteirão deve combinar:|busca e eliminação de criadouros, orientação e, quando indicado, controle de adultos|apenas coleta de sangue de animais|somente panfletagem na praça central|interdição de todas as casas por um mês|apenas cloração da rede de água|Ações integradas.
+C|ctr|A participação dos moradores é dispensável quando há tecnologias como Wolbachia.|0|As estratégias são complementares.
+M|ctr|F|Sobre as tecnologias de controle vetorial, as diretrizes nacionais orientam:|uso integrado, conforme as características de cada território|escolher uma só e abandonar as demais|aplicar todas em todo imóvel toda semana|substituir a vigilância por inseticida|restringir o uso às capitais|Modelo combinado.
+M|vet|C|O desenvolvimento do ovo eclodido até o adulto, em condições favoráveis, leva aproximadamente:|7 a 10 dias|6 meses|24 horas|2 a 3 anos|45 a 60 dias|Por isso a vistoria semanal é recomendada.
+C|vet|A vistoria semanal dos possíveis criadouros ajuda a interromper o ciclo antes de surgirem adultos.|1|O ciclo dura cerca de uma semana a dez dias.
+M|czk|G|Gestante com manchas e coceira em área com circulação de Zika deve:|ser encaminhada para atendimento e acompanhamento no pré-natal|tomar anti-inflamatório e aguardar o parto|receber vacina contra Zika na unidade|ser orientada de que não há risco ao feto|apenas evitar sair ao sol|Risco de síndrome congênita.
+C|czk|O uso de preservativo é medida de prevenção relacionada à Zika.|1|Por causa da transmissão sexual.
+C|vet|A picada do Aedes aegypti pode ocorrer dentro das residências.|1|O vetor é muito adaptado ao ambiente doméstico.
+M|den|V|Na fase de recuperação da dengue, um risco a vigiar durante a hidratação venosa é:|a sobrecarga de líquidos, com desconforto respiratório|a desnutrição crônica|a infecção por raiva|a perda definitiva da visão|a hipotermia por excesso de soro oral|O líquido extravasado retorna aos vasos.
+C|den|Fígado aumentado mais de 2 cm abaixo do rebordo costal é sinal de alarme na dengue.|1|Consta na lista oficial.
+M|den|C|Um idoso hipertenso, com febre e mialgia há dois dias, sem sinais de alarme, deve ser classificado, em princípio, no grupo:|B|A|C|D|fora de qualquer grupo|Idade e comorbidade elevam o risco.
+M|vet|G|Assinale a medida adequada para pratos de vasos de plantas.|eliminar o prato ou mantê-lo sem água, limpando-o com frequência|encher com água limpa diariamente|pulverizar perfume sobre a água|deixar a água e apenas observar o adulto|cobrir a planta com plástico|Evita o acúmulo de água.
+C|vet|A larva do Aedes precisa de água para se desenvolver.|1|A fase larvária é aquática.
+M|czk|F|Assinale a doença transmitida ao ser humano por vetor que NÃO é mosquito:|doença de Chagas|dengue|chikungunya|Zika|febre amarela|O vetor é o barbeiro.
+C|czk|A chikungunya pode deixar dores articulares por meses, com impacto na capacidade de trabalho.|1|Fase crônica.
+M|ctr|R|Para a proteção individual contra picadas, é medida adequada:|usar repelente conforme o rótulo, telas e roupas que cubram o corpo|tomar antibiótico semanal|beber água clorada em excesso|aplicar larvicida na pele|dormir com as janelas sem tela|Medidas de barreira.
+C|ctr|O larvicida de uso em saúde pública deve ser aplicado conforme orientação técnica de dose e de tipo de depósito.|1|Dose errada perde eficácia ou traz risco.
+M|ctr|C|Em um imóvel, o depósito que pode ser eliminado sem prejuízo deve ser, preferencialmente:|removido, em vez de apenas tratado com larvicida|tratado mensalmente e mantido no local|enterrado cheio de água|coberto com folhas|ignorado por não ter larvas no dia|O tratamento é para o que não se pode eliminar.
+C|ctr|A ausência de larvas em um recipiente com água no dia da visita garante que ele não é criadouro potencial.|0|Pode receber ovos a qualquer momento.
+M|vet|F|O Aedes aegypti é considerado um vetor de difícil controle urbano porque:|se adapta ao ambiente doméstico e usa grande variedade de recipientes, com ovos resistentes|vive apenas em florestas fechadas|só se reproduz uma vez por ano|não tolera temperaturas altas|depende de rios de grande volume|Alta adaptação.
+C|den|A dor atrás dos olhos é uma manifestação frequente na dengue.|1|Faz parte da definição de caso.
+M|czk|V|Sobre o diagnóstico das três arboviroses urbanas, é correto afirmar:|os quadros podem se confundir, e o exame laboratorial ajuda a diferenciá-los|são sempre distinguíveis só pela cor das manchas|dispensam qualquer avaliação clínica|a chikungunya é diagnosticada por exame de fezes|a Zika só é diagnosticada por radiografia|Há sobreposição de sintomas.
 `);

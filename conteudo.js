@@ -5685,7 +5685,7 @@ Dengue, chikungunya e Zika são de notificação compulsória. **Óbitos** suspe
 
 ;
 /* Fisioterapia */
-DD('Fisioterapia',1201,['Ortopedia','Neurologia']);
+DD('Fisioterapia',1201,['Ortopedia','Neurologia','Cardiorrespiratória']);
 
 ;
 const AP=(n,x)=>{const a=TOPICOS[n].teoria;LIVRO(n,x);TOPICOS[n].teoria=a+TOPICOS[n].teoria};
@@ -16156,6 +16156,201 @@ C|pg|O protocolo contraindica corticoides na Guillain-Barré.|1|PCDT.
 C|pg|Função esfincteriana gravemente alterada desde o início é típica da Guillain-Barré.|0|Geralmente preservada.
 C|pg|O Campylobacter jejuni é o agente precedente mais frequente.|1|PCDT.
 C|pg|O grau 5 de Hughes indica necessidade de ventilação assistida.|1|Escala.
+`);
+
+;
+T(1203,'ava=Avaliação pulmonar=Espirometria e ausculta.;;gas=Gasometria e oxigênio=Distúrbios e oxigenoterapia.;;vm=Ventilação mecânica=Ajustes, VNI e SDRA.;;des=Desmame e higiene=Retirada e remoção de secreção.;;car=Reabilitação cardíaca=Fases e segurança.',[['Gasometria, assincronia e VM: questões comentadas','CoFc0qc-Wbg'],['Desmame e extubação: questões EBSERH','ValEih5mRWA'],['Gasometria e oxigenoterapia: questões de título','kv6fjtx5JOM']],`
+VEF1/CVF reduzida indica obstrução.|VEF1/CVF reduzida confirma restrição.|ava
+Volume corrente inicial de 6 mL/kg de peso predito.|Volume corrente inicial de 12 mL/kg de peso real.|vm
+Tobin abaixo de 105 favorece o desmame.|Tobin acima de 105 favorece o desmame.|des
+Prona com P/F abaixo de 150 na SDRA.|Prona só com P/F abaixo de 60.|vm
+Angina instável contraindica o exercício.|Angina instável indica treino intenso.|car`,
+`## Espirometria
+| Padrão | VEF1/CVF | Volumes |
+| obstrutivo | reduzida (VEF1 cai mais) | |
+| restritivo | normal ou alta, com VEF1 e CVF baixos | confirmar com capacidade pulmonar total reduzida |
+- **Resposta ao broncodilatador:** aumento de VEF1 ou CVF de 12% **e** 200 mL.
+- **DPOC (GOLD):** VEF1/CVF abaixo de 0,7 **após** broncodilatador, em contexto clínico compatível.
+- **Capacidade pulmonar total:** volume corrente + reserva inspiratória + reserva expiratória + volume residual.
+## Ausculta
+- **Estertores (crepitações):** descontínuos, curtos.
+- **Sibilos e roncos:** contínuos.
+## Gasometria
+| Item | Normal |
+| pH | 7,35 a 7,45 |
+| PaCO2 | 35 a 45 mmHg |
+| HCO3 | 22 a 26 mEq/L |
+| PaO2 | 80 a 100 mmHg |
+- **Acidose respiratória:** pH baixo com PaCO2 alta. **Alcalose respiratória:** pH alto com PaCO2 baixa.
+- HCO3 ainda normal: sem compensação.
+- **Winter (acidose metabólica):** PaCO2 esperada = 1,5 x HCO3 + 8, com margem de 2.
+## Oxigênio
+- Cateter nasal: cada litro acrescenta cerca de 4% de FiO2 aos 21% do ar, até 6 L/min.
+- **Oxigênio prolongado na DPOC:** PaO2 até 55 mmHg ou SaO2 até 88%, confirmados duas vezes em 3 semanas; mais de 15 h por dia.
+## VM: ajuste inicial (Diretrizes brasileiras de 2013)
+| Item | Valor |
+| volume corrente | 6 mL/kg de peso predito |
+| frequência | 12 a 16 rpm |
+| I:E | 1:2 a 1:3 |
+| PEEP | 3 a 5 cmH2O (exceto SDRA) |
+| FiO2 | para SpO2 de 93 a 97% |
+| platô | evitar acima de 28 a 30 |
+| alarme de pressão máxima | 40 cmH2O |
+- **Complacência estática** = volume corrente / (platô - PEEP). **Resistência** = (pico - platô) / fluxo.
+- **Auto-PEEP:** o fluxo expiratório não volta a zero.
+- **PSV:** preferida na ventilação assistida; cicla com cerca de 25% do pico de fluxo. Evitar SIMV.
+## Obstrutivos
+| Item | Asma | DPOC |
+| frequência | 8 a 12 | 8 a 12 |
+| alvo | platô abaixo de 35, auto-PEEP abaixo de 15 | I:E abaixo de 1:3, SpO2 92 a 95% |
+- Asma: hipercapnia permissiva até PaCO2 80 e pH 7,20.
+- DPOC: PEEP extrínseca ao redor de 85% da auto-PEEP no disparo assistido.
+## SDRA
+- **Berlim:** início em até 7 dias, opacidades bilaterais não explicadas por falência cardíaca, PEEP de ao menos 5.
+| Gravidade | PaO2/FiO2 |
+| leve | acima de 200 até 300 |
+| moderada | acima de 100 até 200 |
+| grave | até 100 |
+- Platô até 30 e distensão até 15; **prona** com P/F abaixo de 150, por 16 a 20 h, nas primeiras 48 h.
+## VNI
+- **Forte benefício:** DPOC agudizada e edema agudo de pulmão cardiogênico.
+- **Absolutas contra:** necessidade de intubação imediata, parada cardíaca ou respiratória.
+- Edema cardiogênico: CPAP 5 a 10, ou EPAP 5 a 10 com IPAP até 15.
+- Reavaliar entre 30 minutos e 2 horas.
+## Desmame
+- **Aptidão:** causa controlada, hemodinâmica estável, PaO2 de 60 ou mais com FiO2 até 0,4 e PEEP até 5 a 8.
+- **Índices:** Tobin (f/VC) abaixo de 105; PImax mais negativa que -20 a -30 cmH2O. Não usar isolados.
+- **Teste de respiração espontânea:** tubo T ou PSV de 5 a 7, por 30 a 120 minutos.
+- **Falha:** FR acima de 35, SpO2 abaixo de 90%, FC acima de 140, PAS acima de 180 ou abaixo de 90, agitação, sudorese.
+| Desmame | Definição |
+| simples | sucesso no 1º teste |
+| difícil | até 3 testes ou até 7 dias |
+| prolongado | mais de 3 falhas ou mais de 7 dias |
+- **Extubação:** Glasgow acima de 8, tosse eficaz (pico acima de 60 L/min), pouca secreção.
+- **Prevenção de pneumonia:** cabeceira de 30 a 45°, balonete de 25 a 30 cmH2O.
+## Higiene e expansão
+- **Drenagem postural:** usa a gravidade. Evitar: intolerância à posição, hemoptise recente, fratura recente de costela ou vértebra, osteoporose grave, alto risco de sangramento.
+- **Ciclo ativo:** controle respiratório, expansão torácica e expiração forçada.
+- **Drenagem autógena:** respiração controlada em diferentes volumes e fluxos expiratórios.
+- **Inspirômetro de incentivo:** inspiração lenta e sustentada; sem contraindicação absoluta, com cautela (ex.: pneumotórax, hemoptise sem causa). Uso rotineiro no pós-operatório torácico é questionado.
+## Reabilitação cardíaca
+- **Fases:** hospitalar, ambulatorial supervisionada e manutenção.
+- **Contraindicações:** angina instável, insuficiência cardíaca descompensada, arritmia ventricular complexa, hipertensão pulmonar grave, trombo intracavitário, tromboflebite recente, miocardite ou pericardite aguda, estenose aórtica sintomática.
+- **Insuficiência cardíaca:** treino em estáveis, NYHA II e III; classe IV tem risco maior. Percepção de esforço de 11 a 14 (escala de 6 a 20).
+- Esquerda: dispneia, ortopneia, tosse. Direita: jugular distendida, edema, ascite.
+## Fontes
+- Diretrizes Brasileiras de Ventilação Mecânica 2013 (AMIB e SBPT)
+- GOLD, relatórios sobre DPOC
+- StatPearls e artigos do PubMed Central (NCBI)`,'🫁','CARDIORRESPIRATÓRIA','6 mL/kg, platô até 30, prona abaixo de 150, Tobin abaixo de 105.','🌬️|Espirometria|VEF1/CVF','🩸|Gasometria|pH primeiro','🫁|VM|6 mL/kg','🛌|SDRA|prona','🔌|Desmame|Tobin e TRE','🤧|Higiene|gravidade e fluxo','❤️|Cardíaca|3 fases');
+DIFICIL(1203,`
+M|ava|F|VEF1 e CVF reduzidos, com relação VEF1/CVF normal. Para afirmar restrição falta medir:|a capacidade pulmonar total|o pico de fluxo expiratório|a PaO2 em ar ambiente|a PImax e a PEmax|a distância em seis minutos|Volumes confirmam.
+M|ava|G|Após broncodilatador, o VEF1 subiu 15% e 150 mL, e a CVF não mudou. Pelo critério usual, a resposta é:|negativa, pois falta o ganho de 200 mL|positiva, pois bastam 12% de ganho|positiva, pois bastam 100 mL de ganho|negativa, pois o ganho deve ser de 20%|indeterminada sem a PaCO2|Os dois critérios.
+M|ava|V|Uma redução do VEF1 proporcionalmente maior que a da CVF caracteriza padrão:|obstrutivo|restritivo|normal|neuromuscular puro|de hipoventilação central|Relação cai.
+M|ava|C|Para confirmar DPOC em paciente com sintomas e exposição, o GOLD exige relação VEF1/CVF:|abaixo de 0,7 após broncodilatador|abaixo de 0,7 antes do broncodilatador|abaixo de 0,8 em qualquer momento|acima de 0,7 com VEF1 baixo|abaixo de 0,5 em duas medidas|Pós-BD.
+M|ava|F|Relação VEF1/CVF preservada com espirometria alterada recebe no GOLD a sigla:|PRISm|SARA|PAV|IRRS|PEP|Preserved ratio.
+M|ava|G|A capacidade pulmonar total corresponde à soma do volume corrente com:|reserva inspiratória, reserva expiratória e residual|apenas a reserva inspiratória e a expiratória|apenas o volume residual|a capacidade vital e o volume corrente|a reserva inspiratória e o espaço morto|Quatro volumes.
+M|ava|V|Na ausculta há sons curtos, descontínuos e explosivos. O nome é:|crepitações|sibilos|roncos|estridor contínuo|atrito constante|Descontínuos.
+C|ava|Sibilos e roncos são classificados como ruídos contínuos.|1|StatPearls.
+C|ava|Crepitações são ruídos adventícios contínuos e prolongados.|0|Descontínuas.
+C|ava|A espirometria, sozinha, apenas sugere restrição.|1|Precisa de volumes.
+C|ava|Na doença restritiva, a relação VEF1/CVF costuma estar reduzida.|0|Normal ou alta.
+C|ava|A resposta broncodilatadora pode ser verificada pelo VEF1 ou pela CVF.|1|Qualquer dos dois.
+C|ava|Um paciente com DPOC pode apresentar alguma resposta ao broncodilatador.|1|Parcial.
+C|ava|A CVF é o volume expirado no primeiro segundo da manobra forçada.|0|Esse é o VEF1.
+C|ava|O teste de caminhada de seis minutos é um teste submáximo de capacidade funcional.|1|Funcional.
+C|ava|Na DPOC, a confirmação da obstrução dispensa a espirometria quando há tosse crônica.|0|Espirometria é exigida.
+C|ava|O volume residual permanece no pulmão após a expiração máxima.|1|Definição.
+C|ava|A capacidade residual funcional é medida diretamente pela espirometria forçada comum.|0|Exige medida de volumes.
+M|ava|F|Uma obstrução confirmada que se associa a volume residual aumentado indica:|aprisionamento aéreo|restrição parenquimatosa|fraqueza diafragmática isolada|derrame pleural|vazamento no circuito|Hiperinsuflação.
+M|ava|C|Há VEF1 e CVF baixos, relação elevada e capacidade pulmonar total reduzida. O distúrbio é:|restritivo|obstrutivo|obstrutivo reversível|normal para a idade|de via aérea superior|Confirmado.
+M|gas|G|pH 7,28, PaCO2 62 e HCO3 25. A interpretação é:|acidose respiratória sem compensação|acidose respiratória totalmente compensada|acidose metabólica descompensada|alcalose respiratória aguda|alcalose metabólica sem resposta|HCO3 normal.
+M|gas|F|pH 7,51, PaCO2 28 e HCO3 23. O distúrbio é:|alcalose respiratória|alcalose metabólica|acidose respiratória|acidose metabólica|distúrbio misto com acidemia|CO2 baixo.
+M|gas|V|Em acidose metabólica com HCO3 de 12, a PaCO2 esperada pela fórmula de Winter fica em torno de:|26 mmHg|18 mmHg|36 mmHg|40 mmHg|48 mmHg|1,5 x 12 + 8.
+M|gas|C|HCO3 10 e PaCO2 38 em acidose metabólica. Comparada ao esperado, a PaCO2 sugere:|acidose respiratória associada|alcalose respiratória associada|compensação exatamente adequada|alcalose metabólica isolada|erro de unidade do bicarbonato|Esperado 23 a mais ou menos 2.
+M|gas|G|Paciente com cateter nasal a 3 L/min. A FiO2 estimada é de cerca de:|33%|24%|42%|50%|63%|21 mais 4 por litro.
+M|gas|F|Na DPOC estável, preenche critério gasométrico para oxigênio domiciliar prolongado:|PaO2 de 53 mmHg confirmada|PaO2 de 68 mmHg isolada|SpO2 de 93% em repouso|PaCO2 de 46 mmHg apenas|PaO2 de 75 mmHg no esforço|Até 55.
+M|gas|V|Para indicar oxigênio prolongado na DPOC, a hipoxemia deve ser confirmada:|duas vezes em três semanas|uma vez durante a exacerbação|três vezes no mesmo dia|uma vez por ano em repouso|apenas pela clínica de dispneia|GOLD.
+M|gas|C|pH 7,24, PaCO2 25 e HCO3 10. O distúrbio primário é:|acidose metabólica|acidose respiratória|alcalose respiratória|alcalose metabólica|hipoxemia isolada|HCO3 baixo.
+M|gas|G|pH 7,49, HCO3 36 e PaCO2 47. O distúrbio primário é:|alcalose metabólica|alcalose respiratória|acidose respiratória|acidose metabólica|acidose mista|HCO3 alto.
+C|gas|A faixa normal do pH arterial é de 7,35 a 7,45.|1|Referência.
+C|gas|A PaCO2 normal do adulto situa-se entre 35 e 45 mmHg.|1|Referência.
+C|gas|O HCO3 normal situa-se entre 30 e 36 mEq/L.|0|22 a 26.
+C|gas|A PaO2 é o principal parâmetro gasométrico da ventilação alveolar.|0|É a PaCO2.
+C|gas|Na acidose respiratória primária, o pH baixo acompanha PaCO2 elevada.|1|Sentidos opostos.
+C|gas|A fórmula de Winter estima a PaCO2 esperada na acidose metabólica.|1|Compensação.
+C|gas|Com cateter nasal, a FiO2 sobe cerca de 10% a cada litro por minuto.|0|Cerca de 4%.
+C|gas|O oxigênio por mais de 15 horas diárias melhora a sobrevida na hipoxemia crônica grave em repouso.|1|GOLD.
+C|gas|Saturação de 88% ou menos preenche critério de oxigênio prolongado na DPOC estável.|1|Critério.
+C|gas|O HCO3 dentro da normalidade, com PaCO2 alterada, indica compensação completa.|0|Ausência de compensação.
+C|gas|Hipercapnia é definida por PaCO2 acima de 45 mmHg.|1|Definição.
+C|gas|pH acima de 7,45 define acidemia.|0|Alcalemia.
+M|vm|F|Homem sem SDRA, peso real 110 kg e peso predito 70 kg. O volume corrente inicial é de cerca de:|420 mL|660 mL|550 mL|770 mL|880 mL|6 x 70.
+M|vm|G|Volume corrente 420 mL, platô 26 e PEEP 8. A complacência estática é de cerca de:|23 mL/cmH2O|16 mL/cmH2O|52 mL/cmH2O|12 mL/cmH2O|34 mL/cmH2O|420 dividido por 18.
+M|vm|V|Pico 35, platô 25 e fluxo de 1 L/s. A resistência das vias aéreas é de:|10 cmH2O/L/s|25 cmH2O/L/s|35 cmH2O/L/s|60 cmH2O/L/s|1,4 cmH2O/L/s|Pico menos platô.
+M|vm|C|Platô 31 com PEEP 12 em SDRA moderada. A análise correta é:|platô e pressão de distensão acima do alvo|apenas o platô está acima do alvo|apenas a distensão está acima do alvo|ambos estão dentro do alvo|a distensão é de 43 e não importa|Distensão 19.
+M|vm|G|No traçado, o fluxo expiratório não retorna a zero antes do ciclo seguinte. Isso indica:|auto-PEEP|vazamento de cuff|disparo por tempo normal|complacência aumentada|ciclagem precoce por volume|Aprisionamento.
+M|vm|F|Na asma sob ventilação, um ajuste compatível com as diretrizes brasileiras é:|frequência de 8 a 12 irpm|frequência de 24 a 30 irpm|volume de 10 mL/kg predito|platô tolerado até 45 cmH2O|PEEP inicial de 15 cmH2O|Tempo expiratório.
+M|vm|V|Na ventilação do asmático, a hipercapnia permissiva admite, em regra:|PaCO2 até 80 com pH acima de 7,20|PaCO2 até 120 com qualquer pH|PaCO2 até 45 com pH acima de 7,35|PaCO2 até 100 com pH de 7,00|apenas valores normais de PaCO2|Diretriz.
+M|vm|C|DPOC em disparo assistido com auto-PEEP de 10 cmH2O. A PEEP extrínseca sugerida é de cerca de:|8,5 cmH2O|2 cmH2O|12 cmH2O|15 cmH2O|20 cmH2O|85%.
+M|vm|G|SDRA com PaO2 de 90 mmHg em FiO2 de 0,6 e PEEP de 10. A gravidade por Berlim é:|moderada|leve|grave|não classificável|apenas lesão pulmonar aguda|P/F 150.
+M|vm|F|PaO2 de 72 mmHg com FiO2 de 0,8, preenchidos os demais critérios. A SDRA é:|grave|moderada|leve|ausente|subclínica|P/F 90.
+M|vm|V|Segundo as diretrizes brasileiras, a posição prona deve ser considerada quando a P/F está:|abaixo de 150|abaixo de 300|abaixo de 250|entre 200 e 300|acima de 150|Primeiras 48 h.
+M|vm|C|A duração recomendada de cada sessão de prona na SDRA é de:|16 a 20 horas|2 a 4 horas|6 a 8 horas|30 a 40 horas|45 minutos|Diretriz.
+M|vm|G|Edema agudo de pulmão cardiogênico, consciente e estável. Um ajuste inicial compatível é:|CPAP de 5 a 10 cmH2O|CPAP de 20 a 25 cmH2O|IPAP de 30 e EPAP de 2|oxigênio sem pressão positiva obrigatoriamente|SIMV invasiva imediata|Diretriz.
+M|vm|F|Entre as situações, é contraindicação absoluta à VNI:|parada respiratória|hipercapnia por DPOC|edema pulmonar cardiogênico|idade superior a 65 anos|obesidade mórbida|Absoluta.
+M|vm|V|Em VNI na insuficiência respiratória aguda, o sucesso deve ser avaliado em:|0,5 a 2 horas|12 a 24 horas|48 a 72 horas|5 minutos apenas|uma semana|Reavaliação precoce.
+C|vm|O volume corrente protetor é calculado pelo peso predito.|1|Não o real.
+C|vm|A PSV é a modalidade preferida para ventilação assistida ou espontânea.|1|Diretriz.
+C|vm|A SIMV é recomendada por acelerar a retirada da ventilação.|0|Associada a retirada lenta.
+C|vm|Na PSV convencional, a ciclagem ocorre em torno de 25% do pico de fluxo.|1|Ajustável.
+C|vm|Na DPOC, elevar o percentual de ciclagem em PSV pode reduzir a auto-PEEP.|1|40 a 60%.
+C|vm|Na definição de Berlim, a opacidade bilateral deve ser explicada por falência cardíaca.|0|Não explicada.
+C|vm|A VNI na exacerbação da DPOC reduz intubação e mortalidade.|1|Forte benefício.
+C|vm|A PEEP inicial padrão, fora da SDRA, é de 3 a 5 cmH2O.|1|Diretriz.
+C|vm|Na SDRA grave, a VNI é a primeira escolha.|0|Evitar.
+M|des|G|No teste, o paciente tem FR de 30 irpm e volume corrente de 0,25 L. O índice de Tobin é:|120, desfavorável ao desmame|75, favorável ao desmame|7,5, favorável ao desmame|120, favorável ao desmame|83, desfavorável ao desmame|30 dividido por 0,25.
+M|des|F|FR 24 irpm e volume corrente 400 mL. O índice f/VC é:|60|16|96|160|9,6|24 por 0,4.
+M|des|V|O teste de respiração espontânea pode ser feito com tubo T ou PSV de:|5 a 7 cmH2O|15 a 18 cmH2O|20 a 25 cmH2O|12 a 15 cmH2O|25 a 30 cmH2O|Baixo suporte.
+M|des|C|A duração recomendada do teste de respiração espontânea é de:|30 a 120 minutos|5 a 10 minutos|6 a 8 horas|12 a 24 horas|2 a 4 dias|Diretriz.
+M|des|G|Durante o teste surgem FR 38, SpO2 88% e sudorese. A conduta é:|interromper, pois há sinais de falha|manter até completar duas horas|extubar para aliviar o desconforto|reduzir o oxigênio e prosseguir|registrar como sucesso parcial|Falha.
+M|des|F|Falhou no primeiro teste e foi bem no terceiro, cinco dias depois. O desmame é:|difícil|simples|prolongado|impossível|não classificável|Até 3 testes.
+M|des|V|Precisou de mais de sete dias após o primeiro teste. O desmame é:|prolongado|simples|difícil|precoce|acidental|Definição.
+M|des|C|Entre os critérios de aptidão ao desmame está PaO2 de 60 mmHg ou mais com FiO2 de até:|0,4|0,6|0,7|0,8|1,0|Diretriz.
+M|des|G|Qual achado favorece a capacidade de proteger a via aérea na extubação?|pico de fluxo de tosse acima de 60 L/min|Glasgow igual a 6 pontos|aspiração necessária de hora em hora|ausência de tosse ao estímulo|secreção abundante e espessa|Tosse eficaz.
+M|des|F|Para reduzir pneumonia associada à ventilação, o balonete deve ficar em torno de:|25 a 30 cmH2O|5 a 10 cmH2O|10 a 15 cmH2O|45 a 50 cmH2O|60 a 70 cmH2O|Diretriz.
+M|des|V|A técnica que combina controle respiratório, expansão torácica e expiração forçada é:|ciclo ativo da respiração|drenagem autógena|drenagem postural|inspirometria de incentivo|treino muscular inspiratório|ACBT.
+M|des|C|Há hemoptise recente em paciente com indicação de higiene brônquica. Deve-se evitar:|drenagem postural|orientação sobre hidratação|repouso em posição confortável|monitorização da saturação|avaliação da ausculta|Contraindicação.
+M|des|G|A técnica que varia profundidade e velocidade da expiração para deslocar muco é a:|drenagem autógena|drenagem postural|vibrocompressão passiva|percussão torácica|inspirometria a fluxo|Descrição.
+C|des|O índice de Tobin é a razão entre frequência respiratória e volume corrente em litros.|1|f/VC.
+C|des|Os índices preditivos devem ser usados isoladamente para decidir a extubação.|0|Não isolar.
+C|des|Uma PImax de -35 cmH2O é mais favorável que uma de -10 cmH2O.|1|Mais negativa.
+C|des|A VNI logo após a extubação é útil em pacientes de maior risco, como os hipercápnicos.|1|Diretriz.
+C|des|A drenagem postural usa a gravidade para mobilizar secreções.|1|Definição.
+C|des|A fratura recente de costela favorece a indicação de drenagem postural com vibração.|0|Contraindica.
+C|des|A inspirometria de incentivo busca inspiração lenta e sustentada.|1|Expansão.
+C|des|O pneumotórax é situação de cautela para o inspirômetro de incentivo.|1|Cautela.
+C|des|A inspirometria de incentivo de rotina é consensual após toda cirurgia torácica.|0|Questionada.
+C|des|A mobilização precoce deve começar antes de 72 horas do início da ventilação.|1|Diretriz.
+M|car|F|As três fases da reabilitação cardíaca, na ordem, são:|hospitalar, ambulatorial e manutenção|ambulatorial, hospitalar e alta|domiciliar, hospitalar e cirúrgica|manutenção, ambulatorial e hospitalar|aguda, cirúrgica e paliativa|Sequência.
+M|car|G|Antes da sessão, o paciente relata angina em repouso de padrão instável. A conduta é:|não realizar o exercício e encaminhar|reduzir a carga pela metade e seguir|trocar esteira por bicicleta|manter com Borg até 18|fazer apenas treino resistido pesado|Contraindicação.
+M|car|V|Em insuficiência cardíaca, o treino é recomendado principalmente a pacientes estáveis em classe NYHA:|II e III|I apenas|IV descompensada|apenas sem classificação|IV em uso de dobutamina|Recomendação.
+M|car|C|Uma faixa de percepção de esforço citada para treino na insuficiência cardíaca, na escala de 6 a 20, é:|11 a 14|6 a 7|16 a 18|18 a 20|19 a 20|Moderada.
+M|car|G|Dispneia paroxística noturna e ortopneia indicam predominantemente falência:|ventricular esquerda|ventricular direita|valvar tricúspide isolada|pericárdica sem congestão|venosa periférica|Congestão pulmonar.
+M|car|F|Turgência jugular, ascite e edema periférico são típicos de falência:|ventricular direita|ventricular esquerda isolada|atrial sem repercussão|coronariana sem disfunção|autonômica periférica|Congestão sistêmica.
+M|car|V|Entre as opções, contraindica o exercício na reabilitação:|trombo intracavitário|hipertensão controlada|infarto antigo estável|classe NYHA II estável|angioplastia há um ano|StatPearls.
+C|car|A insuficiência cardíaca aguda descompensada contraindica o treino físico.|1|Contraindicação.
+C|car|A classificação da NYHA tem quatro classes funcionais.|1|I a IV.
+C|car|A fase hospitalar prioriza mobilização precoce e prevenção do descondicionamento.|1|Fase I.
+C|car|A classe IV da NYHA é o público de menor risco para treinamento.|0|Maior risco.
+C|car|Arritmia ventricular complexa contraindica a participação no exercício.|1|Contraindicação.
+C|car|Miocardite aguda é indicação para iniciar treino aeróbico intenso.|0|Contraindica.
+C|car|Estenose aórtica sintomática está entre as contraindicações ao exercício.|1|Contraindicação.
+C|car|A reabilitação cardíaca inclui educação e controle de fatores de risco.|1|Componentes.
+C|car|A fase de manutenção dispensa qualquer automonitorização.|0|Enfatiza.
+C|car|Tromboflebite recente, com ou sem embolia, é contraindicação.|1|Lista.
+C|car|Hipertensão pulmonar grave está entre as contraindicações.|1|Lista.
+C|car|A queda da pressão sistólica com o esforço é resposta esperada e segura.|0|Sinal de risco.
+C|car|Nos dois primeiros dias após síndrome coronariana aguda, o treino é contraindicado.|1|Recomendação.
 `);
 
 ;

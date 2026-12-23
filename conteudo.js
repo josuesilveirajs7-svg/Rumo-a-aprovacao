@@ -10425,293 +10425,295 @@ C|imp|Um órgão pode integrar seu data center privado a um provedor público.|1
 
 ;
 DIFICIL(401,`
-M|his|G|Em 1975, Antônio, pedreiro sem carteira assinada, precisou de internação. Considerando o modelo de saúde então vigente, é correto afirmar que ele:|não tinha direito à assistência médica previdenciária, restrita a quem contribuía para a previdência|tinha acesso universal pelo INAMPS, já criado para toda a população|era atendido pelo SUS, organizado por municípios|tinha direito garantido pelas Caixas de Aposentadoria e Pensões|era coberto pelo Programa Saúde da Família|Antes de 1988 a assistência médica era ligada ao vínculo contributivo; restavam filantropia e serviços pagos. O INAMPS só surgiu em 1977.
-M|his|F|A Lei Eloy Chaves, de 1923, considerada marco da previdência no Brasil, determinou a criação de:|Caixas de Aposentadoria e Pensões organizadas por empresa, inicialmente para ferroviários|Institutos de Aposentadoria e Pensões organizados por categoria profissional|um instituto único para todos os trabalhadores urbanos|um órgão federal de assistência médica universal|um fundo de saúde com participação popular|Armadilha clássica: CAPs são por EMPRESA; IAPs, por CATEGORIA e vieram nos anos 1930.
-M|his|R|A principal diferença entre as CAPs e os IAPs é que os IAPs:|organizavam-se por categoria profissional e tinham maior presença do Estado na gestão|organizavam-se por empresa e eram geridos só pelos patrões|atendiam toda a população, contribuinte ou não|surgiram antes da Lei Eloy Chaves|eram administrados pelos municípios|A partir de 1933, na Era Vargas, a lógica passa de empresa para categoria (marítimos, comerciários, bancários etc.).
-M|his|V|Assinale a sequência cronológica correta:|CAPs, IAPs, INPS, INAMPS, SUS|IAPs, CAPs, INPS, SUS, INAMPS|CAPs, INPS, IAPs, INAMPS, SUS|INPS, CAPs, IAPs, SUS, INAMPS|CAPs, IAPs, INAMPS, INPS, SUS|1923 CAPs, 1933 IAPs, 1966 INPS, 1977 INAMPS, 1988 SUS.
+M|his|G|Em 1975, Antônio, pedreiro sem carteira assinada, precisou de internação. Considerando o modelo de saúde então vigente, é correto afirmar que ele:|não tinha direito à assistência médica previdenciária, restrita a quem contribuía para a previdência|tinha acesso assegurado pelo INAMPS, criado naquele ano para atender toda a população urbana|era atendido por Caixas de Aposentadoria e Pensões, que cobriam os trabalhadores informais|tinha direito à internação pelo INPS por ser residente, ainda que nunca tivesse contribuído|podia exigir o atendimento como direito de cidadania, já assegurado a todos pela Constituição de 1967|Antes de 1988 a assistência médica era ligada ao vínculo contributivo; restavam filantropia e serviços pagos. O INAMPS só surgiu em 1977.
+M|his|F|A Lei Eloy Chaves, de 1923, considerada marco da previdência no Brasil, determinou a criação de:|Caixas de Aposentadoria e Pensões organizadas por empresa, inicialmente para ferroviários|Institutos de Aposentadoria e Pensões organizados por categoria profissional, iniciando pelos marítimos|um instituto nacional único para os trabalhadores urbanos, com gestão exclusiva do governo federal|Caixas de Aposentadoria e Pensões organizadas por categoria, iniciando pelos servidores públicos|um sistema público de assistência médica aos ferroviários, custeado somente com recursos da União|Armadilha clássica: CAPs são por EMPRESA; IAPs, por CATEGORIA e vieram nos anos 1930.
+M|his|R|A principal diferença entre as CAPs e os IAPs é que os IAPs:|organizavam-se por categoria profissional e tinham maior presença do Estado na gestão|organizavam-se por empresa, com administração paritária de patrões e empregados e sem presença estatal|atendiam contribuintes e não contribuintes, com financiamento baseado em impostos gerais|foram criados antes da Lei Eloy Chaves e substituídos pelas caixas a partir da década de 1930|organizavam-se por região geográfica e eram administrados diretamente pelas prefeituras|A partir de 1933, na Era Vargas, a lógica passa de empresa para categoria (marítimos, comerciários, bancários etc.).
+M|his|V|Assinale a sequência cronológica correta:|CAPs, IAPs, INPS, INAMPS, SUS|IAPs, CAPs, INPS, INAMPS e SUS, com a unificação ocorrida já no final dos anos 1950|CAPs, INPS, IAPs, INAMPS e SUS, com os institutos surgindo depois da unificação|CAPs, IAPs, INAMPS, INPS e SUS, com a assistência médica unificada antes da previdência|CAPs, IAPs, INPS, SUS e INAMPS, este criado para executar as ações do novo sistema|1923 CAPs, 1933 IAPs, 1966 INPS, 1977 INAMPS, 1988 SUS.
 M|his|G|A unificação dos Institutos de Aposentadoria e Pensões, em 1966, resultou na criação do:|INPS|INAMPS|SINPAS|SUDS|Ministério da Saúde|O INPS unificou os IAPs. O INAMPS (1977) veio depois, como braço de assistência médica.
-M|his|F|A 8ª Conferência Nacional de Saúde (1986) distingue-se por:|adotar conceito ampliado de saúde e contar com ampla participação popular, subsidiando a Constituinte|criar formalmente o SUS por lei ordinária|extinguir o INAMPS de imediato|ter sido a primeira conferência de saúde já realizada no país|restringir o debate a gestores federais e médicos|A conferência não cria lei: ela produz propostas. O SUS nasce na CF de 1988.
-M|his|G|No período anterior à criação do SUS, a atuação do Ministério da Saúde e a do sistema previdenciário caracterizavam-se, respectivamente, por:|ações coletivas e campanhas de prevenção; assistência curativa aos contribuintes|assistência hospitalar universal; vigilância sanitária|atenção primária municipalizada; ações de saneamento|assistência curativa a todos; campanhas de vacinação|regulação de planos privados; atenção universal|Era a dicotomia prevenção × assistência, que o SUS unificou.
-M|his|R|As Ações Integradas de Saúde (AIS), dos anos 1980, e o SUDS, de 1987, têm em comum o fato de:|terem sido estratégias de integração e descentralização que antecederam o SUS|terem sido criados pela Lei nº 8.080/1990|atenderem exclusivamente segurados da previdência rural|terem substituído as Caixas de Aposentadoria e Pensões|serem programas de privatização hospitalar|São passos de transição: AIS (1983/84) e SUDS (1987) preparam a descentralização.
-M|his|V|A Revolta da Vacina (1904), no Rio de Janeiro, relaciona-se ao:|sanitarismo campanhista, com medidas compulsórias conduzidas sob Oswaldo Cruz|modelo médico-assistencial privatista do regime militar|movimento da Reforma Sanitária|Programa Saúde da Família|sistema de Institutos de Aposentadoria e Pensões|O campanhismo tinha caráter quase militar, com vacinação obrigatória contra a varíola.
-M|his|F|O modelo de saúde predominante durante o regime militar pode ser caracterizado como:|médico-assistencial privatista, com ênfase hospitalar e compra de serviços privados|universal, público e descentralizado|centrado na atenção primária e na participação social|exclusivamente campanhista, sem hospitais|organizado em conselhos paritários de saúde|A previdência comprava serviços de hospitais privados, privilegiando a medicina curativa.
-M|his|G|O movimento da Reforma Sanitária brasileira defendia principalmente:|a saúde como direito universal, com sistema público, integrado e com participação social|a manutenção da assistência vinculada à carteira de trabalho|a privatização da atenção básica|a separação entre ações preventivas e curativas|a centralização de toda a execução na União|Entidades como o Cebes e a Abrasco articularam essas bandeiras.
-M|his|R|O INAMPS foi efetivamente extinto:|em 1993, já depois das Leis Orgânicas da Saúde|em 1988, pela própria Constituição|em 1977, com o SINPAS|em 1986, pela 8ª Conferência|em 2011, pelo Decreto nº 7.508|Detalhe que derruba: o SUS nasce em 1988, mas o INAMPS só é extinto pela Lei nº 8.689/1993.
-M|his|V|A Declaração de Alma-Ata (1978), que influenciou o debate brasileiro, destacou:|os cuidados primários de saúde como caminho para a saúde para todos|a especialização hospitalar como prioridade|o seguro privado como forma de universalização|o fim das campanhas de vacinação|a assistência restrita ao trabalhador formal|Alma-Ata é a referência internacional da atenção primária.
-M|his|F|O Ministério da Saúde, como pasta própria, foi criado:|em 1953, separando-se da área de Educação|em 1923, pela Lei Eloy Chaves|em 1930, junto com os IAPs|em 1977, com o INAMPS|em 1988, pela Constituição|Antes, saúde e educação integravam o mesmo ministério.
-C|his|As Caixas de Aposentadoria e Pensões, além de benefícios previdenciários, podiam custear assistência médica a seus segurados.|1|Havia assistência médica, mas restrita a quem pertencia à caixa.
-C|his|Os Institutos de Aposentadoria e Pensões garantiam assistência médica a todos os brasileiros, independentemente de contribuição.|0|A cobertura era limitada às categorias contribuintes.
-C|his|A 8ª Conferência Nacional de Saúde criou o Sistema Único de Saúde, dispensando previsão constitucional.|0|Ela propôs; quem instituiu foi a CF/1988.
-C|his|O conceito ampliado de saúde considera que condições como alimentação, moradia, trabalho e renda influenciam a saúde.|1|É a base da 8ª CNS e da Lei nº 8.080.
-C|his|Antes da Constituição de 1988, pessoas sem vínculo previdenciário dependiam, em grande parte, de instituições filantrópicas e serviços limitados do poder público.|1|Eram tratadas como indigentes pelo sistema.
-C|his|O SUDS foi criado após a Lei nº 8.080/1990, como forma de regulamentar o SUS.|0|É anterior (1987) e antecede o próprio SUS.
-C|his|O INAMPS integrava o Sistema Nacional de Previdência e Assistência Social (SINPAS).|1|Ambos são de 1977.
-C|his|A Lei Orgânica da Saúde foi sancionada antes da promulgação da Constituição Federal de 1988.|0|A Lei nº 8.080 é de 1990.
-C|his|O sanitarismo campanhista priorizava o combate a doenças que afetavam a economia agroexportadora, como febre amarela e peste, em portos e cidades.|1|O saneamento dos portos era interesse econômico.
-C|his|O modelo previdenciário de assistência médica era universal porque alcançava também os trabalhadores informais.|0|Informais ficavam de fora.
-C|his|O Programa de Saúde da Família é anterior à Constituição de 1988.|0|Foi criado em 1994.
-C|his|O Programa de Agentes Comunitários de Saúde teve experiência pioneira relevante no Ceará.|1|O Ceará é referência anterior à expansão nacional.
-C|his|A Lei nº 8.142/1990 trata da participação da comunidade na gestão do SUS e das transferências intergovernamentais de recursos.|1|Complementa a Lei nº 8.080.
-C|his|A Reforma Sanitária foi um movimento exclusivamente governamental, sem participação de universidades ou sociedade civil.|0|Nasceu justamente em universidades e entidades civis.
-C|his|O SUS substituiu a lógica do seguro social na saúde pela lógica do direito de cidadania.|1|Deixa de ser preciso contribuir para ter acesso.
-C|his|Sérgio Arouca, sanitarista, teve papel de destaque na presidência da 8ª Conferência Nacional de Saúde.|1|Arouca é nome recorrente em prova.
-C|his|A criação do INPS, em 1966, descentralizou a previdência, multiplicando os institutos por categoria.|0|Fez o contrário: unificou.
-C|his|O INAMPS foi criado para prestar assistência médica aos segurados da previdência.|1|Era o braço assistencial do sistema previdenciário.
-M|cf|G|Uma prefeitura negou atendimento a um estrangeiro em situação de urgência porque ele nunca contribuiu para a seguridade social. A negativa é:|inconstitucional, pois a saúde é direito de todos e independe de contribuição|válida, porque a saúde é contributiva como a previdência|válida, pois só brasileiros natos têm direito à saúde|inconstitucional apenas se ele tiver carteira assinada|válida, desde que haja hospital privado próximo|Art. 196: direito de todos e dever do Estado. Contribuição é exigida na previdência, não na saúde.
-M|cf|F|Segundo o art. 196 da Constituição, a saúde é garantida mediante:|políticas sociais e econômicas voltadas à redução do risco de doença e ao acesso universal e igualitário|contribuição individual e seguro obrigatório|assistência hospitalar gratuita apenas aos necessitados|ações exclusivamente curativas da União|convênios obrigatórios com a iniciativa privada|Repare em “políticas sociais E econômicas”: saúde vai além de hospital.
-M|cf|R|A seguridade social, na Constituição, compreende ações destinadas a assegurar os direitos relativos à:|saúde, previdência e assistência social|saúde, educação e previdência|previdência, trabalho e moradia|saúde, saneamento e segurança|assistência, educação e cultura|Art. 194. Educação não integra a seguridade.
-M|cf|V|Sobre saúde, previdência e assistência social, assinale a correta:|a saúde é de acesso universal, a previdência exige contribuição e a assistência atende quem dela necessitar|as três exigem contribuição prévia|apenas a previdência é universal e gratuita|a assistência exige contribuição e a saúde não é universal|a saúde é restrita aos necessitados|É o contraste mais cobrado entre os três pilares.
-M|cf|G|O fato de as ações e serviços de saúde serem de relevância pública implica, segundo o art. 197, que:|cabe ao poder público sua regulamentação, fiscalização e controle, nos termos da lei|somente o Estado pode executá-las|a iniciativa privada fica proibida de atuar|apenas a União pode fiscalizá-las|os serviços privados não se submetem a controle|A execução pode ser direta, por terceiros e também por pessoa de direito privado; o controle é público.
-M|cf|F|São diretrizes de organização do SUS expressamente previstas no art. 198, além da participação da comunidade:|descentralização com direção única em cada esfera e atendimento integral com prioridade preventiva|universalidade e equidade|centralização federal e atendimento curativo prioritário|regionalização privada e coparticipação|autonomia hospitalar e seletividade|Universalidade e equidade são princípios importantes, mas as DIRETRIZES do art. 198 são outras. Banca adora trocar.
-M|cf|R|A Emenda Constitucional nº 140/2026 acrescentou ao art. 198, como diretriz do SUS:|a atuação obrigatória e permanente dos agentes comunitários de saúde e de combate às endemias|a gratuidade dos medicamentos de alto custo|a gestão única pela União|a cobrança de coparticipação em exames|o piso salarial dos médicos|Novidade de outubro de 2026: agora o art. 198 tem um inciso IV.
-M|cf|V|Um município pretende contratar temporariamente, por empresa terceirizada, agentes comunitários de saúde para o trabalho rotineiro. Após a EC nº 140/2026, isso é:|vedado, ressalvada a hipótese de emergência em saúde pública, na forma da lei|permitido sempre que houver dotação orçamentária|permitido apenas por cooperativas|obrigatório para municípios pequenos|permitido com autorização do conselho de saúde|O novo § 4º-A veda contratação temporária ou terceirizada desses agentes.
-M|cf|G|A prioridade do atendimento integral, segundo o texto constitucional, recai sobre:|as atividades preventivas, sem prejuízo dos serviços assistenciais|os serviços assistenciais, com exclusão da prevenção|as internações hospitalares|as atividades preventivas, com suspensão das curativas em caso de falta de recursos|os atendimentos a contribuintes|A pegadinha é cortar o “sem prejuízo dos serviços assistenciais”.
-M|cf|F|A descentralização do SUS ocorre com:|direção única em cada esfera de governo|direção compartilhada e simultânea por várias secretarias em cada esfera|direção exclusiva da União|direção dos conselhos profissionais|gestão privada obrigatória|Comando único: Ministério da Saúde, secretaria estadual, secretaria municipal.
+M|his|F|A 8ª Conferência Nacional de Saúde (1986) distingue-se por:|adotar conceito ampliado de saúde e contar com ampla participação popular, subsidiando a Constituinte|aprovar a lei orgânica que criou o SUS, em votação restrita a delegados indicados pelo governo federal|determinar a extinção imediata do INAMPS e transferir a assistência médica aos estados|ter sido a primeira conferência nacional de saúde, convocada por exigência da Constituição|manter o conceito de saúde como ausência de doença, com debate entre gestores e prestadores|A conferência não cria lei: ela produz propostas. O SUS nasce na CF de 1988.
+M|his|G|No período anterior à criação do SUS, a atuação do Ministério da Saúde e a do sistema previdenciário caracterizavam-se, respectivamente, por:|ações coletivas e campanhas de prevenção; assistência curativa aos contribuintes|assistência hospitalar a toda a população; ações de vigilância restritas aos contribuintes|atenção primária municipalizada; campanhas de vacinação custeadas pelos segurados|assistência curativa universal; ações de prevenção exclusivas dos trabalhadores formais|regulação da medicina privada; assistência médica gratuita a quem não contribuía|Era a dicotomia prevenção × assistência, que o SUS unificou.
+M|his|R|As Ações Integradas de Saúde (AIS), dos anos 1980, e o SUDS, de 1987, têm em comum o fato de:|terem sido estratégias de integração e descentralização que antecederam o SUS|terem sido instituídos pela Lei nº 8.080/1990 como etapas de implantação do novo sistema|terem restringido o atendimento aos segurados urbanos, com redução do papel dos estados|terem centralizado no INAMPS a execução direta de todos os serviços de saúde do país|terem sido criados antes das Caixas de Aposentadoria para atender a população rural|São passos de transição: AIS (1983/84) e SUDS (1987) preparam a descentralização.
+M|his|V|A Revolta da Vacina (1904), no Rio de Janeiro, relaciona-se ao:|sanitarismo campanhista, com medidas compulsórias conduzidas sob Oswaldo Cruz|modelo médico-assistencial privatista, expandido pelo regime militar com a compra de serviços|movimento da Reforma Sanitária|Programa Saúde da Família|sistema de Institutos de Aposentadoria e Pensões|O campanhismo tinha caráter quase militar, com vacinação obrigatória contra a varíola.
+M|his|F|O modelo de saúde predominante durante o regime militar pode ser caracterizado como:|médico-assistencial privatista, com ênfase hospitalar e compra de serviços privados|universal e descentralizado, com prioridade para a atenção primária e controle social|campanhista, voltado a epidemias, com desativação da rede hospitalar contratada|previdenciário de gestão municipal, com expansão exclusiva de hospitais públicos|preventivista, financiado por impostos e aberto a contribuintes e não contribuintes|A previdência comprava serviços de hospitais privados, privilegiando a medicina curativa.
+M|his|G|O movimento da Reforma Sanitária brasileira defendia principalmente:|a saúde como direito universal, com sistema público, integrado e com participação social|a ampliação da assistência previdenciária, mantendo o vínculo formal como condição de acesso|um sistema de seguros privados regulado pelo Estado, com subsídio aos mais pobres|a separação institucional entre prevenção e assistência, com comandos independentes|a centralização da execução dos serviços na União, para reduzir desigualdades regionais|Entidades como o Cebes e a Abrasco articularam essas bandeiras.
+M|his|R|O INAMPS foi efetivamente extinto:|em 1993, já depois das Leis Orgânicas da Saúde|em 1988, com a promulgação da Constituição, que transferiu seus serviços aos municípios|em 1990, pela própria Lei nº 8.080, que o revogou já na data de sua publicação|em 1987, com a criação do SUDS, que assumiu integralmente as suas atribuições|em 1999, com a criação da Agência Nacional de Vigilância Sanitária, que o sucedeu|Detalhe que derruba: o SUS nasce em 1988, mas o INAMPS só é extinto pela Lei nº 8.689/1993.
+M|his|V|A Declaração de Alma-Ata (1978), que influenciou o debate brasileiro, destacou:|os cuidados primários de saúde como caminho para a saúde para todos|a especialização hospitalar como prioridade|o seguro privado subsidiado como principal forma de universalizar o acesso|o fim das campanhas de vacinação|a assistência restrita ao trabalhador formal|Alma-Ata é a referência internacional da atenção primária.
+M|his|F|O Ministério da Saúde, como pasta própria, foi criado:|em 1953, separando-se da área de Educação|em 1923, pela Lei Eloy Chaves, junto com as primeiras caixas|em 1930, junto com os IAPs|em 1977, com o INAMPS|em 1988, pela Constituição|Antes, saúde e educação integravam o mesmo ministério.
+C|his|As Caixas de Aposentadoria e Pensões limitavam-se a pagar aposentadorias e pensões, sendo-lhes vedado custear assistência médica.|0|Podiam custear assistência aos segurados.
+C|his|A passagem das CAPs aos IAPs manteve a organização por empresa, alterando apenas a fonte de custeio.|0|Os IAPs organizavam-se por categoria.
+C|his|A 8ª Conferência Nacional de Saúde forneceu subsídios ao texto constituinte, sem ter, ela própria, força normativa para criar o SUS.|1|O SUS foi criado pela Constituição.
+C|his|No conceito ampliado adotado em 1986, o acesso aos serviços de saúde é irrelevante diante dos determinantes sociais.|0|O acesso aos serviços também integra o conceito.
+C|his|A assistência médica previdenciária anterior a 1988 pode ser descrita como contributiva e não universal.|1|Dependia de vínculo e contribuição.
+C|his|O SUDS antecedeu a Constituição de 1988 e reforçou a transferência de atribuições aos estados.|1|Criado em 1987.
+C|his|O SINPAS, ao ser instituído em 1977, extinguiu a separação entre assistência médica previdenciária e ações de saúde pública, unificando-as no Ministério da Saúde.|0|Reorganizou a previdência; a unificação da saúde veio com o SUS.
+C|his|A Lei nº 8.142 é anterior à Lei nº 8.080, pois regulamentou a participação social antes da organização do sistema.|0|A 8.080 é de setembro e a 8.142, de dezembro de 1990.
+C|his|O sanitarismo campanhista caracterizava-se por ações verticais e pontuais contra doenças específicas, e não por atenção integral e contínua.|1|Modelo campanhista.
+C|his|Sob o modelo previdenciário, o trabalhador rural teve acesso à assistência em condições idênticas às do urbano desde a criação das primeiras caixas.|0|As caixas surgiram para categorias urbanas; o rural foi incorporado muito depois.
+C|his|A experiência cearense de agentes comunitários de saúde precedeu a formulação nacional do programa.|1|O Ceará foi pioneiro nos anos 1980.
+C|his|O Programa Saúde da Família foi concebido, em 1994, como ação temporária restrita ao combate de endemias.|0|É estratégia de reorganização da atenção básica.
+C|his|A participação da comunidade e as transferências intergovernamentais foram vetadas na Lei nº 8.080 e acabaram disciplinadas pela Lei nº 8.142.|1|Os vetos motivaram a segunda lei.
+C|his|A Reforma Sanitária reuniu profissionais, universidades, movimentos sociais e parlamentares em torno de um sistema público e universal.|1|Movimento plural.
+C|his|O relatório da 8ª Conferência defendeu a saúde como direito, mas rejeitou a criação de um sistema único.|0|Propôs o sistema único.
+C|his|A 8ª Conferência foi convocada depois da promulgação da Constituição, para regulamentar o art. 196.|0|É de 1986.
+C|his|O INPS resultou da fusão dos IAPs e concentrou no plano federal a gestão previdenciária.|1|Unificação de 1966.
+C|his|O INAMPS atendia, desde a sua criação, qualquer pessoa, independentemente de contribuição.|0|Voltava-se aos segurados.
+M|cf|G|Uma prefeitura negou atendimento a um estrangeiro em situação de urgência porque ele nunca contribuiu para a seguridade social. A negativa é:|inconstitucional, pois a saúde é direito de todos e independe de contribuição|constitucional, porque a saúde, assim como a previdência, depende de contribuição prévia|constitucional, porque o acesso universal se restringe aos brasileiros natos e naturalizados|inconstitucional somente se o estrangeiro comprovar baixa renda e residência no município|constitucional, desde que exista na localidade um serviço privado capaz de atendê-lo|Art. 196: direito de todos e dever do Estado. Contribuição é exigida na previdência, não na saúde.
+M|cf|F|Segundo o art. 196 da Constituição, a saúde é garantida mediante:|políticas sociais e econômicas voltadas à redução do risco de doença e ao acesso universal e igualitário|contribuição dos beneficiários e seguro obrigatório, com cobertura proporcional ao valor pago por cada um|políticas exclusivamente assistenciais voltadas à recuperação dos doentes hipossuficientes|ações curativas da União, complementadas por planos privados de adesão obrigatória|políticas sociais voltadas ao atendimento prioritário de quem exerce atividade remunerada|Repare em “políticas sociais E econômicas”: saúde vai além de hospital.
+M|cf|R|A seguridade social, na Constituição, compreende ações destinadas a assegurar os direitos relativos à:|saúde, previdência e assistência social|saúde, educação e previdência|previdência, trabalho, moradia e alimentação|saúde, saneamento e segurança|assistência, educação e cultura|Art. 194. Educação não integra a seguridade.
+M|cf|V|Sobre saúde, previdência e assistência social, assinale a correta:|a saúde é de acesso universal, a previdência exige contribuição e a assistência atende quem dela necessitar|a saúde e a assistência exigem contribuição prévia, e a previdência atende a quem dela necessitar|a previdência é de acesso universal, e a saúde depende de filiação ao regime geral|a assistência é contributiva, e a saúde é prestada somente aos que comprovem carência|as três são prestadas independentemente de contribuição, por integrarem a seguridade|É o contraste mais cobrado entre os três pilares.
+M|cf|G|O fato de as ações e serviços de saúde serem de relevância pública implica, segundo o art. 197, que:|cabe ao poder público sua regulamentação, fiscalização e controle, nos termos da lei|a execução é exclusiva do poder público, admitida a delegação apenas em calamidade|a iniciativa privada só pode atuar quando contratada ou conveniada com o poder público|a fiscalização cabe privativamente à União, ainda que a execução seja dos municípios|os serviços privados não conveniados ficam fora da regulamentação e do controle estatal|A execução pode ser direta, por terceiros e também por pessoa de direito privado; o controle é público.
+M|cf|F|São diretrizes de organização do SUS expressamente previstas no art. 198, além da participação da comunidade:|descentralização com direção única em cada esfera e atendimento integral com prioridade preventiva|universalidade do acesso e equidade na alocação, com prioridade para os atendimentos assistenciais|descentralização com direção compartilhada e integralidade sem ordem de prioridade|regionalização da rede e gratuidade, com prioridade para a assistência hospitalar|centralização normativa na União e atendimento integral com prioridade curativa|Universalidade e equidade são princípios importantes, mas as DIRETRIZES do art. 198 são outras. Banca adora trocar.
+M|cf|R|A Emenda Constitucional nº 140/2026 acrescentou ao art. 198, como diretriz do SUS:|a atuação obrigatória e permanente dos agentes comunitários de saúde e de combate às endemias|a oferta gratuita e obrigatória de medicamentos de alto custo por todos os entes federados|a gestão única pela União|a cobrança de coparticipação em exames|o piso salarial dos médicos|Novidade de outubro de 2026: agora o art. 198 tem um inciso IV.
+M|cf|V|Um município pretende contratar temporariamente, por empresa terceirizada, agentes comunitários de saúde para o trabalho rotineiro. Após a EC nº 140/2026, isso é:|vedado, ressalvada a hipótese de emergência em saúde pública, na forma da lei|permitido, desde que haja dotação orçamentária e aprovação do conselho municipal de saúde|permitido, se a empresa selecionar os agentes por meio de processo seletivo simplificado|vedado em qualquer hipótese, inclusive durante emergência em saúde pública declarada|permitido apenas para os agentes de endemias, por não integrarem as equipes de saúde|O novo § 4º-A veda contratação temporária ou terceirizada desses agentes.
+M|cf|G|A prioridade do atendimento integral, segundo o texto constitucional, recai sobre:|as atividades preventivas, sem prejuízo dos serviços assistenciais|os serviços assistenciais, podendo as ações preventivas ser executadas de forma complementar|as atividades preventivas, com suspensão dos serviços assistenciais quando faltarem recursos|as internações e os procedimentos de alta complexidade, por terem maior custo e risco|as atividades preventivas, restritas à população sem cobertura por plano privado|A pegadinha é cortar o “sem prejuízo dos serviços assistenciais”.
+M|cf|F|A descentralização do SUS ocorre com:|direção única em cada esfera de governo|direção compartilhada, em cada esfera, entre a secretaria de saúde e o conselho respectivo|direção única exercida pela União, com execução delegada a estados e municípios|direção única em cada região de saúde, exercida por consórcio dos municípios|direção múltipla em cada esfera, conforme o nível de complexidade dos serviços|Comando único: Ministério da Saúde, secretaria estadual, secretaria municipal.
 M|cf|R|As ações e serviços públicos de saúde integram uma rede:|regionalizada e hierarquizada, constituindo um sistema único|centralizada e sem níveis de complexidade|independente em cada município, sem integração|privada com subsídio público|organizada por categorias profissionais|Texto do caput do art. 198.
-M|cf|V|Quanto ao financiamento do SUS, a Constituição prevê recursos:|do orçamento da seguridade social, da União, dos Estados, do DF e dos Municípios, além de outras fontes|exclusivamente da União|apenas de contribuições dos usuários|somente do orçamento municipal|exclusivamente de empréstimos e doações|Art. 198, § 1º.
-M|cf|G|Para a União, o percentual mínimo aplicado em ações e serviços públicos de saúde, previsto na Constituição, tem como base:|a receita corrente líquida do exercício, não podendo ser inferior a 15%|o produto interno bruto, em 10%|a receita de impostos estaduais, em 12%|a folha de pagamento, em 20%|o orçamento da previdência, em 5%|Art. 198, § 2º, I, na redação da EC nº 86/2015.
+M|cf|V|Quanto ao financiamento do SUS, a Constituição prevê recursos:|do orçamento da seguridade social, da União, dos Estados, do DF e dos Municípios, além de outras fontes|do orçamento fiscal da União, com aplicação apenas facultativa por parte de estados e de municípios|exclusivamente do orçamento da seguridade social, vedadas quaisquer outras fontes|de contribuições específicas dos usuários, complementadas pelo orçamento da União|dos fundos de saúde municipais, sem participação obrigatória das demais esferas|Art. 198, § 1º.
+M|cf|G|Para a União, o percentual mínimo aplicado em ações e serviços públicos de saúde, previsto na Constituição, tem como base:|a receita corrente líquida do exercício, não podendo ser inferior a 15%|o produto interno bruto do ano anterior, com aplicação mínima equivalente a 10%|a receita corrente bruta do exercício anterior, não podendo ser inferior a 12%|a arrecadação de impostos da União, com aplicação mínima equivalente a 25%|o orçamento da seguridade social, com reserva mínima para a saúde de 30%|Art. 198, § 2º, I, na redação da EC nº 86/2015.
 M|cf|F|Os percentuais mínimos de Estados e Municípios aplicados em saúde, fixados pela LC nº 141/2012 sobre a base constitucional de impostos e transferências, são, respectivamente:|12% e 15%|15% e 12%|18% e 25%|25% e 25%|10% e 15%|12% Estados, 15% Municípios. Os 25% são da educação.
-M|cf|G|Um hospital privado com fins lucrativos pede subvenção do município para reformar sua ala particular. O pedido deve ser:|negado, pois é vedado destinar recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos|aceito, pois a assistência é livre à iniciativa privada|aceito, se o hospital atender alguns pacientes por mês|negado apenas se o hospital for estrangeiro|aceito com aprovação da Câmara|Art. 199, § 2º. Ser livre para atuar não dá direito a subvenção.
-M|cf|R|Quando as disponibilidades do SUS forem insuficientes, a participação da iniciativa privada deve ocorrer:|de forma complementar, por contrato de direito público ou convênio, com preferência a filantrópicas e sem fins lucrativos|de forma substitutiva, por concessão da rede inteira|por contrato privado, com preferência a empresas lucrativas|apenas por doação|sem qualquer instrumento formal|Art. 199, § 1º. Palavra-chave: COMPLEMENTAR.
-M|cf|V|Sobre capital estrangeiro na assistência à saúde, a Constituição:|veda a participação direta ou indireta, salvo nos casos previstos em lei|proíbe em absoluto, sem exceções|permite livremente|permite apenas em hospitais públicos|exige autorização do conselho municipal|A banca troca “salvo nos casos previstos em lei” por “em qualquer hipótese”.
-M|cf|G|Uma empresa anuncia compra remunerada de sangue de doadores, alegando livre iniciativa. A prática é:|vedada, pois a Constituição proíbe todo tipo de comercialização de órgãos, tecidos e substâncias humanas, inclusive sangue|permitida, se o doador for maior de idade|permitida em bancos de sangue privados|vedada apenas para órgãos, não para sangue|permitida com registro na vigilância sanitária|Art. 199, § 4º: vedado todo tipo de comercialização.
-M|cf|F|É competência constitucional do SUS:|ordenar a formação de recursos humanos na área de saúde|legislar privativamente sobre seguro privado|gerir os benefícios do INSS|administrar o seguro-desemprego|executar privativamente a política de educação básica|Art. 200, III.
+M|cf|G|Um hospital privado com fins lucrativos pede subvenção do município para reformar sua ala particular. O pedido deve ser:|negado, pois é vedado destinar recursos públicos para auxílios ou subvenções a instituições privadas com fins lucrativos|aceito, pois a assistência à saúde é livre à iniciativa privada e pode ser fomentada com recursos públicos|aceito, desde que o hospital firme convênio e reserve parte dos leitos ao SUS|negado somente se o capital social do hospital tiver participação estrangeira|aceito, mediante lei municipal específica e aprovação do conselho de saúde|Art. 199, § 2º. Ser livre para atuar não dá direito a subvenção.
+M|cf|R|Quando as disponibilidades do SUS forem insuficientes, a participação da iniciativa privada deve ocorrer:|de forma complementar, por contrato de direito público ou convênio, com preferência a filantrópicas e sem fins lucrativos|de forma substitutiva, por concessão de unidades, com preferência para o menor preço|de forma complementar, por contrato de direito privado, sem ordem de preferência entre os prestadores|de forma complementar, por convênio, com preferência às empresas de maior capacidade|de forma suplementar, por planos privados custeados com recursos do fundo de saúde|Art. 199, § 1º. Palavra-chave: COMPLEMENTAR.
+M|cf|V|Sobre capital estrangeiro na assistência à saúde, a Constituição:|veda a participação direta ou indireta, salvo nos casos previstos em lei|veda em absoluto a participação estrangeira, sem possibilidade de exceção legal|permite a participação direta e veda apenas a participação indireta em empresas|permite livremente a participação, por força do princípio da livre iniciativa|permite apenas a participação minoritária em entidades filantrópicas nacionais|A banca troca “salvo nos casos previstos em lei” por “em qualquer hipótese”.
+M|cf|G|Uma empresa anuncia compra remunerada de sangue de doadores, alegando livre iniciativa. A prática é:|vedada, pois a Constituição proíbe todo tipo de comercialização de órgãos, tecidos e substâncias humanas, inclusive sangue|permitida, desde que o doador seja maior, capaz e consinta de forma expressa|permitida aos bancos de sangue privados registrados na vigilância sanitária|vedada quanto a órgãos e tecidos, mas admitida quanto ao sangue e derivados|permitida em situação de desabastecimento, mediante autorização expressa do gestor local do SUS|Art. 199, § 4º: vedado todo tipo de comercialização.
+M|cf|F|É competência constitucional do SUS:|ordenar a formação de recursos humanos na área de saúde|legislar privativamente sobre seguro privado|gerir os benefícios do INSS|administrar o seguro-desemprego|executar privativamente a política nacional de educação básica e superior|Art. 200, III.
 M|cf|R|No art. 200, quanto ao saneamento básico, cabe ao SUS:|participar da formulação da política e da execução das ações|executar com exclusividade todas as obras|apenas financiar empresas privadas|fiscalizar somente as tarifas|abster-se, por ser matéria estranha à saúde|O verbo é PARTICIPAR, não executar sozinho.
 M|cf|V|Fiscalizar e inspecionar alimentos, inclusive o controle do teor nutricional, bem como bebidas e águas para consumo humano, é atribuição:|do SUS|exclusiva do Ministério da Agricultura, segundo o art. 200|da Previdência Social|apenas das empresas produtoras|do Ministério Público|Art. 200, VI.
-M|cf|G|Assinale a alternativa que contém atribuição do SUS relacionada ao trabalho:|executar ações de saúde do trabalhador e colaborar na proteção do meio ambiente, incluído o do trabalho|julgar acidentes de trabalho|fixar o salário mínimo|fiscalizar o recolhimento do FGTS|conceder aposentadoria por incapacidade|Art. 200, II e VIII.
+M|cf|G|Assinale a alternativa que contém atribuição do SUS relacionada ao trabalho:|executar ações de saúde do trabalhador e colaborar na proteção do meio ambiente, incluído o do trabalho|julgar acidentes de trabalho|fixar o salário mínimo|fiscalizar o recolhimento do FGTS|conceder a aposentadoria por incapacidade decorrente de doença ou acidente do trabalho|Art. 200, II e VIII.
 M|cf|F|Compete aos Municípios, segundo o art. 30, prestar serviços de atendimento à saúde da população:|com a cooperação técnica e financeira da União e do Estado|sem qualquer apoio de outros entes|somente quando delegados pelo Estado|apenas por meio de entidades privadas|somente aos segurados do INSS|Base constitucional da municipalização.
-M|cf|R|Cuidar da saúde e assistência pública é competência:|comum da União, dos Estados, do DF e dos Municípios|privativa da União|exclusiva dos Municípios|exclusiva dos Estados|do Poder Judiciário|Art. 23, II. Já legislar sobre defesa da saúde é competência concorrente.
+M|cf|R|Cuidar da saúde e assistência pública é competência:|comum da União, dos Estados, do DF e dos Municípios|privativa da União|exclusiva dos Municípios, com apoio facultativo dos demais entes|exclusiva dos Estados|do Poder Judiciário|Art. 23, II. Já legislar sobre defesa da saúde é competência concorrente.
 M|cf|G|A admissão de agentes comunitários de saúde pelos gestores locais do SUS, conforme o art. 198, § 4º, se dá por:|processo seletivo público|livre nomeação do secretário|indicação do conselho de saúde|contrato com empresa terceirizada|eleição na comunidade|§ 4º: processo seletivo público, conforme natureza e complexidade das atribuições.
-M|cf|V|Segundo a Constituição, o vencimento dos agentes comunitários de saúde e de combate às endemias não será inferior a:|dois salários mínimos, repassados pela União|um salário mínimo, pago pelo Estado|três salários mínimos, pagos pelo Município|o piso dos médicos|um salário mínimo e meio|EC nº 120/2022.
+M|cf|V|Segundo a Constituição, o vencimento dos agentes comunitários de saúde e de combate às endemias não será inferior a:|dois salários mínimos, repassados pela União|um salário mínimo, pago pelo Estado|três salários mínimos, pagos integralmente pelo Município contratante|o piso dos médicos|um salário mínimo e meio|EC nº 120/2022.
 M|cf|F|A lei complementar que trata dos percentuais mínimos e critérios de rateio dos recursos da saúde deve ser reavaliada:|pelo menos a cada cinco anos|anualmente|a cada dez anos|somente por emenda|a cada eleição municipal|Art. 198, § 3º.
-C|cf|A saúde figura entre os direitos sociais previstos no art. 6º da Constituição.|1|Ao lado de educação, trabalho, moradia e outros.
-C|cf|O acesso às ações e serviços de saúde previsto no art. 196 é universal e igualitário.|1|Texto do artigo.
-C|cf|O dever do Estado previsto no art. 196 limita-se à recuperação de pessoas já doentes.|0|Abrange promoção, proteção e recuperação.
-C|cf|A execução das ações de saúde pode ser feita diretamente ou por terceiros, inclusive por pessoa física ou jurídica de direito privado.|1|Art. 197.
-C|cf|Por serem de relevância pública, os serviços de saúde são de execução exclusiva do Estado.|0|Relevância pública não é exclusividade.
-C|cf|A equidade é uma das diretrizes literalmente enumeradas nos incisos do art. 198.|0|Não está na lista do artigo; é princípio trabalhado na doutrina e nas normas do SUS.
-C|cf|A participação da comunidade é diretriz constitucional do SUS.|1|Art. 198, III.
-C|cf|A descentralização prevista no art. 198 atribui direção única apenas à União.|0|Direção única em CADA esfera.
-C|cf|O art. 198 prioriza as atividades preventivas, sem prejuízo dos serviços assistenciais.|1|Art. 198, II.
-C|cf|O SUS é financiado exclusivamente com recursos do orçamento da seguridade social.|0|Há recursos dos entes “além de outras fontes”.
-C|cf|Os gestores locais podem admitir agentes de combate às endemias mediante processo seletivo público.|1|Art. 198, § 4º.
-C|cf|Após a EC nº 140/2026, a atuação de agentes comunitários de saúde é facultativa em municípios pequenos.|0|É obrigatória e permanente.
-C|cf|A EC nº 140/2026 reconheceu a atividade dos agentes de saúde como essencial ao SUS e exclusiva de Estado.|1|Texto do novo inciso IV.
-C|cf|Os agentes de saúde têm direito a adicional de insalubridade e a aposentadoria com requisitos diferenciados.|1|Art. 198, § 10, na redação atual.
-C|cf|A assistência à saúde é monopólio estatal.|0|Art. 199: é livre à iniciativa privada.
-C|cf|Entidades filantrópicas têm preferência para participar de forma complementar do SUS.|1|Art. 199, § 1º.
-C|cf|Instituições privadas contratadas pelo SUS podem atuar sem observar as diretrizes do sistema.|0|Devem seguir as diretrizes do SUS.
-C|cf|A vedação de auxílios e subvenções alcança todas as instituições privadas, inclusive as sem fins lucrativos.|0|A vedação é para as COM fins lucrativos.
-C|cf|A lei deve dispor sobre condições que facilitem a remoção de órgãos, tecidos e substâncias humanas para transplante, pesquisa e tratamento.|1|Art. 199, § 4º.
-C|cf|Controlar e fiscalizar procedimentos, produtos e substâncias de interesse para a saúde é atribuição do SUS.|1|Art. 200, I.
-C|cf|Ao SUS é vedado participar da produção de medicamentos e hemoderivados.|0|O art. 200, I, manda participar.
-C|cf|A vigilância sanitária e a epidemiológica estão fora das atribuições constitucionais do SUS.|0|Art. 200, II.
-C|cf|Incrementar, em sua área, o desenvolvimento científico, tecnológico e a inovação é atribuição do SUS.|1|Art. 200, V.
-C|cf|O SUS participa do controle e da fiscalização de substâncias psicoativas, tóxicas e radioativas.|1|Art. 200, VII.
-C|cf|A proteção do meio ambiente do trabalho é estranha às atribuições do SUS.|0|Art. 200, VIII, inclui.
-C|cf|Legislar sobre proteção e defesa da saúde é competência privativa da União.|0|É concorrente (art. 24, XII).
-C|cf|A Constituição exige que o usuário comprove baixa renda para ser atendido no SUS.|0|Acesso universal.
-C|cf|A redução do risco de doença e de outros agravos é objetivo das políticas previstas no art. 196.|1|Texto do artigo.
-C|cf|Os recursos dos Municípios para a saúde são de aplicação facultativa, conforme a conveniência do prefeito.|0|Há mínimo obrigatório.
-C|cf|A não aplicação do mínimo exigido em ações de saúde pode autorizar intervenção, nos termos da Constituição.|1|Arts. 34, VII, e 35, III.
-C|cf|O servidor agente comunitário de saúde pode perder o cargo por descumprimento de requisitos específicos fixados em lei.|1|Art. 198, § 6º.
-C|cf|A saúde integra a seguridade social, mas seu acesso depende de filiação ao regime previdenciário.|0|Integra a seguridade, sem exigir filiação.
-M|his|G|A Norma Operacional Básica, a NOAS e o Pacto pela Saúde, editados após 1990, relacionam-se sobretudo à:|organização da descentralização e das responsabilidades entre os gestores do SUS|criação das Caixas de Aposentadoria e Pensões|extinção da participação social|privatização da atenção primária|instituição da previdência complementar|São instrumentos que foram ajustando quem faz o quê entre União, estados e municípios.
-M|cf|F|Uma lei estadual cria, na mesma secretaria e no mesmo nível, dois comandos independentes para o SUS. Ela contraria a diretriz da:|descentralização com direção única em cada esfera de governo|participação da comunidade|complementaridade do setor privado|atenção preventiva|vedação de capital estrangeiro|Direção única significa um só comando por esfera.
-M|cf|R|Uma indústria quer que o SUS não fiscalize o ambiente de seus empregados, por ser assunto apenas trabalhista. A pretensão é:|improcedente, pois cabe ao SUS executar ações de saúde do trabalhador e proteger o ambiente de trabalho|procedente, pois o SUS só cuida de doenças transmissíveis|procedente, pois a matéria é só da Previdência|improcedente apenas para empresas públicas|procedente se a empresa oferecer plano de saúde|Art. 200, II e VIII.
-M|his|V|Sobre a participação social na história da saúde brasileira, é correto afirmar que a 8ª Conferência:|foi a primeira com ampla presença de usuários e da sociedade civil|foi fechada a representantes de usuários|foi organizada pelas Caixas de Aposentadoria|ocorreu depois da Lei nº 8.142|limitou a participação a parlamentares|As anteriores eram essencialmente técnicas e governamentais.
-M|cf|V|Pela Constituição, a remoção de órgãos para transplante e a coleta de sangue:|serão disciplinadas em lei, sendo vedado todo tipo de comercialização|podem ser remuneradas quando houver escassez|são de livre regulação por hospitais privados|dispensam disciplina legal|são competência da Previdência|A lei disciplina as condições; a proibição de comércio já está na própria CF.
-C|his|A Constituição de 1988 manteve a exigência de carteira assinada para o acesso à assistência à saúde.|0|Acabou com essa exigência.
-C|his|As Caixas de Aposentadoria e Pensões criadas pela Lei Eloy Chaves eram organizadas por categoria profissional em âmbito nacional.|0|Eram por empresa.
-C|cf|A rede do SUS é regionalizada, mas não hierarquizada, segundo o art. 198.|0|É regionalizada E hierarquizada.
-C|cf|Empresas privadas de saúde somente podem funcionar se conveniadas ao SUS.|0|A assistência é livre à iniciativa privada.
+C|cf|A saúde está prevista tanto no rol de direitos sociais quanto no título da ordem social, como parte da seguridade.|1|Arts. 6º e 194 a 200.
+C|cf|O art. 196 condiciona o acesso igualitário à comprovação de necessidade econômica.|0|É universal e igualitário.
+C|cf|Segundo o art. 196, as políticas de saúde devem assegurar acesso às ações de promoção, proteção e recuperação.|1|Texto do artigo.
+C|cf|A Constituição admite que a execução das ações de saúde se dê por pessoa física de direito privado, e não apenas por pessoa jurídica.|1|Art. 197.
+C|cf|A relevância pública atribuída às ações de saúde torna-as insuscetíveis de execução por particulares.|0|Art. 197 admite terceiros.
+C|cf|Universalidade e equidade, embora estruturantes, não figuram literalmente entre as diretrizes dos incisos do art. 198.|1|Os incisos trazem descentralização, atendimento integral e participação.
+C|cf|A participação da comunidade figura na Constituição como faculdade de cada ente, a ser adotada por lei local.|0|É diretriz do sistema.
+C|cf|A direção única prevista no art. 198 implica que estados e municípios não podem gerir serviços federais descentralizados.|0|Há direção única em cada esfera, com descentralização.
+C|cf|O atendimento integral, na redação constitucional, dá prioridade às atividades preventivas, sem prejuízo dos serviços assistenciais.|1|Art. 198, II.
+C|cf|Além do orçamento da seguridade social de todos os entes, o SUS pode ser financiado por outras fontes.|1|Art. 198, § 1º.
+C|cf|Para admitir agentes de combate às endemias, o gestor local pode optar livremente entre processo seletivo público e contratação direta.|0|Exige processo seletivo público.
+C|cf|A EC nº 140/2026 tornou obrigatória e permanente a atuação dos agentes comunitários de saúde e de combate às endemias.|1|Nova diretriz.
+C|cf|A EC nº 140/2026 qualificou a atividade dos agentes como essencial ao SUS, mas passível de delegação ao setor privado como regra.|0|É exclusiva de Estado.
+C|cf|A aposentadoria diferenciada dos agentes de saúde não se acumula com o reconhecimento de adicional de insalubridade.|0|Ambos são assegurados.
+C|cf|A liberdade da iniciativa privada na assistência à saúde não afasta a sujeição à regulamentação e à fiscalização públicas.|1|Arts. 197 e 199.
+C|cf|Na participação complementar, têm preferência as entidades filantrópicas e as sem fins lucrativos.|1|Art. 199, § 1º.
+C|cf|A participação complementar privada se formaliza por contrato de direito privado, regido pela autonomia das partes.|0|Contrato de direito público ou convênio.
+C|cf|É admissível destinar recursos públicos, como subvenção, a instituição privada de saúde sem fins lucrativos.|1|A vedação é para as lucrativas.
+C|cf|A vedação constitucional de comercialização não alcança o plasma e os demais derivados do sangue.|0|Veda todo tipo de comercialização.
+C|cf|Compete ao SUS controlar e fiscalizar produtos de interesse para a saúde e participar da produção de imunobiológicos.|1|Art. 200, I.
+C|cf|Cabe ao SUS, com exclusividade, a produção de medicamentos, equipamentos e hemoderivados.|0|Participa da produção.
+C|cf|As ações de vigilância sanitária e epidemiológica e as de saúde do trabalhador figuram no mesmo inciso do art. 200.|1|Inciso II.
+C|cf|Compete ao SUS executar, com exclusividade, a política nacional de desenvolvimento científico e tecnológico.|0|Incrementa o desenvolvimento em sua área.
+C|cf|A participação do SUS quanto a substâncias psicoativas inclui o controle da produção, do transporte, da guarda e da utilização.|1|Art. 200, VII.
+C|cf|Colaborar na proteção do meio ambiente, nele compreendido o do trabalho, é atribuição constitucional do SUS.|1|Art. 200, VIII.
+C|cf|Sobre proteção e defesa da saúde, a competência legislativa é concorrente, cabendo à União editar normas gerais.|1|Art. 24, XII.
+C|cf|Os municípios, por prestarem os serviços com cooperação da União e do Estado, estão dispensados de aplicar recursos próprios.|0|Há mínimo constitucional.
+C|cf|O art. 196 refere-se à redução do risco de doença, mas não menciona outros agravos.|0|Menciona doença e outros agravos.
+C|cf|Os recursos da União repassados a estados e municípios para a saúde obedecem a critérios que visam à redução das disparidades regionais.|1|Critérios de rateio da LC.
+C|cf|A não aplicação do mínimo em saúde pelo município pode ensejar intervenção do Estado.|1|Art. 35, III.
+C|cf|O agente comunitário de saúde servidor só pode perder o cargo nas hipóteses gerais aplicáveis a qualquer servidor estável.|0|Há hipótese própria: requisitos fixados em lei.
+C|cf|A previdência social, diferentemente da saúde, é organizada sob regime contributivo e de filiação obrigatória.|1|Art. 201.
+M|his|G|A Norma Operacional Básica, a NOAS e o Pacto pela Saúde, editados após 1990, relacionam-se sobretudo à:|organização da descentralização e das responsabilidades entre os gestores do SUS|restauração do modelo previdenciário, com acesso condicionado à contribuição do segurado|transferência da gestão dos serviços públicos de saúde a operadoras de planos privados|substituição das conferências e conselhos por instâncias formadas apenas por gestores|centralização no governo federal da execução direta das ações de atenção básica|São instrumentos que foram ajustando quem faz o quê entre União, estados e municípios.
+M|cf|F|Uma lei estadual cria, na mesma secretaria e no mesmo nível, dois comandos independentes para o SUS. Ela contraria a diretriz da:|descentralização com direção única em cada esfera de governo|participação da comunidade|complementaridade do setor privado na prestação dos serviços|atenção preventiva|vedação de capital estrangeiro|Direção única significa um só comando por esfera.
+M|cf|R|Uma indústria quer que o SUS não fiscalize o ambiente de seus empregados, por ser assunto apenas trabalhista. A pretensão é:|improcedente, pois cabe ao SUS executar ações de saúde do trabalhador e proteger o ambiente de trabalho|procedente, pois as condições de trabalho são matéria exclusiva da legislação e da Justiça do Trabalho|procedente, porque o SUS atua sobre o trabalhador apenas depois de instalada a doença|improcedente somente em relação a órgãos públicos, que integram a administração direta|procedente, se a empresa mantiver serviço próprio de medicina e segurança do trabalho|Art. 200, II e VIII.
+M|his|V|Sobre a participação social na história da saúde brasileira, é correto afirmar que a 8ª Conferência:|foi a primeira com ampla presença de usuários e da sociedade civil|foi fechada a representantes de usuários|foi organizada pelas Caixas de Aposentadoria e pelos institutos|ocorreu depois da Lei nº 8.142|limitou a participação a parlamentares|As anteriores eram essencialmente técnicas e governamentais.
+M|cf|V|Pela Constituição, a remoção de órgãos para transplante e a coleta de sangue:|serão disciplinadas em lei, sendo vedado todo tipo de comercialização|poderão ser remuneradas em situação de escassez, conforme autorização do Ministério da Saúde|são livres à iniciativa privada, inclusive com finalidade comercial, sob fiscalização|dependem apenas de regulamento do conselho de saúde, dispensada a edição de lei federal|serão disciplinadas em lei, admitida a comercialização somente de sangue e derivados|A lei disciplina as condições; a proibição de comércio já está na própria CF.
+C|his|A Constituição de 1988 rompeu com a chamada cidadania regulada ao desvincular o acesso à saúde do emprego formal.|1|Universalidade.
+C|his|A Lei Eloy Chaves previu caixas em cada empresa ferroviária, e não um instituto nacional da categoria.|1|CAPs por empresa.
+C|cf|A rede de ações e serviços públicos de saúde é regionalizada e hierarquizada e constitui um sistema único.|1|Art. 198.
+C|cf|Empresa privada de saúde sem vínculo com o SUS funciona independentemente de controle do poder público.|0|Relevância pública.
 `);
+TOPICOS[401].chave+='3';
 
 ;
 DIFICIL(402,`
 M|dou|G|Um turista sem documentos brasileiros sofre uma queda e é levado a um hospital público, que condiciona o atendimento à comprovação de contribuição. A exigência viola diretamente o princípio da:|universalidade|hierarquização|regionalização|resolutividade|complementaridade|Universalidade é o acesso em todos os níveis, sem exigir contribuição.
 M|dou|F|Em uma emergência lotada, o paciente com infarto é atendido antes de outro com torção leve que chegou primeiro. A conduta expressa:|a equidade|uma violação da universalidade|uma violação da igualdade da assistência|a hierarquização|a direção única|Tratar conforme o risco é dar mais a quem mais precisa. Não é privilégio.
 M|dou|V|Após uma cirurgia, a paciente recebe curativos, reabilitação, medicamentos e orientação para prevenir novas lesões, de forma articulada. O princípio predominante é a:|integralidade|universalidade|descentralização|regionalização|complementaridade|Art. 7º, II: conjunto articulado e contínuo de ações preventivas e curativas, individuais e coletivas.
-M|dou|R|A alternativa que reproduz corretamente a integralidade de assistência, na Lei nº 8.080, envolve ações:|preventivas e curativas, individuais e coletivas, em todos os níveis de complexidade|curativas e individuais, restritas à alta complexidade|preventivas e coletivas, excluída a assistência hospitalar|oferecidas apenas a quem não tem plano de saúde|definidas exclusivamente pela capacidade de pagamento|A banca costuma cortar um dos pares: preventivo/curativo ou individual/coletivo.
-M|dou|G|Um médico inicia tratamento eletivo sem explicar riscos nem ouvir o paciente lúcido, que desejava outra opção. Foi desrespeitado, sobretudo, o princípio da:|preservação da autonomia na defesa da integridade física e moral|regionalização|conjugação de recursos|direção única|hierarquização|Art. 7º, III. A autonomia anda junto com o direito à informação (inciso V).
+M|dou|R|A alternativa que reproduz corretamente a integralidade de assistência, na Lei nº 8.080, envolve ações:|preventivas e curativas, individuais e coletivas, em todos os níveis de complexidade|preventivas, individuais e coletivas, limitadas à atenção básica, ficando a cura aos planos privados|curativas, individuais, em todos os níveis, ficando as ações coletivas a cargo de outros setores|preventivas e curativas, coletivas, nos níveis de média e alta complexidade, sob demanda judicial|promocionais e preventivas, coletivas, em todos os níveis, sem incluir o tratamento individual|A banca costuma cortar um dos pares: preventivo/curativo ou individual/coletivo.
+M|dou|G|Um médico inicia tratamento eletivo sem explicar riscos nem ouvir o paciente lúcido, que desejava outra opção. Foi desrespeitado, sobretudo, o princípio da:|preservação da autonomia na defesa da integridade física e moral|integralidade, compreendida como oferta articulada de ações em todos os níveis de assistência|igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie|resolutividade dos serviços em todos os níveis de assistência disponíveis na rede|participação da comunidade na formulação e no controle das políticas de saúde|Art. 7º, III. A autonomia anda junto com o direito à informação (inciso V).
 M|dou|F|A divulgação, à população, de quais serviços existem na rede e de como utilizá-los atende ao princípio da:|divulgação de informações quanto ao potencial dos serviços de saúde e sua utilização pelo usuário|preservação da autonomia|hierarquização|resolutividade|igualdade da assistência|Inciso VI. Não confunda com o inciso V, que é a informação sobre a PRÓPRIA saúde.
 M|dou|V|O princípio incluído na Lei nº 8.080 pela Lei nº 15.126/2025 é:|a atenção humanizada|a equidade|a gratuidade|a transparência orçamentária|a telessaúde|Tornou-se o inciso XVI do art. 7º.
-M|dou|R|Uma unidade organiza espaço reservado e acolhimento sem a presença do agressor para mulheres vítimas de violência doméstica. Isso cumpre previsão:|expressa entre os princípios do art. 7º da Lei nº 8.080|apenas moral, sem base legal no SUS|exclusiva da legislação previdenciária|de competência só da segurança pública|restrita à rede privada|Inciso XIV e parágrafo único do art. 7º.
-M|dou|G|Um município destina mais equipes de saúde da família ao bairro com maior mortalidade infantil do que a bairros ricos. A decisão:|concretiza a equidade, orientada por necessidade|fere a universalidade, pois exclui os demais|fere a igualdade, que exige distribuição idêntica|só seria válida por ordem judicial|representa a hierarquização da rede|Os demais continuam com acesso; muda a prioridade dos recursos.
+M|dou|R|Uma unidade organiza espaço reservado e acolhimento sem a presença do agressor para mulheres vítimas de violência doméstica. Isso cumpre previsão:|expressa entre os princípios do art. 7º da Lei nº 8.080|restrita a portaria local, sem qualquer referência no texto da Lei Orgânica da Saúde|prevista apenas no subsistema de atenção domiciliar, mediante indicação médica|exclusiva da assistência social, por não se tratar de matéria do sistema de saúde|prevista somente para crianças e adolescentes, não alcançando as mulheres adultas|Inciso XIV e parágrafo único do art. 7º.
+M|dou|G|Um município destina mais equipes de saúde da família ao bairro com maior mortalidade infantil do que a bairros ricos. A decisão:|concretiza a equidade, orientada por necessidade|viola a igualdade, que impõe a distribuição idêntica de equipes entre todos os bairros|viola a universalidade, por reduzir o direito de acesso dos moradores dos bairros ricos|concretiza a integralidade, por ampliar os níveis de complexidade ofertados no bairro|depende de ordem judicial, porque a lei veda critérios epidemiológicos de alocação|Os demais continuam com acesso; muda a prioridade dos recursos.
 M|dou|F|São princípios usualmente classificados pela doutrina como doutrinários (finalísticos) do SUS:|universalidade, equidade e integralidade|descentralização, regionalização e hierarquização|participação, direção única e complementaridade|resolutividade, hierarquização e universalidade|municipalização, integralidade e regionalização|Doutrinários dizem O QUE o SUS busca; organizativos, COMO ele se estrutura.
-M|org|V|Um paciente é atendido na unidade básica, encaminhado ao cardiologista do ambulatório regional e depois retorna com o plano de cuidado. Essa organização expressa:|a hierarquização, com referência e contrarreferência|a universalidade apenas|a direção única|a complementaridade privada|a autonomia orçamentária|Níveis de complexidade crescente, com ida e volta do usuário.
-M|org|G|Cinco municípios pequenos, sem hospital próprio, unem-se para prestar em conjunto serviços especializados. A Lei nº 8.080 prevê para isso:|consórcios, aos quais se aplica o princípio da direção única|fusão obrigatória dos municípios|transferência da execução para a União|contratação sem qualquer pactuação|extinção das secretarias municipais|Art. 10 e § 1º.
-M|org|F|No âmbito municipal, a Lei nº 8.080 admite que o SUS se organize em:|distritos, para integrar recursos e práticas e dar cobertura total|regiões militares|comarcas judiciárias|zonas eleitorais de saúde|delegacias previdenciárias|Art. 10, § 2º.
-M|org|V|A direção única, no âmbito dos Estados, é exercida:|pela respectiva Secretaria de Saúde ou órgão equivalente|pela Assembleia Legislativa|pelo Conselho Estadual de Saúde|pelo Ministério da Saúde|pelo consórcio de municípios|Art. 9º, II. Conselho controla; não dirige.
+M|org|V|Um paciente é atendido na unidade básica, encaminhado ao cardiologista do ambulatório regional e depois retorna com o plano de cuidado. Essa organização expressa:|a hierarquização, com referência e contrarreferência|a descentralização, com transferência da direção do cuidado ao município de origem|a participação complementar, com encaminhamento obrigatório à rede contratada|a universalidade, com ingresso direto do usuário em qualquer nível de complexidade|a direção única, com subordinação da unidade básica ao ambulatório regional|Níveis de complexidade crescente, com ida e volta do usuário.
+M|org|G|Cinco municípios pequenos, sem hospital próprio, unem-se para prestar em conjunto serviços especializados. A Lei nº 8.080 prevê para isso:|consórcios, aos quais se aplica o princípio da direção única|fundações privadas, dispensadas de observar a direção única prevista para o sistema|convênios de cooperação, com direção colegiada exercida pelos cinco secretários|distritos sanitários estaduais, com a gestão transferida à secretaria do Estado|comissões intergestores, que passam a executar diretamente os serviços comuns|Art. 10 e § 1º.
+M|org|F|No âmbito municipal, a Lei nº 8.080 admite que o SUS se organize em:|distritos, para integrar recursos e práticas e dar cobertura total|consórcios internos, com orçamento próprio e direção independente da secretaria|regionais autônomas, cada uma com conselho e direção próprios e paralelos|distritos, com personalidade jurídica própria e gestão transferida a terceiros|subsistemas por especialidade, sem articulação com as demais áreas do município|Art. 10, § 2º.
+M|org|V|A direção única, no âmbito dos Estados, é exercida:|pela respectiva Secretaria de Saúde ou órgão equivalente|pela Assembleia Legislativa|pelo Conselho Estadual de Saúde, em decisão colegiada com os usuários|pelo Ministério da Saúde|pelo consórcio de municípios|Art. 9º, II. Conselho controla; não dirige.
 M|org|R|A Comissão Intergestores Tripartite é o foro de negociação entre:|União, Estados e Municípios, por seus gestores|usuários, trabalhadores e prestadores|Ministério da Saúde e Congresso Nacional|apenas Estados e Municípios|conselhos nacional, estadual e municipal|Tripartite: gestores das três esferas. Bipartite: estadual e municipais.
 M|org|G|São entidades reconhecidas como representativas, respectivamente, dos entes estaduais e municipais nas questões de saúde:|Conass e Conasems|CNS e CES|CIB e CIT|Anvisa e ANS|Cosems e Fiocruz|Art. 14-B. Cosems representa municípios no âmbito estadual, vinculado ao Conasems.
 M|org|F|Os Cosems representam os entes municipais:|no âmbito estadual, desde que vinculados ao Conasems|no âmbito federal, substituindo o Conasems|apenas em capitais|no Conselho Nacional de Saúde, como usuários|na esfera internacional|Art. 14-B, § 2º.
 M|org|V|Duas secretarias do mesmo município mantêm laboratórios idênticos, ociosos, para a mesma finalidade. A situação contraria o princípio que manda:|organizar os serviços de modo a evitar duplicidade de meios para fins idênticos|preservar a autonomia das pessoas|divulgar informações ao usuário|garantir o acesso universal|priorizar a iniciativa privada|Art. 7º, XIII.
-M|org|G|A “ênfase na descentralização dos serviços para os municípios” e a “regionalização e hierarquização da rede” aparecem na Lei nº 8.080 como desdobramentos da:|descentralização político-administrativa, com direção única em cada esfera|universalidade de acesso|integralidade de assistência|participação da comunidade|resolutividade|São as alíneas a e b do inciso IX.
+M|org|G|A “ênfase na descentralização dos serviços para os municípios” e a “regionalização e hierarquização da rede” aparecem na Lei nº 8.080 como desdobramentos da:|descentralização político-administrativa, com direção única em cada esfera|participação da comunidade, por meio das conferências e dos conselhos de saúde|integralidade de assistência, em todos os níveis de complexidade do sistema|igualdade da assistência à saúde, sem preconceitos ou privilégios de qualquer espécie|conjugação dos recursos financeiros e tecnológicos das três esferas de governo|São as alíneas a e b do inciso IX.
 M|org|F|A capacidade de a rede solucionar os problemas de saúde em todos os níveis de assistência corresponde ao princípio da:|resolutividade|universalidade|equidade|complementaridade|autonomia|Art. 7º, XII: capacidade de resolução.
-M|org|R|A utilização da epidemiologia é prevista para:|estabelecer prioridades, alocar recursos e orientar programas|substituir o controle social|selecionar quem tem direito ao atendimento|fixar salários dos profissionais|dispensar o planejamento|Art. 7º, VII.
-M|org|V|Ao integrar ações de vigilância, abastecimento de água e controle de resíduos, o gestor atende ao princípio de:|integração, em nível executivo, das ações de saúde, meio ambiente e saneamento básico|hierarquização|direção única|complementaridade|autonomia|Art. 7º, X.
-M|org|G|A rede do SUS, executada diretamente ou com participação complementar privada, é organizada:|de forma regionalizada e hierarquizada em níveis de complexidade crescente|de forma centralizada, por especialidade|por categoria profissional do usuário|por renda das famílias|sem divisão territorial|Art. 8º.
-M|org|F|Os serviços privados contratados pelo SUS, quanto aos princípios do art. 7º:|devem obedecê-los tanto quanto os serviços públicos|estão dispensados, por serem privados|obedecem apenas ao princípio da autonomia|seguem somente o contrato|obedecem apenas quando filantrópicos|O caput do art. 7º alcança os contratados e conveniados.
-M|con|G|Segundo a Lei nº 8.080, o dever do Estado de garantir a saúde consiste em:|formular e executar políticas econômicas e sociais que reduzam riscos e assegurem acesso universal e igualitário|fornecer apenas assistência hospitalar gratuita|custear planos privados para a população|atender somente contribuintes da previdência|atuar exclusivamente após o adoecimento|Art. 2º, § 1º.
-M|con|F|São fatores que a Lei nº 8.080 aponta como determinantes e condicionantes da saúde:|alimentação, moradia, saneamento, trabalho, renda, educação, atividade física, transporte e lazer|apenas herança genética e idade|somente a oferta de leitos e médicos|exclusivamente o saneamento e a vacinação|a contribuição previdenciária e o vínculo formal|Art. 3º. Lista ampla, ligada ao conceito ampliado de saúde.
-M|con|V|Não integra o SUS, nos termos do art. 4º da Lei nº 8.080:|a operadora de plano privado sem contrato ou convênio com o poder público|a instituição pública de produção de vacinas|a fundação mantida pelo poder público que presta serviços de saúde|o hospital municipal|o laboratório público de controle de qualidade|O SUS é público; o privado participa de forma complementar, por contrato ou convênio.
-M|con|R|A vigilância sanitária é definida como o conjunto de ações capaz de:|eliminar, diminuir ou prevenir riscos e intervir em problemas do meio ambiente, da produção de bens e da prestação de serviços|detectar mudanças nos determinantes para recomendar controle de doenças|recuperar a saúde de trabalhadores acidentados|distribuir medicamentos a pacientes crônicos|fiscalizar a contribuição das empresas|A alternativa sobre detectar mudanças é a definição de vigilância EPIDEMIOLÓGICA.
+M|org|R|A utilização da epidemiologia é prevista para:|estabelecer prioridades, alocar recursos e orientar programas|substituir o planejamento orçamentário na definição das despesas de cada esfera|definir quem tem direito de acesso, conforme o risco individual de adoecimento|orientar exclusivamente as ações de vigilância, sem efeito sobre a assistência|fundamentar a remuneração dos serviços privados contratados pelo poder público|Art. 7º, VII.
+M|org|V|Ao integrar ações de vigilância, abastecimento de água e controle de resíduos, o gestor atende ao princípio de:|integração, em nível executivo, das ações de saúde, meio ambiente e saneamento básico|conjugação dos recursos humanos, financeiros e materiais das três esferas para a assistência|hierarquização dos serviços em níveis de complexidade tecnológica crescente|organização dos serviços de modo a evitar a duplicidade de meios e de fins|descentralização político-administrativa, com direção única em cada esfera|Art. 7º, X.
+M|org|G|A rede do SUS, executada diretamente ou com participação complementar privada, é organizada:|de forma regionalizada e hierarquizada em níveis de complexidade crescente|de forma centralizada e hierarquizada em níveis de complexidade decrescente|de forma regionalizada, sem hierarquia entre os níveis de complexidade|de forma municipalizada, com redes independentes e sem referência regional|de forma setorial, por categorias de usuários e tipos de vínculo contributivo|Art. 8º.
+M|org|F|Os serviços privados contratados pelo SUS, quanto aos princípios do art. 7º:|devem obedecê-los tanto quanto os serviços públicos|obedecem apenas às cláusulas do contrato, regido pelas normas de direito privado|obedecem aos princípios de organização, ficando dispensados dos doutrinários|obedecem aos princípios somente quando forem entidades sem fins lucrativos|obedecem aos princípios nos atendimentos custeados por dotação federal|O caput do art. 7º alcança os contratados e conveniados.
+M|con|G|Segundo a Lei nº 8.080, o dever do Estado de garantir a saúde consiste em:|formular e executar políticas econômicas e sociais que reduzam riscos e assegurem acesso universal e igualitário|prestar assistência médica e hospitalar gratuita a toda pessoa que comprovar insuficiência de recursos|executar diretamente todos os serviços, vedada a participação de terceiros na execução|formular políticas de saúde, cabendo à sociedade a execução das ações e dos serviços|assegurar tratamento aos doentes, ficando a redução de riscos a cargo de outros setores|Art. 2º, § 1º.
+M|con|F|São fatores que a Lei nº 8.080 aponta como determinantes e condicionantes da saúde:|alimentação, moradia, saneamento, trabalho, renda, educação, atividade física, transporte e lazer|alimentação, moradia, saneamento e trabalho, excluídos a renda, a educação, o transporte e o lazer|hereditariedade, idade, sexo e acesso a serviços médicos, excluídas as condições sociais|saneamento, meio ambiente e vigilância, excluídos a atividade física e o transporte|renda, escolaridade e vínculo previdenciário, além do acesso a planos de assistência|Art. 3º. Lista ampla, ligada ao conceito ampliado de saúde.
+M|con|V|Não integra o SUS, nos termos do art. 4º da Lei nº 8.080:|a operadora de plano privado sem contrato ou convênio com o poder público|o hemocentro estadual mantido pelo poder público para coleta e distribuição de sangue|o laboratório privado que presta serviços ao SUS mediante contrato de direito público|a fundação pública que produz imunobiológicos para o programa de vacinação|o hospital filantrópico conveniado que atende usuários em caráter complementar|O SUS é público; o privado participa de forma complementar, por contrato ou convênio.
+M|con|R|A vigilância sanitária é definida como o conjunto de ações capaz de:|eliminar, diminuir ou prevenir riscos e intervir em problemas do meio ambiente, da produção de bens e da prestação de serviços|monitorar e detectar qualquer mudança nos fatores determinantes e condicionantes da saúde individual e coletiva|promover a assistência terapêutica integral aos portadores de doenças transmissíveis|assegurar a saúde dos trabalhadores submetidos aos riscos das condições de trabalho|acompanhar o estado nutricional e orientar a alimentação dos grupos vulneráveis|A alternativa sobre detectar mudanças é a definição de vigilância EPIDEMIOLÓGICA.
 M|con|G|Uma equipe nota aumento de casos de dengue em um bairro, investiga e recomenda medidas de controle. Trata-se de ação típica de:|vigilância epidemiológica|vigilância sanitária|saúde do trabalhador|assistência farmacêutica|política de sangue|Conhecer, detectar e prevenir mudanças nos determinantes para controlar doenças (art. 6º, § 2º).
 M|con|F|A interdição de um lote de alimento contaminado que circula no comércio é ação característica da:|vigilância sanitária|vigilância epidemiológica|assistência terapêutica|ordenação de recursos humanos|saúde bucal|Intervém sobre a produção e circulação de bens.
-M|con|V|O campo de atuação do SUS inclui expressamente:|a execução de ações de assistência terapêutica integral, inclusive farmacêutica|a concessão de auxílio por incapacidade|o pagamento do seguro-desemprego|a gestão do FGTS|a fiscalização do imposto de renda|Art. 6º, I, d. Benefícios pertencem à previdência e ao trabalho.
-M|con|G|É objetivo do SUS previsto no art. 5º da Lei nº 8.080:|identificar e divulgar os fatores condicionantes e determinantes da saúde|arrecadar contribuições sociais|regular planos de previdência|fixar a política monetária|julgar litígios médicos|Art. 5º, I.
-C|dou|Universalidade significa que o acesso deve ser garantido em todos os níveis de assistência.|1|Art. 7º, I.
-C|dou|A igualdade da assistência, na lei, admite privilégios para quem contribui com mais impostos.|0|Sem preconceitos ou privilégios de qualquer espécie.
-C|dou|O termo equidade é o que consta literalmente no inciso IV do art. 7º, no lugar de igualdade.|0|A lei diz “igualdade da assistência à saúde”.
-C|dou|A integralidade considera as necessidades de cada caso em todos os níveis de complexidade.|1|Art. 7º, II.
-C|dou|O direito à informação sobre a própria saúde é assegurado às pessoas assistidas.|1|Art. 7º, V.
-C|dou|A preservação da autonomia autoriza o profissional a decidir sozinho, sem ouvir o paciente.|0|A autonomia é do paciente, não do profissional.
-C|dou|A equidade é compatível com a priorização de grupos em situação de maior vulnerabilidade.|1|É sua aplicação direta.
-C|dou|A universalidade impede a existência de qualquer critério de prioridade em filas.|0|Critérios de risco organizam o acesso sem negá-lo.
-C|dou|A proteção integral dos direitos humanos dos usuários, com atenção a maus-tratos contra crianças e adolescentes, está entre os princípios do art. 7º.|1|Inciso XV, incluído em 2023.
-C|dou|A integralidade restringe-se ao conjunto de ações curativas de alta complexidade.|0|Inclui prevenção e todos os níveis.
-C|dou|A atenção humanizada foi criada como princípio pela própria redação original da lei, em 1990.|0|Entrou em 2025, pela Lei nº 15.126.
-C|dou|O SUS admite discriminação no acesso com base na condição social, desde que haja fila.|0|Vedados preconceitos e privilégios.
-C|dou|A oferta apenas de consultas, sem possibilidade de exames e tratamento necessários, compromete a integralidade.|1|Falta a continuidade do cuidado.
-C|org|A descentralização do SUS tem direção única em cada esfera de governo.|1|Art. 7º, IX.
-C|org|Hierarquização significa que as secretarias municipais são subordinadas administrativamente à estadual.|0|Refere-se a níveis de complexidade dos serviços, não a chefia entre entes.
-C|org|A regionalização permite organizar serviços que ultrapassam a capacidade de um único município.|1|Junta municípios em rede.
-C|org|A Lei nº 8.080 dá ênfase à descentralização dos serviços para os Estados.|0|Ênfase nos MUNICÍPIOS.
-C|org|No âmbito da União, a direção do SUS cabe ao Conselho Nacional de Saúde.|0|Cabe ao Ministério da Saúde.
-C|org|A direção única aplica-se aos consórcios administrativos intermunicipais.|1|Art. 10, § 1º.
-C|org|A participação da comunidade é um dos princípios listados no art. 7º.|1|Inciso VIII.
-C|org|As Comissões Intergestores Bipartite e Tripartite são foros de negociação e pactuação entre gestores.|1|Art. 14-A.
-C|org|Representantes de usuários têm assento obrigatório na Comissão Intergestores Tripartite.|0|É foro de gestores; usuários estão nos conselhos e conferências.
-C|org|As decisões das comissões intergestores sobre aspectos operacionais devem observar os planos de saúde aprovados pelos conselhos.|1|Art. 14-A, parágrafo único, I.
-C|org|Definir diretrizes sobre regiões de saúde, referência e contrarreferência está entre os objetivos das comissões intergestores.|1|Art. 14-A, parágrafo único, III.
-C|org|As comissões intersetoriais nacionais são subordinadas ao Conselho Nacional de Saúde.|1|Art. 12.
-C|org|Saneamento, meio ambiente e saúde do trabalhador são temas fora do alcance das comissões intersetoriais.|0|Estão na lista do art. 13.
-C|org|A conjugação de recursos da União, Estados, DF e Municípios é princípio voltado à prestação da assistência.|1|Art. 7º, XI.
-C|org|A regionalização elimina a necessidade de direção em cada esfera.|0|As duas convivem.
-C|org|A atenção básica deve funcionar como porta de entrada preferencial para organizar o fluxo na rede.|1|Lógica da hierarquização.
-C|org|O Conass representa os secretários municipais de saúde.|0|Representa os estaduais; municipais é o Conasems.
-C|org|Participação da comunidade significa que cada usuário aprova individualmente o orçamento da saúde.|0|Dá-se por instâncias colegiadas: conselhos e conferências.
-C|org|A resolutividade exige que todo caso seja encaminhado ao nível de maior complexidade.|0|O ideal é resolver no nível adequado.
-C|org|A descentralização concentra na União a execução direta da maior parte dos serviços.|0|Desloca a execução para os municípios.
-C|con|A saúde é um direito fundamental do ser humano, devendo o Estado prover as condições para seu exercício.|1|Art. 2º.
-C|con|O dever do Estado com a saúde exclui o das pessoas, da família, das empresas e da sociedade.|0|Não exclui.
-C|con|Os níveis de saúde expressam a organização social e econômica do país.|1|Art. 3º.
-C|con|As ações destinadas a garantir bem-estar físico, mental e social dizem respeito à saúde.|1|Art. 3º, parágrafo único.
-C|con|A iniciativa privada participa do SUS em caráter principal e o poder público, em caráter complementar.|0|É o inverso.
-C|con|Instituições públicas de pesquisa e produção de medicamentos estão incluídas no SUS.|1|Art. 4º, § 1º.
-C|con|A saúde bucal integra o campo de atuação do SUS.|1|Art. 6º, I, incluída expressamente em 2023.
-C|con|A saúde do trabalhador limita-se ao tratamento após o acidente, sem vigilância dos riscos.|0|Inclui promoção, proteção, recuperação e reabilitação, com vigilância.
-C|con|A formulação da política de sangue e hemoderivados está no campo de atuação do SUS.|1|Art. 6º.
-C|con|A vigilância nutricional e a orientação alimentar estão fora do campo do SUS.|0|Estão no art. 6º.
-C|con|A ordenação da formação de recursos humanos na área de saúde integra o campo de atuação do SUS.|1|Art. 6º, III.
-C|con|Vigilância epidemiológica e vigilância sanitária têm definições legais idênticas.|0|Uma foca determinantes e doenças; outra, riscos de bens, serviços e ambiente.
-C|con|A Lei nº 15.471/2026 incluiu no campo de atuação do SUS a promoção do desenvolvimento e da inovação do Complexo Econômico-Industrial da Saúde.|1|Nova alínea no art. 6º, I.
-C|con|O saneamento básico é executado exclusivamente pelo SUS.|0|O SUS participa da formulação e da execução.
-C|con|A política de saúde deve voltar-se também à redução de riscos, e não só à cura.|1|Art. 2º, § 1º.
-C|con|O estímulo ao autocuidado responsável foi incluído entre os objetivos do SUS em 2026.|1|Lei nº 15.571/2026, no art. 5º, III.
-C|con|O SUS é composto unicamente por órgãos da administração direta.|0|Inclui administração indireta e fundações mantidas pelo poder público.
-C|con|A assistência por ações de promoção, proteção e recuperação deve integrar atividades assistenciais e preventivas.|1|Art. 5º, III.
-C|con|A colaboração na proteção do meio ambiente, inclusive o do trabalho, está no campo do SUS.|1|Art. 6º.
-M|dou|V|Um hospital do SUS oferece quarto melhor e passa à frente na fila quem faz doação ao estabelecimento. A prática viola:|a igualdade da assistência, sem preconceitos ou privilégios de qualquer espécie|a hierarquização|a regionalização|a direção única|a integração com o saneamento|Art. 7º, IV.
-M|dou|G|Sobre equidade e igualdade no SUS, assinale a correta:|dar atenção diferenciada conforme a necessidade pode ser o caminho para reduzir desigualdades|equidade é oferecer a mesma quantidade de serviços a cada pessoa|igualdade autoriza privilégios a contribuintes|equidade restringe o SUS aos pobres|os dois termos autorizam cobrança diferenciada|Equidade não exclui ninguém; ajusta a resposta à necessidade.
-M|org|F|Assinale a alternativa que contém apenas princípios organizativos do SUS:|descentralização, regionalização e hierarquização|universalidade, equidade e integralidade|universalidade, descentralização e equidade|integralidade, regionalização e autonomia|equidade, hierarquização e informação|Misturar doutrinário com organizativo é o erro mais cobrado.
+M|con|V|O campo de atuação do SUS inclui expressamente:|a execução de ações de assistência terapêutica integral, inclusive farmacêutica|a execução direta, com exclusividade, de todas as obras de saneamento básico do país|a concessão de benefícios previdenciários por incapacidade ao segurado adoecido|o financiamento de planos privados de assistência para os servidores públicos|o julgamento das infrações éticas cometidas pelos profissionais de saúde da rede|Art. 6º, I, d. Benefícios pertencem à previdência e ao trabalho.
+M|con|G|É objetivo do SUS previsto no art. 5º da Lei nº 8.080:|identificar e divulgar os fatores condicionantes e determinantes da saúde|executar privativamente a política de desenvolvimento científico e tecnológico|administrar o regime de previdência e as aposentadorias por incapacidade|garantir assistência exclusivamente curativa aos grupos de maior vulnerabilidade|regular as mensalidades e a cobertura dos planos privados de assistência à saúde|Art. 5º, I.
+C|dou|A universalidade de acesso abrange todos os níveis de assistência, e não somente a atenção básica.|1|Art. 7º, I.
+C|dou|A igualdade da assistência admite tratamento privilegiado desde que não haja preconceito.|0|Veda preconceitos ou privilégios de qualquer espécie.
+C|dou|No rol do art. 7º, a expressão literal é igualdade da assistência, sendo a equidade construção doutrinária associada a ela.|1|Inciso IV.
+C|dou|A integralidade é definida como conjunto contínuo das ações preventivas e curativas, exigidas para cada caso em todos os níveis.|1|Art. 7º, II.
+C|dou|O direito à informação previsto entre os princípios refere-se apenas a dados estatísticos, não à saúde do próprio assistido.|0|Abrange a própria saúde da pessoa assistida.
+C|dou|A preservação da autonomia diz respeito à defesa da integridade física e moral das pessoas.|1|Art. 7º, III.
+C|dou|A priorização de grupos vulneráveis contraria a universalidade, pois cria acesso diferenciado.|0|É compatível com a equidade.
+C|dou|A universalidade é compatível com a classificação de risco para ordenar o atendimento.|1|Prioridade não nega o acesso.
+C|dou|A organização de atendimento especializado para vítimas de violência doméstica consta entre os princípios do art. 7º.|1|Previsão expressa.
+C|dou|A integralidade se esgota em cada atendimento isolado, sem exigir continuidade do cuidado.|0|É um conjunto articulado e contínuo.
+C|dou|A atenção humanizada integra o art. 7º desde a redação original de 1990.|0|Incluída por lei recente.
+C|dou|O uso da epidemiologia para estabelecer prioridades é um dos princípios do art. 7º.|1|Inciso VII.
+C|dou|A capacidade de resolução é exigida apenas dos serviços de alta complexidade.|0|Em todos os níveis de assistência.
+C|org|A direção única do SUS é exercida, na União, pelo Ministério da Saúde.|1|Art. 9º, I.
+C|org|A hierarquização estabelece subordinação funcional do secretário municipal ao estadual.|0|Trata de níveis de complexidade.
+C|org|A regionalização pressupõe articulação entre gestores para oferecer o que um município sozinho não alcança.|1|Organização regional.
+C|org|A descentralização da Lei nº 8.080 dá ênfase igual a Estados e Municípios, sem preferência.|0|Ênfase nos municípios.
+C|org|Na União, a direção única do SUS é exercida pela Comissão Intergestores Tripartite.|0|É o Ministério da Saúde.
+C|org|Nos consórcios intermunicipais, cada município mantém direção própria e concorrente sobre o serviço consorciado.|0|Aplica-se a direção única.
+C|org|A participação da comunidade figura na Constituição como diretriz e na Lei nº 8.080 como princípio.|1|Art. 198 e art. 7º.
+C|org|Cabe às comissões intergestores pactuar aspectos operacionais da gestão compartilhada do SUS.|1|Art. 14-A.
+C|org|A CIT é composta paritariamente por gestores e representantes dos usuários.|0|Só gestores.
+C|org|As pactuações das comissões intergestores prevalecem sobre os planos de saúde aprovados pelos conselhos.|0|Devem observá-los.
+C|org|As comissões intergestores podem definir diretrizes para a integração de ações entre os entes em redes de atenção.|1|Objetivo legal.
+C|org|As comissões intersetoriais têm a finalidade de articular políticas cuja execução envolve áreas fora do SUS.|1|Art. 12.
+C|org|A recursos humanos e ciência e tecnologia não há previsão de comissão intersetorial.|0|Estão entre as atividades do art. 13.
+C|org|A conjugação de recursos das três esferas alcança recursos financeiros, tecnológicos, materiais e humanos.|1|Art. 7º, XI.
+C|org|A regionalização substitui a direção única por uma direção regional autônoma.|0|A direção única permanece.
+C|org|A hierarquização organiza o fluxo por níveis de complexidade, com referência e contrarreferência.|1|Organização da rede.
+C|org|Os Cosems são vinculados institucionalmente ao Conass.|0|Ao Conasems.
+C|org|A participação da comunidade na gestão do SUS se dá, entre outras formas, por instâncias colegiadas.|1|Lei nº 8.142.
+C|org|A resolutividade impõe que o usuário seja atendido, de início, no serviço de maior densidade tecnológica.|0|Resolver no nível adequado.
+C|org|A descentralização político-administrativa retira da União qualquer atribuição normativa.|0|A União segue normatizando e coordenando.
+C|con|As condições para o pleno exercício do direito à saúde devem ser providas pelo Estado.|1|Art. 2º.
+C|con|O dever do Estado afasta a responsabilidade das empresas quanto à saúde.|0|Não exclui.
+C|con|A lei reconhece que os níveis de saúde expressam a organização social e econômica do País.|1|Art. 3º.
+C|con|Dizem respeito à saúde as ações que se destinam a garantir às pessoas condições de bem-estar físico, mental e social.|1|Art. 3º, parágrafo único.
+C|con|A iniciativa privada pode participar do SUS em caráter complementar.|1|Art. 4º, § 2º.
+C|con|Instituições públicas de controle de qualidade e produção de insumos estão fora do conjunto que constitui o SUS.|0|Estão incluídas.
+C|con|O campo de atuação do SUS abrange a assistência terapêutica integral, mas não a farmacêutica.|0|Inclui a farmacêutica.
+C|con|A saúde do trabalhador abrange promoção, proteção, recuperação e reabilitação dos submetidos a riscos do trabalho.|1|Art. 6º, § 3º.
+C|con|A política de sangue e hemoderivados é formulada fora do SUS, cabendo a este apenas executá-la.|0|A formulação está no campo do SUS.
+C|con|A vigilância nutricional e a orientação alimentar integram o campo de atuação do SUS.|1|Art. 6º.
+C|con|Cabe ao SUS ordenar a formação de recursos humanos na área de saúde.|1|Art. 6º, III.
+C|con|A vigilância epidemiológica trata dos riscos na produção e circulação de bens, enquanto a sanitária acompanha a ocorrência de doenças.|0|As definições estão invertidas.
+C|con|A Lei nº 15.471/2026 atribuiu ao SUS a promoção do desenvolvimento do Complexo Econômico-Industrial da Saúde.|1|Inclusão recente.
+C|con|Quanto ao saneamento básico, o SUS participa da formulação da política e da execução das ações.|1|Art. 6º, II.
+C|con|Os objetivos do SUS abrangem a formulação de política destinada a promover condições nos campos econômico e social.|1|Art. 5º, II.
+C|con|O incremento do desenvolvimento científico e tecnológico é estranho ao campo de atuação do SUS.|0|Está no art. 6º.
+C|con|Serviços de saúde de fundações mantidas pelo poder público não integram o SUS.|0|Integram.
+C|con|A assistência às pessoas pelo SUS realiza de forma integrada as ações assistenciais e as preventivas.|1|Art. 5º, III.
+C|con|A participação na normatização e fiscalização de procedimentos e produtos de interesse para a saúde cabe ao SUS.|1|Campo de atuação.
+M|dou|V|Um hospital do SUS oferece quarto melhor e passa à frente na fila quem faz doação ao estabelecimento. A prática viola:|a igualdade da assistência, sem preconceitos ou privilégios de qualquer espécie|a integralidade de assistência, entendida como atendimento em todos os níveis de complexidade|a descentralização político-administrativa, com direção única em cada esfera|a resolutividade dos serviços, em todos os níveis de assistência ofertados|o direito à informação das pessoas assistidas sobre a sua própria saúde|Art. 7º, IV.
+M|dou|G|Sobre equidade e igualdade no SUS, assinale a correta:|dar atenção diferenciada conforme a necessidade pode ser o caminho para reduzir desigualdades|equidade e igualdade são vedadas sempre que resultam em algum tipo de prioridade na fila de atendimento|a igualdade impõe quantidade idêntica de serviços, qualquer que seja a necessidade|a equidade autoriza restringir o acesso de quem dispõe de renda ou de plano privado|a equidade substituiu a igualdade no texto do art. 7º por alteração recente da lei|Equidade não exclui ninguém; ajusta a resposta à necessidade.
+M|org|F|Assinale a alternativa que contém apenas princípios organizativos do SUS:|descentralização, regionalização e hierarquização|universalidade, integralidade e igualdade|descentralização, universalidade e equidade|hierarquização, integralidade e autonomia|regionalização, igualdade e direito à informação|Misturar doutrinário com organizativo é o erro mais cobrado.
 M|org|R|Um secretário municipal e um secretário estadual precisam pactuar o fluxo de pacientes entre municípios do mesmo Estado. O foro próprio é a:|Comissão Intergestores Bipartite|Comissão Intergestores Tripartite|Conferência Nacional de Saúde|comissão intersetorial do CNS|Câmara Municipal|Bipartite: Estado e municípios.
-M|con|V|Assinale a ação que corresponde à saúde do trabalhador, na Lei nº 8.080:|informar sindicatos e empresas sobre riscos de acidentes e doenças do trabalho|conceder benefício por incapacidade|julgar ação trabalhista|fiscalizar o pagamento de horas extras|recolher contribuição sindical|A lei inclui informação ao trabalhador, sindicato e empresa sobre os riscos.
-M|con|G|Um fiscal verifica a água envasada vendida no município e o teor nutricional de um alimento. A base no campo de atuação do SUS é a:|fiscalização e inspeção de alimentos, água e bebidas para consumo humano|política de sangue e hemoderivados|ordenação de recursos humanos|assistência terapêutica integral|direção única|Art. 6º.
-M|con|F|O controle de substâncias psicoativas, tóxicas e radioativas, pelo SUS, abrange, nos termos da lei:|a participação no controle e na fiscalização de produção, transporte, guarda e utilização|apenas a repressão policial|somente a concessão de patentes|exclusivamente o tratamento de dependentes|nenhuma atividade, por ser matéria penal|O verbo é participar do controle e da fiscalização.
+M|con|V|Assinale a ação que corresponde à saúde do trabalhador, na Lei nº 8.080:|informar sindicatos e empresas sobre riscos de acidentes e doenças do trabalho|conceder ao trabalhador o benefício por incapacidade decorrente de acidente ou de doença do trabalho|julgar a responsabilidade do empregador pelos danos à saúde do empregado|restringir a assistência ao trabalhador com vínculo formal e contribuição|delegar às empresas a normatização dos serviços de saúde do trabalhador|A lei inclui informação ao trabalhador, sindicato e empresa sobre os riscos.
+M|con|G|Um fiscal verifica a água envasada vendida no município e o teor nutricional de um alimento. A base no campo de atuação do SUS é a:|fiscalização e inspeção de alimentos, água e bebidas para consumo humano|vigilância epidemiológica de doenças transmitidas por alimentos contaminados|vigilância nutricional e orientação alimentar dirigida aos consumidores locais|saúde do trabalhador das indústrias de alimentos e de envase de água|ordenação da formação de recursos humanos que atuam na área de alimentação|Art. 6º.
+M|con|F|O controle de substâncias psicoativas, tóxicas e radioativas, pelo SUS, abrange, nos termos da lei:|a participação no controle e na fiscalização de produção, transporte, guarda e utilização|o controle exclusivo da produção, vedada a atuação de outros órgãos federais|a repressão ao tráfico e a investigação criminal das substâncias ilícitas|a fiscalização do consumo pessoal, sem alcançar o transporte e a guarda|a produção estatal obrigatória de todas as substâncias psicoativas utilizadas nos serviços de saúde|O verbo é participar do controle e da fiscalização.
 M|dou|R|Uma campanha oferece vacina a todos, acompanhamento de doentes crônicos e reabilitação, sem fragmentar o cuidado. A banca pede o princípio que responde a “atender a pessoa como um todo”:|integralidade|universalidade|equidade|descentralização|complementaridade|Universalidade é QUEM; integralidade é O QUÊ; equidade é COMO priorizar.
-C|dou|A universalidade diz respeito a quem tem acesso; a integralidade, à abrangência do cuidado.|1|Distinção central.
-C|dou|A equidade justifica excluir do SUS quem possui plano de saúde.|0|Todos continuam com direito.
-C|org|A hierarquização organiza os serviços por níveis de complexidade tecnológica crescente.|1|Art. 8º.
-C|org|A existência de secretaria municipal de saúde é incompatível com a participação do município em consórcio.|0|O consórcio é permitido, respeitada a direção única.
-C|con|A formulação e execução da política de medicamentos, equipamentos e imunobiológicos está no campo de atuação do SUS.|1|Art. 6º.
-C|con|Os condicionantes da saúde limitam-se aos serviços médicos disponíveis.|0|Incluem condições sociais e econômicas.
-C|org|A decisão sobre prioridades no SUS dispensa dados epidemiológicos quando há pressão política local.|0|A epidemiologia orienta prioridades e recursos.
-C|dou|A integralidade exige articulação contínua entre os diferentes serviços, e não atendimentos isolados.|1|Conjunto articulado e contínuo.
+C|dou|A universalidade responde a quem é atendido, e a equidade, a como distribuir a atenção conforme necessidades.|1|Distinção doutrinária.
+C|dou|Por equidade, o usuário de plano privado pode ter o acesso ao SUS negado.|0|O acesso é universal.
+C|org|A hierarquização é compatível com a direção única em cada esfera de governo.|1|São organizativos.
+C|org|O município que integra consórcio transfere a ele a direção municipal do SUS em todas as matérias.|0|O consórcio soma ações específicas.
+C|con|A formulação da política de medicamentos e imunobiológicos, com participação na produção, integra o campo do SUS.|1|Art. 6º, VI.
+C|con|Determinantes como moradia e renda são mencionados na lei apenas para fins estatísticos, sem relação com os níveis de saúde.|0|São condicionantes da saúde.
+C|org|A alocação de recursos com base na epidemiologia é facultativa quando houver consenso no conselho.|0|É princípio do sistema.
+C|dou|A integralidade envolve ações individuais e coletivas, e não apenas o atendimento clínico.|1|Art. 7º, II.
 `);
+TOPICOS[402].chave+='3';
 
 ;
 DIFICIL(403,`
-M|com|G|Um surto de doença desconhecida escapa ao controle da secretaria estadual e ameaça espalhar-se pelo país. Pela Lei nº 8.080, a União:|pode executar ações de vigilância epidemiológica e sanitária nessas circunstâncias especiais|só pode repassar recursos, sem executar ações|depende de autorização de cada câmara municipal|deve transferir a execução à iniciativa privada|só atua após decisão judicial|Art. 16, § 1º: agravos inusitados com risco de disseminação nacional.
-M|com|F|A execução da vigilância sanitária de portos, aeroportos e fronteiras:|compete à direção nacional, podendo ser complementada por Estados, DF e Municípios|é exclusiva do município onde fica o porto|compete apenas ao Estado litorâneo|é vedada aos demais entes em qualquer hipótese|cabe à iniciativa privada concessionária|Art. 16, VII. Atenção ao “podendo ser complementada”.
-M|com|R|Compete à direção nacional do SUS estabelecer:|o Sistema Nacional de Auditoria e coordenar a avaliação técnica e financeira do SUS|os consórcios administrativos intermunicipais|os distritos sanitários de cada município|a gestão direta de todas as unidades básicas|o plano de saúde de cada cidade|Art. 16, XIX.
-M|com|V|É atribuição da direção nacional, quanto ao sangue:|normatizar e coordenar nacionalmente o Sistema Nacional de Sangue, Componentes e Derivados|gerir apenas os hemocentros municipais|autorizar a comercialização de sangue|delegar a política de sangue a entidades privadas|fiscalizar somente os doadores|Art. 16, XVI. Gerir hemocentros aparece na esfera municipal.
-M|com|G|Uma secretaria estadual constata que um município pequeno não consegue realizar certo serviço essencial. A lei permite que o Estado:|preste apoio técnico e financeiro e execute supletivamente a ação|extinga a secretaria municipal|assuma definitivamente toda a saúde do município|aguarde a atuação exclusiva da União|suspenda os repasses até a adequação|Art. 17, III: supletivamente.
+M|com|G|Um surto de doença desconhecida escapa ao controle da secretaria estadual e ameaça espalhar-se pelo país. Pela Lei nº 8.080, a União:|pode executar ações de vigilância epidemiológica e sanitária nessas circunstâncias especiais|somente pode agir após requerimento do governador e decretação de intervenção federal|pode apenas repassar recursos financeiros, vedada a execução direta de ações no território estadual|deve aguardar pactuação na CIB antes de adotar qualquer medida de vigilância|pode assumir a direção municipal do SUS por prazo indeterminado, por decisão própria|Art. 16, § 1º: agravos inusitados com risco de disseminação nacional.
+M|com|F|A execução da vigilância sanitária de portos, aeroportos e fronteiras:|compete à direção nacional, podendo ser complementada por Estados, DF e Municípios|compete privativamente à direção estadual do ente em que se localiza o porto|compete à direção municipal do porto, com apoio técnico e financeiro da direção nacional|compete à direção nacional, vedada a complementação pelos demais entes|compete conjuntamente aos conselhos de saúde dos municípios de fronteira|Art. 16, VII. Atenção ao “podendo ser complementada”.
+M|com|R|Compete à direção nacional do SUS estabelecer:|o Sistema Nacional de Auditoria e coordenar a avaliação técnica e financeira do SUS|o regime próprio de previdência dos profissionais de saúde que atuam em toda a rede pública|o sistema de auditoria restrito aos contratos firmados pelos municípios|os conselhos municipais de saúde e coordenar a eleição de seus membros|o tribunal de contas especializado nas despesas com ações de saúde|Art. 16, XIX.
+M|com|V|É atribuição da direção nacional, quanto ao sangue:|normatizar e coordenar nacionalmente o Sistema Nacional de Sangue, Componentes e Derivados|coordenar apenas os hemocentros federais, sem editar normas aplicáveis aos estaduais e municipais|executar diretamente a coleta de sangue em todos os municípios do país|delegar aos conselhos profissionais a normatização da rede hemoterápica|autorizar a remuneração de doadores em caso de desabastecimento|Art. 16, XVI. Gerir hemocentros aparece na esfera municipal.
+M|com|G|Uma secretaria estadual constata que um município pequeno não consegue realizar certo serviço essencial. A lei permite que o Estado:|preste apoio técnico e financeiro e execute supletivamente a ação|intervenha no município e extinga a secretaria municipal de saúde|transfira o serviço à União, sem participar de sua execução|aguarde que o município firme consórcio antes de qualquer apoio|assuma de modo definitivo toda a gestão municipal do sistema|Art. 17, III: supletivamente.
 M|com|F|Promover a descentralização para os Municípios dos serviços e das ações de saúde é competência expressa da direção:|estadual|nacional apenas|municipal|do Conselho de Saúde|da CIT|Art. 17, I. A nacional promove a descentralização para Estados e Municípios (art. 16, XV); a questão fala só em Municípios.
 M|com|R|Acompanhar, avaliar e divulgar os indicadores de morbidade e mortalidade no âmbito da unidade federada é atribuição da direção:|estadual|municipal|nacional|dos consórcios|do Ministério Público|Art. 17, XIV.
 M|com|V|Coordenar a rede estadual de laboratórios de saúde pública e hemocentros compete à direção:|estadual|municipal|federal|privada contratada|do Conselho Nacional de Saúde|Art. 17, X. Ao município cabe GERIR laboratórios públicos e hemocentros.
-M|com|G|Uma prefeitura vai contratar clínica privada para exames que a rede própria não cobre. A celebração do contrato e a avaliação de sua execução competem:|à direção municipal do SUS, observado o art. 26|exclusivamente ao Ministério da Saúde|à Assembleia Legislativa|à própria clínica, por autoavaliação|ao Conselho Federal de Medicina|Art. 18, X.
-M|com|F|Entre as ações que a direção municipal EXECUTA, segundo o art. 18, IV, estão:|vigilância epidemiológica e sanitária, alimentação e nutrição, saneamento básico, saúde do trabalhador e saúde bucal|apenas vigilância de fronteiras e sangue|somente alta complexidade de referência nacional|auditoria nacional e planejamento estratégico nacional|regulação dos planos privados|A saúde bucal entrou na lista em 2023.
+M|com|G|Uma prefeitura vai contratar clínica privada para exames que a rede própria não cobre. A celebração do contrato e a avaliação de sua execução competem:|à direção municipal do SUS, observado o art. 26|à direção estadual, por envolver entidade privada no sistema|ao Conselho Municipal de Saúde, que celebra e fiscaliza o contrato|à direção nacional, que assina todos os contratos complementares|à Comissão Intergestores Bipartite, por maioria dos gestores|Art. 18, X.
+M|com|F|Entre as ações que a direção municipal EXECUTA, segundo o art. 18, IV, estão:|vigilância epidemiológica e sanitária, alimentação e nutrição, saneamento básico, saúde do trabalhador e saúde bucal|transplantes, sangue e hemoderivados, portos, aeroportos e fronteiras|política de ciência e tecnologia, auditoria nacional e redes de alta complexidade|vigilância de fronteiras, laboratórios de referência nacional e imunobiológicos|regulação de planos privados, previdência do servidor e assistência social|A saúde bucal entrou na lista em 2023.
 M|com|R|Ao Distrito Federal competem, na saúde:|as atribuições reservadas aos Estados e aos Municípios|somente as atribuições municipais|somente as atribuições estaduais|as atribuições da União, por sediá-la|atribuições definidas apenas por decreto federal|Art. 19.
-M|com|V|Em uma epidemia, o gestor requisita leitos de um hospital privado. Conforme a lei, a requisição é:|possível para necessidades urgentes e transitórias, assegurada justa indenização|vedada em qualquer hipótese|possível sem qualquer indenização|exclusiva do Poder Judiciário|possível apenas contra entidades filantrópicas|Art. 15, XIII. É atribuição comum aos entes.
-M|com|G|É atribuição COMUM à União, aos Estados, ao DF e aos Municípios:|elaborar e atualizar periodicamente o plano de saúde|executar a vigilância de fronteiras com exclusividade|coordenar o sistema nacional de sangue|fixar os valores nacionais de remuneração dos serviços|identificar os serviços de referência nacional|Art. 15. As demais são próprias da União.
+M|com|V|Em uma epidemia, o gestor requisita leitos de um hospital privado. Conforme a lei, a requisição é:|possível para necessidades urgentes e transitórias, assegurada justa indenização|vedada, pois o direito de propriedade privada afasta qualquer requisição feita pelo gestor de saúde|possível, sem indenização, por tratar-se de calamidade em saúde pública|possível somente pela União e mediante prévia desapropriação do hospital|possível apenas se o hospital já for contratado ou conveniado ao SUS|Art. 15, XIII. É atribuição comum aos entes.
+M|com|G|É atribuição COMUM à União, aos Estados, ao DF e aos Municípios:|elaborar e atualizar periodicamente o plano de saúde|coordenar o Sistema Nacional de Sangue, Componentes e Derivados|executar a vigilância sanitária de portos, aeroportos e fronteiras|estabelecer o Sistema Nacional de Auditoria e a avaliação financeira|gerir os sistemas públicos de alta complexidade de referência nacional|Art. 15. As demais são próprias da União.
 M|com|F|Identificar estabelecimentos hospitalares de referência e gerir sistemas públicos de alta complexidade, de referência estadual e regional, compete à direção:|estadual|municipal|nacional|dos conselhos locais|das comissões intersetoriais|Art. 17, IX.
 M|com|R|Definir critérios, parâmetros e métodos para o controle da qualidade sanitária de produtos e substâncias cabe à direção:|nacional|municipal|estadual, com exclusividade|dos consórcios|das entidades contratadas|Art. 16, VIII. Estados fazem isso apenas em caráter suplementar.
-M|com|V|Quanto às agressões ao meio ambiente com repercussão na saúde, à direção municipal cabe:|colaborar na fiscalização e atuar junto aos órgãos competentes para controlá-las|julgar e aplicar penas criminais|abster-se, por ser tema ambiental|transferir o tema à iniciativa privada|legislar privativamente|Art. 18, VI.
-M|com|G|Estado e município discutem quem faz a política de insumos e equipamentos. Segundo a lei, ao município cabe:|dar execução, no âmbito municipal, à política de insumos e equipamentos para a saúde|formular com exclusividade a política nacional|proibir a produção estadual|fixar os preços de todos os medicamentos do país|registrar novos medicamentos|Art. 18, V: o verbo é dar execução.
+M|com|V|Quanto às agressões ao meio ambiente com repercussão na saúde, à direção municipal cabe:|colaborar na fiscalização e atuar junto aos órgãos competentes para controlá-las|legislar privativamente sobre o licenciamento ambiental de todas as atividades poluidoras locais|apenas comunicar o fato ao Ministério da Saúde, sem atuar localmente|interditar, por ato exclusivo, as atividades licenciadas por outros entes|delegar o controle das agressões às próprias empresas causadoras|Art. 18, VI.
+M|com|G|Estado e município discutem quem faz a política de insumos e equipamentos. Segundo a lei, ao município cabe:|dar execução, no âmbito municipal, à política de insumos e equipamentos para a saúde|formular a política nacional e coordenar a sua execução nos Estados|aguardar a execução pelo Estado, sem atuação própria na matéria|importar e registrar os insumos no município, dispensada a política definida pelas demais esferas|fiscalizar os gastos estaduais, por não lhe caber executar a política|Art. 18, V: o verbo é dar execução.
 M|com|F|Assinale a competência que NÃO é da direção municipal:|prestar cooperação técnica e financeira aos Estados|formar consórcios administrativos intermunicipais|gerir laboratórios públicos de saúde e hemocentros|controlar e fiscalizar procedimentos dos serviços privados|executar serviços de saúde bucal|Cooperação técnica e financeira a Estados é da União.
-M|ges|G|A rede pública de uma região é suficiente para a demanda, mas o gestor quer terceirizar os atendimentos a uma empresa. À luz do art. 24, a participação privada:|pressupõe insuficiência das disponibilidades para garantir a cobertura|é livre, a critério do gestor|é obrigatória em toda região|dispensa contrato|só exige aprovação do prestador|Primeiro a rede própria; o privado complementa.
-M|ges|F|A participação complementar de serviços privados no SUS deve ser formalizada:|mediante contrato ou convênio, observadas as normas de direito público|por acordo verbal em emergências|por contrato regido só pelo direito civil|por termo de doação|por portaria sem assinatura do prestador|Art. 24, parágrafo único.
-M|ges|R|Os critérios e valores para a remuneração de serviços privados no SUS são estabelecidos pela direção nacional e aprovados:|pelo Conselho Nacional de Saúde|pelo Congresso Nacional|pela CIB|pelos prestadores|pelo Tribunal de Contas|Art. 26.
-M|ges|V|O dono de um laboratório contratado pelo SUS foi convidado para ser diretor de departamento na secretaria de saúde. Ele:|não pode exercer a chefia, por ser vedado a proprietários e dirigentes de entidades contratadas|pode, se o laboratório for pequeno|pode, sem remuneração|pode, com aprovação do conselho|não pode apenas se o cargo for federal|Art. 26, § 4º.
-M|ges|G|Um hospital privado contratado alega que, por ser particular, não precisa seguir o princípio da igualdade no atendimento SUS. O argumento é:|improcedente: os contratados submetem-se às normas e aos princípios do SUS|procedente, pois vale apenas o contrato|procedente para filantrópicas|procedente se o hospital tiver capital estrangeiro|improcedente apenas em emergências|Art. 26, § 2º, e art. 7º.
-M|ges|F|Sobre a participação de capital estrangeiro na assistência à saúde, a Lei nº 8.080, após a Lei nº 13.097/2015:|admite a participação direta ou indireta em hipóteses que a própria lei enumera|proíbe sem qualquer exceção|libera apenas para planos odontológicos|exige que o capital seja de organismo da ONU|admite somente em hospitais públicos|Art. 23. A regra geral constitucional é a vedação com exceções legais.
-M|ges|R|O atendimento e a internação domiciliares no SUS só podem ser realizados:|por indicação médica, com expressa concordância do paciente e de sua família|por determinação administrativa, para liberar leitos|a pedido do hospital privado|sem equipe multidisciplinar|apenas para maiores de 80 anos|Art. 19-I, § 3º.
-M|ges|V|Segundo a redação atual da Lei nº 8.080, o direito da mulher a acompanhante:|vale em consultas, exames e procedimentos em unidades públicas ou privadas|limita-se ao trabalho de parto|existe apenas na rede pública|depende de autorização do médico em qualquer caso|vale somente para menores de idade|A Lei nº 14.737/2023 ampliou o art. 19-J.
-M|ges|G|O Subsistema de Atenção à Saúde Indígena:|integra o SUS, com os Distritos Sanitários Especiais Indígenas como base|é autônomo e separado do SUS|é gerido exclusivamente pelos municípios|depende de contribuição previdenciária|substitui o direito ao atendimento na rede geral|Arts. 19-A a 19-H.
-M|ges|F|A CIT e a CIB distinguem-se porque:|a CIT reúne as três esferas e a CIB reúne o Estado e seus municípios|a CIT é do controle social e a CIB, dos gestores|a CIB é nacional e a CIT, estadual|a CIT inclui usuários e a CIB, prestadores|ambas substituem os conselhos|São foros de gestores; não se confundem com conselhos.
-M|ges|R|Quando houver mais de uma entidade privada apta à participação complementar, têm preferência:|as filantrópicas e as sem fins lucrativos|as de maior capital|as estrangeiras|as que cobrarem taxa do usuário|as mais antigas, mesmo lucrativas|Art. 25.
-C|com|A direção nacional formula, avalia e apoia políticas de alimentação e nutrição.|1|Art. 16, I.
-C|com|A definição e coordenação das redes integradas de assistência de alta complexidade cabe à direção nacional.|1|Art. 16, III, a.
-C|com|A coordenação do sistema de vigilância epidemiológica é competência privativa dos municípios.|0|A direção nacional define e coordena o sistema.
-C|com|Compete à União prestar cooperação técnica e financeira a Estados, DF e Municípios.|1|Art. 16, XIII.
-C|com|A direção nacional identifica serviços estaduais e municipais de referência nacional.|1|Art. 16, XI.
-C|com|À direção nacional é vedado promover a descentralização para Estados e Municípios.|0|É sua atribuição (art. 16, XV).
-C|com|Elaborar o Planejamento Estratégico Nacional no SUS, em cooperação com os demais entes, cabe à União.|1|Art. 16, XVIII.
-C|com|A União só pode agir em vigilância sanitária nos municípios se houver intervenção federal decretada.|0|Basta a circunstância especial prevista no art. 16, § 1º.
-C|com|A direção estadual acompanha, controla e avalia as redes hierarquizadas do SUS.|1|Art. 17, II.
-C|com|A direção estadual coordena e, em caráter complementar, executa ações de vigilância epidemiológica.|1|Art. 17, IV.
-C|com|A execução de ações de saúde pelo Estado é a regra principal, cabendo ao município apenas executar supletivamente.|0|É o inverso: município executa; Estado atua supletivamente.
-C|com|O Estado colabora com a União na vigilância sanitária de portos, aeroportos e fronteiras.|1|Art. 17, XIII.
-C|com|A direção estadual pode formular normas em caráter suplementar sobre ações e serviços de saúde.|1|Art. 17, XI.
-C|com|Cabe à direção estadual participar da formulação da política e da execução de ações de saneamento básico.|1|Art. 17, VI.
-C|com|A direção municipal participa do planejamento da rede regionalizada em articulação com a direção estadual.|1|Art. 18, II.
-C|com|Gerir e executar os serviços públicos de saúde é atribuição da direção municipal.|1|Art. 18, I.
-C|com|O município é impedido de gerir laboratórios públicos de saúde.|0|Art. 18, VIII.
-C|com|A direção municipal pode normatizar complementarmente as ações de saúde em seu âmbito.|1|Art. 18, XII.
-C|com|Os consórcios administrativos intermunicipais são formados pela direção estadual em substituição aos municípios.|0|Quem forma são os municípios (art. 18, VII).
-C|com|Administrar os recursos orçamentários e financeiros destinados à saúde é atribuição comum aos entes.|1|Art. 15, II.
-C|com|A requisição de bens e serviços privados em epidemias é prerrogativa apenas da União.|0|É atribuição comum do art. 15.
-C|com|Definir as instâncias e mecanismos de controle, avaliação e fiscalização é atribuição comum.|1|Art. 15, I.
-C|com|A proposta orçamentária do SUS é elaborada somente pela União.|0|Cada ente elabora a sua.
-C|com|A direção nacional normatiza as relações entre o SUS e os serviços privados contratados.|1|Art. 16, XIV.
-C|com|Em caráter suplementar, o Estado pode formular e executar a política de insumos e equipamentos.|1|Art. 17, VIII.
-C|com|Ao município cabe participar da execução, controle e avaliação das condições e ambientes de trabalho.|1|Art. 18, III.
-C|com|Estabelecer normas e executar a vigilância de fronteiras é competência principal da direção municipal.|0|É da direção nacional.
-C|com|O Distrito Federal pode formar apenas atribuições estaduais, pois não se divide em municípios.|0|Acumula as duas.
-C|com|Promover a articulação com órgãos de fiscalização do exercício profissional é atribuição prevista para a direção nacional.|1|Art. 16, IX.
-C|com|A direção nacional participa da formulação da política de saneamento básico.|1|Art. 16, II, b.
-C|ges|A assistência à saúde é livre à iniciativa privada, observados os princípios éticos e as normas do SUS.|1|Arts. 21 e 22.
-C|ges|A participação complementar transforma o hospital privado em órgão público.|0|Continua privado, submetido ao contrato.
-C|ges|Entidades com fins lucrativos estão absolutamente impedidas de participar de forma complementar.|0|Podem, após a preferência das filantrópicas e sem fins lucrativos.
-C|ges|Os serviços contratados devem manter o equilíbrio econômico e financeiro do contrato, conforme a lei.|1|Art. 26, § 2º.
-C|ges|Os valores de remuneração dos serviços privados são fixados livremente por cada prestador.|0|São definidos pela direção nacional.
-C|ges|A vedação de chefia no SUS alcança proprietários, administradores e dirigentes de entidades contratadas.|1|Art. 26, § 4º.
-C|ges|As comissões intergestores são reconhecidas como foros de negociação e pactuação entre gestores.|1|Art. 14-A.
-C|ges|As pactuações da CIB podem contrariar os planos de saúde aprovados pelos conselhos.|0|Devem observá-los.
-C|ges|O Conasems é reconhecido como entidade representativa dos entes municipais.|1|Art. 14-B.
-C|ges|O atendimento domiciliar inclui procedimentos médicos, de enfermagem, fisioterapêuticos, psicológicos e de assistência social.|1|Art. 19-I, § 1º.
-C|ges|A internação domiciliar pode ser imposta mesmo contra a vontade da família.|0|Exige concordância.
-C|ges|Estados, Municípios e organizações não governamentais podem atuar complementarmente na saúde indígena.|1|Art. 19-E.
-C|ges|O atendimento à saúde indígena deve considerar a realidade local e as especificidades da cultura dos povos.|1|Art. 19-F.
-C|ges|O indígena perde o acesso à rede geral do SUS por ter subsistema próprio.|0|O subsistema é integrado ao SUS.
-C|ges|Na falta de instrumento formal, o gestor pode pagar regularmente serviços privados complementares.|0|Exige contrato ou convênio.
-C|ges|Os consórcios municipais devem observar a direção única.|1|Art. 10, § 1º.
-C|ges|A insuficiência da rede própria autoriza recorrer a serviços privados para garantir a cobertura.|1|Art. 24.
-C|ges|Proprietário de entidade contratada pode exercer função de confiança no SUS se declarar o conflito.|0|A vedação não se afasta por declaração.
-C|ges|Acompanhante de mulher em procedimento deve ser pessoa de sua livre indicação, em regra maior de idade.|1|Art. 19-J.
-C|ges|Cabe aos conselhos de saúde substituir as comissões intergestores na pactuação operacional.|0|Instâncias distintas.
+M|ges|G|A rede pública de uma região é suficiente para a demanda, mas o gestor quer terceirizar os atendimentos a uma empresa. À luz do art. 24, a participação privada:|pressupõe insuficiência das disponibilidades para garantir a cobertura|é livre, pois a iniciativa privada pode atuar na assistência à saúde|é possível se o preço privado for menor que o custo da rede própria|é possível mediante autorização do conselho, ainda que haja capacidade|é obrigatória quando houver entidade filantrópica interessada no serviço|Primeiro a rede própria; o privado complementa.
+M|ges|F|A participação complementar de serviços privados no SUS deve ser formalizada:|mediante contrato ou convênio, observadas as normas de direito público|por termo verbal homologado pelo conselho, com normas de direito privado|mediante concessão precedida de lei específica para cada prestador|por contrato de direito privado, com livre fixação de valores pelas partes|mediante credenciamento sem instrumento escrito, pago por atendimento|Art. 24, parágrafo único.
+M|ges|R|Os critérios e valores para a remuneração de serviços privados no SUS são estabelecidos pela direção nacional e aprovados:|pelo Conselho Nacional de Saúde|pela Comissão Intergestores Bipartite|pelo Tribunal de Contas da União|pela Agência Nacional de Saúde Suplementar|pela comissão de saúde do Senado Federal|Art. 26.
+M|ges|V|O dono de um laboratório contratado pelo SUS foi convidado para ser diretor de departamento na secretaria de saúde. Ele:|não pode exercer a chefia, por ser vedado a proprietários e dirigentes de entidades contratadas|pode exercer a chefia, desde que se licencie da administração da empresa|pode exercer a chefia, se o contrato da empresa tiver sido firmado antes da data da nomeação|não pode exercê-la apenas enquanto o laboratório tiver fins lucrativos|pode exercer a chefia mediante autorização do conselho de saúde|Art. 26, § 4º.
+M|ges|G|Um hospital privado contratado alega que, por ser particular, não precisa seguir o princípio da igualdade no atendimento SUS. O argumento é:|improcedente: os contratados submetem-se às normas e aos princípios do SUS|procedente, pois o contrato de direito privado prevalece sobre os princípios|procedente para os hospitais lucrativos, que se regem pela livre iniciativa|improcedente somente quanto aos atendimentos de urgência e emergência|procedente, se o contrato não mencionar expressamente a igualdade|Art. 26, § 2º, e art. 7º.
+M|ges|F|Sobre a participação de capital estrangeiro na assistência à saúde, a Lei nº 8.080, após a Lei nº 13.097/2015:|admite a participação direta ou indireta em hipóteses que a própria lei enumera|mantém a proibição absoluta, sem admitir qualquer exceção|libera a participação sem qualquer restrição, revogando todas as formas de controle legal|admite apenas empréstimos, vedada a participação no capital|permite somente a participação indireta em entidades públicas|Art. 23. A regra geral constitucional é a vedação com exceções legais.
+M|ges|R|O atendimento e a internação domiciliares no SUS só podem ser realizados:|por indicação médica, com expressa concordância do paciente e de sua família|por decisão do gestor, dispensada a anuência do paciente|a pedido escrito da família, ainda que não exista qualquer indicação clínica para o caso|por indicação de qualquer servidor da unidade de referência|mediante ordem judicial que fixe a equipe e a duração|Art. 19-I, § 3º.
+M|ges|V|Segundo a redação atual da Lei nº 8.080, o direito da mulher a acompanhante:|vale em consultas, exames e procedimentos em unidades públicas ou privadas|restringe-se ao parto e ao pós-parto em hospitais da rede pública|vale apenas em procedimentos com sedação realizados pelo SUS|depende de autorização do profissional responsável pelo atendimento|limita-se às consultas na atenção básica de unidades conveniadas|A Lei nº 14.737/2023 ampliou o art. 19-J.
+M|ges|G|O Subsistema de Atenção à Saúde Indígena:|integra o SUS, com os Distritos Sanitários Especiais Indígenas como base|é sistema separado do SUS, gerido exclusivamente pela área indigenista|integra a assistência social, com custeio pelos municípios de residência|substitui o acesso do indígena aos demais níveis de atenção do sistema|é executado somente por organizações não governamentais conveniadas|Arts. 19-A a 19-H.
+M|ges|F|A CIT e a CIB distinguem-se porque:|a CIT reúne as três esferas e a CIB reúne o Estado e seus municípios|a CIT é um órgão de controle social, e a CIB é o órgão de gestão exclusiva do Estado|a CIT reúne União e Estados e a CIB reúne apenas os municípios|a CIT inclui usuários e a CIB é composta somente por gestores|a CIT aprova o orçamento federal e a CIB fiscaliza os conselhos|São foros de gestores; não se confundem com conselhos.
+M|ges|R|Quando houver mais de uma entidade privada apta à participação complementar, têm preferência:|as filantrópicas e as sem fins lucrativos|as empresas que ofertarem o menor preço por procedimento|as entidades com maior capacidade instalada, lucrativas ou não|as entidades dirigidas por profissionais da própria rede pública|as empresas com participação de capital estrangeiro autorizado|Art. 25.
+C|com|Cabe à direção nacional formular, avaliar e apoiar políticas de alimentação e nutrição.|1|Art. 16, I.
+C|com|A definição e coordenação das redes de assistência de alta complexidade compete à direção estadual em caráter nacional.|0|É da direção nacional.
+C|com|A coordenação e a participação na execução da vigilância epidemiológica cabem à direção nacional.|1|Art. 16.
+C|com|A cooperação técnica e financeira da União alcança Estados e DF, mas não Municípios.|0|Alcança também os Municípios.
+C|com|Identificar serviços estaduais e municipais de referência nacional é atribuição da direção nacional.|1|Art. 16.
+C|com|A descentralização para os Municípios é promovida pela direção nacional diretamente, sem papel para os Estados.|0|Há competência estadual expressa.
+C|com|O Planejamento Estratégico Nacional é elaborado pela União em cooperação com Estados, Municípios e DF.|1|Art. 16, XVIII.
+C|com|A atuação federal excepcional na vigilância exige circunstâncias especiais, como agravos inusitados com risco de disseminação nacional.|1|Art. 16, parágrafo único.
+C|com|Acompanhar, controlar e avaliar as redes hierarquizadas do SUS é atribuição da direção estadual.|1|Art. 17, II.
+C|com|A direção estadual executa a vigilância epidemiológica em caráter principal, e o município, apenas supletivo.|0|O Estado atua em caráter complementar.
+C|com|Prestar apoio técnico e financeiro aos municípios e executar supletivamente ações é próprio da direção estadual.|1|Art. 17, III.
+C|com|O Estado não tem participação na vigilância de portos, aeroportos e fronteiras.|0|Pode complementar e colabora.
+C|com|As normas estaduais sobre ações de saúde têm caráter suplementar.|1|Art. 17, XI.
+C|com|O saneamento básico não consta entre as matérias em que a direção estadual participa.|0|Consta.
+C|com|A direção municipal planeja, organiza, controla e avalia as ações e os serviços de saúde locais.|1|Art. 18, I.
+C|com|Gerir e executar os serviços públicos de saúde é atribuição expressa da direção estadual.|0|É da direção municipal.
+C|com|A direção municipal pode gerir laboratórios públicos de saúde e hemocentros.|1|Art. 18, VI.
+C|com|A competência normativa do município é exercida em caráter complementar no seu âmbito.|1|Art. 18, XII.
+C|com|Os consórcios intermunicipais dependem de direção única própria, observada em conjunto pelos municípios.|1|Art. 10.
+C|com|A administração dos recursos orçamentários e financeiros da saúde é atribuição privativa do Fundo Nacional.|0|É atribuição comum aos entes.
+C|com|A autoridade competente de qualquer esfera pode requisitar bens e serviços privados em caso de epidemia.|1|Art. 15, XIII.
+C|com|A definição das instâncias de controle e fiscalização das ações de saúde é atribuição apenas da União.|0|É comum.
+C|com|Participar da elaboração da proposta orçamentária da saúde é atribuição comum, em consonância com o plano de saúde.|1|Art. 15.
+C|com|A normatização das relações entre o SUS e os serviços privados contratados cabe à direção municipal em âmbito nacional.|0|É da direção nacional.
+C|com|A formulação estadual da política de insumos e equipamentos ocorre em caráter suplementar.|1|Art. 17, VIII.
+C|com|A execução de serviços de saúde do trabalhador está entre as atribuições da direção municipal.|1|Art. 18, IV.
+C|com|A direção municipal pode colaborar na vigilância de portos, aeroportos e fronteiras.|1|Art. 18, IX.
+C|com|Ao Distrito Federal cabem somente as atribuições municipais, por abrigar a capital.|0|Cabem as estaduais e as municipais.
+C|com|A articulação com órgãos de fiscalização do exercício profissional é atribuição comum, voltada a padrões éticos.|1|Art. 15, XVII.
+C|com|À direção nacional não cabe participar da política de saneamento básico.|0|Participa.
+C|ges|A assistência à saúde é livre à iniciativa privada.|1|Art. 21.
+C|ges|Ao participar complementarmente, o prestador privado mantém sua personalidade jurídica e se submete às normas do SUS.|1|Complementaridade.
+C|ges|A preferência pelas filantrópicas exclui juridicamente a contratação de entidades lucrativas.|0|Há preferência, não exclusão.
+C|ges|A remuneração dos serviços contratados deve permitir o equilíbrio econômico e financeiro do contrato.|1|Art. 26, § 2º.
+C|ges|Os critérios de remuneração são estabelecidos pela CIB e aprovados pelo conselho estadual.|0|Direção nacional, com aprovação do Conselho Nacional.
+C|ges|Dirigentes de entidades contratadas podem ocupar função de confiança no SUS sem remuneração.|0|É vedado.
+C|ges|As decisões das comissões intergestores tratam de aspectos operacionais da gestão compartilhada.|1|Art. 14-A.
+C|ges|As comissões intergestores podem definir a organização das redes sem considerar o plano de saúde aprovado.|0|Devem observá-lo.
+C|ges|O Conasems representa os entes municipais e recebe tratamento de entidade de utilidade pública e relevante função social.|1|Art. 14-B.
+C|ges|O atendimento domiciliar limita-se a procedimentos médicos e de enfermagem.|0|Inclui fisioterapia, psicologia e assistência social.
+C|ges|A internação domiciliar exige indicação médica e concordância do paciente e da família.|1|Art. 19-I.
+C|ges|O Subsistema de Atenção à Saúde Indígena é financiado exclusivamente pelos municípios.|0|Cabe à União financiá-lo.
+C|ges|A atenção à saúde indígena deve adotar abordagem diferenciada e global.|1|Art. 19-F.
+C|ges|As populações indígenas têm garantido o acesso ao SUS em âmbito local, regional e de centros especializados.|1|Art. 19-G.
+C|ges|A participação complementar pode ser formalizada após o início da prestação, por decisão do gestor.|0|Exige contrato ou convênio.
+C|ges|Nos consórcios, o princípio da direção única é afastado em favor de gestão rotativa sem comando definido.|0|Aplica-se a direção única.
+C|ges|O recurso à iniciativa privada pressupõe que as disponibilidades do SUS sejam insuficientes na área.|1|Art. 24.
+C|ges|Servidores e contratados podem exercer atividades em mais de um estabelecimento, sem restrição quanto à chefia.|0|Há vedação para dirigentes de contratados.
+C|ges|O direito a acompanhante independe de aviso prévio pela mulher.|1|Art. 19-J.
+C|ges|A pactuação operacional entre gestores é função própria das conferências de saúde.|0|Cabe às comissões intergestores.
 M|com|V|A secretaria municipal quer reunir-se a cidades vizinhas para manter um centro de especialidades. O instrumento previsto entre as competências municipais é:|formar consórcio administrativo intermunicipal|criar um novo Estado|transferir a titularidade à União|extinguir a direção única|privatizar o serviço sem contrato|Art. 18, VII.
 M|com|G|Assinale a alternativa que associa corretamente a esfera e o verbo do art. 17 ou 18:|Estado presta apoio técnico e financeiro aos municípios; Município executa serviços|Município presta cooperação técnica aos Estados; Estado gere unidades básicas como regra|Estado forma consórcios intermunicipais; Município coordena a rede estadual|União executa serviços locais como regra; Estado apenas fiscaliza fronteiras|Município normatiza o sangue nacional; União executa saneamento|A lógica é: União normatiza e coopera; Estado apoia e coordena; Município executa.
 M|com|F|Estabelecer normas para o controle da qualidade de produtos e substâncias em caráter SUPLEMENTAR é atribuição da direção:|estadual|nacional|das conferências|do prestador contratado|do Conselho Municipal|Art. 17, XII. A palavra suplementar indica o Estado.
@@ -10719,229 +10721,232 @@ M|com|R|Elaborar normas técnicas e estabelecer padrões de qualidade e parâmet
 M|ges|G|Uma entidade sem fins lucrativos e uma empresa lucrativa oferecem o mesmo serviço complementar, em condições equivalentes. O gestor deve:|dar preferência à entidade sem fins lucrativos|escolher a empresa lucrativa|sortear sem considerar a natureza|contratar as duas obrigatoriamente|recusar ambas|Art. 25 e CF, art. 199, § 1º.
 M|ges|V|A alternativa que traz apenas instâncias de gestores, e não de controle social, é:|CIT e CIB|Conferência e Conselho de Saúde|Conselho Nacional e CIB|Conferência Nacional e CIT|Conselho Municipal e Conferência|Comissão é de gestor; conselho e conferência têm a comunidade.
 M|ges|F|O acompanhamento domiciliar previsto no art. 19-I é realizado por:|equipes multidisciplinares, nos níveis da medicina preventiva, terapêutica e reabilitadora|apenas médicos, para fins curativos|somente empresas privadas|agentes previdenciários|familiares treinados, sem profissionais|Art. 19-I, § 2º.
-C|com|Controlar e fiscalizar procedimentos dos serviços privados de saúde está entre as atribuições municipais.|1|Art. 18, XI.
-C|com|A direção estadual é responsável por extinguir as secretarias municipais que não cumpram metas.|0|Não há essa atribuição.
-C|com|A lei atribui à direção nacional a execução direta, como regra, das ações das unidades básicas.|0|Execução é sobretudo municipal.
-C|com|A União identifica e gere, como regra, todos os hemocentros municipais.|0|Gerir hemocentros está no art. 18, VIII.
-C|com|O plano de saúde é peça dispensável para os municípios que recebem repasses.|0|Elaborá-lo é atribuição comum, e é exigido para repasse.
-C|com|A colaboração do município na vigilância de portos, aeroportos e fronteiras é vedada.|0|O art. 18, IX, prevê colaboração.
-C|com|O saneamento básico não aparece entre as ações que a direção municipal executa.|0|Está no art. 18, IV.
-C|ges|A participação da iniciativa privada no SUS é prevista em caráter substitutivo quando houver redução de custos.|0|Caráter complementar; economia, sozinha, não basta.
-C|ges|O convênio com entidade privada dispensa a observância das normas de direito público.|0|Aplica-se o direito público.
-C|ges|O Conass representa os entes municipais perante o Ministério da Saúde.|0|Representa os estaduais.
-C|ges|Os recursos para custeio do Conass e do Conasems podem vir do orçamento da União, por meio do Fundo Nacional de Saúde.|1|Art. 14-B, § 1º.
-C|ges|Serviços privados de assistência à saúde podem funcionar sem qualquer regulamentação sanitária, por serem livres.|0|Livre, mas submetida a normas.
-C|ges|O pai ou acompanhante não tem relevância legal no SUS, por não haver previsão sobre o tema.|0|Há o subsistema de acompanhamento, art. 19-J.
-C|ges|A direção do SUS municipal controla e avalia a execução dos contratos que celebra com prestadores privados.|1|Art. 18, X.
+C|com|Controlar e fiscalizar os procedimentos dos serviços privados de saúde cabe à direção municipal.|1|Art. 18, XI.
+C|com|A direção estadual pode extinguir secretaria municipal que descumpra metas pactuadas.|0|Não há essa competência.
+C|com|A regra é a execução direta, pela União, das ações das unidades básicas.|0|Execução é descentralizada aos municípios.
+C|com|A direção estadual coordena a rede estadual de laboratórios de saúde pública e hemocentros.|1|Art. 17.
+C|com|O plano de saúde é base das atividades e programações de cada nível de direção do SUS.|1|Art. 36, § 1º.
+C|com|É vedado o financiamento de ações não previstas nos planos de saúde, sem qualquer ressalva.|0|Há ressalva para emergências e calamidade.
+C|com|O saneamento básico figura entre os serviços que a direção municipal executa.|1|Art. 18, IV.
+C|ges|A iniciativa privada pode substituir o SUS na área quando isso reduzir o custo.|0|Só complementa.
+C|ges|Contratos e convênios complementares observam as normas de direito público.|1|Art. 24, parágrafo único.
+C|ges|O Conass representa os entes estaduais e o do Distrito Federal nas matérias de saúde.|1|Art. 14-B.
+C|ges|O Conass e o Conasems não podem receber recursos do orçamento geral da União.|0|Podem, pelo Fundo Nacional de Saúde.
+C|ges|Os serviços privados de assistência à saúde sujeitam-se às normas do SUS quanto às condições de funcionamento.|1|Art. 22.
+C|ges|A lei não prevê direito a acompanhante no sistema de saúde.|0|Prevê, para a mulher.
+C|ges|A direção municipal avalia a execução dos contratos que celebra com prestadores privados.|1|Art. 18, X.
 `);
+TOPICOS[403].chave+='3';
 
 ;
 DIFICIL(404,`
 M|con|G|Um prefeito pretende transformar o Conselho Municipal de Saúde em órgão apenas opinativo, reunido quando convocado por ele. A medida contraria a Lei nº 8.142 porque o Conselho é:|permanente e deliberativo|temporário e consultivo|permanente e apenas consultivo|temporário e deliberativo|um órgão do Poder Legislativo|Art. 1º, § 2º: caráter permanente e deliberativo.
 M|con|F|A instância colegiada que se reúne a cada quatro anos para avaliar a situação de saúde e propor diretrizes é:|a Conferência de Saúde|o Conselho de Saúde|a Comissão Intergestores Tripartite|o Fundo de Saúde|a comissão do PCCS|Art. 1º, § 1º.
-M|con|R|A Conferência de Saúde é convocada ordinariamente:|pelo Poder Executivo e, extraordinariamente, por este ou pelo Conselho de Saúde|somente pelo Poder Legislativo|pela CIT|pelo Ministério Público|pelas entidades de prestadores|Art. 1º, § 1º.
-M|con|V|No Conselho de Saúde, as decisões:|são homologadas pelo chefe do poder legalmente constituído em cada esfera|valem sem qualquer homologação|dependem de aprovação do Judiciário|são meras sugestões à Câmara|são homologadas pelo presidente do próprio conselho como última instância|Art. 1º, § 2º.
-M|con|G|Um conselho municipal com 24 vagas distribui-as conforme a recomendação da Resolução CNS nº 453. A composição correta é:|12 usuários, 6 trabalhadores de saúde, 6 governo e prestadores|8 usuários, 8 trabalhadores, 8 governo|6 usuários, 12 trabalhadores, 6 governo|12 usuários, 12 governo, 0 trabalhadores|16 usuários, 4 trabalhadores, 4 governo|50% usuários, 25% trabalhadores, 25% governo e prestadores.
-M|con|F|A paridade prevista na Lei nº 8.142 significa que a representação dos usuários é:|paritária em relação ao conjunto dos demais segmentos|igual a cada um dos demais segmentos isoladamente|um terço do total|superior a dois terços|livremente definida pelo secretário|Art. 1º, § 4º. A comparação é com o CONJUNTO.
-M|con|R|Compõem o Conselho de Saúde, segundo a lei:|representantes do governo, prestadores de serviço, profissionais de saúde e usuários|apenas gestores e vereadores|somente usuários e profissionais|juízes, promotores e gestores|apenas entidades privadas|Art. 1º, § 2º.
+M|con|R|A Conferência de Saúde é convocada ordinariamente:|pelo Poder Executivo e, extraordinariamente, por este ou pelo Conselho de Saúde|pelo Conselho de Saúde e, extraordinariamente, apenas pelo chefe do Poder Executivo|pelo Poder Legislativo e, extraordinariamente, por este ou pelo Ministério Público|pela comissão intergestores e, extraordinariamente, pela secretaria de saúde|pelo secretário de saúde e, extraordinariamente, por um terço das entidades de usuários|Art. 1º, § 1º.
+M|con|V|No Conselho de Saúde, as decisões:|são homologadas pelo chefe do poder legalmente constituído em cada esfera|são homologadas pela casa legislativa antes de produzirem qualquer efeito|têm caráter opinativo e dependem de ratificação do secretário de saúde|são autoexecutáveis, dispensada a homologação por qualquer autoridade|são submetidas à comissão intergestores, que as aprova ou as rejeita|Art. 1º, § 2º.
+M|con|G|Um conselho municipal com 24 vagas distribui-as conforme a recomendação da Resolução CNS nº 453. A composição correta é:|12 usuários, 6 trabalhadores de saúde, 6 governo e prestadores|8 usuários, 8 trabalhadores de saúde, 8 representantes do governo e prestadores|12 usuários, 8 trabalhadores de saúde e 4 representantes do governo e prestadores|6 usuários, 12 trabalhadores de saúde, 6 representantes do governo e prestadores|12 usuários, 4 trabalhadores de saúde e 8 representantes do governo e prestadores|50% usuários, 25% trabalhadores, 25% governo e prestadores.
+M|con|F|A paridade prevista na Lei nº 8.142 significa que a representação dos usuários é:|paritária em relação ao conjunto dos demais segmentos|idêntica à dos trabalhadores da saúde, somada à dos prestadores de serviço|igual à representação do governo, ficando os demais segmentos sem proporção definida|correspondente a um quarto das vagas, como a de cada um dos outros três segmentos|majoritária, correspondendo a dois terços do total de vagas do colegiado|Art. 1º, § 4º. A comparação é com o CONJUNTO.
+M|con|R|Compõem o Conselho de Saúde, segundo a lei:|representantes do governo, prestadores de serviço, profissionais de saúde e usuários|apenas gestores e vereadores|somente representantes dos usuários e dos profissionais de saúde eleitos em conferência municipal|juízes, promotores e gestores|apenas entidades privadas|Art. 1º, § 2º.
 M|con|V|O Conselho de Saúde atua na formulação de estratégias e no controle da execução da política de saúde:|inclusive nos aspectos econômicos e financeiros|excluídos os temas orçamentários|apenas em campanhas de vacinação|somente nos serviços privados|sem poder examinar contratos|Banca costuma excluir os aspectos financeiros: errado.
 M|con|G|Quanto às normas de organização e funcionamento, as Conferências e os Conselhos de Saúde têm:|regimento próprio, aprovado pelo respectivo conselho|regimento imposto pela CIB|regras fixadas pelo prestador contratado|regimento aprovado pelo Tribunal de Contas|nenhuma norma própria|Art. 1º, § 5º.
 M|con|F|No Conselho Nacional de Saúde têm representação assegurada em lei:|o Conass e o Conasems|a CIT e a CIB|a Anvisa e a ANS|o STF e o STJ|os sindicatos patronais exclusivamente|Art. 1º, § 3º.
 M|con|R|Segundo as diretrizes da Resolução CNS nº 453, a função de conselheiro de saúde é:|de relevância pública e não remunerada|cargo comissionado remunerado|função privativa de servidor efetivo|cargo eletivo com salário|atividade reservada a médicos|Garante dispensa do trabalho sem prejuízo para o conselheiro.
 M|con|V|A existência das Conferências e dos Conselhos de Saúde se dá sem prejuízo:|das funções do Poder Legislativo|da extinção das secretarias|das comissões intergestores apenas|do sigilo orçamentário|da privatização dos serviços|Art. 1º, caput. O conselho não substitui vereadores ou deputados.
-M|rec|G|Um município quer receber os repasses regulares do SUS, mas não tem Fundo de Saúde nem plano de saúde. Nesse caso, pela Lei nº 8.142:|os recursos passam a ser administrados pelo Estado ou pela União|o município recebe normalmente|os recursos vão para entidades privadas|o repasse é dobrado para ajudar|o conselho é extinto|Art. 4º, parágrafo único.
-M|rec|F|NÃO figura entre os requisitos do art. 4º da Lei nº 8.142 para o recebimento de recursos:|consórcio intermunicipal obrigatório|Fundo de Saúde|Conselho de Saúde com composição paritária|plano de saúde|relatórios de gestão|Consórcio é faculdade, não requisito.
-M|rec|R|Também são requisitos para o recebimento de recursos:|contrapartida no orçamento e comissão de elaboração do Plano de Carreira, Cargos e Salários|hospital próprio e faculdade de medicina|certificação internacional e seguro|contrato com operadora e sede própria|população mínima e arrecadação própria|Art. 4º, V e VI.
-M|rec|V|Dos recursos destinados à cobertura das ações implementadas por Municípios, Estados e DF, a Lei nº 8.142 reserva aos Municípios:|pelo menos 70%|exatamente 50%|no máximo 30%|pelo menos 15%|100%|Art. 3º, § 2º; o restante vai aos Estados.
+M|rec|G|Um município quer receber os repasses regulares do SUS, mas não tem Fundo de Saúde nem plano de saúde. Nesse caso, pela Lei nº 8.142:|os recursos passam a ser administrados pelo Estado ou pela União|o município recebe normalmente|os recursos passam a ser entregues diretamente a entidades privadas da localidade|o repasse é dobrado para ajudar|o conselho é extinto|Art. 4º, parágrafo único.
+M|rec|F|NÃO figura entre os requisitos do art. 4º da Lei nº 8.142 para o recebimento de recursos:|consórcio intermunicipal obrigatório|Fundo de Saúde e Conselho de Saúde de composição paritária|plano de saúde e relatórios de gestão que permitam o controle|contrapartida de recursos para a saúde no respectivo orçamento|comissão de elaboração do Plano de Carreira, Cargos e Salários|Consórcio é faculdade, não requisito.
+M|rec|R|Também são requisitos para o recebimento de recursos:|contrapartida no orçamento e comissão de elaboração do Plano de Carreira, Cargos e Salários|convênio específico para cada repasse e certificação prévia das contas pelo Tribunal de Contas|adesão a consórcio regional e nomeação de auditor independente|aprovação da proposta pela Assembleia e contrato de gestão com o Estado|implantação prévia do plano de carreira e adesão ao pacto de metas|Art. 4º, V e VI.
+M|rec|V|Dos recursos destinados à cobertura das ações implementadas por Municípios, Estados e DF, a Lei nº 8.142 reserva aos Municípios:|pelo menos 70%|pelo menos 50%, sendo o restante destinado aos Estados e ao Distrito Federal|no máximo 70%, a critério da comissão intergestores bipartite|pelo menos 15%, mesma proporção do mínimo constitucional municipal|pelo menos 30%, afetando-se o restante às ações de alta complexidade|Art. 3º, § 2º; o restante vai aos Estados.
 M|rec|G|Os recursos do Fundo Nacional de Saúde para cobertura das ações locais são repassados:|de forma regular e automática|somente por convênio anual|apenas após emenda parlamentar|mediante empréstimo|por sorteio entre municípios|Art. 3º. É o repasse fundo a fundo.
-M|rec|F|Entre as destinações dos recursos do Fundo Nacional de Saúde previstas no art. 2º da Lei nº 8.142 está:|investimentos previstos no Plano Quinquenal do Ministério da Saúde|pagamento de aposentadorias|financiamento de merenda escolar|subvenção a hospitais lucrativos|custeio da segurança pública|Art. 2º, III.
-M|rec|R|Municípios que se unem para executar ações e serviços, quanto às cotas de recursos, podem:|estabelecer consórcio, remanejando entre si parcelas das cotas|renunciar ao fundo próprio|transferir as cotas ao setor privado sem contrato|dispensar o conselho de saúde|dividir com outros Estados livremente|Art. 3º, § 3º.
+M|rec|F|Entre as destinações dos recursos do Fundo Nacional de Saúde previstas no art. 2º da Lei nº 8.142 está:|investimentos previstos no Plano Quinquenal do Ministério da Saúde|pagamento de aposentadorias|financiamento da merenda escolar e de programas de transferência de renda|subvenção a hospitais lucrativos|custeio da segurança pública|Art. 2º, III.
+M|rec|R|Municípios que se unem para executar ações e serviços, quanto às cotas de recursos, podem:|estabelecer consórcio, remanejando entre si parcelas das cotas|renunciar ao fundo próprio|transferir as suas cotas a um prestador do setor privado, dispensado o contrato|dispensar o conselho de saúde|dividir com outros Estados livremente|Art. 3º, § 3º.
 M|rec|V|Entre os critérios do art. 35 da Lei nº 8.080 para estabelecer valores de transferência está o:|perfil epidemiológico da população|partido do governante|número de vereadores|resultado eleitoral|valor venal dos imóveis|Também: perfil demográfico, rede, desempenho, participação orçamentária, plano de investimentos e ressarcimento.
-M|rec|G|Um gestor quer usar repasse para ação que não está em nenhum plano de saúde, sem situação excepcional. Segundo a Lei nº 8.080, a transferência é:|vedada, salvo em situações emergenciais ou de calamidade pública na área de saúde|livre, a critério do gestor|permitida com aval do prefeito|obrigatória|permitida se o valor for pequeno|Art. 36, § 2º.
-M|rec|F|O processo de planejamento e orçamento do SUS é, nos termos da Lei nº 8.080:|ascendente, do nível local até o federal, ouvidos os órgãos deliberativos|descendente, da União para os municípios|exclusivo do Ministério da Fazenda|desvinculado dos conselhos|definido pelos prestadores|Art. 36.
+M|rec|G|Um gestor quer usar repasse para ação que não está em nenhum plano de saúde, sem situação excepcional. Segundo a Lei nº 8.080, a transferência é:|vedada, salvo em situações emergenciais ou de calamidade pública na área de saúde|permitida, desde que o conselho de saúde seja comunicado da despesa em até trinta dias corridos|permitida, se a ação constar do plano do ano seguinte e houver saldo|vedada em qualquer hipótese, inclusive em calamidade pública na saúde|permitida por decisão do secretário, com prestação de contas posterior|Art. 36, § 2º.
+M|rec|F|O processo de planejamento e orçamento do SUS é, nos termos da Lei nº 8.080:|ascendente, do nível local até o federal, ouvidos os órgãos deliberativos|descendente, do nível federal ao local, com homologação pelos conselhos|ascendente, do local ao federal, dispensada a oitiva de órgãos deliberativos|centralizado na União, que consolida as metas e as impõe aos demais entes|paralelo, sem relação entre os planos das três esferas e os orçamentos|Art. 36.
 M|rec|R|A Lei Complementar nº 141/2012 prevê que o gestor apresente o relatório detalhado do quadrimestre:|em audiência pública na Casa Legislativa do respectivo ente|apenas ao prefeito, em reunião fechada|somente ao Judiciário|aos prestadores privados|uma vez por década|Art. 36, § 5º: até o fim de maio, setembro e fevereiro.
 M|rec|V|Os recursos do SUS devem ser depositados em conta especial e movimentados sob fiscalização:|dos respectivos Conselhos de Saúde|exclusiva dos bancos|dos sindicatos patronais|das comissões intergestores apenas|dos hospitais privados|Lei nº 8.080, art. 33.
 M|rec|G|Uma instituição privada com finalidade lucrativa solicita auxílio com recursos do SUS. A Lei nº 8.080:|não permite a destinação de subvenções e auxílios a ela|permite se houver convênio de qualquer tipo|permite até 30% do orçamento|exige apenas aprovação da conferência|permite se for de capital nacional|Art. 38.
-C|con|A Conferência de Saúde reúne-se a cada quatro anos.|1|Art. 1º, § 1º.
-C|con|A Conferência de Saúde é órgão permanente de execução da política de saúde.|0|É periódica e propõe diretrizes.
-C|con|O Conselho de Saúde pode convocar extraordinariamente a Conferência.|1|Art. 1º, § 1º.
-C|con|O Conselho de Saúde tem caráter deliberativo, e não apenas consultivo.|1|Art. 1º, § 2º.
-C|con|A paridade dos usuários aplica-se aos Conselhos, mas não às Conferências.|0|Vale para os dois.
-C|con|Os profissionais de saúde estão excluídos dos Conselhos para evitar conflito de interesse.|0|São um dos segmentos.
-C|con|Os prestadores de serviço integram a composição do Conselho.|1|Art. 1º, § 2º.
-C|con|O Conselho de Saúde substitui as funções de fiscalização do Poder Legislativo.|0|Sem prejuízo delas.
-C|con|A Conferência avalia a situação de saúde e propõe diretrizes para a política nos níveis correspondentes.|1|Art. 1º, § 1º.
-C|con|As decisões do Conselho dispensam homologação pelo chefe do poder.|0|São homologadas.
-C|con|Conass e Conasems têm representação no Conselho Nacional de Saúde.|1|Art. 1º, § 3º.
-C|con|Em um conselho, os usuários devem ocupar um quarto das vagas.|0|Metade.
-C|con|Pela Resolução CNS nº 453, trabalhadores da saúde ocupam 25% das vagas.|1|E governo com prestadores, outros 25%.
-C|con|O número de conselheiros é o mesmo, fixado em lei federal, para todos os municípios.|0|É definido localmente e constituído em lei.
-C|con|O conselheiro de saúde recebe remuneração obrigatória pela função.|0|Não remunerada.
-C|con|A participação da comunidade na gestão do SUS tem previsão constitucional e legal.|1|CF, art. 198, III, e Lei nº 8.142.
-C|con|A presidência do Conselho de Saúde é necessariamente do secretário de saúde, por força da Lei nº 8.142.|0|A lei não impõe; a diretriz é eleger entre os membros.
-C|con|As conferências ocorrem em etapas, iniciando-se nos municípios até a etapa nacional.|1|Modelo ascendente.
-C|con|O Conselho atua no controle da execução da política de saúde.|1|Art. 1º, § 2º.
-C|con|A organização das Conferências é definida em regimento próprio aprovado pelo respectivo Conselho.|1|Art. 1º, § 5º.
-C|con|Usuários podem ser representados por entidades e movimentos sociais nos conselhos.|1|Resolução CNS nº 453.
-C|con|A Lei nº 8.142 foi editada em 1988, junto com a Constituição.|0|É de 28/12/1990.
-C|con|O plenário do Conselho de Saúde deve reunir-se periodicamente, e não apenas uma vez por ano.|1|A diretriz do CNS prevê reuniões ao menos mensais.
-C|con|A Lei nº 8.142 cria apenas os conselhos, deixando as conferências para a doutrina.|0|Cria as duas instâncias.
-C|con|A instalação do Conselho de Saúde é facultativa para quem quer receber repasses regulares.|0|É requisito.
-C|con|Cabe ao Conselho fiscalizar a movimentação dos recursos da saúde.|1|Lei nº 8.080, art. 33, e LC nº 141.
-C|con|A Conferência delibera mensalmente sobre contratos da secretaria.|0|Não é sua função nem periodicidade.
-C|con|O controle social pode ocorrer também na esfera estadual e nacional, não só municipal.|1|Há instâncias em cada esfera.
-C|con|Somente gestores podem propor temas para discussão no Conselho.|0|Todos os segmentos podem.
-C|con|A paridade existe para que os usuários tenham peso equivalente ao dos demais segmentos somados.|1|50% × 50%.
-C|rec|Para receber repasses, o município deve possuir Fundo de Saúde.|1|Art. 4º, I.
-C|rec|O plano de saúde é requisito para o recebimento de recursos.|1|Art. 4º, III.
-C|rec|Os relatórios de gestão permitem o controle da aplicação dos recursos.|1|Art. 4º, IV.
-C|rec|A contrapartida orçamentária do ente é dispensada quando há repasse federal.|0|É requisito.
-C|rec|A comissão de elaboração do PCCS teve prazo de dois anos para sua implantação previsto em lei.|1|Art. 4º, VI.
-C|rec|Ao menos 70% dos recursos de cobertura destinam-se aos Estados.|0|Aos municípios.
-C|rec|O repasse fundo a fundo depende de convênio específico para cada transferência.|0|É regular e automático.
-C|rec|Parte dos recursos do FNS custeia despesas do próprio Ministério da Saúde.|1|Art. 2º, I.
-C|rec|Os critérios de transferência da Lei nº 8.080 ignoram o perfil demográfico da região.|0|É um dos critérios.
-C|rec|O desempenho técnico, econômico e financeiro no período anterior é critério previsto no art. 35.|1|Inciso IV.
-C|rec|O orçamento do SUS é elaborado de forma descendente, sem ouvir instâncias deliberativas.|0|É ascendente.
-C|rec|Os planos de saúde são base das atividades e programações de cada nível de direção do SUS.|1|Art. 36, § 1º.
-C|rec|Cabe ao Conselho Nacional de Saúde estabelecer diretrizes para a elaboração dos planos de saúde.|1|Art. 37.
-C|rec|É permitido destinar subvenções a instituições prestadoras com finalidade lucrativa.|0|Art. 38.
-C|rec|Em calamidade pública na saúde, admite-se financiar ação não prevista no plano.|1|Art. 36, § 2º.
-C|rec|Os recursos do SUS podem ficar no caixa geral do ente, sem conta específica.|0|Conta especial, no fundo de saúde.
-C|rec|Se descumpridos os requisitos, o município perde definitivamente o direito à saúde pública na cidade.|0|Os recursos passam à administração do Estado ou da União.
-C|rec|Investimentos previstos em lei orçamentária, de iniciativa do Legislativo e aprovados pelo Congresso, podem usar recursos do FNS.|1|Art. 2º, II.
-C|rec|A prestação de contas em audiência pública, prevista na LC nº 141, ocorre a cada quadrimestre.|1|Art. 36, § 5º.
-C|rec|A União está impedida de estabelecer condições para aplicar a Lei nº 8.142.|0|O art. 5º autoriza o Ministério da Saúde.
-C|rec|Estados também precisam cumprir os requisitos do art. 4º para receber os repasses.|1|Vale para municípios, estados e DF.
-C|rec|O Distrito Federal está dispensado de ter Conselho de Saúde para receber recursos.|0|Também precisa.
-C|rec|Os recursos de cobertura das ações locais podem destinar-se à cobertura assistencial ambulatorial e hospitalar.|1|Art. 2º, parágrafo único.
+C|con|A Conferência de Saúde tem periodicidade quadrienal, sem prejuízo de convocação extraordinária.|1|Art. 1º, § 1º.
+C|con|A Conferência de Saúde é instância colegiada permanente, com reuniões mensais.|0|É quadrienal; permanente é o Conselho.
+C|con|A convocação extraordinária da Conferência pode partir do próprio Conselho de Saúde.|1|Art. 1º, § 1º.
+C|con|O caráter deliberativo do Conselho é compatível com a homologação de suas decisões pelo chefe do poder.|1|Art. 1º, § 2º.
+C|con|A paridade dos usuários é exigida nos Conselhos, sendo facultativa nas Conferências.|0|Exigida em ambos.
+C|con|Os profissionais de saúde compõem o Conselho, somando-se sua representação à dos usuários para fins de paridade.|0|Usuários são paritários aos demais segmentos.
+C|con|Governo, prestadores e profissionais, em conjunto, não podem superar a representação dos usuários.|1|Paridade.
+C|con|A deliberação do Conselho sobre as contas da saúde afasta a fiscalização pela câmara municipal.|0|Sem prejuízo do Legislativo.
+C|con|Cabe à Conferência propor diretrizes, e não executar a política de saúde.|1|Art. 1º, § 1º.
+C|con|As decisões do Conselho produzem efeito independentemente de homologação.|0|São homologadas.
+C|con|A representação do Conass e do Conasems no Conselho Nacional de Saúde tem previsão legal.|1|Art. 1º, § 3º.
+C|con|Pela recomendação do CNS, usuários e trabalhadores ocupam, cada segmento, metade das vagas.|0|50% usuários, 25% trabalhadores.
+C|con|Pela Resolução CNS nº 453, governo e prestadores de serviço somam um quarto das vagas.|1|50-25-25.
+C|con|A Lei nº 8.142 fixa em 24 o número de conselheiros municipais.|0|Não fixa número.
+C|con|A função de conselheiro, por ser relevante, assegura remuneração proporcional às reuniões.|0|Não é remunerada.
+C|con|A participação da comunidade dá-se, na Lei nº 8.142, por meio de Conferências e Conselhos.|1|Art. 1º.
+C|con|A presidência do Conselho cabe, por determinação da Lei nº 8.142, ao secretário de saúde.|0|A lei não impõe.
+C|con|As Conferências e os Conselhos têm sua organização definida em regimento próprio.|1|Art. 1º, § 5º.
+C|con|A atuação do Conselho na formulação de estratégias convive com o controle da execução.|1|Art. 1º, § 2º.
+C|con|O regimento das Conferências é aprovado pelo respectivo Conselho de Saúde.|1|Art. 1º, § 5º.
+C|con|A representação dos usuários pode ser exercida por movimentos sociais organizados.|1|Diretrizes do CNS.
+C|con|A Lei nº 8.142 integra o próprio texto da Lei nº 8.080, como seu último capítulo.|0|É lei autônoma, de 1990.
+C|con|O funcionamento regular do Conselho exige reuniões periódicas do plenário.|1|Diretrizes do CNS.
+C|con|A instância quadrienal prevista na Lei nº 8.142 é o Conselho de Saúde.|0|É a Conferência.
+C|con|Fundo e plano de saúde bastam para o repasse regular, sendo o Conselho requisito facultativo.|0|O Conselho paritário é requisito.
+C|con|O controle do Conselho alcança a execução financeira da política de saúde.|1|Aspectos econômicos e financeiros.
+C|con|A Conferência delibera sobre a execução orçamentária mensal da secretaria.|0|Avalia e propõe diretrizes.
+C|con|Há Conselhos de Saúde nas três esferas de governo.|1|Art. 1º.
+C|con|A pauta do Conselho de Saúde é definida exclusivamente pelo gestor.|0|Os conselheiros participam.
+C|con|A paridade confere aos usuários número de vagas equivalente à soma dos demais segmentos.|1|Art. 1º, § 4º.
+C|rec|A inexistência de Fundo de Saúde impede o município de receber o repasse regular.|1|Art. 4º.
+C|rec|Relatórios de gestão são requisito legal por permitirem o controle previsto na Lei nº 8.080.|1|Art. 4º, IV.
+C|rec|O plano de saúde pode ser substituído pela lei orçamentária para fins do art. 4º.|0|São requisitos distintos.
+C|rec|O ente que recebe repasse federal fica dispensado da contrapartida orçamentária.|0|É requisito.
+C|rec|A Lei nº 8.142 exige plano de carreira implantado como condição imediata para o primeiro repasse.|0|Exige comissão, com prazo de dois anos para implantar.
+C|rec|A cota mínima de setenta por cento dos recursos de cobertura favorece os municípios.|1|Art. 3º, § 2º.
+C|rec|A transferência regular e automática exige convênio renovado a cada exercício.|0|É fundo a fundo.
+C|rec|Os recursos do Fundo Nacional de Saúde podem custear investimentos previstos em lei orçamentária.|1|Art. 2º.
+C|rec|O perfil demográfico da região é desconsiderado nos critérios do art. 35.|0|É critério.
+C|rec|A eficiência na arrecadação e a performance anterior podem pesar nos critérios de transferência.|1|Art. 35.
+C|rec|No SUS, a proposta do nível federal é imposta aos municípios, dispensada a compatibilização local.|0|O processo é ascendente.
+C|rec|A compatibilização entre necessidades da política de saúde e disponibilidade de recursos integra o planejamento.|1|Art. 36.
+C|rec|O Conselho Nacional de Saúde estabelece diretrizes para os planos de saúde conforme as características epidemiológicas.|1|Art. 37.
+C|rec|Instituições lucrativas podem receber subvenções se integrarem a rede complementar.|0|Vedado.
+C|rec|A regra de só financiar o que consta do plano admite exceção em situações emergenciais.|1|Art. 36, § 2º.
+C|rec|Os recursos da saúde podem ser movimentados na conta única, sem fiscalização do Conselho.|0|Conta especial, fiscalizada.
+C|rec|O descumprimento dos requisitos faz os recursos cessarem de ser aplicados na população local.|0|Passam a ser administrados por outro ente.
+C|rec|As emendas de iniciativa do Legislativo aprovadas em orçamento podem compor os investimentos custeados pelo FNS.|1|Art. 2º, II.
+C|rec|A LC nº 141 substituiu a audiência quadrimestral por uma única audiência anual.|0|É a cada quadrimestre.
+C|rec|A Lei nº 8.142 autoriza o Ministro da Saúde a estabelecer condições para sua aplicação.|1|Art. 5º.
+C|rec|Os requisitos do art. 4º alcançam também o Distrito Federal.|1|Art. 4º.
+C|rec|O Distrito Federal, por não ter municípios, está dispensado do Fundo de Saúde.|0|Não está.
+C|rec|Os recursos repassados podem custear rede de serviços e cobertura assistencial e hospitalar.|1|Art. 2º.
 M|con|F|Uma associação de pacientes quer participar do Conselho de Saúde. O segmento em que se enquadra é o de:|usuários|prestadores de serviço|governo|profissionais de saúde|comissão intergestores|Entidades representativas de quem usa o sistema.
-M|con|G|Um município cria um conselho com 4 usuários, 4 trabalhadores, 4 do governo e 4 prestadores. A composição está:|irregular, pois os usuários deveriam ter representação paritária ao conjunto dos demais|correta, pois todos têm o mesmo número|correta, se houver conferência|irregular apenas por ter prestadores|irregular apenas por ter trabalhadores|Com 16 vagas, seriam 8 usuários.
-M|con|V|Assinale a diferença correta entre Conselho e Conferência:|o Conselho é permanente; a Conferência é periódica, a cada quatro anos|o Conselho é anual; a Conferência, permanente|ambos são permanentes e mensais|o Conselho é consultivo; a Conferência, executiva|somente a Conferência tem usuários|É a troca favorita das bancas.
-M|con|R|Qual atribuição é típica do Conselho de Saúde, e não da CIB?|controle social da execução da política, inclusive financeira|pactuação operacional entre gestores estaduais e municipais|definição de fluxo entre secretários|negociação exclusiva entre governos|representação dos secretários municipais|CIB é de gestores; Conselho tem a sociedade.
+M|con|G|Um município cria um conselho com 4 usuários, 4 trabalhadores, 4 do governo e 4 prestadores. A composição está:|irregular, pois os usuários deveriam ter representação paritária ao conjunto dos demais|regular, pois cada um dos quatro segmentos tem idêntico número de vagas|irregular, pois o governo deveria ter a mesma representação dos usuários|regular, pois a paridade deve ser calculada apenas entre os representantes de usuários e trabalhadores|irregular, pois os prestadores não podem integrar o conselho de saúde|Com 16 vagas, seriam 8 usuários.
+M|con|V|Assinale a diferença correta entre Conselho e Conferência:|o Conselho é permanente; a Conferência é periódica, a cada quatro anos|o Conselho é periódico, a cada quatro anos, e a Conferência é permanente|o Conselho apenas opina, e a Conferência delibera sobre contratos|o Conselho reúne só gestores, e a Conferência reúne apenas usuários|o Conselho é criado por conferência, e a Conferência, por decreto anual|É a troca favorita das bancas.
+M|con|R|Qual atribuição é típica do Conselho de Saúde, e não da CIB?|controle social da execução da política, inclusive financeira|pactuação dos aspectos operacionais da gestão compartilhada entre os gestores estaduais e municipais|definição de fluxo entre secretários|negociação exclusiva entre governos|representação dos secretários municipais|CIB é de gestores; Conselho tem a sociedade.
 M|rec|F|Um estado cumpre todos os requisitos, menos o de ter relatórios de gestão. Nos termos do art. 4º:|deixa de atender a um requisito para receber os recursos do repasse regular|está regular, pois relatório é opcional|só precisa dos relatórios a cada dez anos|recebe normalmente se tiver hospital|fica isento por ser estado|Os seis itens são exigidos.
 M|rec|G|A expressão “fundo a fundo” refere-se à transferência:|do Fundo Nacional de Saúde diretamente aos fundos estaduais e municipais|entre bancos privados|do Fundo de Participação para a Previdência|de um hospital para outro|do orçamento estadual para a União|Dispensa convênio para cada repasse.
-M|rec|V|Na lógica de planejamento do SUS, o plano de saúde municipal:|parte das necessidades locais e é apreciado pelo conselho, subindo aos demais níveis|é redigido em Brasília e apenas assinado pelo município|é feito pelos prestadores|dispensa participação do conselho|é opcional para quem recebe repasses|Planejamento ascendente, art. 36.
-M|con|G|O caráter deliberativo do Conselho de Saúde significa que ele:|decide sobre matérias de sua competência, com homologação pelo chefe do poder|apenas opina sem qualquer efeito|executa diretamente os serviços|julga crimes contra a saúde|legisla no lugar da Câmara|Deliberar não é executar nem legislar.
-M|rec|R|A respeito do descumprimento dos requisitos do art. 4º pelo Município, é correto que os recursos:|são administrados pelo Estado; no caso de Estado ou DF, pela União|são perdidos para sempre|vão para o Judiciário|são divididos entre vereadores|passam aos prestadores privados|A administração sobe um nível.
-C|con|O Conselho de Saúde é composto exclusivamente por usuários.|0|Quatro segmentos.
-C|con|A lei assegura que a representação dos usuários nas conferências seja paritária.|1|Art. 1º, § 4º.
-C|con|O Conselho se reúne a cada quatro anos para propor diretrizes.|0|Essa é a Conferência.
-C|con|A homologação das decisões cabe, no município, ao chefe do Poder Executivo.|1|Poder legalmente constituído na esfera.
-C|con|As diretrizes do CNS orientam que o Conselho disponha de estrutura e dotação para funcionar.|1|Resolução nº 453.
-C|con|O Conselho pode tratar de aspectos financeiros da política de saúde.|1|Expresso na lei.
-C|rec|A Lei nº 8.142 trata das transferências intergovernamentais de recursos financeiros na saúde.|1|É um dos seus dois eixos.
-C|rec|A transferência regular e automática vale apenas para os Estados, e não para os Municípios.|0|Vale para ambos e para o DF.
-C|rec|Os municípios não podem remanejar entre si recursos, mesmo consorciados.|0|Podem, art. 3º, § 3º.
-C|rec|Ter Conselho com composição paritária é condição para receber os recursos.|1|Art. 4º, II.
-C|rec|A contrapartida deve constar do respectivo orçamento.|1|Art. 4º, V.
-C|rec|Os Conselhos não têm qualquer função sobre os recursos, que são assunto só do Tribunal de Contas.|0|Fiscalizam os recursos.
-C|con|A participação popular na saúde se limita ao voto nas eleições.|0|Há conselhos e conferências.
+M|rec|V|Na lógica de planejamento do SUS, o plano de saúde municipal:|parte das necessidades locais e é apreciado pelo conselho, subindo aos demais níveis|é definido pela União e executado pelo município sem apreciação local|é elaborado pelo Estado e apenas homologado pelo prefeito do município|parte das metas definidas pela União e desce ao município, sem qualquer retorno aos conselhos|é peça do secretário, dispensada a apreciação por órgão deliberativo|Planejamento ascendente, art. 36.
+M|con|G|O caráter deliberativo do Conselho de Saúde significa que ele:|decide sobre matérias de sua competência, com homologação pelo chefe do poder|apenas opina sobre os temas que o gestor decidir submeter ao plenário|legisla sobre saúde, substituindo a câmara nas matérias do setor|executa diretamente as despesas aprovadas e ordena os pagamentos|decide em caráter final, sem necessidade de homologação e sem controle por qualquer dos poderes|Deliberar não é executar nem legislar.
+M|rec|R|A respeito do descumprimento dos requisitos do art. 4º pelo Município, é correto que os recursos:|são administrados pelo Estado; no caso de Estado ou DF, pela União|ficam definitivamente perdidos, revertendo-se ao Tesouro da União|são transferidos ao consórcio regional, que os aplica a seu critério|são depositados no orçamento geral do ente até a regularização|são administrados pelo conselho estadual, no caso de município|A administração sobe um nível.
+C|con|A composição do Conselho restringe-se a usuários e gestores.|0|Há quatro segmentos.
+C|con|Nas Conferências, a representação dos usuários é paritária em relação aos demais segmentos.|1|Art. 1º, § 4º.
+C|con|O Conselho de Saúde é a instância que se reúne a cada quatro anos.|0|É a Conferência.
+C|con|No município, a homologação das decisões do Conselho cabe ao prefeito.|1|Chefe do poder.
+C|con|O poder público deve garantir autonomia administrativa para o pleno funcionamento do Conselho.|1|Diretrizes do CNS.
+C|con|Matérias econômicas e financeiras estão fora da alçada do Conselho.|0|Estão incluídas.
+C|rec|A participação da comunidade e os repasses intergovernamentais são objeto da mesma lei.|1|Lei nº 8.142.
+C|rec|A regularidade e a automaticidade do repasse restringem-se à esfera estadual.|0|Alcançam municípios.
+C|rec|Municípios consorciados podem redistribuir entre si parcelas das cotas recebidas.|1|Art. 3º, § 3º.
+C|rec|A composição paritária do Conselho é condição para o recebimento de recursos.|1|Art. 4º, II.
+C|rec|A contrapartida para a saúde deve estar prevista no orçamento do ente.|1|Art. 4º, V.
+C|rec|Os Conselhos não fiscalizam recursos, tarefa exclusiva dos Tribunais de Contas.|0|Há controle social.
+C|con|A participação popular no SUS se esgota na eleição dos governantes.|0|Há conferências e conselhos.
 `);
+TOPICOS[404].chave+='3';
 
 ;
 DIFICIL(405,`
 M|dec|G|Três municípios limítrofes, ligados por estradas e com traços econômicos comuns, são agrupados para integrar o planejamento e a execução de serviços. Trata-se de:|Região de Saúde|Mapa da Saúde|Porta de Entrada|consórcio previdenciário|distrito eleitoral|Decreto 7.508, art. 2º, I.
-M|dec|F|As Regiões de Saúde são instituídas:|pelo Estado, em articulação com os Municípios|pela União, sem ouvir os Estados|por cada prestador privado|pela Conferência de Saúde|pelo Poder Judiciário|Art. 4º, respeitadas diretrizes da CIT.
-M|dec|R|Para ser instituída, a Região de Saúde deve conter, no mínimo:|atenção primária, urgência e emergência, atenção psicossocial, ambulatorial especializada e hospitalar, e vigilância em saúde|hospital universitário, transplantes e UTI neonatal|apenas atenção primária e vacinação|somente urgência e emergência|farmácia privada e laboratório conveniado|Art. 5º: cinco grupos de ações.
-M|dec|V|NÃO é porta de entrada das ações e serviços de saúde nas Redes de Atenção, segundo o art. 9º:|a internação eletiva em hospital especializado|a atenção primária|a atenção de urgência e emergência|a atenção psicossocial|os serviços especiais de acesso aberto|Atenção hospitalar e especializada são referenciadas.
-M|dec|G|Duas pessoas aguardam o mesmo exame. Pelo art. 11 do Decreto 7.508, o ordenamento do acesso se funda:|na avaliação da gravidade do risco individual e coletivo e no critério cronológico|na renda familiar|na contribuição previdenciária|exclusivamente na ordem de chegada|na indicação de autoridade|Risco e ordem cronológica, com acesso ordenado pela atenção primária.
+M|dec|F|As Regiões de Saúde são instituídas:|pelo Estado, em articulação com os Municípios|pela União, em articulação com os Estados e o Distrito Federal|pelos Municípios, em consórcio, sem participação do Estado|pelo Conselho Estadual de Saúde, por proposta dos usuários|pela Comissão Intergestores Tripartite, a pedido dos Municípios|Art. 4º, respeitadas diretrizes da CIT.
+M|dec|R|Para ser instituída, a Região de Saúde deve conter, no mínimo:|atenção primária, urgência e emergência, atenção psicossocial, ambulatorial especializada e hospitalar, e vigilância em saúde|atenção primária, transplantes, assistência farmacêutica, vigilância sanitária, previdência do servidor e saneamento básico|atenção primária, urgência, saúde bucal, alta complexidade, saneamento e vigilância sanitária|atenção básica, ambulatorial especializada, hospitalar, assistência social e previdenciária|urgência e emergência, hospitalar, alta complexidade, transplantes e atenção domiciliar|Art. 5º: cinco grupos de ações.
+M|dec|V|NÃO é porta de entrada das ações e serviços de saúde nas Redes de Atenção, segundo o art. 9º:|a internação eletiva em hospital especializado|a atenção primária|a atenção de urgência e emergência|a atenção psicossocial|os serviços especiais de acesso aberto a grupos específicos|Atenção hospitalar e especializada são referenciadas.
+M|dec|G|Duas pessoas aguardam o mesmo exame. Pelo art. 11 do Decreto 7.508, o ordenamento do acesso se funda:|na avaliação da gravidade do risco individual e coletivo e no critério cronológico|exclusivamente no critério cronológico de entrada na fila do serviço|na avaliação do vínculo do usuário com o município e na ordem de chegada|na gravidade clínica apenas, desconsiderada a ordem de inscrição|na prioridade definida por indicação do gestor local e pela data de emissão do pedido médico|Risco e ordem cronológica, com acesso ordenado pela atenção primária.
 M|dec|F|O documento que descreve geograficamente a distribuição de recursos humanos e de ações e serviços, públicos e privados, e indicadores é o:|Mapa da Saúde|Contrato Organizativo da Ação Pública|Protocolo Clínico|Relatório de Gestão Fiscal|Plano Plurianual|O Mapa orienta o planejamento e a identificação de necessidades.
-M|dec|R|O acordo de colaboração firmado entre entes federativos para organizar e integrar as ações em rede regionalizada é o:|Contrato Organizativo da Ação Pública da Saúde|convênio de filantropia|Termo de Parceria com OSCIP|Mapa da Saúde|consórcio privado|Art. 2º, II (COAP).
-M|dec|V|O planejamento da saúde, pelo Decreto 7.508, é:|ascendente e integrado, obrigatório para os entes públicos e indutor de políticas para a iniciativa privada|descendente e facultativo|obrigatório apenas para a iniciativa privada|definido só pela União|dispensável para municípios pequenos|Art. 15.
-M|dec|G|Um paciente tratado em clínica particular, sem passar pelo SUS, pede na farmácia pública um medicamento fora da RENAME. Pelo art. 28, o pedido:|não atende aos requisitos, que incluem assistência pelo SUS, prescrição no SUS e conformidade com a RENAME ou protocolos|deve ser atendido por universalidade, sem condições|exige apenas receita de qualquer médico|depende só de comprovar baixa renda|é atendido se o medicamento for caro|Os requisitos do art. 28 são cumulativos.
+M|dec|R|O acordo de colaboração firmado entre entes federativos para organizar e integrar as ações em rede regionalizada é o:|Contrato Organizativo da Ação Pública da Saúde|convênio de filantropia|Termo de Parceria firmado com organização da sociedade civil|Mapa da Saúde|consórcio privado|Art. 2º, II (COAP).
+M|dec|V|O planejamento da saúde, pelo Decreto 7.508, é:|ascendente e integrado, obrigatório para os entes públicos e indutor de políticas para a iniciativa privada|descendente, centralizado na União e facultativo para os entes públicos|ascendente, facultativo para os entes e obrigatório para os particulares|descendente e integrado, obrigatório para a iniciativa privada contratada|regionalizado e setorial, restrito apenas aos serviços públicos e sem qualquer efeito sobre o orçamento|Art. 15.
+M|dec|G|Um paciente tratado em clínica particular, sem passar pelo SUS, pede na farmácia pública um medicamento fora da RENAME. Pelo art. 28, o pedido:|não atende aos requisitos, que incluem assistência pelo SUS, prescrição no SUS e conformidade com a RENAME ou protocolos|deve ser atendido, pois o acesso à farmácia pública é universal e irrestrito para qualquer medicamento registrado|deve ser atendido se houver receita de qualquer médico com registro ativo|não atende somente porque o tratamento foi feito em estabelecimento privado|deve ser atendido mediante comprovação de insuficiência de renda|Os requisitos do art. 28 são cumulativos.
 M|dec|F|A relação que compreende as ações e serviços que o SUS oferece ao usuário para a integralidade da assistência é a:|RENASES|RENAME|RENASEM|RAS|COAP|RENAME é de medicamentos.
 M|dec|R|A RENAME é acompanhada do:|Formulário Terapêutico Nacional|Código de Ética Médica|Mapa da Saúde|Relatório de Gestão|Cadastro de Prestadores|Art. 25, parágrafo único.
-M|dec|V|Serviços de saúde específicos para pessoas que, por agravo ou situação laboral, necessitam de atendimento especial são os:|serviços especiais de acesso aberto|serviços hospitalares terciários|consórcios intermunicipais|comissões intergestores|protocolos clínicos|Art. 2º, VII.
-M|dec|G|O conjunto de ações articuladas em níveis de complexidade crescente, com a finalidade de garantir a integralidade, é a:|Rede de Atenção à Saúde|Região Metropolitana|Conferência de Saúde|Lista de Espera|Vigilância Ambiental|Art. 2º, VI.
-M|fin|F|Um município gastou em saúde 14% de sua base de cálculo, incluindo 3% de aposentadorias de enfermeiros. O correto é:|descontar as aposentadorias, ficando em 11%, abaixo do mínimo de 15%|considerar cumprido, pois passou de 12%|somar mais 3% e considerar 17%|aceitar, pois aposentadoria de profissional de saúde conta|considerar cumprido, pois o mínimo é 10%|LC 141, art. 4º, I: aposentadorias não contam, nem as da saúde.
+M|dec|V|Serviços de saúde específicos para pessoas que, por agravo ou situação laboral, necessitam de atendimento especial são os:|serviços especiais de acesso aberto|serviços hospitalares terciários de alta densidade|consórcios intermunicipais|comissões intergestores|protocolos clínicos|Art. 2º, VII.
+M|dec|G|O conjunto de ações articuladas em níveis de complexidade crescente, com a finalidade de garantir a integralidade, é a:|Rede de Atenção à Saúde|Região Metropolitana de Saúde|Conferência de Saúde|Lista de Espera|Vigilância Ambiental|Art. 2º, VI.
+M|fin|F|Um município gastou em saúde 14% de sua base de cálculo, incluindo 3% de aposentadorias de enfermeiros. O correto é:|descontar as aposentadorias, ficando em 11%, abaixo do mínimo de 15%|considerar os 14%, pois aposentadorias de profissionais da saúde são computáveis|considerar os 14%, se o conselho de saúde aprovar a inclusão das aposentadorias|descontar metade das aposentadorias, ficando em 12,5%, acima do mínimo de 12%|descontar as aposentadorias, ficando em 11%, pouco abaixo do mínimo de 12%|LC 141, art. 4º, I: aposentadorias não contam, nem as da saúde.
 M|fin|R|Conta para o mínimo constitucional, nos termos da LC nº 141:|a remuneração do pessoal ativo da saúde em exercício nas ações de saúde|a merenda escolar|a limpeza urbana e a coleta de lixo|o pagamento de pensões|ações de assistência social|Art. 3º.
-M|fin|V|O saneamento básico pode ser computado como gasto em saúde quando se tratar de:|domicílios ou pequenas comunidades, com aprovação do conselho de saúde, atendidas as demais condições|qualquer obra de esgoto custeada por tarifa|todo o abastecimento de água da capital|serviços mantidos por taxas específicas|drenagem de rodovias|Art. 3º, VI. Sistemas pagos por tarifa ficam de fora.
-M|fin|G|Uma secretaria lança como despesa de saúde a pavimentação da avenida que dá acesso ao hospital. A despesa:|não pode ser computada, pois obras de infraestrutura não contam, ainda que beneficiem a rede de saúde|conta integralmente|conta pela metade|conta se o hospital for municipal|conta se aprovada pelo prefeito|Art. 4º, IX.
-M|fin|F|Para ser considerada ação e serviço público de saúde, a despesa deve, entre outros requisitos:|ser de acesso universal, igualitário e gratuito e constar dos planos de saúde|cobrar coparticipação|beneficiar apenas servidores|ser executada fora do setor saúde|dispensar fundo de saúde|LC 141, art. 2º.
-M|fin|R|Um plano de saúde exclusivo para os servidores municipais, custeado pela prefeitura:|não entra no mínimo, por não atender ao acesso universal|entra no mínimo integralmente|entra se o conselho aprovar|entra se for contratado sem licitação|entra como vigilância sanitária|Art. 4º, III.
-M|fin|V|Pela LC nº 141, os Estados devem aplicar, no mínimo, em saúde:|12% da arrecadação de impostos e das transferências indicadas, deduzido o repassado aos Municípios|15% da receita corrente líquida federal|25% dos impostos|10% do PIB estadual|18% das taxas|Art. 6º.
-M|fin|G|Ao Distrito Federal, quanto ao mínimo, aplica-se:|12% ou 15%, conforme a base de cálculo seja de natureza estadual ou municipal|15% sobre todas as receitas|12% sobre todas as receitas|27% fixos|nenhum mínimo|LC 141, art. 8º: segue a natureza do imposto.
+M|fin|V|O saneamento básico pode ser computado como gasto em saúde quando se tratar de:|domicílios ou pequenas comunidades, com aprovação do conselho de saúde, atendidas as demais condições|obras de saneamento de grande porte em áreas urbanas, desde que aprovadas pela Comissão Intergestores|qualquer serviço de água e esgoto mantido por tarifas cobradas dos usuários|ações em todo o município, desde que reduzam doenças de veiculação hídrica|obras de drenagem e limpeza urbana aprovadas pela secretaria de obras|Art. 3º, VI. Sistemas pagos por tarifa ficam de fora.
+M|fin|G|Uma secretaria lança como despesa de saúde a pavimentação da avenida que dá acesso ao hospital. A despesa:|não pode ser computada, pois obras de infraestrutura não contam, ainda que beneficiem a rede de saúde|pode ser computada, pois a obra facilita o acesso dos usuários e das ambulâncias ao serviço de saúde|pode ser computada se o conselho de saúde aprovar previamente a obra|pode ser computada pela metade, na proporção do uso pelos pacientes|pode ser computada, desde que executada com recursos do fundo de saúde|Art. 4º, IX.
+M|fin|F|Para ser considerada ação e serviço público de saúde, a despesa deve, entre outros requisitos:|ser de acesso universal, igualitário e gratuito e constar dos planos de saúde|ser destinada prioritariamente a grupos de baixa renda e constar da lei municipal de assistência social|beneficiar a saúde ainda que indiretamente e ter aprovação do prefeito|ser de acesso contributivo e constar do plano plurianual de obras do ente|ser executada por órgão de qualquer área, sem exigência de plano de saúde|LC 141, art. 2º.
+M|fin|R|Um plano de saúde exclusivo para os servidores municipais, custeado pela prefeitura:|não entra no mínimo, por não atender ao acesso universal|entra no mínimo, por se tratar de assistência à saúde de servidores ativos|entra no mínimo, se os servidores não contribuírem para o custeio do plano|entra pela metade, por beneficiar também os dependentes dos servidores|entra no mínimo, desde que o plano seja contratado por licitação pública|Art. 4º, III.
+M|fin|V|Pela LC nº 141, os Estados devem aplicar, no mínimo, em saúde:|12% da arrecadação de impostos e das transferências indicadas, deduzido o repassado aos Municípios|15% da receita corrente líquida, deduzidas as transferências da União|12% da arrecadação de impostos próprios, sem qualquer dedução dos repasses|15% da arrecadação de impostos e das transferências, deduzidas as dívidas|25% da arrecadação de todos os impostos, incluídos os repasses obrigatórios feitos aos Municípios|Art. 6º.
+M|fin|G|Ao Distrito Federal, quanto ao mínimo, aplica-se:|12% ou 15%, conforme a base de cálculo seja de natureza estadual ou municipal|somente o percentual de 15%, por acumular competências estaduais e municipais|somente o percentual de 12%, por ser equiparado aos Estados para todos os fins|a soma de 12% e 15%, aplicada sobre o total de suas receitas correntes|o percentual de 10% da receita corrente líquida, fixado para a capital federal|LC 141, art. 8º: segue a natureza do imposto.
 M|fin|F|Os recursos destinados à saúde, segundo a LC nº 141, devem ser aplicados:|por meio dos respectivos fundos de saúde|diretamente pelo gabinete do prefeito|em qualquer conta do tesouro|por fundações privadas|pelo Legislativo|Art. 14 e art. 2º, parágrafo único.
 M|ab|R|Uma equipe acompanha a mesma família ao longo dos anos, criando vínculo e conhecendo sua história. A diretriz expressa é a:|longitudinalidade do cuidado|hierarquização|complementaridade|judicialização|especialização focal|PNAB: continuidade da relação de cuidado no tempo.
-M|ab|V|A equipe de Saúde da Família é composta, no mínimo, por:|médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde|médico, dentista, fisioterapeuta e psicólogo|enfermeiro e agente administrativo|médico especialista e nutricionista|agente de endemias e vigilante|PNAB; podem agregar ACE e saúde bucal.
+M|ab|V|A equipe de Saúde da Família é composta, no mínimo, por:|médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde|médico, cirurgião-dentista, fisioterapeuta, psicólogo e assistente social, ao menos um de cada|enfermeiro e agente administrativo|médico especialista e nutricionista|agente de endemias e vigilante|PNAB; podem agregar ACE e saúde bucal.
 M|ab|G|O território definido e o conjunto de pessoas vinculadas à equipe correspondem às diretrizes de:|territorialização e população adscrita|direção única e complementaridade|hierarquização e referência privada|universalidade restrita e triagem|paridade e deliberação|São a base do trabalho da atenção básica.
-M|ab|F|Na PNAB, a população adscrita recomendada por equipe de atenção básica é de:|2.000 a 3.500 pessoas|500 a 1.000 pessoas|10.000 a 15.000 pessoas|20.000 pessoas|no máximo 750 pessoas|750 é o máximo por agente comunitário em áreas com cobertura de 100% por ACS.
+M|ab|F|Na PNAB, a população adscrita recomendada por equipe de atenção básica é de:|2.000 a 3.500 pessoas|1.000 a 2.000 pessoas|3.500 a 5.000 pessoas|2.400 a 4.000 pessoas|4.000 a 6.000 pessoas|750 é o máximo por agente comunitário em áreas com cobertura de 100% por ACS.
 M|ab|R|A função da atenção básica de organizar o fluxo do usuário entre os pontos da rede é chamada de:|ordenação da rede e coordenação do cuidado|complementaridade|descentralização fiscal|vigilância sanitária|contrarreferência privada|A APS ordena a rede e coordena o cuidado.
-M|ab|V|A carga horária dos profissionais da equipe de Saúde da Família, como regra na PNAB, é de:|40 horas semanais, vinculados a apenas uma equipe de Saúde da Família|20 horas, em duas equipes|30 horas, em três equipes|12 horas em plantão|sem carga definida|Regra da PNAB 2017.
+M|ab|V|A carga horária dos profissionais da equipe de Saúde da Família, como regra na PNAB, é de:|40 horas semanais, vinculados a apenas uma equipe de Saúde da Família|20 horas semanais, podendo acumular vínculo com até três equipes|30 horas semanais, com vínculo em até duas equipes do município|44 horas semanais, em regime de plantão nas unidades de urgência|40 horas semanais, distribuídas entre duas equipes de territórios vizinhos|Regra da PNAB 2017.
 M|ab|G|Para a PNAB, os termos Atenção Básica e Atenção Primária à Saúde são:|equivalentes|opostos|de níveis de complexidade distintos|um público e outro privado|um curativo e outro preventivo|A própria portaria os trata como equivalentes.
-C|dec|O Decreto 7.508 regulamenta a Lei nº 8.080 quanto à organização do SUS, ao planejamento, à assistência e à articulação interfederativa.|1|Art. 1º.
-C|dec|O Decreto 7.508 foi editado em 1990, junto com a Lei nº 8.142.|0|É de 2011.
-C|dec|Uma Região de Saúde não pode envolver municípios de Estados diferentes.|0|Há regiões interestaduais.
-C|dec|A Região de Saúde é formada por municípios limítrofes.|1|Art. 2º, I.
-C|dec|A instituição da Região de Saúde dispensa a oferta de atenção psicossocial.|0|É um dos cinco grupos mínimos.
-C|dec|A atenção primária é uma das portas de entrada e ordena o acesso.|1|Arts. 9º e 11.
-C|dec|O acesso à atenção hospitalar e de maior densidade tecnológica é referenciado pelas portas de entrada.|1|Art. 10.
-C|dec|Novas portas de entrada podem ser criadas pelos entes, conforme justificativa e pactuação.|1|Art. 9º, parágrafo único.
-C|dec|A Comissão Intergestores Regional atua no âmbito regional, vinculada à CIB.|1|Art. 30, III.
-C|dec|A RENAME é a relação nacional de ações e serviços de saúde.|0|Essa é a RENASES.
-C|dec|Estados e Municípios podem adotar relações de medicamentos específicas e complementares à RENAME.|1|Art. 27.
-C|dec|Os requisitos do art. 28 para a assistência farmacêutica são alternativos, bastando um.|0|São cumulativos.
-C|dec|O Protocolo Clínico e Diretriz Terapêutica estabelece critérios de diagnóstico e tratamento.|1|Art. 2º.
-C|dec|O planejamento da saúde começa na União e desce aos municípios.|0|É ascendente.
-C|dec|O COAP define responsabilidades, indicadores e metas dos entes signatários.|1|Art. 35.
-C|dec|O Mapa da Saúde considera apenas os serviços públicos.|0|Inclui os privados.
-C|dec|O decreto assegura prioridade e acesso ordenado aos povos indígenas, com regramentos diferenciados.|1|Art. 11, parágrafo único.
-C|dec|A continuidade do cuidado nas redes dispensa referência pela atenção primária.|0|É ordenada a partir das portas de entrada.
-C|fin|A LC nº 141 regulamenta o § 3º do art. 198 da Constituição.|1|É sua finalidade.
-C|fin|O mínimo aplicado pelos municípios é de 12%.|0|15%.
-C|fin|A base municipal inclui impostos próprios e determinadas transferências constitucionais.|1|Art. 7º.
-C|fin|A merenda escolar servida em escola conta no mínimo da saúde por promover nutrição.|0|Excluída pelo art. 4º.
-C|fin|Ações de vigilância em saúde são computáveis no mínimo.|1|Art. 3º, I.
-C|fin|A capacitação de pessoal de saúde do SUS pode ser computada.|1|Art. 3º, III.
-C|fin|A preservação ambiental realizada por órgãos de meio ambiente entra no mínimo.|0|Art. 4º exclui.
-C|fin|O controle de vetores de doenças, por manejo ambiental, pode ser computado.|1|Art. 3º, IX.
-C|fin|Salário de servidor da saúde cedido para atividade alheia à saúde entra no mínimo.|0|Art. 4º, II.
-C|fin|Investimentos na rede física do SUS podem ser computados.|1|Art. 3º, IX.
-C|fin|Saneamento de distritos sanitários especiais indígenas e de comunidades quilombolas pode contar.|1|Art. 3º, VII.
-C|fin|Os fundos de saúde são dispensáveis quando o município tem conta única.|0|São obrigatórios.
-C|fin|Ações de assistência social contam como saúde quando atendem pessoas vulneráveis.|0|Excluídas.
-C|fin|A limpeza urbana é excluída do cômputo, ainda que ajude a prevenir doenças.|1|Art. 4º, VII.
-C|fin|A produção e aquisição de insumos, como medicamentos e equipamentos, pode ser computada.|1|Art. 3º, V.
-C|fin|Os recursos do mínimo da União têm como base o PIB, após a EC nº 86.|0|Base na receita corrente líquida.
-C|ab|A Estratégia Saúde da Família é a estratégia prioritária de expansão da atenção básica.|1|PNAB.
-C|ab|A PNAB vigente foi aprovada em 2017 e está consolidada em portaria de consolidação.|1|Portaria nº 2.436, Anexo XXII da PRC nº 2.
-C|ab|A atenção básica deve aguardar o usuário na unidade, sem atuar no território.|0|Há territorialização e visitas.
-C|ab|A resolutividade é diretriz da atenção básica.|1|PNAB.
-C|ab|Cada profissional pode integrar várias equipes de Saúde da Família simultaneamente.|0|Apenas uma, como regra.
-C|ab|A participação da comunidade é diretriz da atenção básica.|1|PNAB.
-C|ab|Universalidade, equidade e integralidade são princípios da atenção básica.|1|PNAB.
-C|ab|A atenção básica restringe-se a ações de cura individual.|0|Inclui promoção, prevenção, reabilitação e ações coletivas.
-C|ab|O agente comunitário de saúde faz cadastramento e acompanhamento das famílias do território.|1|Atribuição típica.
-C|ab|Em área com 100% de cobertura por ACS, o limite é de 750 pessoas por agente.|1|PNAB 2017.
-C|ab|A unidade básica de saúde é considerada serviço terciário.|0|Primário.
-C|ab|A equipe de atenção básica pode ter saúde bucal agregada.|1|Cirurgião-dentista e auxiliar ou técnico.
-C|ab|A coordenação do cuidado deixa de ser função da atenção básica quando o usuário é encaminhado ao especialista.|0|Permanece.
-C|ab|O acolhimento e a classificação de risco cabem também à atenção básica.|1|PNAB.
-C|dec|O usuário só pode acessar o SUS por meio do hospital de referência da região.|0|Há quatro tipos de porta de entrada.
-C|fin|O gestor deve comprovar a aplicação dos recursos por relatórios e audiências periódicas.|1|LC 141, art. 36.
-C|ab|O cuidado centrado na pessoa integra as diretrizes da atenção básica.|1|PNAB.
-C|dec|A articulação interfederativa ocorre nas comissões intergestores.|1|Art. 30.
-C|fin|A despesa com gestão e apoio administrativo necessário às ações de saúde pode ser computada.|1|Art. 3º, XI.
-C|fin|Obras de infraestrutura gerais contam se reduzirem acidentes.|0|Excluídas.
-M|fin|G|Um município quer cumprir o mínimo computando programa de alimentação para alunos da rede pública, preparado por nutricionista da saúde. A despesa:|não conta, pois merenda e programas de alimentação são excluídos|conta, por haver profissional de saúde envolvido|conta se feita na escola|conta pela metade|conta como vigilância sanitária|LC 141, art. 4º, IV.
-M|fin|F|Assinale a despesa que NÃO conta para o mínimo em saúde:|remoção de resíduos sólidos urbanos|vigilância epidemiológica|produção de vacinas|capacitação de pessoal do SUS|investimento em unidade básica|LC 141, art. 4º, VII.
+C|dec|O Decreto nº 7.508 disciplina o planejamento e a articulação interfederativa, além da organização e da assistência.|1|Ementa.
+C|dec|O Decreto nº 7.508 é anterior à Lei nº 8.080, que o incorporou.|0|É de 2011.
+C|dec|Regiões de Saúde interestaduais podem ser instituídas por ato conjunto dos Estados em articulação com os Municípios.|1|Art. 4º, § 1º.
+C|dec|Municípios sem qualquer limite territorial entre si podem, em regra, formar uma Região de Saúde.|0|São limítrofes.
+C|dec|Uma região sem atenção psicossocial já atende ao conteúdo mínimo para ser instituída.|0|É item obrigatório.
+C|dec|A atenção de urgência e emergência é porta de entrada da Rede de Atenção.|1|Art. 9º.
+C|dec|A atenção hospitalar é porta de entrada de livre acesso, independentemente de referência.|0|É referenciada.
+C|dec|Os entes podem criar novas portas de entrada, justificadamente e de acordo com o pactuado nas comissões.|1|Art. 9º, parágrafo único.
+C|dec|A Comissão Intergestores Regional vincula-se à CIB para efeitos administrativos e operacionais.|1|Art. 30, III.
+C|dec|A relação nacional de ações e serviços que o SUS oferece ao usuário denomina-se RENAME.|0|É a RENASES.
+C|dec|Relações estaduais de medicamentos podem complementar a RENAME, respeitadas as responsabilidades pactuadas.|1|Art. 27.
+C|dec|Para a assistência farmacêutica integral basta a prescrição por profissional do SUS.|0|Os requisitos são cumulativos.
+C|dec|Protocolos clínicos orientam diagnóstico, tratamento e acompanhamento dos resultados.|1|Art. 2º, VII.
+C|dec|O planejamento é ascendente e compatibiliza necessidades das políticas com a disponibilidade de recursos.|1|Art. 15.
+C|dec|O COAP estabelece critérios de avaliação de desempenho e recursos financeiros dos entes.|1|Art. 2º, II.
+C|dec|O Mapa da Saúde exclui a oferta privada, ainda que conveniada ao SUS.|0|Inclui a privada.
+C|dec|Aos povos indígenas o decreto assegura regramentos diferenciados de acesso.|1|Art. 11.
+C|dec|A continuidade do cuidado é assegurada no hospital, independentemente da rede e da região.|0|Dá-se na rede.
+C|fin|Cabe à lei complementar prevista no art. 198 fixar percentuais, critérios de rateio e normas de fiscalização.|1|LC nº 141.
+C|fin|Sobre a base municipal de impostos e transferências aplica-se o mínimo de doze por cento.|0|Quinze por cento.
+C|fin|Para os municípios, a cota do IPVA e a do ICMS integram a base de cálculo do mínimo.|1|Transferências constitucionais.
+C|fin|A alimentação escolar preparada por nutricionista conta para o mínimo por ter finalidade preventiva.|0|Excluída.
+C|fin|A vigilância epidemiológica e a sanitária são despesas computáveis.|1|Art. 3º.
+C|fin|Gastos com capacitação de pessoal de saúde do SUS são computáveis.|1|Art. 3º.
+C|fin|Ações de preservação ambiental promovidas por órgãos ambientais contam como saúde.|0|Excluídas.
+C|fin|O manejo ambiental ligado ao controle de vetores é computável.|1|Art. 3º.
+C|fin|O salário de servidor da saúde em atividade alheia à área continua computável.|0|Excluído.
+C|fin|A reforma e a ampliação de unidades do SUS podem ser computadas.|1|Rede física.
+C|fin|O saneamento básico de comunidades remanescentes de quilombos pode ser computado.|1|Art. 3º.
+C|fin|Os recursos da saúde podem ser aplicados sem passar pelo fundo de saúde.|0|Por meio dos fundos.
+C|fin|Ações de assistência social são computáveis quando executadas pela secretaria de saúde.|0|Excluídas.
+C|fin|A limpeza urbana e a remoção de resíduos não integram o mínimo em saúde.|1|Art. 4º.
+C|fin|A aquisição de medicamentos e equipamentos médico-odontológicos é computável.|1|Art. 3º.
+C|fin|Para a União, o mínimo vigente toma por base a receita corrente líquida, e não o PIB.|1|15% da RCL.
+C|ab|A Saúde da Família é a estratégia prioritária, sem impedir outras formas de organização da atenção básica.|1|PNAB.
+C|ab|A PNAB de 2017 reconhece Atenção Básica e Atenção Primária como termos equivalentes.|1|PNAB.
+C|ab|A territorialização limita-se ao mapeamento, sem influenciar o planejamento das equipes.|0|Orienta o planejamento.
+C|ab|A resolutividade pressupõe capacidade de responder à maior parte das necessidades no território.|1|PNAB.
+C|ab|O profissional pode compor duas equipes de Saúde da Família, somando as cargas horárias.|0|Vínculo a uma.
+C|ab|A participação da comunidade também orienta a organização da atenção básica.|1|PNAB.
+C|ab|Entre os princípios da atenção básica figuram universalidade, equidade e integralidade.|1|PNAB.
+C|ab|A atenção básica não desenvolve ações de redução de danos nem de vigilância.|0|Desenvolve.
+C|ab|O cadastramento e o acompanhamento das famílias são atribuições próprias do agente comunitário.|1|PNAB.
+C|ab|Na PNAB, o número máximo recomendado por agente comunitário é de 750 pessoas.|1|PNAB.
+C|ab|A unidade básica de saúde é porta de entrada de densidade tecnológica máxima.|0|Baixa densidade, alta complexidade relacional.
+C|ab|A saúde bucal pode compor a equipe de Saúde da Família.|1|PNAB.
+C|ab|Após o encaminhamento, a responsabilidade da atenção básica pelo usuário se encerra.|0|Coordena o cuidado.
+C|ab|O acolhimento com classificação de risco integra o processo de trabalho da atenção básica.|1|PNAB.
+C|dec|Todo acesso ao SUS deve começar obrigatoriamente pelo hospital regional.|0|Há portas de entrada.
+C|fin|O gestor comprova a aplicação por relatórios periódicos e audiências na casa legislativa.|1|LC nº 141.
+C|ab|A atenção centrada na pessoa figura entre as diretrizes da PNAB.|1|PNAB.
+C|dec|As comissões intergestores são as instâncias de pactuação da articulação interfederativa.|1|Art. 30.
+C|fin|O apoio administrativo necessário à execução das ações de saúde pode ser computado.|1|Art. 3º.
+C|fin|Obras gerais de infraestrutura contam quando melhoram indicadores de saúde.|0|Excluídas.
+M|fin|G|Um município quer cumprir o mínimo computando programa de alimentação para alunos da rede pública, preparado por nutricionista da saúde. A despesa:|não conta, pois merenda e programas de alimentação são excluídos|conta, pois a ação é preparada por profissional da saúde e previne doenças|conta, se o programa constar do plano municipal de saúde aprovado|conta pela metade, por ter finalidade ao mesmo tempo educacional e sanitária|não conta somente porque os alunos não estão cadastrados na unidade de saúde|LC 141, art. 4º, IV.
+M|fin|F|Assinale a despesa que NÃO conta para o mínimo em saúde:|remoção de resíduos sólidos urbanos|vigilância epidemiológica|produção de vacinas|capacitação de pessoal do SUS|investimento na construção de unidade básica|LC 141, art. 4º, VII.
 M|dec|R|A comissão que pactua no âmbito regional, vinculada à comissão estadual, é a:|Comissão Intergestores Regional|Comissão Intergestores Tripartite|Comissão Intersetorial|Comissão de Ética|Comissão do PCCS|Art. 30: CIT, CIB e CIR.
 M|ab|V|Um usuário é encaminhado ao cardiologista e retorna à equipe, que reúne as informações e ajusta o plano. A função exercida pela atenção básica é:|coordenar o cuidado|executar alta complexidade|fiscalizar o hospital|regular planos privados|substituir o especialista|Acompanhar o usuário entre os pontos da rede.
-C|dec|O COAP tem por objetivo a organização e a integração das ações e serviços em rede regionalizada.|1|Art. 34.
-C|dec|Protocolos e RENAME não têm qualquer relação com o direito à assistência farmacêutica.|0|São requisitos do art. 28.
-C|dec|O Decreto 7.508 exige que o medicamento seja prescrito por profissional em exercício regular no SUS, como regra.|1|Art. 28, II.
-C|fin|Despesas com juros de dívidas antigas contraídas pela saúde são sempre computadas sem condições.|0|A LC só admite o que atende aos requisitos.
-C|fin|Os Estados aplicam 12% sobre a base estadual, deduzidas as parcelas transferidas aos Municípios.|1|Art. 6º.
-C|fin|O mínimo pode ser cumprido com recursos destinados a planos privados de servidores.|0|Não há acesso universal.
-C|ab|A unidade básica de saúde deve funcionar apenas um turno por semana, como regra.|0|A PNAB prevê 40 horas semanais.
-C|ab|Visitas domiciliares fazem parte das atribuições das equipes de atenção básica.|1|PNAB.
-C|fin|A transparência da aplicação dos recursos é dever previsto na LC nº 141.|1|Art. 31.
-C|ab|A regionalização e hierarquização figuram entre as diretrizes da PNAB.|1|PNAB.
-C|fin|A União fica dispensada de aplicar mínimo quando há queda de arrecadação.|0|Não há essa dispensa.
-C|dec|As portas de entrada incluem a atenção psicossocial.|1|Art. 9º, III.
-C|dec|Serviços especiais de acesso aberto não são porta de entrada.|0|São, art. 9º, IV.
+C|dec|O COAP organiza e integra ações e serviços sob responsabilidade dos entes em uma Região de Saúde.|1|Art. 34.
+C|dec|A RENAME é irrelevante para definir a assistência farmacêutica integral.|0|É requisito.
+C|dec|A prescrição por profissional no exercício de função no SUS é requisito da assistência farmacêutica.|1|Art. 28.
+C|fin|Juros de operações de crédito antigas para a saúde são computáveis sem restrição.|0|Há vedação para amortização e juros.
+C|fin|Os Estados calculam o mínimo deduzindo as parcelas transferidas aos respectivos Municípios.|1|LC nº 141.
+C|fin|A clientela fechada de um plano de servidores atende ao requisito de acesso universal.|0|Não atende.
+C|ab|A recomendação da PNAB é de funcionamento da unidade básica em um único turno semanal.|0|Ao menos 40 horas semanais.
+C|ab|A visita domiciliar integra as atribuições das equipes de atenção básica.|1|PNAB.
+C|fin|A transparência e a visibilidade da gestão da saúde são disciplinadas na LC nº 141.|1|Art. 31.
+C|ab|A regionalização e a hierarquização constam entre as diretrizes da atenção básica.|1|PNAB.
+C|fin|A queda de arrecadação dispensa a União de cumprir o mínimo.|0|Não dispensa.
+C|dec|A atenção psicossocial figura entre as portas de entrada.|1|Art. 9º.
+C|dec|Os serviços especiais de acesso aberto ficam fora das portas de entrada.|0|São portas de entrada.
 `);
+TOPICOS[405].chave+='3';
 
 ;
 DIFICIL(406,`
@@ -10965,88 +10970,89 @@ M|vig|G|A declaração de óbito alimenta principalmente o sistema:|SIM|SINASC|S
 M|vig|F|Uma maternidade registra o peso e a idade gestacional do recém-nascido na Declaração de Nascido Vivo, que alimenta o:|SINASC|SIM|SINAN|SIH|SISAGUA|SINASC: nascidos vivos.
 M|vig|R|Um caso de tuberculose diagnosticado na unidade básica deve ser registrado no:|SINAN|SINASC|SIM|SIOPS|SIACS|Agravo de notificação compulsória. O SIOPS é de orçamento.
 M|vig|V|A agência que coordena o Sistema Nacional de Vigilância Sanitária é a:|Anvisa|ANS|Funasa|Fiocruz|Anatel|A ANS regula planos de saúde.
-M|vig|G|Quanto à notificação compulsória, é correto afirmar que ela:|alcança casos suspeitos ou confirmados, em serviços públicos e privados|depende de autorização escrita do paciente|vale apenas para hospitais públicos|só se faz após confirmação laboratorial em todos os casos|é facultativa para o médico|Não se espera a confirmação para agir.
-M|end|F|Paciente com dengue apresenta dor abdominal intensa e contínua, vômitos persistentes e sangramento de mucosa. Esses achados são:|sinais de alarme, que exigem atenção e reavaliação imediata|sintomas habituais sem importância|sinal de cura próxima|típicos de leptospirose apenas|indicação de uso de AAS|Indicam risco de evolução para forma grave.
+M|vig|G|Quanto à notificação compulsória, é correto afirmar que ela:|alcança casos suspeitos ou confirmados, em serviços públicos e privados|alcança apenas casos confirmados por exame, comunicados por serviços públicos|é facultativa nos serviços privados e obrigatória nos serviços públicos|depende de autorização do paciente, por envolver informação sigilosa|alcança apenas os óbitos, registrados pelo médico que assina a declaração|Não se espera a confirmação para agir.
+M|end|F|Paciente com dengue apresenta dor abdominal intensa e contínua, vômitos persistentes e sangramento de mucosa. Esses achados são:|sinais de alarme, que exigem atenção e reavaliação imediata|sinais de melhora, próprios da fase de recuperação da doença|sintomas habituais da fase febril, que dispensam reavaliação|indícios de reinfecção pelo mesmo sorotipo, sem risco imediato|efeitos esperados da hidratação oral, a observar em casa por uma semana|Indicam risco de evolução para forma grave.
 M|end|R|Na suspeita de dengue, deve-se evitar:|ácido acetilsalicílico e anti-inflamatórios, pelo risco de sangramento|hidratação oral|repouso|procurar a unidade de saúde|o acompanhamento de sinais de alarme|AAS e anti-inflamatórios aumentam o risco hemorrágico.
 M|end|V|A leishmaniose visceral, ou calazar, importante no Ceará, tem como principal reservatório urbano:|o cão|o rato de esgoto|o caramujo|o morcego hematófago|o porco|Transmitida pelo flebotomíneo.
 M|end|G|A esquistossomose tem como hospedeiro intermediário:|o caramujo do gênero Biomphalaria|o mosquito Anopheles|o barbeiro|o carrapato-estrela|o flebotomíneo|Infecção pelo contato com água doce contaminada.
 M|end|F|Uma família teve contato com água de enchente e um membro apresenta febre e forte dor nas panturrilhas. A suspeita a considerar é:|leptospirose|malária|calazar|doença de Chagas|raiva|Dor na panturrilha e enchente são a associação clássica.
-M|end|R|Sobre a dengue, é correto afirmar que:|há quatro sorotipos, e a pessoa pode adoecer mais de uma vez|uma infecção protege contra todos os sorotipos para sempre|é causada por protozoário|transmite-se de pessoa a pessoa pelo ar|não possui formas graves|A imunidade duradoura é apenas para o sorotipo da infecção.
-M|end|V|A doença de Chagas pode ser transmitida, além do barbeiro:|por via oral (alimentos contaminados), transfusão, transplante e da mãe para o bebê|apenas pela picada do Aedes|somente por urina de rato|exclusivamente pelo ar|apenas por caramujos|A transmissão oral tem destaque em surtos no Norte.
+M|end|R|Sobre a dengue, é correto afirmar que:|há quatro sorotipos, e a pessoa pode adoecer mais de uma vez|há um sorotipo, e a infecção confere imunidade permanente contra a doença|há quatro sorotipos, e uma infecção protege de forma definitiva contra todos|há dois sorotipos, e apenas a segunda infecção pode causar formas graves|há quatro sorotipos, transmitidos cada um por um gênero diferente de mosquito|A imunidade duradoura é apenas para o sorotipo da infecção.
+M|end|V|A doença de Chagas pode ser transmitida, além do barbeiro:|por via oral (alimentos contaminados), transfusão, transplante e da mãe para o bebê|pela via respiratória, pelo convívio e pela água de piscina contaminada|pela picada de flebotomíneo, pelo consumo de leite pasteurizado e pelo aperto de mão entre pessoas|por mordedura de cães, por via sexual apenas e pela poeira domiciliar|por caramujos, por água de enchente e pelo contato com urina de roedores|A transmissão oral tem destaque em surtos no Norte.
 M|end|G|O levantamento amostral que estima a infestação por larvas de Aedes aegypti nos imóveis é o:|LIRAa|SINASC|SIOPS|RENAME|COAP|Orienta onde concentrar as ações.
-M|end|F|A hanseníase é uma doença:|causada por bactéria, de evolução lenta, com manchas e perda de sensibilidade, e tem cura|viral, aguda e sem tratamento|transmitida por mosquito|causada por verme do caramujo|hereditária e sem cura|O tratamento é oferecido pelo SUS.
-C|epi|Incidência refere-se aos casos novos surgidos em determinado período.|1|Definição.
-C|epi|Prevalência considera somente os casos novos.|0|Considera os existentes.
-C|epi|A letalidade tem como denominador o número de doentes.|1|Óbitos entre os casos.
-C|epi|Uma doença de alta letalidade tem necessariamente alta mortalidade na população.|0|Se for rara, a mortalidade pode ser baixa.
-C|epi|Epidemia é a ocorrência de casos claramente acima do esperado em local e período.|1|Definição.
-C|epi|Um único caso de doença há muito ausente pode demandar investigação como evento epidêmico.|1|O esperado era zero.
-C|epi|Pandemia refere-se à disseminação de uma doença por diversos países e continentes.|1|Extensão geográfica.
-C|epi|Pandemia é definida exclusivamente pela gravidade da doença.|0|Pela distribuição geográfica.
-C|epi|A vacinação é uma medida de prevenção primária.|1|Evita a doença.
-C|epi|O rastreamento de hipertensão em assintomáticos é prevenção terciária.|0|É secundária.
-C|epi|Cura rápida ou óbito precoce tendem a reduzir a prevalência.|1|Os casos saem da contagem.
-C|epi|A mortalidade geral é calculada apenas entre pessoas doentes.|0|Sobre a população.
-C|epi|Sensibilidade é a capacidade de um teste identificar corretamente os doentes.|1|Verdadeiros positivos.
-C|epi|Especificidade é a capacidade de um teste identificar corretamente os não doentes.|1|Verdadeiros negativos.
-C|epi|Um teste muito sensível é especialmente útil na triagem.|1|Deixa escapar poucos doentes.
-C|epi|Erradicação é a redução dos casos em apenas um bairro.|0|É a eliminação mundial do agente como ameaça.
-C|epi|Os determinantes sociais não influenciam a distribuição das doenças.|0|Influenciam fortemente.
-C|epi|A incidência é indicada para avaliar o risco de adoecer.|1|Mede casos novos.
-C|epi|A mortalidade neonatal refere-se a óbitos até 27 dias de vida.|1|Primeiros 28 dias.
-C|epi|Morbidade refere-se à ocorrência de doenças na população.|1|Definição.
-C|vig|A vigilância sanitária atua sobre bens, produção, circulação e prestação de serviços de interesse da saúde.|1|Lei nº 8.080.
-C|vig|A vigilância epidemiológica limita-se a arquivar fichas, sem recomendar medidas.|0|Recomenda e adota prevenção e controle.
-C|vig|A Política Nacional de Vigilância em Saúde integra as vigilâncias epidemiológica, sanitária, ambiental e do trabalhador.|1|Resolução CNS nº 588/2018.
-C|vig|A vigilância em saúde deve atuar sem articulação com a atenção primária.|0|A integração é essencial.
-C|vig|A notificação compulsória semanal e a imediata têm o mesmo prazo.|0|A imediata é em até 24 horas.
-C|vig|Casos de dengue, como regra, têm notificação semanal.|1|O óbito é imediato.
-C|vig|A comunicação de agravos pode ser feita por profissionais de serviços privados.|1|É obrigatória também para eles.
-C|vig|O SINAN é alimentado pela notificação e investigação de doenças e agravos da lista nacional.|1|Sua finalidade.
-C|vig|O SINASC é o sistema usado para registrar as causas de morte.|0|Esse é o SIM.
-C|vig|O SIH reúne informações sobre internações hospitalares no SUS.|1|Sistema de Informações Hospitalares.
-C|vig|A lista de notificação compulsória é imutável desde 1990.|0|É atualizada por portarias; houve mudanças em 2026.
+M|end|F|A hanseníase é uma doença:|causada por bactéria, de evolução lenta, com manchas e perda de sensibilidade, e tem cura|causada por vírus, de evolução aguda, com febre alta, manchas difusas e sem qualquer tratamento específico|causada por protozoário, transmitida por inseto, sem cura após instalada|hereditária, de evolução lenta, com manchas que coçam intensamente|causada por fungo, altamente transmissível mesmo durante o tratamento|O tratamento é oferecido pelo SUS.
+C|epi|A incidência expressa o risco de adoecer, pois considera casos novos entre os expostos ao risco.|1|Medida de risco.
+C|epi|Um tratamento que evita a morte sem curar tende a reduzir a prevalência.|0|Tende a aumentar.
+C|epi|A letalidade mede a gravidade da doença entre os acometidos, e não na população geral.|1|Óbitos sobre doentes.
+C|epi|Duas doenças com igual letalidade produzem necessariamente a mesma taxa de mortalidade.|0|Depende da frequência da doença.
+C|epi|A caracterização de epidemia depende do número esperado para o local e o período, e não de um valor fixo.|1|Critério relativo.
+C|epi|Um único caso autóctone de doença eliminada pode exigir resposta como se fosse um surto.|1|Evento de saúde pública.
+C|epi|A pandemia caracteriza-se pela disseminação mundial, ainda que a letalidade seja baixa.|1|Critério geográfico.
+C|epi|Toda doença endêmica apresenta baixo número absoluto de casos.|0|Pode ter muitos casos estáveis.
+C|epi|A vacinação atua antes do adoecimento, sendo prevenção primária.|1|Prevenção primária.
+C|epi|A mamografia de rastreamento em mulheres assintomáticas é prevenção primária.|0|É secundária.
+C|epi|Um tratamento que encurta a duração da doença, com incidência constante, tende a reduzir a prevalência.|1|P depende de I e duração.
+C|epi|O coeficiente de mortalidade geral tem por denominador o número de doentes.|0|É a população.
+C|epi|Um teste de alta sensibilidade produz poucos resultados falso-negativos.|1|Sensibilidade.
+C|epi|Um teste de alta especificidade produz poucos resultados falso-positivos.|1|Especificidade.
+C|epi|Na triagem de doadores de sangue prioriza-se um teste de alta sensibilidade.|1|Evitar falso-negativo.
+C|epi|Eliminação e erradicação são sinônimos que indicam o fim global de uma doença.|0|Eliminação é regional.
+C|epi|A incidência de tuberculose independe das condições de moradia.|0|Há determinação social.
+C|epi|Um inquérito de um único momento é mais adequado para medir prevalência que incidência.|1|Estudo transversal.
+C|epi|A mortalidade neonatal precoce abrange óbitos até o sexto dia completo de vida.|1|0 a 6 dias.
+C|epi|Morbidade e mortalidade designam a mesma medida.|0|Adoecer e morrer.
+C|vig|A interdição de um estabelecimento que manipula alimentos sem higiene é ação de vigilância sanitária.|1|Controle de serviços e produtos.
+C|vig|A vigilância epidemiológica recomenda medidas, mas não acompanha seus resultados.|0|Avalia a eficácia.
+C|vig|A Política Nacional de Vigilância em Saúde abrange as vigilâncias epidemiológica, sanitária, ambiental e do trabalhador.|1|PNVS.
+C|vig|A integração entre vigilância e atenção primária é contraindicada por sobrepor funções.|0|É diretriz.
+C|vig|A notificação imediata dispensa o posterior registro no sistema de informação.|0|Deve ser registrada.
+C|vig|A suspeita de dengue sem gravidade pode ser notificada antes da confirmação laboratorial.|1|Notifica-se a suspeita.
+C|vig|A obrigação de notificar alcança profissionais de estabelecimentos privados.|1|Lei nº 6.259.
+C|vig|O SINAN recebe dados de notificação e de investigação dos agravos.|1|SINAN.
+C|vig|O SIM é alimentado pela Declaração de Nascido Vivo.|0|Pela Declaração de Óbito.
+C|vig|O SIH/SUS permite estudar internações, mas não cobre toda a população atendida no setor privado.|1|Restrito ao SUS.
+C|vig|A inclusão de um agravo na lista nacional depende de lei aprovada pelo Congresso.|0|É por portaria.
 C|vig|Em 2026, a febre do Oropouche foi incluída na lista nacional de notificação compulsória.|1|Portaria GM/MS nº 11.211.
 C|vig|A brucelose humana passou a integrar a lista nacional em novembro de 2026.|1|Portaria GM/MS nº 12.508.
-C|vig|A violência interpessoal e autoprovocada também é objeto de notificação.|1|Agravo, não apenas doença.
-C|vig|A saúde do trabalhador exclui o trabalhador informal.|0|Abrange todos os trabalhadores.
-C|vig|A vigilância sanitária é exercida somente pela Anvisa, sem participação de municípios.|0|Há o sistema nas três esferas.
-C|vig|Acidente de trabalho grave integra a lista de notificação.|1|Agravo relacionado ao trabalho.
-C|vig|A investigação epidemiológica deve aguardar o fim do surto para começar.|0|Deve ser oportuna.
-C|end|O Aedes aegypti pode transmitir dengue, chikungunya e zika.|1|Arboviroses urbanas.
-C|end|A principal forma de prevenção da dengue é eliminar criadouros com água parada.|1|Controle do vetor.
-C|end|O Aedes aegypti se reproduz apenas em água suja.|0|Usa inclusive água limpa parada.
-C|end|A malária é causada por protozoário do gênero Plasmodium.|1|Vetor Anopheles.
-C|end|A malária no Brasil concentra-se principalmente na Região Amazônica.|1|Área endêmica.
-C|end|A leptospirose é transmitida pela picada do rato.|0|Contato com urina contaminada.
-C|end|A leishmaniose é transmitida pelo flebotomíneo, o mosquito-palha.|1|Vetor.
-C|end|A tuberculose é transmitida principalmente pelo ar.|1|Aerossóis.
-C|end|A raiva é doença viral transmitida por mordedura ou arranhadura de mamíferos infectados.|1|Profilaxia imediata.
-C|end|A zika em gestantes pode causar alterações congênitas no bebê.|1|Exemplo: microcefalia.
-C|end|A febre amarela não possui vacina.|0|Há vacina no SUS.
-C|end|A chikungunya pode causar dor articular persistente por meses.|1|Fase crônica.
-C|end|Antibióticos são o tratamento da dengue.|0|É viral; hidratação e acompanhamento.
-C|end|A queda da febre na dengue significa sempre que o risco acabou.|0|A fase crítica pode começar aí.
-C|end|O agente de combate às endemias realiza vistorias e ações de controle de vetores.|1|Atividade de campo.
-C|end|A Lei nº 11.350 regulamenta as atividades de agentes comunitários de saúde e de combate às endemias.|1|Atualizada pela Lei nº 13.595/2018.
-C|end|O barbeiro transmite a doença de Chagas pela saliva, na picada, como via principal.|0|O parasito está nas fezes do inseto.
-C|end|A hanseníase deixa de ser transmitida com o tratamento adequado.|1|O tratamento interrompe a cadeia.
-C|end|A esquistossomose é adquirida pela picada de caramujo.|0|Larvas na água penetram a pele.
-C|vig|Surtos devem ser comunicados mesmo que a doença não esteja individualmente listada.|1|Eventos de saúde pública também são notificados.
+C|vig|A violência sexual e a tentativa de suicídio têm notificação imediata no âmbito municipal.|1|Lista nacional.
+C|vig|As ações de saúde do trabalhador restringem-se a quem tem carteira assinada.|0|Alcançam informais.
+C|vig|O município não exerce ações de vigilância sanitária, privativas da Anvisa.|0|Sistema nacional descentralizado.
+C|vig|O acidente de trabalho com óbito é de notificação compulsória.|1|Lista nacional.
+C|vig|A investigação de surto só se inicia após a confirmação laboratorial de todos os casos.|0|Inicia-se na suspeita.
+C|end|Um mesmo mosquito, o Aedes aegypti, transmite dengue, zika e chikungunya.|1|Vetor urbano.
+C|end|O fumacê substitui a eliminação de criadouros no controle do Aedes.|0|É complementar, atinge adultos.
+C|end|Os ovos do Aedes aegypti podem resistir por meses em ambiente seco até o contato com água.|1|Quiescência.
+C|end|A malária por Plasmodium falciparum é a forma associada a maior risco de gravidade.|1|Falciparum.
+C|end|No Brasil, a maior parte dos casos de malária ocorre na Região Amazônica.|1|Região endêmica.
+C|end|A leptospirose só é adquirida por mordida de rato.|0|Pele ou mucosa em água com urina.
+C|end|Eliminar água parada é a principal medida contra o flebotomíneo da leishmaniose.|0|Ele se cria em matéria orgânica úmida no solo.
+C|end|O tratamento interrompido da tuberculose favorece o surgimento de bacilos resistentes.|1|Resistência.
+C|end|Após mordedura suspeita de raiva, lavar o ferimento com água e sabão é medida imediata.|1|Profilaxia.
+C|end|A zika pode ser transmitida por via sexual e da gestante para o feto.|1|Além do vetor.
+C|end|A vacina contra febre amarela é contraindicada para todos os adultos.|0|Há vacinação, com contraindicações específicas.
+C|end|A chikungunya pode evoluir com artralgia crônica.|1|Fase crônica.
+C|end|O soro antirrábico é o tratamento específico da dengue.|0|Não há antiviral específico.
+C|end|Na dengue, a fase crítica costuma coincidir com a defervescência.|1|Queda da febre.
+C|end|O agente de combate às endemias pode vistoriar imóveis e orientar moradores sobre criadouros.|1|Lei nº 11.350.
+C|end|As atividades de ACS e ACE são disciplinadas pela Lei nº 11.350/2006.|1|Lei nº 11.350.
+C|end|Na doença de Chagas vetorial, o parasito penetra com as fezes do barbeiro pela pele lesada ou mucosa.|1|Via fecal.
+C|end|O paciente com hanseníase deve ser isolado durante todo o tratamento.|0|Deixa de transmitir com o tratamento.
+C|end|A esquistossomose é adquirida pela ingestão de ovos presentes em verduras.|0|Cercárias penetram a pele.
+C|vig|Um agravo inusitado, fora da lista, também deve ser comunicado quando representa risco à saúde pública.|1|Evento de saúde pública.
 M|epi|G|Em uma cidade de 50.000 habitantes havia 200 casos antigos de uma doença e surgiram 50 novos no ano, sem curas nem óbitos. A prevalência no fim do ano foi de:|5 por 1.000|1 por 1.000|4 por 1.000|0,5 por 1.000|25 por 1.000|(200 + 50) ÷ 50.000 = 0,005. A incidência seria 1 por 1.000.
 M|vig|F|Uma obra com amianto adoece operários. A ação que articula o risco, o processo de trabalho e o agravo é própria da:|vigilância em saúde do trabalhador|vigilância do óbito infantil|farmacovigilância|vigilância de fronteiras|auditoria previdenciária|Foco no trabalho como determinante.
 M|end|R|A ação que NÃO é medida de controle do Aedes aegypti é:|tratar os doentes com antibiótico|vedar caixas d’água|descartar pneus e recipientes|vistoriar imóveis|orientar os moradores|Antibiótico não age no vetor nem no vírus.
 M|epi|V|Indicar a proporção de óbitos entre os doentes de raiva, quase sempre fatal, é medir a:|letalidade|incidência|prevalência|mortalidade geral|natalidade|Raiva tem letalidade altíssima.
-C|epi|Se surgem muitos casos novos e as pessoas permanecem doentes por longo tempo, a prevalência tende a subir.|1|Entrada maior que saída.
-C|epi|A prevalência é o indicador mais adequado para medir a velocidade de surgimento de casos.|0|É a incidência.
-C|end|A dengue é transmitida diretamente de pessoa para pessoa pelo aperto de mão.|0|Precisa do vetor.
-C|end|A hidratação é parte central do cuidado ao paciente com dengue.|1|Conforme a classificação de risco.
-C|vig|A vigilância ambiental acompanha riscos como contaminantes na água e no solo.|1|Fatores ambientais.
-C|vig|A declaração de óbito não tem utilidade para o planejamento em saúde.|0|Gera o perfil de mortalidade.
-C|epi|Prevenção terciária busca reduzir complicações e incapacidades de quem já adoeceu.|1|Reabilitação.
-C|end|O tratamento da tuberculose pode ser interrompido assim que os sintomas melhoram.|0|Deve ser completado.
-C|vig|A Anvisa e a ANS têm exatamente as mesmas atribuições.|0|Vigilância sanitária × planos de saúde.
+C|epi|Com incidência estável, o aumento da duração da doença eleva a prevalência.|1|P depende da duração.
+C|epi|A prevalência é o indicador próprio para medir a velocidade com que surgem casos.|0|É a incidência.
+C|end|A dengue pode ser transmitida pelo simples contato com a pele do doente.|0|Depende do vetor.
+C|end|A hidratação precoce é central no manejo da dengue.|1|Manejo clínico.
+C|vig|Contaminantes em água e solo são objeto da vigilância em saúde ambiental.|1|Vigilância ambiental.
+C|vig|As declarações de óbito não subsidiam o planejamento em saúde.|0|Subsidiam.
+C|epi|A reabilitação para reduzir sequelas é prevenção terciária.|1|Prevenção terciária.
+C|end|O tratamento da tuberculose pode ser suspenso quando a tosse desaparece.|0|Deve ser completo.
+C|vig|A regulação dos planos privados de saúde é atribuição principal da Anvisa.|0|É da ANS.
 `);
+TOPICOS[406].chave+='3';
 
 ;
 DIFICIL(501,`

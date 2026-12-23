@@ -15749,224 +15749,207 @@ C|res|Uma mordida de cão sofrida em visita domiciliar exige avaliação antirr�
 `);
 
 ;
-T(1201,'ava=Avaliação e raciocínio=Exame, força e testes.;;mms=Membro superior=Ombro, cotovelo e mão.;;mmi=Membro inferior=Quadril, joelho e tornozelo.;;col=Coluna=Radiculopatia e deformidades.;;fra=Fraturas e reabilitação=Consolidação, riscos e protocolos.',[['Testes ortopédicos de membros superiores com questões','eoVUjlvGf6U'],['Testes ortopédicos de membros inferiores (mapa mental)','Kt8L79Iz0Nw']],`
-Lachman avalia o LCA em 20 a 30 graus.|Lachman avalia o menisco a 90 graus.|mmi
-Jobe avalia o supraespinal.|Jobe avalia o subescapular.|mms
-S1 tem o reflexo aquileu.|L4 tem o reflexo aquileu.|col
-Fratura de colo do fêmur arrisca necrose avascular.|Fratura de colo do fêmur nunca compromete a vascularização.|fra
-Teste sensível negativo ajuda a afastar.|Teste sensível positivo confirma sozinho.|ava`,
-`## Raciocínio de avaliação
-Anamnese, inspeção, palpação, amplitude ativa e passiva, força, testes especiais, neurológico e função.
-| Achado | O que sugere |
-| dor no movimento ativo e passivo no mesmo sentido | estrutura inerte (cápsula, ligamento) |
-| dor no ativo e no resistido, passivo livre ou doloroso no sentido oposto | tecido contrátil |
-| padrão capsular | comprometimento da cápsula inteira |
-### Sensibilidade e especificidade
-Teste muito **sensível** e negativo ajuda a **afastar**. Teste muito **específico** e positivo ajuda a **confirmar**. Nenhum teste isolado fecha diagnóstico.
-### Força (escala MRC)
+T(1201,'ava=Força e terapia manual=Graus e mobilização.;;mms=Membro superior=Ombro, cotovelo e mão.;;mmi=Membro inferior=Quadril, joelho e tornozelo.;;col=Coluna=Raízes e deformidades.;;fra=Fraturas e riscos=Consolidação e complicações.',[['Testes ortopédicos de membros superiores com questões','eoVUjlvGf6U'],['Testes ortopédicos de membros inferiores (mapa mental)','Kt8L79Iz0Nw']],`
+Lachman avalia o LCA a cerca de 30 graus.|Lachman avalia o menisco a 90 graus.|mmi
+Jobe (lata vazia) avalia o supraespinal.|Jobe avalia o subescapular.|mms
+L5 estende o hálux.|S1 estende o hálux.|col
+Dor ao alongar passivamente é sinal precoce compartimental.|Ausência de pulso é o sinal precoce.|fra
+Grau III de Maitland entra na resistência.|Grau II entra na resistência.|ava`,
+`## Força muscular (MRC)
 | Grau | Significado |
-| 0 | sem contração |
+| 0 | sem contração visível ou palpável |
 | 1 | contração sem movimento |
-| 2 | movimento completo sem gravidade |
+| 2 | movimento com a gravidade eliminada |
 | 3 | vence a gravidade, sem resistência |
-| 4 | vence alguma resistência |
-| 5 | normal |
+| 4 | vence resistência moderada |
+| 5 | força normal contra resistência |
+Testa-se primeiro o lado sadio, como referência.
+## Mobilização de Maitland
+| Grau | Amplitude | Resistência |
+| I | pequena, no início | não entra |
+| II | grande | não entra |
+| III | grande | entra |
+| IV | pequena | entra |
+I e II: modular dor. III e IV: ganhar mobilidade.
 ## Ombro
-| Teste | Avalia |
-| Neer (elevação passiva com escápula fixa) | impacto subacromial |
-| Hawkins-Kennedy (90° de flexão e rotação interna) | impacto subacromial |
+| Teste | O que se faz ou avalia |
+| Neer e Hawkins-Kennedy | impacto subacromial |
 | Jobe (lata vazia) | supraespinal |
-| Patte | infraespinal e redondo menor |
-| Gerber e pressão abdominal | subescapular |
-| Speed e Yergason | cabeça longa do bíceps |
-| O'Brien | lesão SLAP |
-| apreensão e recolocação | instabilidade anterior |
-| sulco | instabilidade inferior |
-**Capsulite adesiva:** fases dolorosa, rígida e de resolução. Padrão capsular: rotação externa mais limitada, depois abdução, depois rotação interna.
-**Reparo do manguito:** primeiro movimento passivo; ativo por volta de 6 semanas; fortalecimento perto de 12 semanas, conforme o cirurgião.
+| Gerber (lift-off) | dorso da mão na lombar e tentar afastar: subescapular |
+| Speed | flexão resistida com antebraço supinado: dor no sulco bicipital |
+| Yergason | cotovelo a 90°, antebraço pronado, resistir à supinação |
+| apreensão e recolocação | alívio com força posterior: instabilidade anterior |
+| O'Brien (compressão ativa) | lesão SLAP |
+| sulco | instabilidade |
+| sinais de atraso (lag) | ruptura de supra e infraespinal |
+Valores publicados: Neer 75% e Hawkins 80% de sensibilidade; arco doloroso 80% de especificidade; Jobe 52,6% de sensibilidade e 82,4% de especificidade para ruptura completa do supraespinal.
+**Capsulite adesiva:** perda de movimento ativo **e** passivo; fases dolorosa, de congelamento e de descongelamento.
+**Reparo do manguito:** movimento passivo protegido primeiro; ativo em geral entre 4 e 6 semanas; fortalecimento entre 6 semanas e 3 meses; variam conforme a lesão e o cirurgião.
 ## Cotovelo, punho e mão
-| Teste | Avalia |
-| Cozen e Mill | epicondilalgia lateral |
-| Finkelstein | De Quervain (abdutor longo e extensor curto do polegar) |
-| Phalen, Tinel e compressão do carpo | nervo mediano no túnel do carpo |
-| Froment | nervo ulnar (adutor do polegar fraco) |
+- **Cozen:** cotovelo a 90° e antebraço pronado; epicondilalgia lateral. O tendão mais atingido é o do extensor radial curto do carpo, e a histologia não mostra inflamação típica.
+- **Finkelstein:** dor no lado radial do punho; primeiro compartimento (abdutor longo e extensor curto do polegar).
+- **Phalen** (flexão dos punhos), **Tinel** (percussão) e **Durkan** (compressão): nervo mediano.
+- **Froment:** flexão da interfalângica do polegar, compensando o adutor (ulnar) com o flexor longo (mediano).
 ## Quadril
-| Teste | Avalia |
-| Thomas | encurtamento de flexores |
-| Ely | reto femoral |
-| Ober | tensor da fáscia lata e trato iliotibial |
-| Trendelenburg | glúteo médio do lado **apoiado**; a pelve cai do outro lado |
-| FABER (Patrick) | quadril e sacroilíaca |
-| FADIR | impacto femoroacetabular |
-**Artroplastia por via posterior:** evitar flexão acima de 90°, adução além da linha média e rotação interna. Por via anterior, o cuidado é com extensão e rotação externa.
+- **Trendelenburg:** apoio em uma perna; a pelve cai do lado **oposto** (mais de 2 cm); o tronco pode inclinar para o lado doente.
+- **Thomas:** flexores. **Ober:** em decúbito lateral, trato iliotibial. **FADIR:** impacto anterior. **FABER:** quadril e sacroilíaca.
+**Artroplastia:** via posterior evita flexão além de 90°, adução além da linha média e rotação interna; anterior evita extensão e rotação externa. Há estudos que questionam o quanto essas restrições reduzem luxação.
 ## Joelho
-| Teste | Avalia |
-| Lachman (20 a 30°) | LCA, muito sensível |
-| pivot shift | instabilidade rotatória do LCA, muito específico |
-| gaveta posterior e Godfrey | LCP |
-| estresse em valgo a 30° | colateral medial isolado |
-| estresse em valgo positivo a 0° | lesão maior, com cápsula e cruzados |
-| McMurray | menisco (rotação externa e valgo: medial; interna e varo: lateral) |
-| Thessaly (20°) | menisco, em carga |
-| Apley | compressão: menisco; tração: ligamento |
-### LCA reconstruído
-Cedo: controlar dor e edema, ganhar **extensão completa**, ativar quadríceps e apoiar conforme tolerado. Cadeia aberta e fechada podem ser usadas, com progressão de amplitude e carga. O enxerto passa por remodelação e fica mais vulnerável nas primeiras semanas. Retorno ao esporte por **critérios** (simetria de 90% ou mais em força e saltos, confiança) e não só pelo calendário, em geral a partir de 9 meses.
+- **Lachman** (cerca de 30°): o melhor teste para o LCA; a gaveta anterior é bem menos sensível.
+- **LCP:** gaveta posterior é o teste mais preciso.
+- **Estresse colateral:** frouxidão só a 30° sugere colateral isolado; também a 0° sugere lesão combinada.
+- **Menisco:** McMurray; Thessaly (em pé, 20°); Apley (decúbito ventral, joelho a 90°: compressão para menisco, tração ajuda a separar lesão ligamentar).
+**Volta ao esporte após o LCA:** pelo menos 9 meses, quadríceps e saltos com simetria de 90% ou mais, questionário psicológico (ACL-RSI) de 80% ou mais.
 ## Tornozelo e pé
-| Teste | Avalia |
-| gaveta anterior | talofibular anterior |
-| inclinação do tálus | calcaneofibular |
-| Thompson | ruptura do tendão do calcâneo |
-**Regras de Ottawa:** radiografia se houver dor na zona maleolar ou do mediopé com dor à palpação óssea em pontos definidos (borda posterior ou ponta dos maléolos, base do 5º metatarso, navicular) ou incapacidade de dar 4 passos.
+- **Gaveta anterior** (20° de flexão plantar): talofibular anterior; acima de 8 a 10 mm é suspeito.
+- **Inclinação do tálus:** inverter o calcanhar; calcaneofibular.
+- **Thompson:** apertar a panturrilha; sem flexão plantar indica ruptura do calcâneo. Aperto muito forte pode dar falso negativo.
+- **Ottawa:** dor óssea na borda posterior ou ponta dos maléolos, navicular ou base do 5º metatarso; serve para **excluir** fratura.
 ## Coluna
-| Raiz | Força | Reflexo | Sensibilidade |
-| C5 | deltoide e flexão do cotovelo | bicipital | face lateral do braço |
-| C6 | extensão do punho | braquiorradial | polegar |
-| C7 | extensão do cotovelo | tricipital | dedo médio |
-| C8 | flexores dos dedos | sem principal | dedo mínimo |
-| L4 | dorsiflexão | patelar | face medial da perna |
-| L5 | extensão do hálux | sem principal | dorso do pé |
-| S1 | flexão plantar | aquileu | borda lateral do pé |
-Hérnia posterolateral costuma atingir a raiz de baixo: L4-L5 pega **L5**; L5-S1 pega **S1**.
-- **Lasègue:** dor irradiada entre 30° e 70°; Bragard acrescenta dorsiflexão.
-- **Tensão do femoral:** raízes L2 a L4.
-- **Spurling:** radiculopatia cervical.
-- **Schober:** mobilidade de flexão lombar.
-- **Adams:** gibosidade na escoliose; Cobb de 10° ou mais define escoliose; colete costuma ser indicado entre 25° e 45° em quem ainda cresce.
-- **McKenzie:** a **centralização** da dor é bom sinal.
-- **Espondilolistese (Meyerding):** I até 25%, II até 50%, III até 75%, IV até 100%.
-= Anestesia em sela e retenção urinária: cauda equina, emergência.
+| Raiz | Músculo-chave |
+| C5 | flexão do cotovelo |
+| C6 | extensão do punho |
+| C7 | extensão do cotovelo |
+| C8 | flexão das falanges distais |
+| T1 | abdução do 5º dedo |
+| L2 | flexão do quadril |
+| L3 | extensão do joelho |
+| L4 | dorsiflexão |
+| L5 | extensão do hálux |
+| S1 | flexão plantar |
+- **Elevação da perna estendida:** de 30° a 70°; positiva se a dor na mesma perna surge abaixo de 60°. A **cruzada** é mais específica.
+- Hérnia L3-L4 pode alterar o reflexo patelar; L5-S1, o aquileu.
+- **Cauda equina:** retenção urinária nova, alteração intestinal ou anestesia em sela: emergência cirúrgica.
+- **McKenzie:** centralização da dor e preferência direcional.
+- **Escoliose:** Cobb de 10° ou mais; Adams mostra a gibosidade; abaixo de 25° observar; 25° a 45° em quem cresce, colete; acima de 45°, avaliar cirurgia.
+- **Meyerding:** I até 25%, II até 50%, III até 75%, IV até 100%, V acima de 100%.
 ## Fraturas
-| Fase | O que acontece |
-| inflamatória | hematoma e células de defesa |
-| calo mole | fibrocartilagem |
-| calo duro | osso imaturo |
-| remodelação | osso se adapta à carga (lei de Wolff) |
-- **Colles:** rádio distal com desvio dorsal. **Smith:** desvio volar.
-- **Escafoide:** dor na tabaqueira anatômica; polo proximal tem risco de necrose.
-- **Colo do fêmur:** membro encurtado e rodado externamente; risco de necrose.
-- **Salter-Harris:** lesões da placa de crescimento; a tipo II é a mais comum.
-### Complicações
-| Quadro | Alerta |
-| síndrome compartimental | dor desproporcional e ao alongar; perda de pulso é tardia |
-| trombose venosa | edema e dor na panturrilha; não massagear, encaminhar |
-| embolia gordurosa | dispneia, confusão e petéquias em 24 a 72 horas |
-| dor regional complexa | dor desproporcional, alterações de cor, temperatura e suor |
-## Terapia manual e cicatrização
-| Maitland | Movimento |
-| I | pequeno, no início da amplitude |
-| II | grande, sem resistência |
-| III | grande, entrando na resistência |
-| IV | pequeno, na resistência |
-**Côncavo-convexo:** superfície côncava que se move desliza no **mesmo** sentido do osso; convexa desliza no sentido **oposto**.
-**Lesão aguda de partes moles:** proteger, elevar, comprimir e educar; depois carga progressiva. **Tendinopatia:** carga progressiva (excêntrico ou lento e pesado).`,'🦴','ORTOPEDIA','Lachman no LCA, Jobe no supra, S1 no aquileu.','🔍|Avaliação|sensível afasta','💪|Ombro|impacto e manguito','✋|Mão|mediano e ulnar','🦵|Joelho|Lachman','🦶|Tornozelo|Ottawa','🧍|Coluna|raízes','🩹|Fratura|fases e riscos');
+| Fase | Marco |
+| hematoma | coágulo no foco |
+| granulação | células inflamatórias e fibroblastos |
+| calo mole | fibrocartilagem, cerca de 2 a 3 semanas |
+| calo duro | mineralização, cerca de 6 a 12 semanas |
+| remodelação | o osso se reorganiza |
+- **Colles:** rádio distal com desvio dorsal. **Smith:** garfo invertido; pode comprimir o mediano.
+- **Colo do fêmur:** com desvio, membro curto e rodado externamente; sem desvio pode não haver deformidade.
+- **Salter-Harris II:** cerca de 75% das lesões fisárias.
+| Complicação | Sinais |
+| compartimental | dor desproporcional, ao alongamento e parestesia cedo; palidez, pulso e paralisia tarde |
+| embolia gordurosa | dificuldade respiratória, alteração mental e petéquias |
+| trombose venosa | dor e inchaço na panturrilha, calor; o exame clínico sozinho não fecha nem exclui |
+| dor regional complexa | dor desproporcional e persistente, alterações vasomotoras e de suor (critérios de Budapeste) |
+## Fontes
+- StatPearls e artigos do PubMed Central (NCBI): testes, fraturas, complicações e reabilitação
+- Manual MSD: força e raízes nervosas
+- Diretrizes do Ministério da Saúde: músculos-chave e traumatismo craniano`,'🦴','ORTOPEDIA','Lachman no LCA, Jobe no supra, L5 no hálux, dor ao alongar é alarme.','💪|Força|MRC 0 a 5','🤲|Maitland|III e IV entram','🙆|Ombro|impacto e manguito','🦵|Joelho|Lachman','🦶|Tornozelo|Ottawa','🧍|Coluna|raízes','🩹|Fratura|fases e riscos');
 DIFICIL(1201,`
-M|ava|G|Um paciente tem dor à flexão ativa do cotovelo e à flexão resistida, sem dor na flexão passiva; a extensão passiva máxima reproduz o sintoma. A estrutura mais provável é:|um tecido contrátil flexor|a cápsula articular anterior|o ligamento colateral ulnar|a bursa do olécrano|a cartilagem do olécrano|Dói ao contrair e ao alongar.
-M|ava|F|No teste de força, o músculo completa o movimento com a gravidade eliminada, mas não o faz contra a gravidade. A graduação é:|2|1|3|4|0|MRC.
-M|ava|V|Um teste com sensibilidade muito alta e especificidade baixa resultou negativo. A interpretação mais adequada é que:|a condição fica menos provável|a condição está confirmada|o teste deve ser descartado sempre|a especificidade passa a ser alta|o resultado nada acrescenta|Sensível negativo afasta.
-M|ava|C|Na mobilização da tíbia sobre o fêmur em cadeia aberta para ganhar extensão do joelho, o deslizamento da tíbia deve ser:|anterior, no mesmo sentido do osso|posterior, oposto ao sentido do osso|medial, perpendicular ao movimento|posterior, no mesmo sentido do osso|nulo, pois a tíbia apenas rola|Côncava move no mesmo sentido.
-M|ava|G|Para aumentar a abdução do ombro, o deslizamento da cabeça do úmero sobre a glenoide deve ser:|inferior, oposto ao movimento da diáfise|superior, igual ao movimento da diáfise|anterior, igual ao movimento da diáfise|superior, oposto ao movimento da diáfise|medial, sem relação com o rolamento|Convexa move no sentido oposto.
-C|ava|A mobilização grau II de Maitland tem grande amplitude e não atinge a resistência dos tecidos.|1|Usada para dor.
-C|ava|A mobilização grau IV de Maitland é de grande amplitude, feita no início do movimento.|0|Pequena, na resistência.
-C|ava|Um músculo que vence a gravidade em toda a amplitude, mas cede a qualquer resistência, recebe grau 3.|1|MRC.
-C|ava|Dor no movimento ativo e passivo no mesmo sentido, com resistido isométrico indolor, sugere lesão de tecido inerte.|1|Cyriax.
-C|ava|Teste específico com resultado negativo é a melhor ferramenta para excluir uma condição.|0|Para excluir usa-se o sensível.
-C|ava|Testes especiais positivos dispensam correlação com a história, por terem valor diagnóstico absoluto.|0|Nenhum é absoluto.
-C|ava|O padrão capsular indica restrição proporcional característica de uma articulação, por acometimento da cápsula.|1|Conceito.
-C|ava|Na regra côncavo-convexa, quando o osso de superfície convexa se move, rolamento e deslizamento ocorrem no mesmo sentido.|0|Sentidos opostos.
-C|ava|Fraqueza indolor no teste resistido pode indicar comprometimento neurológico ou ruptura completa.|1|Cyriax.
-M|ava|F|Paciente com entorse recente apresenta dor intensa à palpação óssea da ponta do maléolo lateral. Pelas regras de Ottawa:|há indicação de radiografia|a radiografia está dispensada|só se indica exame se houver equimose|indica-se apenas ultrassonografia|deve-se testar a gaveta com força máxima|Critério ósseo.
-M|ava|V|Na progressão de um programa de fortalecimento, a cadeia cinética fechada se caracteriza por:|segmento distal fixo e várias articulações em ação|segmento distal livre e uma só articulação em ação|ausência de carga compressiva sobre as articulações|contração exclusivamente isométrica dos músculos|movimento apenas no plano sagital do corpo|Definição.
-M|ava|C|A contração em que o músculo produz força enquanto se alonga é a:|excêntrica|concêntrica|isométrica|isocinética passiva|tônica postural|Definição.
-C|ava|O exercício isocinético mantém velocidade angular constante, com resistência que se acomoda à força aplicada.|1|Dinamômetro.
-C|ava|Na tendinopatia, o repouso absoluto prolongado é a estratégia de escolha para restaurar a capacidade do tendão.|0|Carga progressiva.
-C|ava|A sensação final dura e precoce, antes do fim esperado da amplitude, pode indicar bloqueio articular.|1|End feel anormal.
-C|ava|A goniometria ativa e a passiva sempre fornecem o mesmo valor em indivíduos com lesão muscular.|0|Podem diferir.
-M|mms|G|Ao elevar passivamente o braço em flexão, com a escápula estabilizada, surge dor no ombro. O teste descrito é:|Neer|Jobe|Speed|Yergason|apreensão|Impacto.
-M|mms|F|Paciente não consegue afastar o dorso da mão da região lombar. O teste de Gerber positivo aponta para o:|subescapular|supraespinal|infraespinal|redondo menor|bíceps braquial|Rotador interno.
-M|mms|V|Com o ombro em abdução e rotação externa, o paciente teme que o ombro saia; o sintoma alivia com força posterior na cabeça umeral. Há indício de:|instabilidade glenoumeral anterior|instabilidade glenoumeral inferior|ruptura isolada do subescapular|artrose acromioclavicular|capsulite adesiva inicial|Apreensão e recolocação.
-M|mms|C|Uma paciente apresenta perda ativa e passiva de movimento, maior na rotação externa, seguida da abdução. O quadro é compatível com:|capsulite adesiva|ruptura do supraespinal|tendinopatia do bíceps|impacto subacromial leve|lesão do nervo torácico longo|Padrão capsular.
-M|mms|G|No pós-operatório inicial de reparo do manguito rotador, com o tendão ainda em cicatrização, predomina:|mobilização passiva protegida|fortalecimento resistido pesado|arremessos com bola medicinal|elevação ativa contra carga|flexões de braço no solo|Proteger o reparo.
-M|mms|F|Dor no lado radial do punho ao desviar ulnarmente com o polegar fletido dentro da mão indica acometimento do:|primeiro compartimento extensor|terceiro compartimento extensor|túnel do carpo na face palmar|canal de Guyon no lado ulnar|sexto compartimento extensor|Finkelstein.
-M|mms|V|Ao segurar uma folha entre polegar e indicador, o paciente flete a interfalângica do polegar. A compensação indica déficit do nervo:|ulnar|mediano|radial|axilar|musculocutâneo|Froment.
-M|mms|C|Dormência nos três primeiros dedos, pior à noite, e reprodução dos sintomas com flexão mantida dos punhos sugerem compressão do:|mediano no punho|ulnar no cotovelo|radial no antebraço|ulnar no punho|axilar no ombro|Phalen.
-M|mms|G|Dor no epicôndilo lateral reproduzida pela extensão resistida do punho com o antebraço pronado caracteriza o teste de:|Cozen|Phalen|Froment|Yergason|Finkelstein|Epicondilalgia lateral.
-C|mms|O teste de Jobe é feito com o braço no plano da escápula, em rotação interna, resistindo à força para baixo.|1|Lata vazia.
-C|mms|O teste de Patte avalia principalmente a função do subescapular.|0|Rotadores externos.
-C|mms|O sinal do sulco sugere frouxidão ou instabilidade inferior da articulação glenoumeral.|1|Tração inferior.
-C|mms|O teste de Speed reproduz dor no sulco intertubercular com a flexão do ombro resistida e o antebraço supinado.|1|Bíceps.
-C|mms|Na capsulite adesiva, a amplitude passiva costuma estar preservada, o que a distingue da ruptura do manguito.|0|O passivo é limitado.
-C|mms|A fraqueza do serrátil anterior por lesão do torácico longo pode causar escápula alada.|1|Clássico.
-C|mms|O teste de Mill alonga passivamente os extensores do punho, com cotovelo estendido e antebraço pronado.|1|Epicondilalgia lateral.
-C|mms|Na síndrome do túnel do carpo, a sensibilidade do dedo mínimo é a primeira a ser comprometida.|0|É território ulnar.
-C|mms|A força no teste de O'Brien que causa dor profunda em rotação interna e alivia na externa sugere lesão SLAP.|1|Compressão ativa.
-C|mms|Lesão do nervo radial no sulco do úmero tende a produzir punho caído.|1|Extensores.
-C|mms|A fratura do colo cirúrgico do úmero coloca em risco principalmente o nervo ulnar.|0|Nervo axilar.
-C|mms|Na luxação glenoumeral, a direção posterior é a mais frequente.|0|Anterior.
-M|mmi|G|Um jogador sente o joelho falhar após girar sobre o pé fixo. Com o joelho a 25 graus, há translação anterior da tíbia sem parada firme. O achado corresponde ao teste de:|Lachman, para o ligamento cruzado anterior|McMurray, para o menisco lateral do joelho|gaveta posterior, para o cruzado posterior|Apley em tração, para o menisco medial|estresse em varo, para o colateral lateral|LCA.
-M|mmi|F|Há abertura medial no estresse em valgo a 0 grau e a 30 graus de flexão. Isso indica:|lesão que vai além do colateral medial isolado|lesão isolada e leve do colateral medial|integridade completa das estruturas mediais|lesão exclusiva do menisco lateral|encurtamento do trato iliotibial|Estabilizadores secundários lesados.
-M|mmi|V|No apoio sobre a perna direita, a pelve cai para a esquerda. O achado sugere fraqueza do:|glúteo médio direito|glúteo médio esquerdo|iliopsoas direito|quadríceps esquerdo|adutor longo direito|Lado apoiado.
-M|mmi|C|Deitado, o paciente abraça um joelho ao peito e a coxa oposta se eleva da maca. O teste e o achado são:|Thomas, com encurtamento de flexores|Ober, com encurtamento do trato|Ely, com encurtamento dos isquiotibiais|FABER, com lesão do menisco|Trendelenburg, com fraqueza glútea|Flexores do quadril.
-M|mmi|G|Após artroplastia total de quadril por via posterior, a situação de maior risco de luxação é:|sentar baixo e cruzar as pernas com rotação interna|deitar de costas com travesseiro entre os joelhos|estender o quadril durante a marcha com andador|abduzir o quadril deitado em decúbito dorsal|contrair o quadríceps com o joelho estendido|Flexão, adução e rotação interna.
-M|mmi|F|Ao comprimir a panturrilha de um paciente em decúbito ventral, o pé não faz flexão plantar. Suspeita-se de:|ruptura do tendão do calcâneo|lesão do talofibular anterior|fratura do escafoide do pé|fascite plantar em fase aguda|compressão do nervo tibial|Thompson.
-M|mmi|V|Na primeira fase após reconstrução do ligamento cruzado anterior, um objetivo prioritário é:|recuperar a extensão completa do joelho|retornar aos saltos e mudanças de direção|manter o joelho imóvel por seis semanas|fortalecer em potência máxima com carga alta|proibir o apoio do membro por três meses|Evita rigidez e marcha alterada.
-M|mmi|C|A liberação para o esporte de contato após reconstrução do LCA deve se apoiar em:|critérios funcionais somados ao tempo biológico|apenas na ausência de dor ao caminhar|somente no tempo de três meses de cirurgia|na força do membro sadio avaliada isoladamente|no desejo do atleta de voltar a competir|Simetria e tempo.
-M|mmi|G|Entorse em inversão com o pé em flexão plantar lesa com maior frequência o ligamento:|talofibular anterior|calcaneofibular|talofibular posterior|deltoide superficial|tibiofibular posterior|Mais comum.
-C|mmi|No McMurray, a rotação externa da tíbia associada a valgo dirige a avaliação para o menisco medial.|1|O pé aponta o menisco.
-C|mmi|O teste de Thessaly é realizado em decúbito ventral, sem qualquer descarga de peso.|0|Em pé, com carga.
-C|mmi|A queda posterior da tíbia com quadril e joelho a 90 graus sugere lesão do cruzado posterior.|1|Godfrey.
-C|mmi|O pivot shift positivo tem alta especificidade para a insuficiência do cruzado anterior.|1|Rotatória.
-C|mmi|No teste de Apley, a dor que piora com a tração sugere lesão meniscal.|0|Tração: ligamento.
-C|mmi|O teste de Ober investiga o encurtamento do trato iliotibial e do tensor da fáscia lata.|1|Decúbito lateral.
-C|mmi|No teste de Ely, a elevação da pelve durante a flexão passiva do joelho indica tensão do reto femoral.|1|Biarticular.
-C|mmi|A dor inguinal no teste FADIR sugere impacto femoroacetabular, sem confirmá-lo isoladamente.|1|Sensível.
-C|mmi|A inclinação do tálus em inversão avalia principalmente o ligamento deltoide.|0|Calcaneofibular.
-C|mmi|A dor anterior no joelho que piora ao descer escadas e após ficar muito sentado é compatível com dor patelofemoral.|1|Quadro típico.
-C|mmi|Após reconstrução do LCA, exercícios em cadeia aberta são proibidos em qualquer fase.|0|Com progressão, podem.
-C|mmi|A doença de Osgood-Schlatter acomete a tuberosidade da tíbia em adolescentes em crescimento.|1|Tração apofisária.
-C|mmi|O enxerto do ligamento atinge sua resistência máxima logo nas primeiras semanas após a cirurgia.|0|Passa por remodelação.
-M|col|G|Dor irradiada, fraqueza na flexão plantar e reflexo aquileu diminuído indicam comprometimento da raiz:|S1|L3|L4|L5|S3|Aquileu.
-M|col|F|Uma hérnia posterolateral no disco L4-L5 comprime habitualmente a raiz:|L5|L3|L4|S2|S3|Raiz que desce.
-M|col|V|Fraqueza na extensão do cotovelo, reflexo tricipital reduzido e dormência no dedo médio correspondem à raiz:|C7|C5|C6|C8|T1|Padrão de C7.
-M|col|C|Um paciente com lombalgia passa a apresentar anestesia em sela e retenção urinária. A conduta é:|encaminhar de imediato à emergência|iniciar exercícios de extensão repetida|aplicar tração lombar intermitente|reavaliar após duas semanas de calor|prescrever pranchas e pontes em casa|Cauda equina.
-M|col|G|A dor glútea e na perna recua para a região lombar com extensões repetidas. No método McKenzie, esse fenômeno é chamado de:|centralização|periferização|somatização|sensibilização|estabilização|Bom prognóstico.
-M|col|F|Na elevação da perna estendida surge dor irradiada a 45 graus, que aumenta com a dorsiflexão do pé. O acréscimo corresponde ao teste de:|Bragard|Spurling|Schober|Adams|Patrick|Sensibilização neural.
-M|col|V|Dor cervical irradiada reproduzida por extensão, inclinação para o lado sintomático e compressão axial caracteriza o teste de:|Spurling|Lasègue|Adson|Schober|Lhermitte|Radiculopatia.
-M|col|C|Uma vértebra deslizou 60 por cento sobre a inferior. Pela classificação de Meyerding, o grau é:|III|I|II|IV|V|50 a 75.
-M|col|G|Adolescente em crescimento com escoliose e ângulo de Cobb de 32 graus tem, em regra, indicação de:|colete associado a exercícios específicos|cirurgia imediata com artrodese longa|apenas alta, sem necessidade de retorno|repouso no leito até o fim do crescimento|tração cervical contínua por seis meses|Faixa de colete.
-C|col|O reflexo patelar avalia principalmente a integridade da raiz L4.|1|Padrão.
-C|col|A raiz L5 é avaliada pelo reflexo aquileu e pela flexão plantar.|0|Extensão do hálux.
-C|col|Dor anterior na coxa ao fletir o joelho em decúbito ventral pode indicar tensão de raízes lombares altas.|1|Femoral.
-C|col|O teste de Schober modificado quantifica a mobilidade da coluna lombar em flexão.|1|Ex.: espondiloartrite.
-C|col|A gibosidade no teste de Adams indica componente rotacional da escoliose estrutural.|1|Rotação vertebral.
-C|col|Cobb de 6 graus é suficiente para o diagnóstico de escoliose.|0|A partir de 10.
-C|col|Na estenose lombar, os sintomas costumam aliviar ao sentar ou inclinar o tronco à frente.|1|Flexão amplia o canal.
-C|col|A raiz C6 relaciona-se à extensão do punho e à sensibilidade do polegar.|1|Padrão.
-C|col|Na lombalgia inespecífica aguda, recomenda-se repouso no leito por várias semanas.|0|Manter-se ativo.
-C|col|Na lombalgia sem sinais de alerta, a ressonância deve ser solicitada de rotina nos primeiros dias.|0|Não de rotina.
-C|col|Perda de peso sem explicação e dor noturna persistente são sinais de alerta na dor lombar.|1|Bandeiras vermelhas.
-C|col|O sinal de Hoffmann positivo pode sugerir comprometimento do neurônio motor superior cervical.|1|Mielopatia.
-C|col|A espondilolistese de grau I corresponde a deslizamento superior a 75 por cento.|0|Até 25.
-M|fra|G|Idosa cai sobre a mão espalmada e apresenta deformidade em dorso de garfo. A fratura mais provável é:|Colles|Smith|Bennett|Boxer|Galeazzi|Desvio dorsal.
-M|fra|F|Dor na tabaqueira anatômica após queda, com radiografia inicial normal, exige:|imobilizar e reavaliar pela suspeita de escafoide|liberar o uso, pois o exame excluiu a fratura|iniciar fortalecimento de preensão imediato|mobilizar o punho com grau IV de Maitland|aplicar calor profundo e retornar em um mês|Fratura oculta.
-M|fra|V|Sob gesso na perna, surge dor desproporcional que piora muito ao estender passivamente os dedos. A suspeita é de:|síndrome compartimental|trombose venosa superficial|consolidação viciosa|atrofia por desuso|ossificação heterotópica|Emergência.
-M|fra|C|No terceiro dia após fratura de fêmur, há dispneia súbita, confusão e petéquias no tórax. Deve-se suspeitar de:|embolia gordurosa|pseudoartrose|dor regional complexa|osteomielite crônica|síndrome do desfiladeiro|Tríade.
-M|fra|G|Após retirada do gesso, o punho tem dor em queimação, edema, mudança de cor e sudorese desproporcionais à lesão. O quadro sugere:|síndrome da dor regional complexa|artrose pós-traumática avançada|ruptura do extensor longo do polegar|retração isquêmica de Volkmann|simples rigidez pela imobilização|Critérios de Budapeste.
-M|fra|F|Uma lesão fisária cruza a placa de crescimento e sai pela metáfise, sem atingir a epífise. Pela classificação de Salter-Harris, é do tipo:|II|I|III|IV|V|A mais comum.
-M|fra|V|A fase da consolidação em que o osso se reorganiza conforme as cargas recebidas é a de:|remodelação|hematoma|inflamação|calo mole|calo duro|Wolff.
-M|fra|C|Paciente no pós-operatório tem panturrilha edemaciada, quente e dolorosa. O fisioterapeuta deve:|suspender a sessão no membro e encaminhar|massagear profundamente para reduzir o edema|iniciar exercícios resistidos de alta carga|aplicar ultrassom térmico sobre a região|manter o plano e reavaliar na próxima semana|Suspeita de trombose.
-M|fra|G|Após fratura do colo do fêmur, a principal preocupação vascular é a:|necrose avascular da cabeça femoral|trombose da artéria braquial|isquemia do escafoide cárpico|oclusão da veia porta hepática|lesão do plexo lombar superior|Circulação retrógrada.
-C|fra|Na fratura de Smith, o fragmento distal do rádio desloca-se no sentido volar.|1|Colles invertida.
-C|fra|A ausência de pulso distal é o sinal mais precoce da síndrome compartimental.|0|É tardio.
-C|fra|O polo proximal do escafoide tem maior risco de necrose pela irrigação em sentido retrógrado.|1|Vascularização.
-C|fra|A pseudoartrose é a consolidação do osso em posição anatômica incorreta.|0|Isso é consolidação viciosa.
-C|fra|Exercícios isométricos podem ser usados durante a imobilização para reduzir a perda muscular.|1|Se liberados.
-C|fra|Tabagismo e diabetes mal controlado podem retardar a consolidação óssea.|1|Fatores locais e sistêmicos.
-C|fra|Após imobilização, a cartilagem se beneficia de carga brusca e máxima desde o primeiro dia.|0|Carga progressiva.
-C|fra|No membro encurtado e em rotação externa após queda de idoso, deve-se pensar em fratura do fêmur proximal.|1|Clássico.
-C|fra|A ossificação heterotópica é a formação de osso em tecidos onde normalmente ele não existe.|1|Ex.: após trauma.
-C|fra|A lesão fisária do tipo V, por compressão, tem em geral o melhor prognóstico de crescimento.|0|Pior prognóstico.
-C|fra|A lei de Wolff descreve a adaptação do osso às cargas mecânicas a que é submetido.|1|Remodelação.
+M|ava|F|Um músculo completa o movimento com a gravidade eliminada, mas não contra ela. Na escala MRC, o grau é:|2|1|3|4|0|Gravidade eliminada.
+M|ava|G|O paciente eleva o membro contra a gravidade em toda a amplitude e cede a qualquer resistência. O grau é:|3|2|4|1|5|Sem resistência.
+M|ava|V|À palpação há contração do quadríceps, sem qualquer movimento articular. A graduação é:|1|0|2|3|4|Só contração.
+M|ava|C|Para dor intensa, sem intenção de atingir a resistência tecidual, com oscilação ampla, escolhe-se o grau:|II de Maitland|I de Maitland|III de Maitland|IV de Maitland|V de Maitland|Grande e sem resistência.
+M|ava|G|Objetivo de ganhar mobilidade, com oscilação de pequena amplitude dentro da resistência, corresponde ao grau:|IV|I|II|III|V|Pequena na resistência.
+M|ava|F|Oscilação de grande amplitude que penetra na resistência define o grau:|III|I|II|IV|V|Definição.
+M|ava|V|Antes de graduar a força do membro lesado, a referência recomendada é testar primeiro:|o lado sadio ou menos afetado|o lado mais doloroso com carga máxima|apenas os músculos do tronco|a força de preensão dos dois lados|os reflexos profundos com o martelo|Linha de base.
+M|ava|C|Um teste de alta especificidade citado para impacto subacromial, com 80%, é o:|arco doloroso|sinal de Neer|teste de Hawkins|teste de Jobe|teste de Speed|Valores publicados.
+C|ava|Na escala MRC, o grau 4 indica movimento contra resistência, ainda abaixo da força normal.|1|Moderada.
+C|ava|O grau 0 da MRC admite contração palpável, desde que não haja movimento.|0|Isso é grau 1.
+C|ava|Os graus I e II de Maitland são usados principalmente para modular a dor.|1|Antes da resistência.
+C|ava|O grau IV de Maitland é de grande amplitude e livre de resistência.|0|Pequena, na resistência.
+C|ava|O grau I de Maitland é aplicado no início da amplitude, sem carga sobre o tecido conjuntivo.|1|Definição.
+C|ava|Os graus III e IV de Maitland entram na resistência ao movimento.|1|Ganho de amplitude.
+C|ava|Na escala MRC, vencer a gravidade em toda a amplitude garante no mínimo grau 3.|1|Critério.
+C|ava|As regras de Ottawa do tornozelo têm como principal utilidade ajudar a excluir fratura.|1|Sensíveis.
+C|ava|O sinal de Neer tem sensibilidade publicada em torno de 75% para impacto subacromial.|1|Estudo de revisão.
+C|ava|O teste de Jobe tem sensibilidade próxima de 100% para ruptura completa do supraespinal.|0|Cerca de 53%.
+C|ava|A especificidade publicada do teste de Jobe para ruptura completa do supraespinal supera a sua sensibilidade.|1|82 contra 53.
+C|ava|O exame clínico isolado é suficiente para confirmar trombose venosa profunda.|0|Impreciso.
+M|mms|G|O avaliador pede resistência à supinação com o cotovelo a 90 graus e o antebraço inicialmente pronado. O teste é o de:|Yergason|Speed|Jobe|Gerber|Cozen|Descrição.
+M|mms|F|Dor no sulco bicipital ao elevar o braço à frente contra resistência, com o antebraço supinado, caracteriza:|Speed positivo|Yergason positivo|Neer positivo|Gerber positivo|Froment positivo|Bíceps.
+M|mms|V|Paciente não consegue afastar o dorso da mão da região lombar. A estrutura suspeita é o:|subescapular|supraespinal|infraespinal|redondo menor|bíceps braquial|Gerber.
+M|mms|C|Há apreensão em abdução e rotação externa que melhora com força posterior sobre o úmero. O achado indica:|instabilidade glenoumeral anterior|instabilidade glenoumeral posterior|ruptura isolada do subescapular|artrose acromioclavicular|compressão do nervo ulnar|Recolocação.
+M|mms|G|Apreensão positiva com recolocação negativa deve levar a investigar, entre outras, a articulação:|acromioclavicular|radioulnar distal|esternocostal|trapeziometacarpal|zigapofisária cervical|Referência clínica.
+M|mms|F|Perda progressiva de movimento ativo e também passivo do ombro, em três fases, sugere:|capsulite adesiva|ruptura do supraespinal|tendinopatia do bíceps|lesão SLAP isolada|epicondilalgia lateral|Passivo limitado.
+M|mms|V|Na epicondilalgia lateral, o tendão mais frequentemente acometido é o do:|extensor radial curto do carpo|extensor radial longo do carpo|extensor ulnar do carpo|flexor radial do carpo|pronador redondo|Origem.
+M|mms|C|Ao apreender uma folha, o paciente flete a interfalângica do polegar. O músculo que compensa e o que está fraco são, nessa ordem:|flexor longo do polegar e adutor do polegar|adutor do polegar e flexor longo do polegar|extensor longo e abdutor curto do polegar|oponente do polegar e extensor curto|primeiro lumbrical e flexor superficial|Froment.
+M|mms|G|Dor radial aguda no punho ao desviar ulnarmente com o polegar fletido aponta para acometimento dos tendões:|abdutor longo e extensor curto do polegar|extensor longo do polegar e do indicador|extensores radiais longo e curto do carpo|flexor longo do polegar e flexor radial|extensor ulnar do carpo e do dedo mínimo|Primeiro compartimento.
+M|mms|F|Entre as manobras para o nervo mediano, a que usa pressão direta sobre o carpo é a de:|Durkan|Tinel|Phalen|Finkelstein|Froment|Compressão.
+C|mms|O teste de Jobe, ou lata vazia, é dirigido ao supraespinal.|1|Padrão.
+C|mms|O teste de Gerber avalia os rotadores externos do ombro.|0|Subescapular.
+C|mms|A compressão ativa de O'Brien está entre os testes sensíveis para lesão do lábio superior.|1|SLAP.
+C|mms|A capsulite adesiva preserva a amplitude passiva.|0|Ativa e passiva limitadas.
+C|mms|Os sinais de atraso têm alta acurácia para rupturas combinadas de supra e infraespinal.|1|97 e 93%.
+C|mms|O teste de Cozen é feito com o antebraço em pronação.|1|Descrição.
+C|mms|Na epicondilalgia lateral, a histologia mostra inflamação aguda típica.|0|Não mostra.
+C|mms|No teste de Tinel do punho, a percussão reproduz sintomas no território do mediano.|1|Túnel do carpo.
+C|mms|O teste de Froment positivo sugere neuropatia do nervo radial.|0|Ulnar.
+C|mms|Após reparo do manguito, é comum limitar o movimento passivo nas primeiras semanas em protocolos conservadores.|1|2 a 4 semanas.
+C|mms|Depois do reparo do manguito, o fortalecimento resistido costuma começar na primeira semana.|0|Entre 6 semanas e 3 meses.
+C|mms|O sinal do sulco é usado na avaliação da instabilidade glenoumeral.|1|Instabilidade.
+M|mmi|G|Na suspeita de lesão do LCA, o teste com melhor desempenho é feito com o joelho fletido em cerca de:|30 graus|0 grau|60 graus|90 graus|120 graus|Lachman.
+M|mmi|F|Há frouxidão em valgo a 30 graus e também em extensão completa. A interpretação mais adequada é:|lesão combinada, além do colateral isolado|lesão isolada e leve do colateral medial|integridade das estruturas do joelho|lesão exclusiva do menisco lateral|encurtamento do trato iliotibial|Estabilizadores secundários.
+M|mmi|V|O teste considerado mais preciso para o ligamento cruzado posterior é:|gaveta posterior|Lachman|McMurray|Apley em compressão|estresse em varo|LCP.
+M|mmi|C|Em apoio sobre a perna direita, a pelve cai à esquerda. A fraqueza está nos abdutores:|do quadril direito|do quadril esquerdo|dos dois joelhos|do tronco à esquerda|do tornozelo direito|Lado apoiado.
+M|mmi|G|A panturrilha é apertada e há flexão plantar normal, apesar de dor e hematoma proximais. O quadro favorece:|lesão do gastrocnêmio, sem ruptura do calcâneo|ruptura completa do tendão do calcâneo|ruptura do ligamento talofibular anterior|fratura da base do quinto metatarso|lesão do calcaneofibular isolada|Thompson negativo.
+M|mmi|F|Na gaveta anterior do tornozelo, o posicionamento e o ligamento testado são:|cerca de 20 graus de flexão plantar, talofibular anterior|cerca de 20 graus de dorsiflexão, deltoide|posição neutra, tibiofibular posterior|flexão plantar máxima, calcaneofibular|dorsiflexão máxima, talofibular posterior|Descrição.
+M|mmi|V|Após artroplastia de quadril por via anterior, as precauções costumam evitar:|extensão e rotação externa|flexão e rotação interna|adução e flexão acima de 90|abdução e rotação interna|flexão do joelho com apoio|Via anterior.
+M|mmi|C|Pela via posterior, a combinação de maior risco de luxação é:|flexão além de 90, adução e rotação interna|extensão, abdução e rotação externa|abdução, extensão e rotação neutra|flexão de 30, abdução e rotação externa|extensão neutra com o quadríceps contraído|Precauções.
+M|mmi|G|Critério citado para liberar o retorno ao esporte após reconstrução do LCA:|9 meses ou mais, com simetria de 90% ou mais|3 meses, desde que sem dor à marcha|6 semanas, com amplitude completa|apenas simetria de 60% nos saltos|12 meses, sem necessidade de testes|Tempo e função.
+M|mmi|F|Em decúbito lateral, o quadril é estendido, abduzido e depois aduzido passivamente. O teste investiga:|o trato iliotibial|os flexores do quadril|o impacto femoroacetabular|a articulação sacroilíaca|o cruzado posterior|Ober.
+C|mmi|A gaveta anterior do joelho é mais sensível que o Lachman nas lesões agudas do LCA.|0|Bem menos sensível.
+C|mmi|O teste de Thessaly é realizado em pé, com o joelho em cerca de 20 graus.|1|Carga.
+C|mmi|O teste de Apley é feito em decúbito ventral com o joelho a 90 graus.|1|Descrição.
+C|mmi|A tração no Apley ajuda a diferenciar lesão meniscal de lesão ligamentar.|1|Distração.
+C|mmi|Um Thompson com aperto muito vigoroso pode recrutar outros músculos e gerar falso negativo.|1|Ressalva.
+C|mmi|A ruptura do calcâneo ocorre tipicamente logo na inserção, sem área preferencial acima dela.|0|2 a 6 cm acima.
+C|mmi|O teste FADIR é usado para suspeita de impacto anterior do quadril.|1|Provocativo.
+C|mmi|O teste de Thomas investiga a flexibilidade dos flexores do quadril.|1|Padrão.
+C|mmi|As regras de Ottawa incluem a palpação do navicular e da base do quinto metatarso.|1|Mediopé.
+C|mmi|O sinal de Trendelenburg positivo é a queda da pelve no lado do membro apoiado.|0|Lado oposto.
+C|mmi|Há estudos que questionam se as restrições após artroplastia reduzem de fato a luxação.|1|Revisões.
+C|mmi|A dor com pressão no joelho durante o FABER pode apontar para a sacroilíaca.|1|Quadril posterior ou SI.
+M|col|G|Força de dorsiflexão preservada, com extensão do hálux ausente. O miótomo mais comprometido entre os abaixo é:|L5|L4|L3|S1|L2|Hálux.
+M|col|F|Paciente faz extensão do punho, mas não estende o cotovelo. A raiz do músculo que falta é:|C7|C5|C6|C8|T1|Tríceps.
+M|col|V|Fraqueza de extensão do joelho corresponde principalmente ao miótomo:|L3|L2|L4|L5|S1|Músculo-chave.
+M|col|C|Retenção urinária nova e anestesia em sela em paciente com lombalgia exigem:|encaminhamento cirúrgico de emergência|exercícios de extensão repetida|tração lombar intermitente|reavaliação em duas semanas|calor profundo e orientação|Cauda equina.
+M|col|G|A elevação da perna sadia reproduz a dor irradiada na perna doente. Em comparação com o teste direto, essa manobra é:|mais específica para hérnia discal|mais sensível e menos específica|um teste de raízes cervicais|indicativa apenas de encurtamento|sem valor diagnóstico algum|Cruzado.
+M|col|F|Uma hérnia no nível L3-L4 pode alterar principalmente o reflexo:|patelar|aquileu|bicipital|tricipital|braquiorradial|Raiz.
+M|col|V|Deslizamento vertebral de 60% corresponde, na classificação de Meyerding, ao grau:|III|I|II|IV|V|50 a 75.
+M|col|C|Vértebra deslizada além de 100% sobre a inferior é classificada como grau:|V|I|II|III|IV|Espondiloptose.
+M|col|G|Menina com Risser baixo e Cobb de 32 graus tem, em regra, indicação de:|colete associado a exercícios específicos|apenas observação sem seguimento|artrodese imediata da coluna|repouso no leito até a maturidade|tração cervical contínua|25 a 45.
+M|col|F|Na avaliação de McKenzie, a dor distal que recua em direção à coluna com movimentos repetidos é chamada de:|centralização|periferização|somatização|sensibilização|alodinia|Definição.
+C|col|A escoliose é caracterizada a partir de 10 graus de Cobb.|1|Definição.
+C|col|Curvas abaixo de 25 graus em quem cresce costumam ser acompanhadas, sem colete obrigatório.|1|Observação.
+C|col|Curvas acima de 45 graus costumam levar à avaliação cirúrgica.|1|Conduta.
+C|col|O teste de Adams observa assimetria do tronco com o paciente inclinado à frente.|1|Gibosidade.
+C|col|A elevação da perna estendida é considerada positiva quando a dor surge apenas acima de 80 graus.|0|Abaixo de 60.
+C|col|Meyerding grau I corresponde a deslizamento de até 25%.|1|Tabela.
+C|col|O músculo-chave de S1 é o dorsiflexor do tornozelo.|0|Flexão plantar.
+C|col|O músculo-chave de C8 é o flexor das falanges distais.|1|Tabela.
+C|col|A centralização e a periferização ocorrem, no modelo McKenzie, na síndrome de desarranjo.|1|Referência.
+C|col|A hérnia L5-S1 pode reduzir o reflexo aquileu.|1|Raiz.
+C|col|Mais de 90% das hérnias lombares estão nos níveis L1-L2 e L2-L3.|0|L4-L5 e L5-S1.
+M|fra|G|Três semanas após uma fratura, o foco é unido por fibrocartilagem ainda frágil. A fase é a de:|calo mole|hematoma|calo duro|remodelação|consolidação viciosa|2 a 3 semanas.
+M|fra|F|A mineralização que transforma a ponte cartilaginosa caracteriza a fase de:|calo duro|hematoma|granulação|calo mole|remodelação|6 a 12 semanas.
+M|fra|V|Sob gesso, dor desproporcional piora ao alongar passivamente os dedos. A suspeita é de:|síndrome compartimental|trombose superficial|consolidação viciosa|atrofia por desuso|capsulite adesiva|Precoce.
+M|fra|C|Entre os sinais abaixo, o que costuma surgir tardiamente na síndrome compartimental é:|ausência de pulso|dor desproporcional|dor ao alongamento|parestesia inicial|queixa de queimação|Tardio.
+M|fra|G|Após fratura de osso longo surgem desconforto respiratório, confusão e petéquias. O quadro sugere:|embolia gordurosa|trombose venosa distal|dor regional complexa|síndrome compartimental|osteomielite crônica|Tríade.
+M|fra|F|Meses após fratura de punho, há dor desproporcional, alterações de cor, temperatura e suor. Os critérios aplicáveis são os de:|Budapeste|Ottawa|Wells|Meyerding|Salter|Dor regional complexa.
+M|fra|V|Na classificação de Salter-Harris, o tipo que responde por cerca de três quartos das lesões fisárias é:|II|I|III|IV|V|Mais comum.
+M|fra|C|Fratura distal do rádio com deformidade em garfo invertido e sintomas no mediano é compatível com:|Smith|Colles|fratura do escafoide|fratura do colo do fêmur|lesão fisária tipo I|Desvio volar.
+C|fra|Na fratura de Colles, há angulação e desvio dorsal do fragmento distal.|1|Definição.
+C|fra|A primeira etapa da consolidação é a formação de hematoma.|1|Sequência.
+C|fra|Uma fratura do colo do fêmur sem desvio sempre produz encurtamento evidente.|0|Pode não haver.
+C|fra|Na fratura do colo do fêmur com desvio, o membro pode ficar encurtado e rodado externamente.|1|Clássico.
+C|fra|Dor e inchaço na panturrilha são as queixas mais comuns na trombose venosa profunda.|1|StatPearls.
+C|fra|O escore de Wells, sozinho, exclui trombose venosa profunda.|0|Não isoladamente.
+C|fra|Wells baixo associado a D-dímero negativo torna a trombose muito improvável.|1|Metanálise.
+C|fra|Na síndrome compartimental, dor ao alongamento passivo é achado precoce.|1|Alerta.
+C|fra|A dor regional complexa resolve-se sempre no tempo normal de cicatrização.|0|Persiste além.
+C|fra|A ossificação heterotópica após traumatismo craniano atinge mais o quadril.|1|Diretriz.
+C|fra|Fraturas estão entre os desencadeantes da síndrome de dor regional complexa.|1|Revisão.
+C|fra|A fratura de Smith pode cursar com síndrome aguda do túnel do carpo.|1|Até 15%.
 `);
+TOPICOS[1201].chave+='_f';
 
 ;
 T(1202,'avc=AVC=Tipos, territórios e reabilitação.;;tce=TCE e tônus=Gravidade, lesões e espasticidade.;;lm=Lesão medular=ASIA, níveis e complicações.;;pc=Paralisia cerebral=Tipos, função e cuidado.;;pg=Parkinson e Guillain-Barré=Critérios e conduta.',[['Fisioterapia neurofuncional para concursos: AVC e TCE','jwPXDMD5J6s'],['Escala ASIA para não errar questões','ldrtp2djylM'],['Resumão de neurofuncional para concursos (2025)','u0KLLw-prIk']],`

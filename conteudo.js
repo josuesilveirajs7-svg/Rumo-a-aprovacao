@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo','Vigilância e epidemiologia']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo','Vigilância e epidemiologia','Saneamento e educação em saúde']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -15388,6 +15388,180 @@ C|ind|Duas cidades com o mesmo número absoluto de casos têm, necessariamente, 
 M|inv|F|Um exame é positivo em 90 de 100 doentes e negativo em 80 de 100 sadios. Sensibilidade e especificidade são:|90% e 80%|80% e 90%|90% e 20%|10% e 80%|85% e 85%|Doentes e sadios separados.
 M|inv|V|A sequência que respeita a lógica de uma investigação de surto é:|confirmar o surto, definir caso, descrever e testar hipóteses|testar hipóteses, definir caso, confirmar o surto e descrever|publicar o relatório, buscar casos e confirmar o diagnóstico|descrever os casos, encerrar o surto e definir o que é caso|controlar, encerrar, confirmar o surto e criar hipóteses|O controle corre em paralelo.
 C|inv|A descrição dos casos por lugar pode incluir mapas que ajudam a localizar a fonte provável.|1|Distribuição espacial.
+`);
+
+;
+T(1106,'san=Saneamento=Lei 11.445 e metas.;;res=Resíduos sólidos=Lei 12.305 e destino.;;agua=Água e doenças=Potabilidade e tratamento.;;edu=Educação em saúde=Métodos e educação popular.;;amb=Promoção e ambiente=Ottawa, determinantes e meio ambiente.',[['Saneamento básico: princípios e definição para prova','ANYwj8iH3JI'],['Educação em saúde para concurso de agente','rZnEHV41s8Y']],`
+O saneamento básico tem quatro componentes.|O saneamento básico é só água e esgoto.|san
+Rejeito é o que não tem mais aproveitamento viável.|Rejeito é todo material reciclável.|res
+A água potável não deve ter Escherichia coli.|A água potável pode ter Escherichia coli.|agua
+A educação popular parte do diálogo.|A educação popular impõe o saber técnico.|edu
+Promoção da saúde envolve vários setores.|Promoção da saúde é só consulta médica.|amb`,
+`## Saneamento básico
+A **Lei 11.445/2007**, atualizada pela **Lei 14.026/2020**, reúne quatro serviços:
+| Componente | Inclui |
+| abastecimento de água potável | captação, tratamento, adução e distribuição |
+| esgotamento sanitário | coleta, transporte, tratamento e destino do esgoto |
+| limpeza urbana e resíduos sólidos | coleta, varrição, tratamento e destino |
+| drenagem das águas pluviais | escoamento da chuva urbana |
+= Controle de vetores **não** é um dos quatro componentes, mas depende deles.
+**Metas:** 99% da população com água potável e 90% com coleta e tratamento de esgoto até **31/12/2033**.
+Princípios: universalização, integralidade, eficiência, controle social e articulação com saúde, meio ambiente e desenvolvimento urbano.
+## Resíduos sólidos
+**Lei 12.305/2010**, Política Nacional de Resíduos Sólidos.
+**Ordem de prioridade:** não geração → redução → reutilização → reciclagem → tratamento → disposição final dos rejeitos.
+| Termo | Sentido |
+| resíduo | material descartado que ainda pode ter aproveitamento ou exigir destino próprio |
+| rejeito | o que sobrou sem possibilidade viável de tratamento ou recuperação |
+| coleta seletiva | coleta de resíduos previamente separados |
+| logística reversa | retorno do produto ao setor empresarial após o uso |
+| responsabilidade compartilhada | fabricantes, comerciantes, consumidores e poder público |
+**Logística reversa obrigatória:** agrotóxicos e embalagens, pilhas e baterias, pneus, óleos lubrificantes, lâmpadas e eletroeletrônicos.
+| Destino | Característica |
+| lixão | a céu aberto, sem proteção; proibido |
+| aterro controlado | cobre o lixo, mas sem proteção completa do solo |
+| aterro sanitário | solo impermeabilizado, chorume e gases tratados |
+**Chorume** é o líquido da decomposição; contamina solo e água.
+## Água para consumo
+A norma de potabilidade é o anexo XX da Portaria de Consolidação 5/2017, com a redação da **Portaria GM/MS 888/2021**.
+| Parâmetro | Regra |
+| Escherichia coli | ausência em 100 mL |
+| cloro residual livre na rede | mínimo de **0,2 mg/L** |
+| turbidez | baixa; água turva protege os germes do cloro |
+**Controle** é feito por quem abastece. **Vigilância** é feita pela autoridade de saúde pública.
+### Tratamento em casa
+Filtrar ou coar e depois: **2 gotas de hipoclorito de sódio a 2,5% por litro**, esperando **30 minutos**; ou **ferver**. Guardar em recipiente limpo e tampado.
+| Volume | Hipoclorito 2,5% |
+| 1 litro | 2 gotas |
+| 20 litros | 1 colher de chá |
+| 200 litros | 1 colher de sopa |
+### Doenças ligadas ao saneamento
+| Via | Exemplos |
+| ingestão de água ou alimento | cólera, hepatite A, febre tifoide, amebíase, giardíase |
+| contato com água | esquistossomose, leptospirose |
+| vetor ligado à água | dengue (água parada) |
+| solo contaminado | ancilostomíase (amarelão), ascaridíase |
+## Educação em saúde
+| Modelo | Como funciona |
+| tradicional, ou bancário | o profissional deposita informação; o morador só recebe |
+| dialógico (Paulo Freire) | parte do que a pessoa sabe e vive; constrói junto |
+**Política Nacional de Educação Popular em Saúde (2013):** princípios de **diálogo, amorosidade, problematização, construção compartilhada do conhecimento, emancipação** e compromisso com o projeto democrático e popular.
+| Educação | Público |
+| popular em saúde | população, com participação ativa |
+| permanente em saúde | trabalhadores, aprendendo com os problemas do próprio trabalho |
+| continuada | atualização técnica, em cursos pontuais |
+**Boas práticas:** escutar, usar linguagem simples, partir da realidade local, combinar ações possíveis, envolver escolas e lideranças, evitar culpar o morador.
+## Promoção da saúde
+**Carta de Ottawa (1986):** cinco campos de ação:
+- políticas públicas saudáveis
+- ambientes favoráveis à saúde
+- reforço da ação comunitária
+- desenvolvimento de habilidades pessoais
+- reorientação dos serviços de saúde
+**Determinantes sociais da saúde:** condições de vida e trabalho (renda, moradia, escolaridade, saneamento) que influenciam o adoecimento.
+**Intersetorialidade:** setores diferentes agindo juntos no mesmo problema.
+**Educação ambiental:** Lei 9.795/1999, presente no ensino formal e fora dele.`,'💧','SANEAMENTO E EDUCAÇÃO','Água, esgoto, lixo e chuva. Ensinar é dialogar.','🚰|Água|cloro 0,2','🚽|Esgoto|90% em 2033','🗑️|Resíduos|reduzir primeiro','🌧️|Drenagem|chuva','🧴|Hipoclorito|2 gotas, 30 min','🗣️|Educação|diálogo','🌍|Ottawa|5 campos','🔗|Intersetorial|juntos');
+DIFICIL(1106,`
+M|san|G|Um município investe em galerias para escoar a chuva e evitar alagamentos. Segundo a Lei 11.445/2007, a obra integra o componente de:|drenagem e manejo das águas pluviais urbanas|esgotamento sanitário doméstico e industrial|abastecimento e distribuição de água potável|limpeza urbana e manejo de resíduos sólidos|controle de vetores e zoonoses urbanas|Um dos quatro.
+M|san|F|NÃO figura entre os componentes legais do saneamento básico:|o controle químico de vetores|o esgotamento sanitário|a drenagem de águas pluviais|o manejo de resíduos sólidos|o abastecimento de água potável|São quatro serviços.
+M|san|V|As metas de universalização introduzidas em 2020, para 2033, são de:|99% com água e 90% com coleta e tratamento de esgoto|90% com água e 99% com coleta e tratamento de esgoto|100% com água e 100% com coleta, sem exigir tratamento|99% com esgoto e 90% com coleta de resíduos sólidos|95% com água e 85% com drenagem das chuvas urbanas|Art. 11-B.
+M|san|C|Após enchentes em bairro sem rede de esgoto, aumentam casos de febre, dor na panturrilha e diarreia. A medida estruturante que ataca a causa é:|ampliar esgotamento, drenagem e coleta de lixo|distribuir antibiótico a todos os moradores|nebulizar inseticida em todas as ruas alagadas|vacinar os cães da área contra a raiva|instalar ovitrampas em cada quarteirão|Saneamento.
+C|san|A limpeza urbana e o manejo de resíduos sólidos integram o conceito legal de saneamento básico.|1|Lei 11.445.
+C|san|O esgotamento sanitário termina na coleta, ficando o tratamento fora do conceito legal.|0|Inclui tratamento e destino.
+C|san|O controle social é um dos princípios dos serviços de saneamento.|1|Participação da sociedade.
+C|san|A Lei 14.026/2020 revogou integralmente a Lei 11.445/2007.|0|Alterou e atualizou.
+C|san|A universalização do saneamento significa ampliar progressivamente o acesso a todos os domicílios ocupados.|1|Conceito legal.
+C|san|As ações de saneamento devem ser articuladas com as políticas de saúde e de meio ambiente.|1|Princípio.
+C|san|A meta de esgoto para 2033 refere-se somente à coleta, dispensando o tratamento.|0|Coleta e tratamento.
+C|san|Melhorias de saneamento reduzem doenças de transmissão hídrica, embora não eliminem a necessidade de vigilância.|1|Ações somadas.
+M|res|G|Segundo a PNRS, entre reciclar e reduzir a geração, a prioridade é:|reduzir, que vem antes da reciclagem na ordem legal|reciclar, que vem antes de qualquer outra medida|tratar ambas como equivalentes, à escolha local|incinerar, que antecede as duas na hierarquia|dispor em aterro, que é a primeira da ordem|Não geração e redução primeiro.
+M|res|F|Um fabricante de pneus recolhe os produtos usados para dar destino adequado. A prática é:|logística reversa|coleta convencional|disposição em lixão|compostagem|aterro controlado|Retorno ao setor empresarial.
+M|res|V|Para a lei, rejeito é o resíduo que:|não tem mais possibilidade viável de recuperação|pode ser reciclado pela coleta seletiva local|retorna ao fabricante pela logística reversa|é orgânico e destinado à compostagem caseira|foi separado na origem pelo consumidor|Vai para disposição final.
+M|res|C|Área com solo impermeabilizado, drenagem de chorume e tratamento de gases é:|aterro sanitário|aterro controlado|lixão|ecoponto|usina de compostagem|Proteção ambiental.
+M|res|G|Um agente encontra muitos pneus velhos atrás de uma oficina. Além de eliminar o foco, a orientação alinhada à PNRS é:|encaminhá-los ao sistema de logística reversa|queimá-los a céu aberto no próprio terreno|enterrá-los no quintal para não acumular água|jogá-los no córrego mais próximo da oficina|cobri-los com larvicida e deixar no local|Pneu tem retorno obrigatório.
+C|res|O lixão é forma de disposição inadequada, por expor solo, água e população a contaminação.|1|Sem proteção.
+C|res|A responsabilidade pelo ciclo de vida dos produtos é atribuída exclusivamente ao poder público.|0|É compartilhada.
+C|res|Coleta seletiva é a coleta de resíduos separados previamente conforme a sua constituição.|1|Definição.
+C|res|Agrotóxicos e suas embalagens estão sujeitos à logística reversa obrigatória.|1|Art. 33.
+C|res|Aterro controlado e aterro sanitário oferecem o mesmo nível de proteção ambiental.|0|O controlado é precário.
+C|res|O chorume pode contaminar o lençol freático quando não há impermeabilização e drenagem.|1|Líquido da decomposição.
+C|res|A queima de lixo no quintal é a destinação recomendada onde não há coleta.|0|Polui e é irregular.
+C|res|Lâmpadas fluorescentes e pilhas são itens de logística reversa.|1|Contêm contaminantes.
+C|res|A compostagem é uma forma de aproveitar resíduos orgânicos.|1|Vira adubo.
+C|res|A não geração ocupa o último lugar na ordem de prioridade da política de resíduos.|0|É a primeira.
+C|res|Lixo acumulado favorece roedores, moscas e recipientes para o Aedes.|1|Risco múltiplo.
+M|agua|G|Uma família quer desinfetar 1 litro de água com hipoclorito a 2,5%. O procedimento correto é:|pingar 2 gotas e esperar 30 minutos|pingar 20 gotas e beber em seguida|pingar 1 gota e esperar 5 minutos|pingar 2 colheres e esperar 1 hora|pingar 10 gotas e esperar 15 minutos|Orientação do Ministério.
+M|agua|F|Na rede de distribuição, o teor mínimo de cloro residual livre exigido é de:|0,2 mg/L|0,02 mg/L|2,0 mg/L|5,0 mg/L|0,5 g/L|Portaria 888.
+M|agua|V|Uma amostra de água tratada apresentou Escherichia coli. Isso indica:|contaminação fecal, em desacordo com o padrão|excesso de cloro residual na rede pública|dureza elevada, sem risco à saúde humana|turbidez aceitável para consumo imediato|presença de metais pesados dissolvidos|Ausência em 100 mL é exigida.
+M|agua|C|A turbidez elevada preocupa na desinfecção porque:|partículas protegem microrganismos da ação do cloro|aumenta o teor de cloro residual livre na água|torna a água estéril sem necessidade de filtro|elimina os coliformes por falta de luz solar|impede que a água transporte qualquer germe|Por isso filtrar antes.
+M|agua|G|Doença transmitida principalmente pela penetração de larvas na pele, em solo contaminado por fezes:|ancilostomíase|hepatite A|febre tifoide|cólera|dengue|Amarelão.
+C|agua|O controle da qualidade da água cabe ao responsável pelo abastecimento, e a vigilância, à autoridade de saúde.|1|Papéis distintos.
+C|agua|Água transparente e sem cheiro é, necessariamente, potável.|0|Pode ter microrganismos.
+C|agua|Ferver a água é alternativa para torná-la segura quando não há hipoclorito.|1|Desinfecção física.
+C|agua|A filtragem em pano limpo, sozinha, garante a eliminação de vírus e bactérias.|0|Precisa desinfetar.
+C|agua|A hepatite A pode ser transmitida por água e alimentos contaminados.|1|Via fecal-oral.
+C|agua|Cólera e febre tifoide são exemplos de doenças associadas a saneamento deficiente.|1|Transmissão hídrica.
+C|agua|O recipiente que guarda água tratada deve ficar tampado e ser higienizado.|1|Evita recontaminação e Aedes.
+M|edu|C|Um agente explica as medidas em tom de ordem, sem ouvir o morador, e considera a tarefa cumprida. O modelo adotado é o:|tradicional, de transmissão vertical|dialógico, de construção conjunta|participativo, centrado no território|problematizador, baseado na realidade|emancipatório, voltado à autonomia|Educação bancária.
+M|edu|G|Antes de orientar, o agente pergunta como a família armazena água e por quê, e constrói a solução com ela. A abordagem é:|dialógica e problematizadora|bancária e prescritiva|fiscalizatória e punitiva|publicitária e unidirecional|biomédica e individualizante|Parte da realidade.
+M|edu|F|São princípios da Política Nacional de Educação Popular em Saúde:|diálogo, amorosidade e emancipação|hierarquia, sigilo e padronização|eficiência, lucro e competitividade|fiscalização, multa e interdição|centralização, sigilo e obediência|Portaria de 2013.
+M|edu|V|Uma equipe discute seus próprios problemas de trabalho para mudar práticas. Trata-se de educação:|permanente em saúde|popular em saúde|ambiental formal|sanitária de massa|continuada a distância|Aprendizagem no trabalho.
+C|edu|Na perspectiva de Paulo Freire, o saber do morador é ponto de partida para a aprendizagem.|1|Diálogo.
+C|edu|Culpar o morador pelo foco é estratégia eficaz para aumentar a adesão.|0|Afasta.
+C|edu|A educação em saúde pretende ampliar a autonomia das pessoas sobre sua saúde.|1|Emancipação.
+C|edu|Distribuir folhetos esgota a ação educativa, dispensando a conversa.|0|Material apoia o diálogo.
+C|edu|Escolas, associações e lideranças locais são parceiras das ações educativas no território.|1|Participação.
+C|edu|A linguagem técnica sem adaptação melhora a compreensão do público.|0|Dificulta.
+C|edu|A educação popular em saúde valoriza a construção compartilhada do conhecimento.|1|Princípio.
+C|edu|A problematização parte de situações concretas vividas pela comunidade.|1|Método.
+C|edu|Educação permanente e educação popular designam exatamente o mesmo processo e público.|0|Trabalhadores e população.
+C|edu|Orientações viáveis para a realidade da família têm mais chance de serem mantidas.|1|Adequação.
+C|edu|O ACE limita-se a fiscalizar, não lhe cabendo ações educativas.|0|Educar é atribuição.
+C|edu|A escuta faz parte da ação educativa, e não apenas a fala do profissional.|1|Via de mão dupla.
+M|amb|G|A Carta de Ottawa (1986) é referência por tratar da:|promoção da saúde e seus campos de ação|criação do Sistema Único de Saúde no Brasil|classificação internacional de doenças|lista de notificação compulsória|potabilidade da água para consumo|Cinco campos.
+M|amb|F|NÃO é um dos cinco campos de ação da Carta de Ottawa:|ampliação de leitos hospitalares|criação de ambientes favoráveis|reforço da ação comunitária|reorientação dos serviços de saúde|desenvolvimento de habilidades pessoais|O outro é política pública saudável.
+M|amb|V|Saúde, limpeza urbana, educação e obras planejam juntas o combate aos criadouros. O conceito aplicado é:|intersetorialidade|hierarquização|integralidade clínica|referência e contrarreferência|vigilância sentinela|Vários setores.
+M|amb|C|Renda, moradia, escolaridade e saneamento, em sua relação com o adoecimento, são chamados de:|determinantes sociais da saúde|fatores genéticos hereditários|indicadores de letalidade|níveis de prevenção clínica|portas de entrada do sistema|Condições de vida.
+M|amb|G|O desmatamento e a expansão urbana desordenada aproximam vetores silvestres das pessoas. A vigilância que acompanha esses fatores é a:|em saúde ambiental|de medicamentos|do leite humano|de serviços odontológicos|de portos e fronteiras|Mudanças no ambiente.
+M|amb|F|A Lei 9.795/1999 dispõe sobre a:|Política Nacional de Educação Ambiental|Política Nacional de Resíduos Sólidos|Política Nacional de Saneamento Básico|Política Nacional de Vigilância em Saúde|Política Nacional de Atenção Básica|Educação ambiental.
+C|amb|A promoção da saúde vai além da prevenção de uma doença específica e busca melhorar condições de vida.|1|Conceito ampliado.
+C|amb|A saúde é determinada exclusivamente por fatores biológicos e pelo acesso a médicos.|0|Há determinantes sociais.
+C|amb|A participação comunitária fortalece o controle dos riscos ambientais no território.|1|Ação comunitária.
+C|amb|A educação ambiental deve ficar restrita às escolas, sem ações na comunidade.|0|Formal e não formal.
+C|amb|Mudanças climáticas podem ampliar a área de ocorrência de vetores.|1|Temperatura e chuvas.
+C|amb|Intersetorialidade significa que a saúde resolve sozinha os problemas do território.|0|Ação conjunta.
+C|amb|Desigualdades no saneamento ajudam a explicar diferenças de adoecimento entre bairros.|1|Determinação social.
+C|amb|Criar ambientes favoráveis à saúde é um campo de ação da promoção.|1|Ottawa.
+M|san|G|Uma comunidade tem água tratada e coleta de lixo, mas o esgoto corre a céu aberto e as ruas alagam. Faltam os componentes de:|esgotamento sanitário e drenagem pluvial|abastecimento de água e resíduos sólidos|drenagem pluvial e abastecimento de água|resíduos sólidos e esgotamento sanitário|controle de vetores e educação em saúde|Dois dos quatro.
+M|san|F|A norma que instituiu o marco atualizado do saneamento em 2020 e fixou as metas para 2033 é a Lei nº:|14.026|12.305|9.795|11.350|9.782|Atualiza a 11.445.
+M|san|C|A varrição de ruas e a coleta domiciliar pertencem ao componente de:|limpeza urbana e manejo de resíduos sólidos|drenagem e manejo de águas pluviais urbanas|esgotamento sanitário domiciliar|abastecimento de água potável|vigilância sanitária de serviços|Resíduos.
+C|san|Galerias e bocas de lobo entupidas por lixo favorecem alagamentos e expõem a população à leptospirose.|1|Componentes interligados.
+C|san|O abastecimento de água potável legalmente se encerra na captação, sem incluir a distribuição.|0|Vai até a distribuição.
+C|san|A eficiência e a sustentabilidade econômica figuram entre os princípios dos serviços de saneamento.|1|Art. 2º.
+C|san|O controle de vetores é o quinto componente legal do saneamento básico.|0|São quatro.
+C|san|A intermitência no abastecimento leva famílias a armazenar água, o que pode criar focos do Aedes.|1|Saneamento e dengue.
+M|res|V|Uma cooperativa separa papel e plástico para transformá-los em novos produtos, alterando suas características. Trata-se de:|reciclagem|reutilização|não geração|disposição final|logística de coleta|Há transformação.
+C|res|Reutilizar é aproveitar o resíduo sem transformação física ou química significativa.|1|Diferença para reciclar.
+C|res|Somente os rejeitos deveriam seguir para a disposição final ambientalmente adequada.|1|Após esgotar o aproveitamento.
+C|res|Os catadores e suas cooperativas são excluídos da Política Nacional de Resíduos Sólidos.|0|A lei os valoriza.
+M|agua|G|Para tratar 20 litros de água em casa com hipoclorito a 2,5%, a medida orientada é:|1 colher de chá|1 colher de sopa|2 gotas apenas|1 copo cheio|meio litro|Tabela do Ministério.
+M|agua|F|Um tambor de 200 litros deve receber, para desinfecção com hipoclorito a 2,5%:|1 colher de sopa|1 colher de chá|2 gotas no total|1 litro do produto|1 gota por dia|Dez vezes os 20 litros.
+M|agua|V|Caramujos em um açude e banhistas com coceira após o banho sugerem risco de:|esquistossomose|hepatite A|cólera|febre tifoide|giardíase|Contato com água.
+C|agua|A giardíase e a amebíase podem ser adquiridas pela ingestão de água contaminada.|1|Protozoários.
+C|agua|O cloro residual na rede serve para proteger a água contra recontaminação no caminho até a casa.|1|Residual.
+C|agua|A adição do hipoclorito dispensa o tempo de contato, podendo a água ser bebida de imediato.|0|Aguardar 30 minutos.
+C|agua|A leptospirose é adquirida principalmente pela picada de mosquitos que se criam em água limpa.|0|Contato com urina de roedores.
+C|agua|Coliformes totais e Escherichia coli são parâmetros usados para avaliar a qualidade microbiológica.|1|Indicadores.
+M|edu|G|Numa roda de conversa, moradores relatam que não conseguem vedar a caixa d'água por falta de tampa. A melhor condução é:|buscar com eles uma solução possível e encaminhar o problema|repetir a orientação de vedar até que todos a aceitem|encerrar o tema, pois o assunto é responsabilidade alheia|advertir que serão multados se não comprarem a tampa|entregar folheto e passar ao próximo ponto da pauta|Construção compartilhada.
+C|edu|A amorosidade, na educação popular, refere-se ao vínculo e ao acolhimento que ampliam o diálogo.|1|Princípio.
+C|edu|Campanhas pontuais substituem o trabalho educativo contínuo no território.|0|Precisam de continuidade.
+C|edu|Avaliar se a prática mudou é mais informativo do que contar apenas quantos folhetos foram entregues.|1|Resultado.
+M|amb|G|Uma prefeitura cria lei que obriga a destinação correta de pneus e fiscaliza o cumprimento. O campo de Ottawa mais diretamente envolvido é:|políticas públicas saudáveis|habilidades pessoais|reorientação dos serviços|cuidado individual clínico|assistência farmacêutica|Ação legislativa.
+M|amb|V|Oficinas que ensinam moradores a identificar e eliminar criadouros correspondem ao campo de:|desenvolvimento de habilidades pessoais|reorientação dos serviços de saúde|políticas públicas saudáveis|regulação de serviços privados|vigilância de portos e fronteiras|Capacitar pessoas.
+C|amb|Reorientar os serviços de saúde significa dar mais espaço à promoção, além da assistência curativa.|1|Ottawa.
+C|amb|Moradia precária e adensada pode aumentar a exposição a vetores e a doenças respiratórias.|1|Determinante.
+C|amb|A Carta de Ottawa resultou de conferência realizada em 1986.|1|Primeira conferência de promoção.
+C|amb|A preservação ambiental não guarda relação com o surgimento de zoonoses.|0|Desequilíbrios favorecem.
 `);
 
 ;

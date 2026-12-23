@@ -5685,7 +5685,7 @@ Dengue, chikungunya e Zika são de notificação compulsória. **Óbitos** suspe
 
 ;
 /* Fisioterapia */
-DD('Fisioterapia',1201,['Ortopedia']);
+DD('Fisioterapia',1201,['Ortopedia','Neurologia']);
 
 ;
 const AP=(n,x)=>{const a=TOPICOS[n].teoria;LIVRO(n,x);TOPICOS[n].teoria=a+TOPICOS[n].teoria};
@@ -15966,6 +15966,213 @@ C|fra|No membro encurtado e em rotação externa após queda de idoso, deve-se p
 C|fra|A ossificação heterotópica é a formação de osso em tecidos onde normalmente ele não existe.|1|Ex.: após trauma.
 C|fra|A lesão fisária do tipo V, por compressão, tem em geral o melhor prognóstico de crescimento.|0|Pior prognóstico.
 C|fra|A lei de Wolff descreve a adaptação do osso às cargas mecânicas a que é submetido.|1|Remodelação.
+`);
+
+;
+T(1202,'avc=AVC=Tipos, territórios e reabilitação.;;tce=TCE e tônus=Gravidade, lesões e espasticidade.;;lm=Lesão medular=ASIA, níveis e complicações.;;pc=Paralisia cerebral=Tipos, função e cuidado.;;pg=Parkinson e Guillain-Barré=Critérios e conduta.',[['Fisioterapia neurofuncional para concursos: AVC e TCE','jwPXDMD5J6s'],['Escala ASIA para não errar questões','ldrtp2djylM'],['Resumão de neurofuncional para concursos (2025)','u0KLLw-prIk']],`
+AVC isquêmico é obstrução do vaso.|AVC isquêmico é ruptura do vaso.|avc
+Glasgow de 3 a 8 é TCE grave.|Glasgow de 9 a 12 é TCE grave.|tce
+ASIA A não preserva nada em S4-S5.|ASIA A preserva sensibilidade sacral.|lm
+A forma atáxica vem do cerebelo.|A forma atáxica vem dos núcleos da base.|pc
+Guillain-Barré causa hiporreflexia.|Guillain-Barré causa hiper-reflexia.|pg`,
+`## AVC
+**Isquêmico:** vaso obstruído. **Hemorrágico:** vaso rompido (no tecido cerebral ou no espaço subaracnóideo). O ataque isquêmico transitório pode anunciar um novo evento.
+| Artéria | Quadro contralateral |
+| cerebral anterior | fraqueza maior na perna, incontinência urinária, apatia, reflexo de preensão |
+| cerebral média | fraqueza maior em face e braço, hemianopsia; afasia (hemisfério dominante) ou negligência (não dominante) |
+| cerebral posterior | hemianopsia homônima, cegueira cortical |
+| Afasia | Fala | Compreensão |
+| Broca | não fluente | relativamente preservada |
+| Wernicke | fluente e sem sentido | prejudicada |
+| condução | fluente, repete mal | boa |
+**Reabilitação (Ministério da Saúde):** treino de marcha específico e repetitivo, com pista visual, assistência, biofeedback, suporte de peso e órtese tornozelo-pé quando indicada; contensão induzida para habilidade manual; toxina botulínica **com cinesioterapia** na espasticidade moderada a grave; no ombro, eletroestimulação, fortalecimento, suporte, bandagem e orientação sobre manuseio.
+= Engasgo, tosse na refeição, perda de peso e respiração acelerada depois de comer: pensar em disfagia.
+## Traumatismo cranioencefálico
+| Glasgow | Gravidade |
+| 13 a 15 | leve |
+| 9 a 12 | moderado |
+| 3 a 8 | grave |
+Abertura ocular vale de 1 a 4, resposta verbal de 1 a 5 e motora de 1 a 6.
+- **Lesão primária:** no momento do trauma. **Secundária:** surge depois e atinge células que escaparam do impacto.
+- **Lesão axonal difusa:** por aceleração rotacional. Leve: coma de 6 a 24 h. Moderada: mais de 24 h sem sinal de tronco. Grave: mais de 24 h com sinal de tronco.
+- **Ossificação heterotópica:** quadril, depois joelho e cotovelo; risco com imobilidade longa e mobilização forçada.
+- **Fase aguda:** mudança de decúbito, talas, posicionamento e fisioterapia respiratória, o quanto antes.
+## Espasticidade: Ashworth modificada
+| Grau | Achado |
+| 0 | tônus normal |
+| 1 | mínima resistência no fim do movimento |
+| 1+ | mínima resistência em menos da metade do movimento |
+| 2 | aumento marcado na maior parte, ainda move com facilidade |
+| 3 | movimento passivo difícil |
+| 4 | segmento rígido |
+A escala mede resistência, que não é necessariamente só espasticidade. A de **Tardieu** considera a velocidade e o ângulo de captura.
+## Lesão medular
+| C5 | C6 | C7 | C8 | T1 |
+| flexão do cotovelo | extensão do punho | extensão do cotovelo | flexão da falange distal | abdução do 5º dedo |
+| L2 | L3 | L4 | L5 | S1 |
+| flexão do quadril | extensão do joelho | dorsiflexão | extensão do hálux | flexão plantar |
+| AIS | Definição |
+| A | completa: nada de motor ou sensitivo em S4-S5 |
+| B | só sensibilidade preservada abaixo do nível, incluindo S4-S5 |
+| C | motora incompleta: menos da metade dos músculos-chave abaixo do nível com grau 3 ou mais |
+| D | metade ou mais com grau 3 ou mais |
+| E | função normal em quem teve lesão |
+**Choque medular:** reflexos ausentes; o retorno do bulbocavernoso e do anal marca o fim, e o exame deve ser repetido.
+**Disreflexia autonômica:** lesão acima de T6; pressão sobe 20 mmHg ou mais; cefaleia, sudorese, rubor. Causa mais comum: bexiga ou intestino cheios. Conduta: **sentar**, retirar o estímulo, esvaziar a bexiga, inspecionar pele e roupas.
+| Nível (tetraplegia completa) | Função esperada |
+| C1 a C3 | cadeira motorizada com queixo ou cabeça; respirador |
+| C6 | preensão por tenodese; transferência com tábua |
+| C7 | alívio de pressão por push-up; independência no leito |
+| C8 a T1 | independência em alimentação, higiene e vestuário |
+Alívio de pressão a cada 2 horas. Bexiga: cateterismo intermitente.
+## Paralisia cerebral
+Distúrbios **permanentes** do movimento e da postura por lesão **não progressiva** do cérebro em desenvolvimento.
+| Tipo | Lesão | Sinais |
+| espástica | sistema piramidal | tônus alto, hiper-reflexia, Babinski; comum em prematuros |
+| discinética | núcleos da base | distonia e coreoatetose; mais em nascidos a termo |
+| atáxica | cerebelo | base alargada, tremor intencional |
+A forma espástica bilateral é a mais frequente. **GMFCS** vai de I (mínima limitação) a V (dependente). Avaliação ortopédica e motora a cada 6 meses desde o primeiro ano. Instrumentos: GMFM-66, PEDI, PEGS. Espasticidade: toxina botulínica, baclofeno intratecal, rizotomia dorsal seletiva (não melhora distonia) e cirurgia ortopédica.
+## Parkinson (PCDT 2025)
+**Parkinsonismo:** bradicinesia **mais** tremor de repouso ou rigidez. Há também alterações posturais. A causa é a perda de neurônios dopaminérgicos da **substância negra**.
+**Falam contra:** sinais cerebelares, paralisia do olhar vertical, sintomas só nas pernas por mais de 3 anos, uso de droga que causa parkinsonismo, falta de resposta a dose alta de levodopa, perda sensitiva cortical.
+| Modalidade | Dose no protocolo |
+| fisioterapia convencional | 8 a 26 semanas, 2 a 3 vezes, 15 a 60 min |
+| esteira | 4 a 6 semanas, 3 vezes, 45 min |
+| tai chi | 10 a 24 semanas, 1 a 2 vezes, 60 min |
+Ganhos: velocidade da marcha, força, congelamento, equilíbrio e distância.
+## Guillain-Barré (PCDT)
+Polirradiculoneurite aguda autoimune, sobretudo da mielina proximal. Muitas vezes vem depois de infecção (Campylobacter jejuni).
+- **Essenciais:** fraqueza progressiva de mais de um membro ou de músculos cranianos **e** hipo ou arreflexia distal.
+- **Líquor:** proteína alta com poucas células (menos de 10).
+- **Variantes:** axonal motora (sem queixa sensitiva); axonal sensitivo-motora (pior prognóstico); Miller-Fisher (ataxia, arreflexia, oftalmoplegia).
+- **Tratamento:** imunoglobulina 0,4 g/kg/dia (total 2 g/kg) ou plasmaférese. **Corticoide não.**
+| Hughes | Situação |
+| 1 | sinais menores |
+| 2 | anda sem apoio, sem tarefas manuais |
+| 3 | anda só com apoio |
+| 4 | leito ou cadeira |
+| 5 | ventilação assistida |
+| 6 | óbito |
+## Fontes
+- Ministério da Saúde: diretrizes de AVC (2013), TCE (2015), lesão medular e paralisia cerebral (2014)
+- PCDT: doença de Parkinson (2025), Guillain-Barré (2020) e espasticidade
+- ASIA (classificação AIS) e Manual MSD (territórios do AVC)`,'🧠','NEUROLOGIA','Média pega braço, anterior pega perna. ASIA A: nada em S4-S5.','🩸|AVC|artéria e lado','🤕|TCE|Glasgow','💪|Tônus|Ashworth','🦽|Medula|ASIA e T6','👶|PC|piramidal, base, cerebelo','🐢|Parkinson|bradicinesia','🦶|Guillain-Barré|arreflexia');
+DIFICIL(1202,`
+M|avc|G|Após um AVC, um paciente tem fraqueza muito maior na perna esquerda que no braço, incontinência urinária e apatia. A artéria mais provavelmente acometida é a:|cerebral anterior direita|cerebral média direita|cerebral posterior direita|cerebral anterior esquerda|cerebral média esquerda|Perna, lado oposto.
+M|avc|F|Hemiparesia direita predominante em face e braço, hemianopsia e afasia apontam para oclusão da:|cerebral média esquerda|cerebral média direita|cerebral anterior esquerda|cerebral posterior direita|cerebral anterior direita|Hemisfério dominante.
+M|avc|V|Paciente com lesão de cerebral média não dominante tende a apresentar, além da hemiparesia contralateral:|negligência sensorial do lado oposto|afasia de expressão não fluente|incontinência como sinal principal|cegueira cortical dos dois olhos|hemiparesia pior na perna do mesmo lado|Não dominante.
+M|avc|C|Ele fala com fluência, mas sem sentido, e não compreende ordens simples. O quadro é de:|afasia de Wernicke|afasia de Broca|afasia de condução|disartria espástica|apraxia de marcha|Fluente sem compreensão.
+M|avc|G|Fala fluente, boa compreensão e grande dificuldade para repetir frases caracterizam a afasia:|de condução|de Broca|de Wernicke|global|anômica pura de origem periférica|Repetição.
+M|avc|F|Para espasticidade moderada a grave após AVC, a diretriz do Ministério da Saúde cita toxina botulínica:|associada à cinesioterapia|no lugar de qualquer exercício|somente depois de cirurgia|apenas com repouso no leito|como prevenção em todo paciente|Não isolada.
+M|avc|V|Entre os recursos citados para o ombro doloroso ou subluxado após AVC está:|orientar o cuidador sobre o manuseio do braço|deixar o braço pendente durante as trocas|tracionar o membro pela mão nas transferências|suspender o fortalecimento de forma definitiva|aplicar manipulação de alta velocidade|Proteger o ombro.
+M|avc|C|Após as refeições, o paciente tosse, perde peso e respira mais rápido. A principal hipótese é:|disfagia|disartria|apraxia|hemianopsia|anosognosia|Sinais de alerta.
+C|avc|O ataque isquêmico transitório pode ser um preditor de novo evento vascular.|1|Alerta.
+C|avc|O AVC hemorrágico resulta da obstrução de um vaso, sem extravasamento de sangue.|0|É ruptura.
+C|avc|Uma lesão de artéria cerebral posterior pode produzir hemianopsia homônima contralateral.|1|Occipital.
+C|avc|Na afasia de Broca, a compreensão costuma estar mais preservada que a produção da fala.|1|Não fluente.
+C|avc|A órtese tornozelo-pé pode integrar o treino de marcha, quando houver indicação.|1|Diretriz.
+C|avc|O suporte de peso corporal é contraindicado em qualquer fase da reabilitação da marcha após AVC.|0|É citado como recurso.
+C|avc|A terapia por contensão induzida é citada como opção para dificuldades de habilidade manual.|1|Diretriz.
+C|avc|A pista visual e o biofeedback podem ser usados no treino de marcha após AVC.|1|Diretriz.
+C|avc|Manter o membro edemaciado abaixo da linha do coração em repouso favorece a redução do edema.|0|Elevar.
+C|avc|A mobilização precoce é citada como medida para evitar trombose venosa profunda.|1|Diretriz.
+C|avc|A grande maioria das afasias decorre de lesão no hemisfério direito em destros.|0|Dominante, em geral esquerdo.
+C|avc|Lesão da cerebral anterior esquerda produz fraqueza predominante na face direita.|0|Predomina na perna.
+C|avc|O reflexo de preensão pode reaparecer em lesões do território da cerebral anterior.|1|Frontal medial.
+C|avc|A diretriz recomenda a CIF como referência para orientar a abordagem da pessoa com AVC.|1|Funcionalidade.
+C|avc|A eletroestimulação não tem lugar na reabilitação do ombro após AVC.|0|É citada.
+M|tce|G|Um adulto abre os olhos apenas à dor (2), emite sons incompreensíveis (2) e localiza o estímulo doloroso (5). Pela pontuação, o TCE é:|moderado, com total 9|grave, com total 7|grave, com total 8|leve, com total 13|moderado, com total 11|2+2+5.
+M|tce|F|Vítima sem abertura ocular (1), sem resposta verbal (1) e com flexão anormal (3) tem pontuação e classificação:|5, TCE grave|3, TCE grave|9, TCE moderado|7, TCE moderado|13, TCE leve|1+1+3.
+M|tce|V|Após o trauma, hipóxia e edema causam morte de neurônios que haviam escapado do impacto. Trata-se de lesão:|secundária|primária|axonal leve|por contato direto|congênita progressiva|Surge depois.
+M|tce|C|Coma por três dias, com sinais de comprometimento do tronco cerebral, corresponde a lesão axonal difusa:|grave|leve|moderada|focal primária|apenas concussão|Mais de 24 h com tronco.
+M|tce|G|Um paciente em coma há semanas apresenta dor e perda de amplitude no quadril, com calor local. Uma complicação a investigar é:|ossificação heterotópica neurogênica|luxação congênita do quadril|osteoporose do joelho oposto|tendinite do tendão do calcâneo|disreflexia autonômica|Quadril é o mais afetado.
+M|tce|F|Ao mover passivamente o cotovelo, há resistência mínima em menos da metade do arco. Na Ashworth modificada, o grau é:|1+|1|2|3|0|Definição.
+M|tce|V|Há aumento marcado do tônus na maior parte do movimento, mas o segmento ainda é movido com facilidade. O grau é:|2|1|1+|3|4|Definição.
+M|tce|C|Uma escala de espasticidade que leva em conta a velocidade do alongamento e o ângulo de captura é a de:|Tardieu|Ashworth|Glasgow|Hughes|Rankin|Velocidade.
+C|tce|A Escala de Coma de Glasgow soma respostas ocular, verbal e motora, com mínimo de 3 pontos.|1|3 a 15.
+C|tce|A melhor resposta motora da Glasgow vale no máximo 5 pontos.|0|Vale 6.
+C|tce|Para adultos, 12 pontos na Glasgow correspondem a TCE moderado.|1|9 a 12.
+C|tce|A lesão axonal difusa está ligada a forças de aceleração rotacional.|1|Cisalhamento.
+C|tce|A mobilização forçada é fator de risco para ossificação heterotópica.|1|Cuidado.
+C|tce|No TCE, o tônus sempre se apresenta elevado desde o primeiro momento.|0|Começa reduzido.
+C|tce|Na fase aguda, a fisioterapia inclui posicionamento, mudanças posturais e cuidado respiratório.|1|Diretriz.
+C|tce|A reabilitação deve aguardar a alta hospitalar para começar.|0|Iniciar o quanto antes.
+C|tce|A toxina botulínica é recurso de tratamento local da espasticidade.|1|Focal.
+C|tce|A escala de Rancho Los Amigos está entre os instrumentos citados para avaliação após TCE.|1|Diretriz.
+C|tce|Grau 4 na Ashworth modificada indica segmento rígido em flexão ou extensão.|1|Definição.
+C|tce|A Ashworth mede exclusivamente o componente neural da resistência ao movimento.|0|Não só espasticidade.
+C|tce|A ossificação heterotópica após TCE acomete principalmente o quadril.|1|Depois joelho e cotovelo.
+C|tce|Na lesão axonal difusa leve, o coma dura mais de 24 horas.|0|De 6 a 24 h.
+M|lm|G|Lesão traumática: há sensibilidade em S4-S5, mas nenhuma função motora abaixo do nível. A classificação AIS é:|B|A|C|D|E|Só sensitiva.
+M|lm|F|Lesão motora incompleta em que a maioria dos músculos-chave abaixo do nível tem força grau 2 é classificada como:|C|A|B|D|E|Menos da metade com 3.
+M|lm|V|Com metade ou mais dos músculos-chave abaixo do nível neurológico em grau 3 ou mais, a lesão motora incompleta é:|D|C|B|A|E|Definição.
+M|lm|C|O paciente faz extensão do punho, mas não estende o cotovelo. O último miótomo preservado sugere:|C6|C5|C7|C8|T1|Punho C6, tríceps C7.
+M|lm|G|Homem com lesão em T4 refere cefaleia intensa, rubor, suor e pressão muito acima da habitual. A primeira conduta é:|sentá-lo e procurar o estímulo, como bexiga cheia|deitá-lo com as pernas elevadas e aguardar a crise|iniciar fortalecimento para reduzir a pressão arterial|aplicar calor nos membros abaixo do nível da lesão|manter a posição e medir de novo em uma hora|Disreflexia.
+M|lm|F|Em tetraplegia completa nível C6, a preensão funcional é obtida principalmente por:|tenodese com a extensão do punho|força dos flexores profundos dos dedos|contração da musculatura intrínseca da mão|extensão ativa do cotovelo com o tríceps|abdução ativa do dedo mínimo|Tenodese.
+M|lm|V|O retorno do reflexo bulbocavernoso indica:|o fim do choque medular e a hora de reavaliar|que a lesão é obrigatoriamente completa|a instalação de disreflexia autonômica|a recuperação da marcha comunitária|o início do choque medular|Repetir exame.
+M|lm|C|Entre os níveis abaixo, o primeiro em que se espera alívio de pressão por push-up na tetraplegia completa é:|C7|C3|C4|C5|C2|Tríceps.
+M|lm|G|A extensão do joelho é o músculo-chave do nível:|L3|L2|L4|L5|S1|Tabela.
+M|lm|F|Força de dorsiflexão preservada e extensão do hálux ausente indicam como último nível motor entre esses:|L4|L3|L5|S1|L2|L4 dorsiflete.
+C|lm|Na AIS A, não há função motora nem sensitiva nos segmentos sacros S4-S5.|1|Completa.
+C|lm|A AIS E significa lesão completa sem possibilidade de recuperação.|0|Função normal.
+C|lm|A disreflexia autonômica é típica de lesões acima de T6.|1|Nível.
+C|lm|A distensão da bexiga é uma causa comum de disreflexia autonômica.|1|Estímulo.
+C|lm|Durante o choque medular, já é possível afirmar com segurança se a lesão é completa.|0|Não é possível.
+C|lm|O alívio de pressão a cada 2 horas é a principal prevenção da lesão por pressão.|1|Rotina.
+C|lm|O cateterismo intermitente é a forma de esvaziamento indicada na maioria dos casos de bexiga neurogênica.|1|Diretriz.
+C|lm|No cateterismo intermitente, toda bactéria na urina deve ser tratada, mesmo sem sintomas.|0|Só com sintomas.
+C|lm|O músculo-chave de C8 é o flexor profundo dos dedos.|1|Falange distal.
+C|lm|O músculo-chave de C5 é o tríceps braquial.|0|Flexores do cotovelo.
+C|lm|A tetraplegia envolve membros superiores, tronco e membros inferiores.|1|Conceito.
+C|lm|Na hipotensão postural, a elevação do decúbito deve ser feita de forma brusca para adaptar o sistema.|0|Progressiva.
+C|lm|O aumento da espasticidade pode ser um sinal de infecção urinária na pessoa com lesão medular.|1|Alerta.
+C|lm|Anti-hipertensivo é sempre a primeira medida na disreflexia autonômica.|0|Retirar o estímulo.
+M|pc|G|Criança nascida a termo apresenta movimentos involuntários, com distonia e coreoatetose. A forma e a região provável são:|discinética, núcleos da base|espástica, sistema piramidal|atáxica, cerebelo|espástica, cerebelo|atáxica, núcleos da base|Discinética.
+M|pc|F|Marcha com base alargada, dissinergia e tremor intencional sugerem paralisia cerebral:|atáxica|discinética|espástica unilateral|espástica bilateral|hipotônica periférica|Cerebelo.
+M|pc|V|Tônus elevado, hiper-reflexia e sinal de Babinski indicam comprometimento do:|sistema piramidal|sistema extrapiramidal puro|cerebelo|nervo periférico|corno anterior da medula|Espástica.
+M|pc|C|Pela nomenclatura atual por distribuição, a antiga diplegia é classificada como:|bilateral|unilateral|focal|segmentar|multifocal periférica|Distribuição.
+M|pc|G|Uma criança com dependência total para a mobilidade, mesmo com assistência tecnológica, tende ao GMFCS:|V|I|II|III|IV|Extremo.
+M|pc|F|Sobre o acompanhamento motor e ortopédico, a diretriz indica avaliações:|semestrais desde o primeiro ano de vida|somente na adolescência|a cada cinco anos|apenas quando surgir dor intensa|anuais a partir dos dez anos|Prevenir deformidades.
+M|pc|V|A rizotomia dorsal seletiva tem como limitação:|não melhorar a distonia|não atuar sobre a espasticidade|ser o tratamento da ataxia|curar a lesão cerebral|substituir toda fisioterapia|Indicação.
+M|pc|C|Entre os instrumentos abaixo, avalia a função motora grossa e é sugerido para acompanhamento:|GMFM-66|Glasgow|Hughes|Ashworth|Hoehn e Yahr|Diretriz.
+C|pc|A paralisia cerebral decorre de lesão cerebral progressiva.|0|Não progressiva.
+C|pc|Os distúrbios do movimento na paralisia cerebral são permanentes.|1|Definição.
+C|pc|Alterações musculoesqueléticas secundárias podem surgir ao longo da vida.|1|Contraturas.
+C|pc|A forma espástica predomina entre nascidos pré-termo.|1|Diretriz.
+C|pc|A forma espástica bilateral é a menos frequente.|0|A mais frequente.
+C|pc|Epilepsia e alterações cognitivas podem acompanhar o quadro motor.|1|Associadas.
+C|pc|A estimulação precoce aproveita melhor a neuroplasticidade.|1|Diretriz.
+C|pc|O baclofeno intratecal está entre as opções para a espasticidade.|1|Opção.
+C|pc|A marcha independente não deve ser estimulada, mesmo havendo prognóstico favorável.|0|Deve.
+C|pc|No GMFCS, quanto maior o nível, menor a limitação motora.|0|Inverso.
+C|pc|A toxina botulínica dispensa a terapia motora.|0|É coadjuvante.
+C|pc|A persistência de reflexos primitivos pode ser achado no diagnóstico da paralisia cerebral.|1|Ex.: tônico cervical.
+C|pc|O PEDI é um instrumento sugerido no acompanhamento funcional infantil.|1|Diretriz.
+C|pc|A antiga hemiplegia corresponde à forma unilateral.|1|Distribuição.
+M|pg|G|Para caracterizar parkinsonismo, é obrigatória a bradicinesia associada a:|tremor de repouso ou rigidez|instabilidade postural isolada|tremor de intenção e ataxia|hiper-reflexia e Babinski|perda sensitiva cortical|Critério.
+M|pg|F|Um achado que fala contra doença de Parkinson é:|paralisia do olhar vertical|tremor de repouso em um membro|perda do olfato antiga|resposta marcante à levodopa|discinesia induzida pela levodopa|Exclusão.
+M|pg|V|Segundo o protocolo de 2025, o treino em esteira no Parkinson foi descrito com:|4 a 6 semanas, 3 vezes, 45 minutos|1 semana, 1 vez, 15 minutos|6 meses, todos os dias, 2 horas|2 semanas, 7 vezes, 90 minutos|52 semanas, 1 vez, 10 minutos|Dose.
+M|pg|C|A doença de Parkinson relaciona-se à degeneração de neurônios dopaminérgicos da:|substância negra|área de Broca|raiz ventral lombar|placa motora|cápsula interna posterior|Mesencéfalo.
+M|pg|G|Fraqueza ascendente e arreflexia surgem duas semanas após uma diarreia. O achado de líquor mais compatível é:|proteína alta com poucas células|proteína baixa com muitos neutrófilos|glicose muito baixa e pus|muitas hemácias e xantocromia|mais de 500 linfócitos com proteína normal|Dissociação.
+M|pg|F|A tríade ataxia, arreflexia e oftalmoplegia define a variante:|Miller-Fisher|axonal motora aguda|axonal sensitivo-motora|desmielinizante clássica|pandisautonômica|Tríade.
+M|pg|V|Paciente com Guillain-Barré só caminha com bengala. Na escala de Hughes, o grau é:|3|2|1|4|5|Com apoio.
+M|pg|C|Sobre o tratamento da síndrome de Guillain-Barré, o protocolo:|indica imunoglobulina ou plasmaférese|indica corticoide como primeira escolha|recomenda somente repouso absoluto|associa corticoide a antibiótico contínuo|exige manutenção por toda a vida|Corticoide contraindicado.
+M|pg|G|Um dado que reduz a probabilidade de Guillain-Barré é:|nível sensitivo bem demarcado|fraqueza relativamente simétrica|dor lombar no início|fraqueza facial|ausência de febre no início|Sugere medula.
+M|pg|F|Na fisioterapia do paciente com Guillain-Barré em progressão, a atenção prioritária inclui:|monitorar a reserva ventilatória|levar os músculos à exaustão|aplicar manipulação cervical|suspender qualquer posicionamento|treinar corrida em esteira|Risco respiratório.
+C|pg|Instabilidade postural isolada, sem bradicinesia, define parkinsonismo.|0|Precisa de bradicinesia.
+C|pg|Sintomas restritos às pernas por mais de três anos são critério de exclusão.|1|PCDT.
+C|pg|A rigidez do tipo roda denteada é sinal motor da doença de Parkinson.|1|Cardinal.
+C|pg|O tai chi aparece no protocolo entre as modalidades de exercício.|1|PCDT.
+C|pg|A amantadina é citada para o manejo das discinesias.|1|PCDT.
+C|pg|A fisioterapia pode beneficiar equilíbrio e congelamento da marcha no Parkinson.|1|PCDT.
+C|pg|A síndrome de Guillain-Barré é doença do neurônio motor superior, com hiper-reflexia.|0|Nervo periférico, hiporreflexia.
+C|pg|Na primeira semana, a proteína do líquor pode estar normal na Guillain-Barré.|1|Cerca de um terço.
+C|pg|A progressão típica da Guillain-Barré leva de duas a quatro semanas.|1|Nadir.
+C|pg|A forma axonal motora aguda cursa com perda sensitiva intensa.|0|Sem sintomas sensitivos.
+C|pg|O protocolo contraindica corticoides na Guillain-Barré.|1|PCDT.
+C|pg|Função esfincteriana gravemente alterada desde o início é típica da Guillain-Barré.|0|Geralmente preservada.
+C|pg|O Campylobacter jejuni é o agente precedente mais frequente.|1|PCDT.
+C|pg|O grau 5 de Hughes indica necessidade de ventilação assistida.|1|Escala.
 `);
 
 ;

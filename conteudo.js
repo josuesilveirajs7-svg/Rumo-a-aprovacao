@@ -16056,14 +16056,22 @@ const F103=[
 ['p ↔ q é equivalente a (p ∧ q) ∨ (~p ∧ ~q).',true,'Mesmo valor nos dois casos.'],
 ['p ↔ q é equivalente a ~p ↔ ~q.',true,'Negar os dois lados preserva a bicondicional.']].map(([e,v,c])=>({t:'cond',e,v,c}));
 
+/* linguagem natural com três proposições */
+const N3=[
+(A,B,C,a,b,c)=>[`Se ${A} e ${B}, então ${C}`,`Se ${c}, então ${a} ou ${b}`,[`Se ${c}, então ${a} e ${b}`,`Se ${a} e ${b}, então ${c}`,`Se ${a} ou ${b}, então ${c}`,`Se ${C}, então ${A} e ${B}`,`Se ${C}, então ${A} ou ${B}`]],
+(A,B,C,a,b,c)=>[`Se ${A} ou ${B}, então ${C}`,`Se ${c}, então ${a} e ${b}`,[`Se ${c}, então ${a} ou ${b}`,`Se ${a} e ${b}, então ${c}`,`Se ${a} ou ${b}, então ${c}`,`Se ${C}, então ${A} ou ${B}`,`Se ${C}, então ${A} e ${B}`]],
+(A,B,C,a,b,c)=>[`Se ${A}, então ${B} ou ${C}`,`Se ${b} e ${c}, então ${a}`,[`Se ${b} ou ${c}, então ${a}`,`Se ${B} ou ${C}, então ${A}`,`Se ${a}, então ${b} e ${c}`,`Se ${B} e ${C}, então ${A}`,`Se ${a}, então ${b} ou ${c}`]],
+(A,B,C,a,b,c)=>[`Se ${A}, então ${B} e ${C}`,`Se ${b} ou ${c}, então ${a}`,[`Se ${b} e ${c}, então ${a}`,`Se ${B} e ${C}, então ${A}`,`Se ${a}, então ${b} ou ${c}`,`Se ${B} ou ${C}, então ${A}`,`Se ${a}, então ${b} e ${c}`]]];
+const frN=(r)=>{const m=atomos(r,3),[o,c,w]=pick(r,N3)(m.p[0],m.q[0],m.r[0],m.p[1],m.q[1],m.r[1]);
+return{t:'cond',e:`Um regulamento registra: “${cap(o)}.” Uma afirmação logicamente equivalente a essa é:`,o:[c,...mistura(w,r).slice(0,4)].map(x=>cap(x)+'.'),c:'É a contrapositiva: inverte-se a ordem e nega-se cada parte, trocando E por OU (De Morgan).'}};
 function monta(n,seed,fixas,gens){const T=TOPICOS[n],B=banco(),r=sorteio(seed),bc=['FGV','FCC','Cesgranrio','Vunesp'],seen=new Set();let tot=0,ce=0,m=0;
 const poe=q=>{if(!q||tot>=100)return;const k=q.v===undefined?q.e+q.o.slice().sort().join('|'):q.e;if(seen.has(k))return;
 if(q.v===undefined){if(new Set(q.o).size!==5)return;B.m(bc[m++%4],q.t,q.e,q.o,q.c)}else{B.c(q.t,q.e,q.v,q.c);ce++}seen.add(k);tot++};
 fixas.forEach(poe);for(let i=0;tot<100&&i<30000;i++){const g=gens[i%gens.length];poe(g(r,r()<.55))}
-const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h2'}
-monta(101,90101,F101,[simb(T2,2),simb(T3,3),valorM,valorC,valorM,valorC,simb(T3,3),valorM]);
-monta(102,90102,F102,[cont(true),colM,classM(true),classC,cont(false),colM,classM(false),classC]);
-monta(103,90103,F103,[frM,eqS(),eqS(true),frM,eqS(),(r,q)=>eqS(q)(r)]);
+const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h3'}
+monta(101,90101,[],[simb(T3,3),valorM,valorC,valorM,valorC,simb(T3,3),valorM]);
+monta(102,90102,[],[cont(true),colM,classM(true),classC,cont(false),colM,classM(false),classC]);
+monta(103,90103,[],[eqS(),frN,eqS(),(r,q)=>eqS(q)(r),frN,eqS()]);
 })();
 
 ;
@@ -16082,7 +16090,7 @@ function monta(n,seed,fixas,gens){const T=TOPICOS[n],B=banco(),r=sorteio(seed),b
 const poe=q=>{if(!q||tot>=100)return;const k=q.v===undefined?q.e+q.o.slice().sort().join('|'):q.e;if(seen.has(k))return;
 if(q.v===undefined){if(q.o.length!==5||new Set(q.o).size!==5)return;B.m(bc[m++%4],q.t,q.e,q.o,q.c)}else B.c(q.t,q.e,q.v,q.c);seen.add(k);tot++};
 fixas.forEach(poe);for(let i=0;tot<100&&i<40000;i++){const g=gens[i%gens.length];poe(g(r,r()<.55))}
-const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h2'}
+const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h3'}
 const H=a=>a.map(([t,e,v,c])=>({t,e,v,c}));
 
 /* ---- 104 negação ---- */
@@ -16103,15 +16111,17 @@ if(tipo===0){orig=`Se ${A} e ${B}, então ${C}`;cert=`${A}, e ${B}, e ${nC}`;w=[
 else if(tipo===1){orig=`Se ${A}, então ${B} ou ${C}`;cert=`${A}, e ${nB}, e ${nC}`;w=[`Se ${A}, então ${nB} e ${nC}`,`Se ${nA}, então ${nB} e ${nC}`,`${nA}, e ${B}, e ${C}`,`${A}, e ${nB}, e ${C}`]}
 else{orig=`${cap(A)} se, e somente se, ${B}`;cert=`Ou ${A}, ou ${B}`;w=[`${cap(nA)} se, e somente se, ${nB}`,`${cap(A)}, e ${nB}`,`Se ${nA}, então ${nB}`,`${cap(nA)}, e ${nB}`]}
 return{t:'comp',e:`Um relatório afirma: “${ponto(orig)}” Para negar essa afirmação, deve-se dizer:`,o:[cert,...w].map(ponto),c:'Na condicional, mantém-se o antecedente e nega-se o consequente; na bicondicional, usa-se a disjunção exclusiva.'}};
-const G=[['servidor','fala inglês','tem pós-graduação'],['técnico','dirige moto','usa capacete'],['candidato','estuda à noite','faz simulados'],['fiscal','trabalha aos sábados','recebe hora extra'],['motorista','faz entregas','preenche o relatório'],['estagiário','chega cedo','assina o ponto'],['analista','programa em Python','domina planilhas'],['gestor','viaja a trabalho','presta contas'],['eletricista','trabalha em altura','fez o curso de segurança'],['vendedor','atende por telefone','registra o pedido'],['professor','leciona à tarde','corrige redações'],['enfermeiro','faz plantão','usa crachá']];
-const quant=(r)=>{const[s,P,Q]=pick(r,G),t=pick(r,[0,1,2,3,4]);let o,c,w;
-if(t===0){o=`Todo ${s} que ${P} também ${Q}`;c=`Algum ${s} que ${P} não ${Q}`;w=[`Nenhum ${s} que ${P} também ${Q}`,`Todo ${s} que ${P} não ${Q}`,`Algum ${s} que não ${P} também ${Q}`,`Todo ${s} que não ${P} não ${Q}`]}
-else if(t===1){o=`Nenhum ${s} que ${P} também ${Q}`;c=`Algum ${s} ${P} e ${Q}`;w=[`Todo ${s} que ${P} também ${Q}`,`Algum ${s} ${P} e não ${Q}`,`Algum ${s} não ${P} e ${Q}`,`Todo ${s} ${P} e ${Q}`]}
-else if(t===2){o=`Algum ${s} ${P} e não ${Q}`;c=`Todo ${s} que ${P} também ${Q}`;w=[`Todo ${s} que ${Q} também ${P}`,`Nenhum ${s} que ${P} também ${Q}`,`Algum ${s} não ${P} e ${Q}`,`Todo ${s} ${P} e ${Q}`]}
-else if(t===3){o=`Todo ${s} ${P} ou ${Q}`;c=`Algum ${s} não ${P} e não ${Q}`;w=[`Algum ${s} não ${P} ou não ${Q}`,`Nenhum ${s} ${P} nem ${Q}`,`Todo ${s} não ${P} e não ${Q}`,`Algum ${s} ${P} e não ${Q}`]}
-else{o=`Há pelo menos um ${s} que ${P} e ${Q}`;c=`Nenhum ${s} que ${P} também ${Q}`;w=[`Há pelo menos um ${s} que não ${P} e não ${Q}`,`Todo ${s} que não ${P} não ${Q}`,`Algum ${s} que ${P} não ${Q}`,`Nenhum ${s} que não ${P} também ${Q}`]}
-return{t:'quant',e:`A negação lógica de “${o}” é:`,o:[c,...w].map(ponto),c:`${c}. A negação de universal é particular e vice-versa.`}};
-const F104=H([['quant','A negação de “Todo setor tem algum servidor que fala inglês” é “Há setor em que nenhum servidor fala inglês”.',true,'Negam-se os dois quantificadores.'],['quant','A negação de “Algum gestor lê todos os relatórios” é “Nenhum gestor lê relatório algum”.',false,'Todo gestor deixa de ler algum relatório.'],['quant','A negação de “Existe um dia em que todos os técnicos faltam” é “Em todo dia, algum técnico comparece”.',true,'Troca existencial por universal e vice-versa.'],['quant','A negação de “Pelo menos três candidatos faltaram” é “No máximo dois candidatos faltaram”.',true,'Complemento de ≥ 3 é ≤ 2.'],['quant','A negação de “Exatamente um fiscal assinou” é “Nenhum fiscal assinou”.',false,'Nenhum ou pelo menos dois.'],['quant','A negação de “No máximo cinco pessoas entraram” é “Pelo menos seis pessoas entraram”.',true,'Complemento de ≤ 5.'],['comp','A negação de “x é maior que 5” é “x é menor que 5”.',false,'É “menor ou igual a 5”.'],['comp','A negação de “O candidato é maior de 18 e menor de 30 anos” é “O candidato tem 18 anos ou menos, ou 30 anos ou mais”.',true,'De Morgan com os limites incluídos.']]);
+const G2=[['setor','servidor','fala inglês','domina planilhas'],['turno','técnico','dirige moto','fez o curso de altura'],['sala','candidato','trouxe caneta','assinou a lista'],['filial','vendedor','bateu a meta','registrou o pedido'],['equipe','eletricista','usa luvas','preencheu a permissão'],['escola','professor','leciona à tarde','corrige redações'],['plantão','enfermeiro','faz triagem','usa crachá'],['depósito','estagiário','confere o estoque','assina o ponto'],['agência','analista','programa em Python','tem certificação'],['obra','motorista','faz entregas','entrega o relatório']];
+const quant=(r)=>{const[L1,s,P,Q]=pick(r,G2),t=pick(r,[0,1,2,3,4,5]),o2=pick(r,[0,1]);const fem=/^(sala|filial|equipe|escola|agência|obra)$/.test(L1),nesse=fem?'nela':'nele',todo=fem?'Toda':'Todo',algum=fem?'Alguma':'Algum',nenhum=fem?'Nenhuma':'Nenhum';
+const conj=o2?` e ${Q}`:` ou ${Q}`,negE=`não ${P}`,negQ=`não ${Q}`,neg=o2?`${negE} ou ${negQ}`:`${negE} e ${negQ}`,errada=o2?`${negE} e ${negQ}`:`${negE} ou ${negQ}`;let o,c,w;
+if(t===0){o=`${todo} ${L1} tem algum ${s} que ${P}${conj}`;c=`${algum} ${L1} não tem ${s} que ${P}${conj}`;w=[`${nenhum} ${L1} tem ${s} que ${P}${conj}`,`${todo} ${L1} tem algum ${s} que ${neg}`,`${algum} ${L1} tem algum ${s} que ${neg}`,`${todo} ${L1} não tem ${s} que ${P}${conj}`]}
+else if(t===1){o=`Há ${L1} em que todo ${s} ${P}${conj}`;c=`Em ${todo.toLowerCase()} ${L1}, há ${s} que ${neg}`;w=[`Em ${todo.toLowerCase()} ${L1}, há ${s} que ${errada}`,`Há ${L1} em que algum ${s} ${neg}`,`Em ${todo.toLowerCase()} ${L1}, todo ${s} ${neg}`,`Há ${L1} em que nenhum ${s} ${P}${conj}`]}
+else if(t===2){o=`Em ${todo.toLowerCase()} ${L1}, todo ${s} que ${P} também ${Q}`;c=`Há ${L1} em que algum ${s} ${P} e não ${Q}`;w=[`Há ${L1} em que nenhum ${s} que ${P} também ${Q}`,`Em ${todo.toLowerCase()} ${L1}, algum ${s} ${P} e não ${Q}`,`Há ${L1} em que algum ${s} não ${P} e não ${Q}`,`Em ${todo.toLowerCase()} ${L1}, nenhum ${s} que ${P} também ${Q}`]}
+else if(t===3){o=`Há ${L1} em que nenhum ${s} ${P}${conj}`;c=`Em ${todo.toLowerCase()} ${L1}, há ${s} que ${P}${conj}`;w=[`Há ${L1} em que algum ${s} ${P}${conj}`,`Em ${todo.toLowerCase()} ${L1}, todo ${s} ${P}${conj}`,`Em ${todo.toLowerCase()} ${L1}, há ${s} que ${neg}`,`Em ${nenhum.toLowerCase()} ${L1}, há ${s} que ${P}${conj}`]}
+else if(t===4){const k=2+Math.floor(r()*5);o=`Em ${todo.toLowerCase()} ${L1}, pelo menos ${k} ${s}s ${o2?'fizeram o treinamento':'entregaram o formulário'}`;const v=o2?'fizeram o treinamento':'entregaram o formulário';c=`Há ${L1} em que no máximo ${k-1} ${s}${k>2?'s':''} ${k>2?v:(o2?'fez o treinamento':'entregou o formulário')}`;w=[`Há ${L1} em que no máximo ${k} ${s}s ${v}`,`Em ${todo.toLowerCase()} ${L1}, no máximo ${k-1} ${s}${k>2?'s':''} ${k>2?v:(o2?'fez o treinamento':'entregou o formulário')}`,`Há ${L1} em que pelo menos ${k+1} ${s}s ${v}`,`Em ${nenhum.toLowerCase()} ${L1}, pelo menos ${k} ${s}s ${v}`]}
+else{o=`Se ${todo.toLowerCase()} ${L1} tem um ${s} que ${P}, então algum ${s} ${Q}`;c=`${todo} ${L1} tem um ${s} que ${P}, e nenhum ${s} ${Q}`;w=[`Se ${algum.toLowerCase()} ${L1} não tem ${s} que ${P}, então nenhum ${s} ${Q}`,`${algum} ${L1} não tem ${s} que ${P}, e nenhum ${s} ${Q}`,`Se ${todo.toLowerCase()} ${L1} tem um ${s} que ${P}, então nenhum ${s} ${Q}`,`${todo} ${L1} tem um ${s} que ${P}, e algum ${s} não ${Q}`]}
+return{t:'quant',e:`A negação lógica de “${o}” é:`,o:[c,...w].map(x=>cap(x)+'.'),c:`${cap(c)}. Cada quantificador se inverte e a afirmação interna é negada.`}};
+const F104=H([['quant','A negação de “Algum gestor lê todos os relatórios” é “Nenhum gestor lê relatório algum”.',false,'Todo gestor deixa de ler algum relatório.'],['quant','A negação de “Exatamente um fiscal assinou” é “Nenhum fiscal assinou ou pelo menos dois assinaram”.',true,'Complemento de “exatamente um”.'],['quant','A negação de “Existe um dia em que todos os técnicos faltam” é “Em todo dia, algum técnico comparece”.',true,'Troca existencial por universal e vice-versa.'],['comp','A negação de “O candidato tem mais de 18 e menos de 30 anos” é “O candidato tem 18 anos ou menos, ou 30 anos ou mais”.',true,'De Morgan com os limites incluídos.']]);
 
 /* ---- 105 quantificadores ---- */
 const NOMS=['fiscal','auditor','gestor','músico','atleta','poliglota','motociclista','voluntário','engenheiro','leitor','escritor','nadador'];
@@ -16126,7 +16136,7 @@ const ms=modelos(k).filter(md=>prem.every(p=>ver(p,md)));const cheios=ms.filter(
 const usados=new Set(prem.map(chaveP)),valid=[],inval=[];
 for(const t of TIPOS)for(let x=0;x<k;x++)for(let y=0;y<k;y++){if(x===y)continue;const c=[t,x,y];if(usados.has(chaveP(c)))continue;if(ms.every(md=>ver(c,md))){if(!prem.some(p=>p[1]+p[2]===x+y&&false))valid.push(c)}else if(cheios.some(md=>!ver(c,md)))inval.push(c)}
 const nec=c=>prem.some(p=>modelos(k).every(md=>!ver(p,md)||ver(c,md)))?1:prem.some((p,i)=>prem.some((q,j)=>j>i&&modelos(k).every(md=>!ver(p,md)||!ver(q,md)||ver(c,md))))?2:3;
-const fortes=mistura(valid,r).map(c=>[nec(c),c]).filter(x=>x[0]>1).sort((x,y)=>y[0]-x[0]).map(x=>x[1]);
+const fortes=mistura(valid,r).map(c=>[nec(c),c]).filter(x=>x[0]>(k>3?2:1)).sort((x,y)=>y[0]-x[0]).map(x=>x[1]);
 if(fortes.length&&inval.length>=4)return{prem,valid:fortes,inval:mistura(inval,r),n:mistura(NOMS,r)}}}
 const txtP=s=>s.prem.map(p=>'“'+cap(frs(p,s.n))+'”').join('; ');
 const diagM=k=>(r)=>{const s=silog(r,k);if(!s)return;const w=[],v=new Set();for(const c of s.inval){const key=chaveP(c);if(!v.has(key)&&w.length<4){v.add(key);w.push(c)}}if(w.length<4)return;
@@ -16137,8 +16147,8 @@ const F105=H([['diag','Se todo A é B e nenhum B é C, então nenhum C é A.',tr
 /* ---- 106 argumentação ---- */
 function argumento(r){for(let z=0;z<400;z++){const v=mistura(V4,r),[a,b,c,d]=v.map(k=>L(r,k));
 const fato=pick(r,[a,inv(d)]),inicio=fato===a;
-const elos=inicio?[pick(r,[se(a,b),ou(inv(a),b),se(inv(b),inv(a))]),pick(r,[se(b,c),ou(c,inv(b)),se(inv(c),inv(b)),se(b,ee(c,d))]),pick(r,[se(c,d),ou(d,inv(c)),se(inv(d),inv(c)),se(ou(c,inv(b)),d)])]
-:[pick(r,[se(c,d),se(inv(d),inv(c)),se(ou(b,c),d)]),pick(r,[se(b,c),ou(inv(b),c),se(inv(c),inv(b))]),pick(r,[se(a,b),ou(b,inv(a)),se(inv(b),inv(a))])];
+const elos=inicio?[pick(r,[se(a,b),ou(inv(a),b),se(inv(b),inv(a))]),pick(r,[se(ee(a,b),c),se(inv(c),ou(inv(a),inv(b))),se(b,ee(c,d))]),pick(r,[se(c,d),ou(d,inv(c)),se(inv(d),inv(c)),se(ou(c,inv(b)),d)])]
+:[pick(r,[se(ou(b,c),d),se(inv(d),ee(inv(b),inv(c))),se(c,ee(d,inv(a)))]),pick(r,[se(b,c),ou(inv(b),c),se(inv(c),inv(b))]),pick(r,[se(a,b),ou(b,inv(a)),se(inv(b),inv(a))])];
 const prem=mistura([...elos,fato],r);const lin=linhas(V4).filter(x=>prem.every(p=>val(p,x)));if(lin.length!==1)continue;return{prem,lin,v,fato:v[inicio?0:3]}}}
 const ent=(s,f)=>s.lin.every(x=>val(f,x));
 const usaveis=r=>{const[a,b]=lit(r);return pick(r,[a,se(a,b),ee(a,b),ou(a,b),a,se(a,b)])};
@@ -16152,6 +16162,85 @@ return{t:'valid',e:`Premissas: ${premTxt(s,m)} O argumento que tem por conclusã
 const F106=H([['valid','Um argumento válido pode ter conclusão falsa, desde que alguma premissa seja falsa.',true,'Validade trata da forma.'],['valid','Todo argumento com premissas e conclusão verdadeiras é válido.',false,'A conclusão pode não decorrer das premissas.'],['regra','De p → q e q → r conclui-se p → r.',true,'Silogismo hipotético.'],['regra','De p ∨ q e ~q conclui-se p.',true,'Silogismo disjuntivo.'],['fal','De p → q e q conclui-se p.',false,'Falácia da afirmação do consequente.'],['fal','De p → q e ~p conclui-se ~q.',false,'Falácia da negação do antecedente.'],['regra','De p → q, r → s e p ∨ r conclui-se q ∨ s.',true,'Dilema construtivo.'],['regra','De p → q, r → s e ~q ∨ ~s conclui-se ~p ∨ ~r.',true,'Dilema destrutivo.'],['fal','Concluir que uma tese é falsa porque quem a defende tem má reputação é um argumento contra a pessoa.',true,'Ad hominem.'],['fal','Concluir que algo é verdadeiro porque ninguém provou o contrário é raciocínio dedutivamente válido.',false,'Apelo à ignorância.']]);
 
 monta(104,90104,F104,[negS(),negN,quant,negS(true),quant,negN,(r,q)=>negS(q)(r)]);
-monta(105,90105,F105,[diagM(4),diagC(4),diagM(4),diagC(4),diagM(3),diagC(4)]);
-monta(106,90106,F106,[argM,argC,argM,argC,argM]);
+monta(105,90105,[],[diagM(4),diagC(4)]);
+monta(106,90106,[],[argM,argC,argM,argC,argM]);
+})();
+
+;
+/* Lógica 107-110 em nível de banca: cada gabarito sai de busca exaustiva */
+(function(){
+const NM=['Ana','Bruno','Carla','Davi','Elisa','Fábio','Gina','Hugo','Iara','João','Karla','Lucas','Marta','Nilo','Olga','Paulo'];
+const perm=a=>a.length<2?[a]:a.flatMap((x,i)=>perm(a.filter((_,j)=>j!==i)).map(p=>[x,...p]));
+const num=['nenhuma','apenas uma','exatamente duas','exatamente três','exatamente quatro','todas as cinco'];
+function monta(n,seed,gens){const T=TOPICOS[n],B=banco(),r=sorteio(seed),bc=['FGV','FCC','Cesgranrio','Vunesp'],seen=new Set();let tot=0,m=0;
+for(let i=0;tot<100&&i<60000;i++){const q=gens[i%gens.length](r,r()<.55);if(!q)continue;const k=q.v===undefined?q.e+q.o.slice().sort().join('|'):q.e;if(seen.has(k))continue;
+if(q.v===undefined){if(q.o.length!==5||new Set(q.o).size!==5)continue;B.m(bc[m++%4],q.t,q.e,q.o,q.c)}else B.c(q.t,q.e,q.v,q.c);seen.add(k);tot++}
+const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h3'}
+
+/* ---- 107 verdades e mentiras ---- */
+function culpado(r){for(let z=0;z<500;z++){const N=mistura(NM,r).slice(0,5),fal=N.map((n,i)=>{const[x,y]=mistura([0,1,2,3,4].filter(j=>j!==i),r);const t=Math.floor(r()*6);
+return[[`Foi ${N[x]}.`,c=>c===x],[`Não fui eu, nem foi ${N[x]}.`,c=>c!==i&&c!==x],[`Foi ${N[x]} ou ${N[y]}.`,c=>c===x||c===y],[`${N[x]} não foi.`,c=>c!==x],[`Fui eu ou foi ${N[x]}.`,c=>c===i||c===x],[`Não foi ${N[x]} nem ${N[y]}.`,c=>c!==x&&c!==y]][t]});
+const k=pick(r,[1,2,2,3]),sols=[0,1,2,3,4].filter(c=>fal.filter(f=>f[1](c)).length===k);if(sols.length!==1)continue;return{N,fal,k,c:sols[0]}}}
+const txt=s=>s.N.map((n,i)=>`${n}: “${s.fal[i][0]}”`).join(' ');
+const cul=(r)=>{const s=culpado(r);if(!s)return;return{t:'autor',e:`Um documento sumiu e só um dos cinco suspeitos é o responsável. Disseram: ${txt(s)} Sabendo que ${num[s.k]} das cinco declarações ${s.k===1?'é verdadeira':'são verdadeiras'}, o responsável é:`,o:[s.N[s.c],...s.N.filter((_,i)=>i!==s.c)],c:`Só supondo ${s.N[s.c]} o total de falas verdadeiras fica igual a ${s.k}.`}};
+const culC=(r,quer)=>{const s=culpado(r);if(!s)return;const outros=[0,1,2,3,4].filter(i=>i!==s.c),j=pick(r,[0,1,2,3,4]);const verdJ=s.fal[j][1](s.c);
+return{t:'falas',e:`Um equipamento foi danificado por um único funcionário. Disseram: ${txt(s)} Sabe-se que ${num[s.k]} das declarações ${s.k===1?'é verdadeira':'são verdadeiras'}. Então, a declaração de ${s.N[j]} é necessariamente ${(quer?verdJ:!verdJ)?'verdadeira':'falsa'}.`,v:quer,c:`O único responsável possível é ${s.N[s.c]}; logo, a fala de ${s.N[j]} é ${verdJ?'verdadeira':'falsa'}.`}};
+function ilha(r){for(let z=0;z<500;z++){const N=mistura(NM,r).slice(0,4);const f=N.map((n,i)=>{const[x,y]=mistura([0,1,2,3].filter(j=>j!==i),r);
+return pick(r,[[`${N[x]} é mentiroso.`,w=>!w[x]],[`${N[x]} e eu somos do mesmo tipo.`,w=>w[x]===w[i]],[`${N[x]} e ${N[y]} são de tipos diferentes.`,w=>w[x]!==w[y]],[`Pelo menos um entre ${N[x]} e ${N[y]} é mentiroso.`,w=>!w[x]||!w[y]],[`Há exatamente ${pick(r,['um','um'])} veraz entre nós quatro.`,w=>w.filter(Boolean).length===1],[`Há exatamente dois verazes entre nós quatro.`,w=>w.filter(Boolean).length===2],[`${N[x]} diz a verdade, mas ${N[y]} não.`,w=>w[x]&&!w[y]]])});
+const sols=[...Array(16).keys()].map(m=>[0,1,2,3].map(i=>!!(m>>i&1))).filter(w=>f.every((s,i)=>s[1](w)===w[i]));if(sols.length!==1)continue;const nv=sols[0].filter(Boolean).length;if(nv===0||nv===4)continue;return{N,f,w:sols[0]}}}
+const ver=(r)=>{const s=ilha(r);if(!s)return;const nomes=w=>s.N.filter((_,i)=>w[i]).join(' e ')||'ninguém';const certo=s.w;const alt=mistura([...Array(16).keys()].map(m=>[0,1,2,3].map(i=>!!(m>>i&1))).filter(w=>w.join()!==certo.join()&&w.filter(Boolean).length>0&&w.filter(Boolean).length<4),r).slice(0,4);
+const lista=w=>{const v=s.N.filter((_,i)=>w[i]);return v.length===1?`apenas ${v[0]}`:v.slice(0,-1).join(', ')+' e '+v[v.length-1]};
+return{t:'falas',e:`Em um grupo, cada pessoa ou sempre diz a verdade (veraz) ou sempre mente (mentiroso). ${s.N.map((n,i)=>`${n}: “${s.f[i][0]}”`).join(' ')} Os verazes do grupo são:`,o:[certo,...alt].map(lista),c:`Testando as hipóteses, só há coerência se os verazes forem ${lista(certo)}.`}};
+
+/* ---- 108 associação ---- */
+const ATR=[[['Sobral','Crato','Iguatu','Quixadá'],x=>`mora em ${x}`],[['Direito','Administração','Contabilidade','Enfermagem'],x=>`estudou ${x}`],[['moto','carro','ônibus','bicicleta'],x=>`vai de ${x}`],[['segunda','terça','quarta','quinta'],x=>`folga na ${x}`.replace('na segunda','na segunda')],[['café','suco','chá','água'],x=>`prefere ${x}`]];
+const P4=perm([0,1,2,3]);
+const TRI=P4.flatMap(a=>P4.flatMap(b=>P4.map(c=>[a,b,c])));
+function grade(r){const N=mistura(NM,r).slice(0,4),K=mistura(ATR,r).slice(0,3);const sol=[pick(r,P4),pick(r,P4),pick(r,P4)];const dono=(a,v)=>a.indexOf(v),F=(i,v)=>K[i][1](K[i][0][v]),um=()=>1+Math.floor(r()*3);
+const pistas=[],diretas=[];
+for(const[i,j]of[[0,1],[0,2],[1,2]])for(let v=0;v<4;v++){const p=dono(sol[i],v),w=sol[j][p];pistas.push([`Quem ${F(i,v)} também ${F(j,w)}.`,S=>S[j][dono(S[i],v)]===w]);const w2=(w+um())%4;pistas.push([`Quem ${F(i,v)} não ${F(j,w2)}.`,S=>S[j][dono(S[i],v)]!==w2])}
+for(let p=0;p<4;p++)for(const i of[0,1,2]){const q=(p+um())%4,j=(i+um())%3,x=sol[i][p],z=(sol[j][q]+um())%4;pistas.push([`Ou ${N[p]} ${F(i,x)}, ou ${N[q]} ${F(j,z)}.`,S=>(S[i][p]===x)!==(S[j][q]===z)]);
+const x2=(x+um())%4,y=(sol[j][q]+um())%4;pistas.push([`Se ${N[p]} ${F(i,x2)}, então ${N[q]} ${F(j,y)}.`,S=>S[i][p]!==x2||S[j][q]===y]);
+diretas.push([`${N[p]} não ${F(i,x2)}.`,S=>S[i][p]!==x2])}
+let esc=[],rest=TRI;for(const c of mistura(diretas,r).slice(0,2).concat(mistura(pistas,r))){const nr=rest.filter(S=>c[1](S));if(nr.length<rest.length){esc.push(c);rest=nr}if(rest.length===1)break}
+if(rest.length!==1)return;for(let k=esc.length-1;k>=0;k--){const s=esc.filter((_,j)=>j!==k);if(TRI.filter(S=>s.every(c=>c[1](S))).length===1)esc=s}
+return{N,K,sol,esc:mistura(esc,r)}}
+const verbo=a=>a[1]('@').split(' @')[0];
+const cab=g=>`Quatro colegas — ${g.N.join(', ')} — diferem entre si em três características. Cada um ${verbo(g.K[0])} (${g.K[0][0].join(', ')}), ${verbo(g.K[1])} (${g.K[1][0].join(', ')}) e ${verbo(g.K[2])} (${g.K[2][0].join(', ')}), sem repetições. Pistas: ${g.esc.map((c,i)=>`(${i+1}) ${c[0]}`).join(' ')}`;
+const frase3=(g,p,v)=>`${g.N[p]} ${g.K[0][1](g.K[0][0][v[0]])}, ${g.K[1][1](g.K[1][0][v[1]])} e ${g.K[2][1](g.K[2][0][v[2]])}.`;
+const assM=(r)=>{const g=grade(r);if(!g)return;const p=Math.floor(r()*4),real=q=>g.sol.map(a=>a[q]),certo=frase3(g,p,real(p)),w=[];
+for(let i=0;i<200&&w.length<4;i++){const q=Math.floor(r()*4),v=real(q).slice(),k=Math.floor(r()*3);v[k]=(v[k]+1+Math.floor(r()*3))%4;const t=frase3(g,q,v);if(!w.includes(t))w.push(t)}
+return{t:'concl',e:`${cab(g)} É correto afirmar que:`,o:[certo,...w],c:g.N.map((n,i)=>`${n}: ${g.sol.map((a,k)=>g.K[k][0][a[i]]).join(', ')}`).join('; ')+'.'}};
+const assC=(r,quer)=>{const g=grade(r);if(!g)return;const v=Math.floor(r()*4),p=g.sol[0].indexOf(v),j=r()<.5?1:2,y=quer?g.sol[j][p]:(g.sol[j][p]+1+Math.floor(r()*3))%4;
+return{t:'tab',e:`${cab(g)} Conclui-se que quem ${g.K[0][1](g.K[0][0][v])} é a mesma pessoa que ${g.K[j][1](g.K[j][0][y])}.`,v:quer,c:`Quem ${g.K[0][1](g.K[0][0][v])} é ${g.N[p]}, que ${g.K[j][1](g.K[j][0][g.sol[j][p]])}.`}};
+
+/* ---- 109 sequências ---- */
+const R=(r,a,b)=>a+Math.floor(r()*(b-a+1));
+const opn=(r,c,ds)=>[String(c),...mistura(ds.filter((x,i)=>x!==c&&ds.indexOf(x)===i),r).slice(0,4).map(String)];
+const s2=(r)=>{const a=R(r,2,30),d=R(r,2,9),dd=R(r,2,7),f=n=>a+d*n+dd*n*(n-1)/2,n=R(r,9,15),c=f(n-1),u=d+dd*(n-2);return{t:'num',e:`Na sequência (${[0,1,2,3,4].map(f).join(', ')}, …), mantido o padrão, o ${n}º termo é:`,o:opn(r,c,[f(n),f(n-2),c+dd,c-dd,c+u,c-d]),c:`As diferenças crescem de ${dd} em ${dd}; o ${n}º termo é ${c}.`}};
+const rec=(r)=>{const a=R(r,2,6),k=pick(r,[2,3]),b=R(r,1,4),sg=pick(r,[1,-1]);const t=[a];for(let i=1;i<8;i++)t.push(t[i-1]*k+sg*b*i);const n=R(r,6,7),c=t[n-1];if(t.some(x=>x<=0))return;return{t:'num',e:`Observe a sequência (${t.slice(0,4).join(', ')}, …). Seguindo a mesma lei de formação, o ${n}º termo é:`,o:opn(r,c,[c+b,c-b,t[n-2]*k,c+sg*b*k,c-sg*b*2,t[n-2]*k+sg*b*n]),c:`Cada termo é ${k} vezes o anterior ${sg>0?'mais':'menos'} ${b} vezes a posição do anterior.`}};
+const inter=(r)=>{const a=R(r,3,20),d=R(r,3,9),b=R(r,2,5),q=pick(r,[2,3]),n=R(r,11,16),f=i=>i%2===0?a+d*(i/2):b*q**((i-1)/2),c=f(n-1),ts=[0,1,2,3,4,5].map(f);return{t:'num',e:`Na sequência (${ts.join(', ')}, …), o termo de posição ${n} é:`,o:opn(r,c,[f(n-3),f(n),f(n+1),c+d,c-d,c*q]),c:`Há duas sequências intercaladas: uma soma ${d} e a outra multiplica por ${q}. O ${n}º termo é ${c}.`}};
+const per=(r)=>{const base=mistura(['▲','●','■','◆','★','✚','◐','⬟'],r).slice(0,R(r,5,7)),ciclo=base.concat(base.slice(1,-1).reverse()),n=R(r,200,2500),k=ciclo.length,c=ciclo[(n-1)%k];return{t:'num',e:`Uma fila de símbolos repete indefinidamente o bloco ${ciclo.join(' ')}. O ${n}º símbolo dessa fila é:`,o:[c,...mistura(base.filter(x=>x!==c),r).slice(0,4)],c:`O bloco tem ${k} símbolos; ${n} deixa resto ${n%k} na divisão por ${k}.`}};
+const soma=(r,quer)=>{const a=R(r,3,25),d=R(r,3,12),i=R(r,4,7),j=i+R(r,5,11),n=R(r,25,45),T=k=>a+d*(k-1),S=n*(T(1)+T(n))/2,v=quer?S:S+pick(r,[d,-d,n,-n,n*d/1]);return{t:'num',e:`Em uma progressão aritmética, o ${i}º termo é ${T(i)} e o ${j}º termo é ${T(j)}. A soma dos ${n} primeiros termos é igual a ${v}.`,v:quer,c:`Razão ${d}, primeiro termo ${a}, ${n}º termo ${T(n)}; soma ${S}.`}};
+const AZ='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+const letr=(r)=>{const a=R(r,0,25),d=R(r,1,4),dd=R(r,1,3),f=n=>AZ[(a+d*n+dd*n*(n-1)/2)%26],n=R(r,7,10),c=f(n-1);return{t:'let',e:`Considere o alfabeto de 26 letras, em ciclo (depois de Z volta a A). Na sequência ${[0,1,2,3,4].map(f).join(', ')}, …, a ${n}ª letra é:`,o:[c,...mistura(AZ.split('').filter(x=>x!==c&&Math.abs(AZ.indexOf(x)-AZ.indexOf(c))<=5),r).slice(0,4)],c:`Os saltos são ${d}, ${d+dd}, ${d+2*dd}, …; a ${n}ª letra é ${c}.`}};
+const par=(r,quer)=>{const a=R(r,0,12),b=R(r,13,25),p=R(r,2,4),q=R(r,2,4),n=R(r,8,14),f=i=>AZ[(a+p*i)%26]+AZ[((b-q*i)%26+260)%26],c=f(n-1),x=quer?c:f(pick(r,[n-2,n]));if(!quer&&x===c)return;return{t:'let',e:`Na sequência ${[0,1,2,3].map(f).join(', ')}, …, formada em um alfabeto circular de 26 letras, o ${n}º par é ${x}.`,v:quer,c:`A primeira letra avança ${p} e a segunda recua ${q}; o ${n}º par é ${c}.`}};
+
+/* ---- 110 conjuntos ---- */
+const CT=[['servidores','fazem Português','fazem Informática','fazem Direito'],['técnicos','instalam splits','consertam câmaras frias','fazem manutenção de chillers'],['candidatos','falam inglês','falam espanhol','falam francês'],['motoristas','dirigem moto','dirigem caminhão','dirigem van'],['alunos','jogam futebol','jogam vôlei','jogam xadrez'],['clientes','alugaram climatizador','alugaram gerador','alugaram tenda']];
+function venn(r){const [a,b,c,ab,ac,bc,abc,z]=[R(r,8,30),R(r,8,30),R(r,8,30),R(r,3,14),R(r,3,14),R(r,3,14),R(r,2,9),R(r,2,15)];
+const A=a+ab+ac+abc,B=b+ab+bc+abc,C=c+ac+bc+abc,T=a+b+c+ab+ac+bc+abc+z;return{a,b,c,ab,ac,bc,abc,z,A,B,C,T,AB:ab+abc,AC:ac+abc,BC:bc+abc,so1:a+b+c,so2:ab+ac+bc}}
+const dados=(v,[g,x,y,w])=>`Em uma pesquisa com ${g}: ${v.A} ${x}; ${v.B} ${y}; ${v.C} ${w}; ${v.AB} ${x} e ${y}; ${v.AC} ${x} e ${w}; ${v.BC} ${y} e ${w}; ${v.abc} fazem parte dos três grupos; e ${v.z} não se enquadram em nenhum deles.`;
+const PERG=[['O total de entrevistados é','T'],['O número dos que pertencem a exatamente um dos três grupos é','so1'],['O número dos que pertencem a exatamente dois grupos é','so2'],['O número dos que pertencem a pelo menos dois grupos é','m2'],['O número dos que pertencem a no máximo um grupo é','m1']];
+const val2=(v,k)=>k==='m2'?v.so2+v.abc:k==='m1'?v.so1+v.z:v[k];
+const c3=(r)=>{const v=venn(r),g=pick(r,CT),[t,k]=pick(r,PERG),c=val2(v,k);return{t:'tres',e:`${dados(v,g)} ${t}:`,o:opn(r,c,[c+v.abc,c-v.abc,c+v.z,c-v.z,c+2*v.abc,v.A+v.B+v.C,v.so1,v.so2,v.T]),c:`Preenchendo do centro para fora: só um grupo ${v.so1}; só dois ${v.so2}; três ${v.abc}; nenhum ${v.z}.`}};
+const inc=(r)=>{const v=venn(r),[g,x,y,w]=pick(r,CT);return{t:'tres',e:`Todos os ${v.T} ${g} de um grupo responderam a uma pesquisa: ${v.A} ${x}, ${v.B} ${y}, ${v.C} ${w}, ${v.z} não se enquadram em nenhum caso e ${v.abc} se enquadram nos três. O número dos que se enquadram em exatamente dois casos é:`,o:opn(r,v.so2,[v.so2+v.abc,v.so2-v.abc,v.so2+v.z,v.A+v.B+v.C-(v.T-v.z),v.so2+2*v.abc,v.so2+3]),c:`A + B + C = (um) + 2·(dois) + 3·(três). Como (um)+(dois)+(três) = ${v.T-v.z}, resulta ${v.so2}.`}};
+const c3c=(r,quer)=>{const v=venn(r),g=pick(r,CT),qual=pick(r,[[`apenas ${g[1].replace(/^/,'')}`,v.a],[`apenas ${g[2]}`,v.b],[`apenas ${g[3]}`,v.c]]),x=quer?qual[1]:qual[1]+pick(r,[v.abc,-2,3,v.abc*2]);if(x<0)return;return{t:'op',e:`${dados(v,g)} Assim, os que ${qual[0].replace('apenas ','apenas ')} (e nenhuma das outras duas coisas) são ${x}.`,v:quer,c:`Retirando as interseções do total do conjunto, obtém-se ${qual[1]}.`}};
+const ext=(r,quer)=>{const T=R(r,120,400),A=Math.floor(T*R(r,55,75)/100),B=Math.floor(T*R(r,50,70)/100),C=Math.floor(T*R(r,45,65)/100),m=Math.max(0,A+B+C-2*T);if(!m)return;const x=quer?m:m+pick(r,[-3,4,7]);return{t:'op',e:`Entre ${T} candidatos, ${A} acertaram a questão 1, ${B} a questão 2 e ${C} a questão 3. O número mínimo de candidatos que acertaram as três é ${x}.`,v:quer,c:`Mínimo = ${A} + ${B} + ${C} − 2·${T} = ${m}.`}};
+const minM=(r)=>{const T=R(r,100,500),A=R(r,Math.ceil(T*.6),Math.floor(T*.85)),B=R(r,Math.ceil(T*.55),Math.floor(T*.8)),C=R(r,Math.ceil(T*.7),Math.floor(T*.9)),m=A+B+C-2*T;if(m<=0)return;return{t:'op',e:`De ${T} funcionários, ${A} têm curso de segurança, ${B} têm carteira de habilitação e ${C} têm ensino superior. O menor número possível de funcionários com os três atributos é:`,o:opn(r,m,[A+B-T,A+C-T,B+C-T,Math.min(A,B,C),m+T-C,m+10,m-5]),c:`Faltam os atributos a no máximo ${T-A} + ${T-B} + ${T-C} pessoas; o mínimo é ${m}.`}};
+
+monta(107,90107,[cul,ver,culC,cul,ver]);
+monta(108,90108,[assM,assC,assM]);
+monta(109,90109,[s2,rec,inter,per,soma,letr,par,rec,soma,par]);
+monta(110,90110,[c3,inc,c3c,minM,ext,inc,c3c]);
 })();

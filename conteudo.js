@@ -15714,3 +15714,236 @@ M|pron|F|Assinale a frase correta segundo a norma culta.|Esqueci o recibo sobre 
 M|duplo|R|“Informar” está mal empregado em:|Informei-lhe de que sairia.|Informei-o de que sairia.|Informei-lhe que sairia.|Informei ao chefe que sairia.|Informei o chefe de que sairia.|Dois indiretos.
 M|vti|V|“Proceder” significa “originar-se” e rege “de” em:|O boato procede de fonte anônima.|A reclamação do autor não procede.|O juiz procedeu ao interrogatório.|Ele procede com muita cautela.|A banca procederá à correção.|Vir de.
 `);
+
+;
+NOVO(13,`
+C|regra|Em “O parecer foi enviado à diretoria”, a crase se justifica pela fusão da preposição exigida por “enviado” com o artigo de “diretoria”.|1|Enviar a + a diretoria.
+C|regra|Em “A comissão analisou à proposta”, o acento grave está corretamente empregado.|0|Analisar é VTD.
+C|regra|Em “Fez referência à decisão e ao voto”, o paralelismo confirma a presença do artigo.|1|À/ao.
+C|regra|Em “Entreguei o documento à ela”, a crase é devida.|0|Pronome pessoal rejeita artigo.
+C|proib|Em “Passou a noite frente a frente com o réu”, não ocorre crase.|1|Palavras repetidas.
+C|proib|Em “Refiro-me à pessoas idosas”, o acento está correto.|0|“A” singular antes de plural.
+C|proib|Em “Refiro-me a pessoas idosas”, a ausência do acento está correta.|1|Sem artigo.
+C|proib|Em “O prazo começa à partir de amanhã”, há erro.|1|Antes de verbo.
+C|proib|Em “Chegamos a uma conclusão”, o “a” não recebe acento.|1|Antes de artigo indefinido.
+C|proib|Em “Andava à cavalo pela fazenda”, a locução pede crase.|0|Masculino.
+C|obrig|Em “O atendimento vai das 8h às 17h”, a crase está correta.|1|De + as / a + as.
+C|obrig|Em “O atendimento vai de segunda à sexta”, o emprego da crase atende à norma.|0|De... a, sem artigo.
+C|obrig|Em “Escrevia à Machado de Assis”, a crase se explica pela expressão subentendida “à moda de”.|1|Regra.
+C|obrig|Em “Saiu às pressas”, o acento é próprio de locução adverbial feminina.|1|Locução.
+C|obrig|Em “A reunião será a uma hora”, referindo-se ao horário de 13h no relógio, a crase é obrigatória.|1|À uma hora (numeral).
+C|facul|Em “Enviei o convite a minha mãe” e “à minha mãe”, ambas as formas são corretas.|1|Possessivo feminino singular.
+C|facul|Em “Enviei o convite a minhas irmãs”, o acento grave poderia ser usado sem outra alteração.|0|Só com “às”.
+C|facul|Em “Fui até a secretaria”, a crase é facultativa.|1|Depois de até.
+C|facul|Em “Dei o recado à Joana”, a retirada do acento torna a frase incorreta.|0|Antes de nome de mulher é facultativa.
+C|det|Em “Voltei a casa cedo”, referindo-se ao próprio lar, não há crase.|1|Casa sem determinante.
+C|det|Em “Voltei à casa de meus avós”, a crase é devida.|1|Determinada.
+C|det|Em “Os marinheiros desceram à terra”, com o sentido de chão firme oposto a bordo, o acento é exigido pela norma.|0|Terra (firme) sem determinante: a terra.
+C|det|Em “Regressou à terra natal”, há crase porque o substantivo está especificado.|1|Determinado.
+C|det|Em “Observava tudo a distância”, sem indicação da medida, a norma tradicional dispensa o acento.|1|Distância indeterminada; há quem aceite por clareza.
+C|det|Em “Ficou à distância de cem metros”, o acento é devido.|1|Determinada.
+C|det|Em “Vou à Fortaleza”, sem qualificativo, a crase está correta.|0|Volto de Fortaleza.
+C|det|Em “Vou à Bahia”, a crase está correta.|1|Volto da Bahia.
+C|det|Em “Vou a Roma dos césares”, falta o acento grave.|1|Roma especificada: à Roma dos césares.
+C|pron|Em “Dirigiu-se àquela servidora”, o acento é devido.|1|A + aquela.
+C|pron|Em “Não dei importância aquilo”, a grafia está correta.|0|Àquilo.
+C|pron|Em “A norma à qual me refiro foi revogada”, há crase.|1|A + a qual.
+C|pron|Em “A pessoa à quem escrevi respondeu”, o acento está correto.|0|Quem rejeita artigo.
+C|pron|Em “Enviou o ofício à Vossa Excelência”, a crase é recomendada pela formalidade.|0|Pronome de tratamento sem artigo.
+C|pron|Em “Dirijo-me à senhora com respeito”, o acento está correto.|1|Senhora admite artigo.
+C|pron|Em “Sua blusa é igual à que comprei”, ocorre crase diante do pronome relativo.|1|A + a (aquela) que.
+C|reg|Em “O candidato aspira à estabilidade”, a crase decorre da regência no sentido de desejar.|1|Aspirar a.
+C|reg|Em “O médico assistiu à paciente durante o parto”, a norma tradicional exige o acento no sentido de prestar socorro.|0|VTD: assistiu a paciente.
+C|reg|Em “As obras visam à melhoria do trânsito”, o acento está correto.|1|Visar (objetivar) a.
+C|reg|Em “A medida implicou à demissão do gestor”, o acento é devido.|0|Implicar é VTD.
+C|sent|Em “Daqui a duas semanas haverá prova”, a preposição indica tempo futuro.|1|A = futuro.
+C|sent|Em “A dias não chove”, a grafia está correta.|0|Há dias.
+C|sent|Em “Cheirava a gasolina” e “Cheirava à gasolina”, o sentido pode mudar conforme a presença do artigo.|1|Determinação do substantivo.
+M|regra|G|Assinale a alternativa em que o emprego do acento grave está correto.|O edital atende à exigência do tribunal.|O edital atende à exigências do tribunal.|O edital passou à exigir novo laudo.|O edital foi entregue à todos os inscritos.|O edital contraria à exigência do tribunal.|Atender a + a.
+M|reg|F|Preencha: “Assistimos ___ sessão, obedecemos ___ regras e, depois, fomos ___ pé até o prédio.”|à – às – a|a – as – à|à – as – a|a – às – a|à – às – à|Masculino “pé”.
+M|obrig|R|Assinale a frase em que a ausência do acento gera erro.|A aula começará as dez horas.|A banca corrigirá as redações.|As dez horas passaram rápido.|O fiscal contou as horas extras.|Daqui a pouco sairá o gabarito.|Hora determinada.
+M|facul|V|A crase é facultativa em:|Obedeço a sua determinação.|Obedeço as suas determinações.|Voltou à meia-noite de ontem.|Saiu à francesa do salão.|Referiu-se àquele processo.|Possessivo singular.
+M|pron|G|Há erro em:|Falei à cada uma das partes.|Falei àquela parte ontem.|Falei à mesma atendente.|Falei à senhora do balcão.|Falei à que estava na fila.|Cada rejeita artigo.
+M|proib|F|Nenhuma ocorrência de crase é possível em:|Começou a chover a cântaros.|Foi a secretaria pela manhã.|Saiu a noite sem avisar.|Voltou a casa dos pais.|Chegou as três em ponto.|Verbo e masculino.
+M|det|R|Assinale a opção correta.|Foi a Brasília e depois à Paraíba.|Foi à Brasília e depois à Paraíba.|Foi a Brasília e depois a Paraíba.|Foi à Brasília e depois a Paraíba.|Foi à Brasília e depois até à Recife.|Volto de Brasília, da Paraíba.
+M|sent|V|Assinale a frase cujo sentido é “alguém chamou na porta”.|O visitante bateu à porta.|O visitante bateu a porta.|O vento bateu a porta.|Ele bateu a porta do carro.|Ela saiu e bateu a porta.|Bater à porta.
+M|reg|G|“Preferiu a reunião da manhã à da tarde.” O acento em “à da tarde” indica:|preposição de “preferir” e termo feminino subentendido|locução adverbial de tempo com valor facultativo|artigo antes de “da tarde”, sem preposição|pronome demonstrativo sem preposição alguma|ênfase estilística, podendo ser retirado sem erro|À (reunião) da tarde.
+M|obrig|F|A crase se explica por “à moda de” em:|Pediu um filé à Oswaldo Aranha.|Pediu um filé à parte do arroz.|Pediu um filé à garçonete nova.|Pediu um filé às onze da noite.|Pediu um filé à beira da praia.|Moda de.
+M|regra|R|Assinale a reescrita que mantém a correção de “O relator opôs-se ao pedido” trocando “pedido” por “solicitação”.|O relator opôs-se à solicitação.|O relator opôs-se a solicitação.|O relator opôs à solicitação-se.|O relator opôs-se há solicitação.|O relator opôs-se às solicitação.|Ao vira à.
+M|proib|V|Há acento indevido em:|O órgão voltou à funcionar na segunda.|O órgão voltou à sede antiga.|O órgão voltou à atividade normal.|O órgão voltou às pressas ao prédio.|O órgão voltou à rotina de sempre.|Antes de verbo.
+M|det|G|Em qual frase “casa” exige o acento grave?|Retornou ___ casa do delegado.|Retornou ___ casa bem tarde.|Retornou ___ casa para jantar.|Retornou ___ casa sem os filhos.|Retornou ___ casa de táxi.|Casa do delegado.
+C|regra|Em “O servidor compareceu à audiência e à perícia”, os dois acentos se justificam.|1|Compareceu a + a.
+C|regra|Em “Há restrições à venda e uso do produto”, a falta de acento antes de “uso” decorre de ser termo masculino sem artigo repetido.|1|Venda (fem.) e uso (masc.) sem repetição.
+C|proib|Em “Respondeu à cada pergunta”, o acento está correto.|0|Cada rejeita artigo.
+C|proib|Em “O decreto foi submetido a essa comissão”, a ausência do acento está correta.|1|Essa rejeita artigo.
+C|obrig|Em “À medida que estudava, aprendia”, a crase integra locução conjuntiva.|1|Locução feminina.
+C|obrig|Em “Estava à espera do resultado”, o acento é facultativo.|0|Obrigatório na locução.
+C|facul|Em “Entregue o laudo até às 18h” e “até as 18h”, ambas são corretas.|1|Depois de até.
+C|det|Em “Chegamos à noite” e “Chegamos a noite”, o sentido é o mesmo.|0|“A noite” seria objeto.
+C|pron|Em “Aquela hora todos já tinham saído”, referindo-se a momento passado (“naquela hora”), falta o acento.|1|Àquela hora.
+C|reg|Em “Os fiscais procederam à vistoria”, o acento é necessário.|1|Proceder a.
+C|reg|Em “Prefiro a teoria à prática”, o acento indica a preposição exigida por “preferir”.|1|A A prefere B.
+C|sent|Em “Vendeu a vista” e “Vendeu à vista”, o sentido é o mesmo.|0|Vendeu a paisagem/visão x pagamento imediato.
+M|regra|V|Assinale a frase em que o “a” deve receber acento grave.|O síndico aludiu a reforma do prédio.|O síndico adiou a reforma do prédio.|O síndico aprovou a reforma do prédio.|O síndico pagou a reforma do prédio.|O síndico descreveu a reforma do prédio.|Aludir a.
+M|pron|R|Complete: “A lei ___ que me refiro é semelhante ___ que revogaram.”|a – à|à – a|à – à|a – a|há – à|Que sem artigo; a + a que.
+M|facul|G|A supressão do acento mantém a correção em:|Contei o caso à Fernanda.|Contei o caso à diretora.|Contei o caso às colegas.|Contei o caso à tarde toda.|Contei o caso àquele amigo.|Nome de mulher.
+`);
+
+;
+NOVO(14,`
+C|par|Em “O fiscal infligiu multa ao infrator”, o verbo está corretamente empregado.|1|Infligir = aplicar pena.
+C|par|Em “O motorista infligiu a lei de trânsito”, o emprego é adequado.|0|Infringiu.
+C|par|Em “O tribunal ratificou a sentença”, afirma-se que ela foi confirmada.|1|Ratificar.
+C|par|“Iminente” e “eminente” podem ser trocados sem prejuízo em “um perigo iminente”.|0|Eminente = ilustre.
+C|par|Em “O mandado de segurança foi concedido”, a grafia corresponde a ordem judicial.|1|Mandado x mandato.
+C|par|Em “O deputado cumpre o segundo mandado”, o termo está adequado.|0|Mandato.
+C|par|Em “O servidor agiu com descrição ao tratar do sigilo”, a palavra está correta.|0|Discrição.
+C|par|Em “O réu foi absolvido” e “A esponja absorveu a água”, os verbos estão corretos.|1|Absolver x absorver.
+C|par|Em “Houve a dilação do prazo”, “dilação” significa adiamento ou prorrogação.|1|Dilação x delação.
+C|par|Em “O suspeito foi pego em fragrante”, o termo está correto.|0|Flagrante.
+C|par|“Emergir” significa vir à tona, ao passo que “imergir” significa mergulhar.|1|Par correto.
+C|par|Em “Ele passou desapercebido pela multidão”, a tradição gramatical recomenda “despercebido”.|1|Sem ser notado.
+C|hom|Em “A sessão de julgamento foi adiada”, a grafia é a adequada.|1|Reunião.
+C|hom|Em “Assinou a seção de direitos autorais”, referindo-se ao ato de ceder, a grafia está correta.|0|Cessão.
+C|hom|Em “Fez o concerto do ar-condicionado”, a grafia está correta.|0|Conserto.
+C|hom|Em “O censo apontou queda na natalidade”, o termo refere-se a recenseamento.|1|Censo x senso.
+C|hom|Em “O acento da cadeira quebrou”, a grafia está adequada.|0|Assento.
+C|hom|“Cela” designa compartimento de prisão, e “sela”, arreio de montaria.|1|Homófonos.
+C|exp|Em “A proposta vai de encontro aos interesses da categoria”, diz-se que ela os favorece.|0|Contraria.
+C|exp|Em “O plano veio ao encontro do que pedíamos”, há ideia de concordância.|1|Favorável.
+C|exp|Em “Ele estudou, mais não passou”, a palavra está correta.|0|Mas.
+C|exp|Em “Estamos afim de resolver”, a grafia atende à norma.|0|A fim de.
+C|exp|Em “São ideias afins”, o adjetivo significa semelhantes.|1|Afim.
+C|exp|Em “Se não chover, iremos”, o “se não” introduz condição.|1|Caso não.
+C|exp|Em “Estude, senão reprovará”, “senão” equivale a “caso contrário”.|1|Uso.
+C|exp|Em “Há cerca de dois anos” e “a cerca de dois quilômetros”, as grafias estão corretas.|1|Tempo passado x distância.
+C|exp|Em “Falou a cerca do projeto”, a expressão está correta no sentido de “sobre”.|0|Acerca de.
+C|exp|Em “Não sei por que ele saiu”, a grafia está correta.|1|Por qual motivo.
+C|exp|Em “Ele saiu porquê estava cansado”, o emprego é adequado.|0|Porque.
+C|coes|Em “Comprou um carro e um barco; este afundou”, o pronome “este” retoma o elemento mais próximo.|1|Barco.
+C|coes|Em “Só quero isto: silêncio”, o pronome “isto” tem função catafórica.|1|Antecipa.
+C|coes|Em “A cidade cresceu. A capital cearense hoje atrai turistas”, a segunda expressão pode retomar a primeira por substituição lexical.|1|Anáfora.
+C|coes|O conectivo “portanto” introduz uma causa da ideia anterior.|0|Conclusão.
+C|coes|Em “Embora chovesse, saímos”, a troca de “Embora” por “Conquanto” preserva o sentido.|1|Concessivas.
+C|coes|Em “Saímos, porquanto era tarde”, “porquanto” tem valor concessivo.|0|Causal/explicativo.
+C|coes|Em “O pai disse ao filho que sua nota foi baixa”, o possessivo pode gerar ambiguidade.|1|Sua.
+C|coer|Em “Vi o homem com o binóculo”, há duas leituras possíveis.|1|Ambiguidade.
+C|coer|Em “Aquele atleta é uma fera”, o termo “fera” está em sentido denotativo.|0|Conotativo.
+C|coer|“Efêmero” é antônimo de “duradouro”.|1|Passageiro.
+C|coer|“Mitigar” pode ser substituído, sem alteração de sentido, por “agravar”.|0|Atenuar.
+C|coer|“Prescindir de” significa dispensar.|1|Falso amigo comum.
+C|coer|Em “A lei é clara, mas obscura”, sem outro contexto, há aparente contradição.|1|Termos opostos.
+C|coer|“Retificar” é sinônimo de “corroborar”.|0|Corrigir x confirmar.
+M|par|G|Assinale a alternativa em que os termos estão corretamente empregados.|O eminente jurista alertou sobre o risco iminente.|O iminente jurista alertou sobre o risco eminente.|O eminente jurista alertou sobre o risco imanente vizinho.|O iminente jurista alertou sobre o risco iminente.|O eminente jurista alertou sobre o risco eminente.|Ilustre x prestes.
+M|hom|F|Complete: “Na ___ de ontem, a ___ de pessoal aprovou a ___ do servidor a outro órgão.”|sessão – seção – cessão|seção – sessão – cessão|cessão – seção – sessão|sessão – cessão – seção|seção – cessão – sessão|Reunião, setor, ato de ceder.
+M|exp|V|Assinale a frase correta.|Agiu mal porque é um mau conselheiro.|Agiu mau porque é um mal conselheiro.|Agiu mal porque é um mal conselheiro.|Agiu mau porque é um mau conselheiro.|Mau agiu porque mal é o conselheiro.|Mal x bem; mau x bom.
+M|coer|G|A palavra “sancionar” tem o sentido de aprovar em:|O governador sancionou a lei ontem.|O órgão sancionou o fornecedor faltoso.|O juiz sancionou o advogado com multa.|A liga sancionou o atleta por doping.|A escola sancionou quem chegou atrasado.|Polissemia: aprovar x punir.
+M|coes|F|Em “O réu negou o crime, o que surpreendeu o júri”, o termo “o que” retoma:|toda a oração anterior|apenas o substantivo “réu”|apenas o substantivo “crime”|o sujeito posterior, “o júri”|um termo que não está no período|Retoma o fato.
+M|coer|R|Substitui adequadamente “corroborar” em “Os laudos corroboram a denúncia”:|confirmam|contestam|omitem|retificam|abrandam|Confirmar.
+M|coes|G|“Trabalhou muito; ___, não foi promovido.” O conectivo adequado é:|contudo|portanto|porquanto|por conseguinte|outrossim|Adversidade.
+M|exp|F|Complete: “___ muito não o vejo; daqui ___ pouco, falaremos ___ respeito disso.”|Há – a – a|A – há – a|Há – há – a|A – a – há|Há – a – há|Passado, futuro, locução.
+C|par|Em “O juiz expediu um mandado de prisão”, a palavra está corretamente empregada.|1|Ordem.
+C|par|Em “A empresa descriminou os itens na nota”, a forma é adequada.|0|Discriminou.
+C|par|“Descriminar” significa retirar o caráter de crime.|1|Inocentar.
+C|par|Em “O vultoso contrato foi assinado”, o adjetivo significa de grande valor.|1|Vultuoso é inchado.
+C|par|Em “O tráfico de veículos estava intenso”, o termo está adequado.|0|Tráfego.
+C|hom|Em “Paço municipal”, a grafia designa o palácio ou sede do governo.|1|Paço x passo.
+C|hom|Em “Ele tem bom censo”, a grafia está correta.|0|Senso.
+C|hom|“Cerrar” significa fechar, e “serrar”, cortar com serra.|1|Homófonos.
+C|exp|Em “A par do resultado, ele comemorou”, “a par” significa ciente.|1|Ao par é câmbio.
+C|exp|Em “Ao invés de sábado, veio domingo”, a tradição reserva “ao invés de” para ideias opostas, sendo preferível “em vez de”.|1|Em vez de = substituição.
+C|exp|Em “Onde você vai?”, a norma tradicional recomenda “Aonde”.|1|Verbo de movimento.
+C|exp|Em “A casa aonde moro é antiga”, o emprego está correto.|0|Onde.
+C|exp|Em “Demais disso, há outro problema”, a expressão equivale a “além disso”.|1|Demais.
+C|coes|Em “Todavia” e “entretanto”, há valor adversativo, o que permite a troca.|1|Sinônimos.
+C|coes|Em “Visto que choveu, adiou-se o jogo”, “visto que” pode ser trocado por “conforme” sem mudar o sentido.|0|Causa x conformidade.
+C|coes|Em “Maria e Joana saíram; aquela foi ao banco”, “aquela” retoma Joana.|0|Aquela = a primeira: Maria.
+C|coes|Em “O autor, cuja obra li, faleceu”, “cuja” estabelece relação de posse entre “autor” e “obra”.|1|Possessivo relativo.
+C|coer|“Ratificar” e “confirmar” são sinônimos.|1|Sinônimos.
+C|coer|“Tácito” significa expresso, declarado.|0|Implícito.
+C|coer|Em “Não é incomum haver atrasos”, a dupla negação equivale a dizer que atrasos são relativamente frequentes.|1|Lítotes.
+M|par|G|Assinale a frase correta.|O agente foi preso em flagrante delito.|O agente foi preso em fragrante delito.|O agente infligiu o regulamento interno.|O agente agiu com muita descrição no caso.|O agente cumpre mandado eletivo no sindicato.|Flagrante.
+M|coer|F|“O governo pretende mitigar os efeitos da seca.” O verbo significa:|abrandar|agravar|adiar|apurar|ocultar|Atenuar.
+M|exp|R|A expressão está mal empregada em:|O acordo atendeu a todos, indo de encontro ao que queríamos.|A greve foi de encontro aos planos da direção, que a temia.|O projeto veio ao encontro das nossas necessidades.|Estava a fim de revisar tudo antes da posse.|Há dias ele estuda a respeito do tema.|De encontro a = contrariar.
+M|coes|V|Em “Comprei o livro que você indicou”, o “que” retoma:|“o livro”|“você”|a ação de comprar|a oração inteira|um termo posterior|Relativo.
+M|hom|G|Assinale o par em que os significados estão corretos.|conserto: reparo; concerto: espetáculo musical|sessão: ato de ceder; cessão: reunião|censo: juízo; senso: contagem|acento: lugar; assento: sinal gráfico|cela: arreio; sela: aposento|Homônimos.
+M|coer|R|Há ambiguidade em:|A polícia prendeu o ladrão em sua casa.|A polícia prendeu o ladrão na casa dele próprio.|O ladrão foi preso pela polícia ontem.|A polícia prendeu o ladrão sem resistência dele.|Ontem a polícia prendeu dois ladrões armados.|“Sua”: de quem?
+`);
+
+;
+NOVO(15,`
+C|ideia|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: o autor sustenta que ampliar vias, isoladamente, não resolve o congestionamento.|1|Tese central.
+C|ideia|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: o autor defende que avenidas nunca devem ser alargadas.|0|Critica a medida usada sozinha.
+C|infer|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: infere-se que o espaço viário ampliado tende a atrair mais veículos.|1|“O problema retorna maior”.
+C|genero|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: a comparação com o cinto é um recurso argumentativo.|1|Analogia.
+C|coesao|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: “o problema” retoma “o engarrafamento”.|1|Anáfora.
+C|voc|Leia: “A cidade que só alarga avenidas para vencer o engarrafamento age como quem afrouxa o cinto para curar a obesidade: ganha alguns meses de conforto e, logo, o problema retorna maior.” Julgue: no contexto, “vencer” significa ultrapassar em uma corrida.|0|Superar o problema.
+C|infer|Leia: “Desde que a biblioteca passou a abrir aos sábados, o número de empréstimos cresceu. Nem por isso os leitores de sempre mudaram de hábito: quem cresceu foi o público que trabalha a semana inteira.” Julgue: pressupõe-se que antes a biblioteca não abria aos sábados.|1|“Passou a abrir”.
+C|infer|Leia: “Desde que a biblioteca passou a abrir aos sábados, o número de empréstimos cresceu. Nem por isso os leitores de sempre mudaram de hábito: quem cresceu foi o público que trabalha a semana inteira.” Julgue: o texto afirma que os antigos leitores passaram a pegar mais livros.|0|Não mudaram de hábito.
+C|coesao|Leia: “Desde que a biblioteca passou a abrir aos sábados, o número de empréstimos cresceu. Nem por isso os leitores de sempre mudaram de hábito: quem cresceu foi o público que trabalha a semana inteira.” Julgue: “Nem por isso” introduz ressalva a uma conclusão que o leitor poderia tirar.|1|Quebra de expectativa.
+C|ideia|Leia: “Desde que a biblioteca passou a abrir aos sábados, o número de empréstimos cresceu. Nem por isso os leitores de sempre mudaram de hábito: quem cresceu foi o público que trabalha a semana inteira.” Julgue: o aumento é atribuído a um novo perfil de frequentador.|1|Público que trabalha.
+C|voc|Leia: “Desde que a biblioteca passou a abrir aos sábados, o número de empréstimos cresceu. Nem por isso os leitores de sempre mudaram de hábito: quem cresceu foi o público que trabalha a semana inteira.” Julgue: “de sempre” equivale, no contexto, a “habituais”.|1|Sinônimo.
+C|ideia|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: o texto justifica a restrição ao celular pela disputa de atenção.|1|Tese.
+C|infer|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: o autor admite que a saudade do passado é o motivo principal da proibição.|0|Nega expressamente.
+C|infer|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: infere-se que o autor responde antecipadamente a uma possível objeção.|1|“Não se trata de...”.
+C|voc|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: “escasso” pode ser substituído por “limitado” sem prejuízo.|1|Sentido próximo.
+C|genero|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: predomina no texto a narração.|0|Argumentação.
+C|coesao|Leia: “Não se trata de proibir o celular na escola por nostalgia. Trata-se de reconhecer que atenção é recurso escasso, e que a aula disputa, em desvantagem, com aplicativos desenhados para não serem largados.” Julgue: em “e que a aula disputa”, o “que” é regido por “reconhecer”.|1|Segunda oração substantiva.
+C|infer|Leia: “Até o mais otimista dos economistas admitiu que a recuperação será lenta.” Julgue: o emprego de “Até” sugere que os demais economistas tampouco esperam recuperação rápida.|1|Operador de escala.
+C|infer|Leia: “Até o mais otimista dos economistas admitiu que a recuperação será lenta.” Julgue: o texto afirma que não haverá recuperação.|0|Será lenta.
+C|voc|Leia: “Até o mais otimista dos economistas admitiu que a recuperação será lenta.” Julgue: “admitiu” sugere reconhecimento de algo desfavorável.|1|Sentido de conceder.
+C|infer|Leia: “Os pesquisadores observaram que as pessoas que dormem pouco relatam mais irritação. O estudo, porém, não permite dizer se a falta de sono causa a irritação ou se é a irritação que tira o sono.” Julgue: o texto não autoriza afirmar uma relação de causa em sentido determinado.|1|Correlação.
+C|infer|Leia: “Os pesquisadores observaram que as pessoas que dormem pouco relatam mais irritação. O estudo, porém, não permite dizer se a falta de sono causa a irritação ou se é a irritação que tira o sono.” Julgue: o estudo comprovou que dormir pouco provoca irritação.|0|Extrapolação.
+C|coesao|Leia: “Os pesquisadores observaram que as pessoas que dormem pouco relatam mais irritação. O estudo, porém, não permite dizer se a falta de sono causa a irritação ou se é a irritação que tira o sono.” Julgue: “porém” limita o alcance da observação anterior.|1|Adversativa.
+C|genero|Leia: “Os pesquisadores observaram que as pessoas que dormem pouco relatam mais irritação. O estudo, porém, não permite dizer se a falta de sono causa a irritação ou se é a irritação que tira o sono.” Julgue: predomina a exposição de informações.|1|Expositivo.
+C|ideia|Leia: “O concurso não premia quem estudou tudo uma vez, mas quem reviu muitas vezes o que mais cai.” Julgue: o texto valoriza a revisão dirigida aos temas frequentes.|1|Tese.
+C|infer|Leia: “O concurso não premia quem estudou tudo uma vez, mas quem reviu muitas vezes o que mais cai.” Julgue: segundo o texto, ler o edital inteiro é inútil.|0|Não há essa afirmação.
+C|coesao|Leia: “O concurso não premia quem estudou tudo uma vez, mas quem reviu muitas vezes o que mais cai.” Julgue: a estrutura “não..., mas...” corrige uma ideia e apresenta outra em seu lugar.|1|Retificação.
+C|voc|Leia: “Choveu tanto naquele inverno que o açude, esquecido por anos, voltou a sangrar, e os velhos foram à parede só para ver.” Julgue: no contexto regional, “sangrar” significa transbordar.|1|Açude que sangra.
+C|infer|Leia: “Choveu tanto naquele inverno que o açude, esquecido por anos, voltou a sangrar, e os velhos foram à parede só para ver.” Julgue: pressupõe-se que o açude já havia sangrado em outra época.|1|“Voltou a”.
+C|genero|Leia: “Choveu tanto naquele inverno que o açude, esquecido por anos, voltou a sangrar, e os velhos foram à parede só para ver.” Julgue: predomina a narração.|1|Fatos em sequência.
+M|ideia|G|Leia: “Ter acesso à internet não é o mesmo que saber usá-la. Distribuir aparelhos sem ensinar a pesquisar é entregar o mapa a quem não aprendeu a ler.” A ideia central é:|o acesso, sem formação, é insuficiente|a distribuição de aparelhos é prejudicial|a internet substitui o ensino formal|mapas digitais são difíceis de interpretar|o ensino deve dispensar os aparelhos|Acesso x competência.
+M|infer|F|Leia: “Pela primeira vez em uma década, o hospital zerou a fila de exames.” Infere-se que:|houve fila de exames nos anos anteriores|o hospital foi inaugurado há um ano só|a fila jamais voltará a se formar ali|os exames deixaram de ser solicitados|todos os hospitais zeraram suas filas|Pressuposto.
+M|ideia|R|Leia: “Economizar água no banho é útil, mas é nos vazamentos da rede que se perde a maior parte.” O texto:|desloca o foco para as perdas na rede|condena a economia feita pelas famílias|afirma que o banho não consome água|sustenta que os vazamentos são inevitáveis|propõe o racionamento imediato de água|Hierarquiza causas.
+M|voc|V|Leia: “A nova regra é um divisor de águas na gestão do órgão.” A expressão significa:|marco de mudança|obra de irrigação|disputa interna|corte de verbas|medida provisória|Sentido figurado.
+M|coesao|G|Leia: “A prefeitura prometeu a reforma para junho. Estamos em outubro, e ela continua no papel.” O pronome “ela” retoma:|a reforma|a prefeitura|a promessa de outubro|a cidade|o mês de junho|Referente.
+M|coesao|F|Leia: “Ele tinha diploma, experiência e boas referências. Ainda assim, não foi contratado.” “Ainda assim” equivale a:|apesar disso|por causa disso|além disso|ou seja|desde então|Concessão.
+M|genero|R|Leia: “Desligue o equipamento, retire o filtro, lave-o em água corrente e deixe secar à sombra.” O texto é predominantemente:|injuntivo|narrativo|descritivo|dissertativo|poético|Instrução.
+M|genero|V|Leia: “A sala era estreita, de paredes amareladas, com um ventilador barulhento e duas cadeiras sem encosto.” Predomina:|a descrição|a narração|a argumentação|a injunção|a exposição de um conceito|Caracterização.
+M|infer|G|Leia: “O gerente voltou a atrasar o relatório.” A única informação pressuposta é:|ele já o havia atrasado antes|ele será punido pelo atraso|o relatório é muito extenso|ele é o único que se atrasa|o atraso causou prejuízo|“Voltou a”.
+M|infer|F|Leia: “Alguns candidatos saíram antes do fim.” Do enunciado pode-se concluir com segurança que:|ao menos parte saiu antes do término|todos os candidatos saíram antes dele|quem saiu antes não concluiu a prova|a prova estava fácil para esses alguns|os demais ficaram até o último minuto exato|Não extrapolar.
+M|ideia|V|Leia: “Elogiar o esforço, e não só o talento, faz a criança tentar de novo quando erra.” Segundo o texto:|o foco do elogio influencia a persistência|o talento não existe entre as crianças|errar deve ser evitado a qualquer custo|elogiar sempre prejudica a aprendizagem|o esforço dispensa a orientação adulta|Tese.
+M|voc|R|Leia: “O relator foi taxativo: não haverá exceções.” “Taxativo” significa:|categórico|hesitante|tributário|irônico|conciliador|Sem margem.
+M|voc|G|Leia: “A testemunha deu um depoimento lacônico.” O depoimento foi:|breve|confuso|emocionado|mentiroso|prolixo|Poucas palavras.
+M|coesao|V|Leia: “Investiu-se pouco em prevenção; ___, os gastos com reparos dispararam.” Preenche com coerência:|por conseguinte|não obstante|conquanto|porventura|tampouco|Consequência.
+M|coesao|R|Leia: “Vieram o prefeito e a secretária; esta discursou, aquele apenas assistiu.” Quem discursou?|a secretária|o prefeito|ambos|nenhum dos dois|uma terceira pessoa|Esta = o último citado.
+M|ideia|F|Leia: “Ninguém discorda de que reciclar ajuda. O que se esquece é que consumir menos ajuda antes e mais.” O autor:|prioriza a redução do consumo|rejeita a prática da reciclagem|afirma que ninguém recicla de fato|iguala o efeito das duas medidas|defende o consumo de recicláveis|“Antes e mais”.
+M|infer|R|Leia: “Se a bomba tivesse sido revisada, o setor não teria parado.” Depreende-se que:|a revisão não foi feita e o setor parou|a revisão foi feita e o setor não parou|a bomba foi revisada depois da parada|o setor parou apesar da boa revisão|não há informação sobre a parada|Condição irreal no passado.
+M|genero|G|Leia: “Fotossíntese é o processo pelo qual plantas convertem luz em energia química.” O texto é:|expositivo|narrativo|injuntivo|argumentativo|descritivo de cena|Definição.
+M|voc|F|Leia: “A empresa enxugou o quadro no último trimestre.” “Enxugou” significa:|reduziu|secou com pano|ampliou|reorganizou sem cortes|treinou|Figurado.
+M|infer|V|Leia: “Desta vez, o sistema não caiu durante as inscrições.” Pressupõe-se que:|em ocasião anterior o sistema caiu|as inscrições nunca tiveram falhas|o sistema foi trocado por outro novo|houve poucas inscrições nesta vez|o sistema cairá na próxima edição|“Desta vez”.
+M|ideia|G|Leia: “A vacina protege quem a toma e, quando muitos a tomam, também quem não pode tomá-la.” O texto destaca:|o benefício coletivo da cobertura ampla|a proteção restrita a quem é vacinado|o risco de vacinar toda a população|a dispensa de vacina para os adultos|a falha da vacina em parte das pessoas|Imunidade coletiva.
+M|coesao|F|Leia: “O edital exige nível médio, o que amplia a concorrência.” O que amplia a concorrência é:|a exigência de apenas nível médio|o edital ter sido publicado agora|o nível das questões da prova|a banca escolhida pelo órgão|o número de vagas ofertadas|“O” resume a oração.
+M|infer|G|Leia: “Até quem nunca gostou de futebol parou para ver a final.” O autor sugere que:|a final despertou interesse incomum|só quem gosta de futebol viu o jogo|ninguém gostava de futebol na cidade|a final foi mal disputada em campo|o jogo foi visto por obrigação legal|“Até”.
+M|voc|R|Leia: “O projeto naufragou por falta de apoio.” A palavra em sentido figurado significa:|fracassou|afundou no mar|foi adiado|foi aprovado|mudou de autor|Conotação.
+M|ideia|V|Leia: “Automatizar uma tarefa mal desenhada apenas faz o erro acontecer mais depressa.” Conclui-se que o autor:|recomenda revisar o processo antes de automatizá-lo|rejeita qualquer forma de automação de tarefas|considera a velocidade o principal objetivo|afirma que sistemas não cometem erros|sustenta que erros rápidos custam menos|Implicação.
+C|infer|Leia: “Somente os aprovados receberão o e-mail.” Julgue: quem não for aprovado ficará sem o e-mail, segundo o texto.|1|“Somente” exclui os demais.
+C|infer|Leia: “Os aprovados receberão o e-mail.” Julgue: o texto garante que nenhum reprovado receberá mensagem.|0|Sem “somente”, não exclui.
+C|voc|Leia: “Ele é um homem pobre” e “É um pobre homem”. Julgue: a posição do adjetivo mantém o mesmo sentido.|0|Sem recursos x digno de pena.
+C|voc|Leia: “Tomou uma decisão precipitada.” Julgue: “precipitada” pode ser substituída por “irrefletida”.|1|Sinônimos no contexto.
+C|coesao|Leia: “Como estava doente, faltou.” Julgue: “Como” introduz a causa.|1|Causal anteposta.
+C|coesao|Leia: “Faltou, conforme avisara.” Julgue: “conforme” expressa condição.|0|Conformidade.
+C|coesao|Leia: “Mal saiu, o telefone tocou.” Julgue: “Mal” indica tempo, com o sentido de “assim que”.|1|Temporal.
+C|genero|Julgue: um texto pode conter trechos descritivos e ainda ser predominantemente narrativo.|1|Predominância.
+C|ideia|Julgue: um exemplo usado para ilustrar a tese deve ser tomado como a ideia principal do texto.|0|É apoio.
+C|infer|Leia: “Pedro parou de fumar.” Julgue: a frase pressupõe que Pedro fumava.|1|Pressuposto verbal.
+C|infer|Leia: “Que belo serviço!”, dito diante de um conserto desastroso. Julgue: há ironia.|1|Sentido oposto ao literal.
+C|voc|Leia: “Li Machado nas férias.” Julgue: há metonímia, com o autor no lugar da obra.|1|Figura.
+C|voc|Leia: “O silêncio gritava na sala.” Julgue: a frase combina personificação e paradoxo.|1|Figuras.
+C|coesao|Leia: “A lei foi aprovada. A norma vale desde ontem.” Julgue: “A norma” introduz um referente novo, sem relação com “A lei”.|0|Retoma por sinônimo.
+C|ideia|Leia: “Não basta medir: é preciso agir sobre o que se mede.” Julgue: o texto considera a medição dispensável.|0|Insuficiente, não dispensável.
+C|ideia|Leia: “Não basta medir: é preciso agir sobre o que se mede.” Julgue: os dois-pontos introduzem esclarecimento do que se afirma antes.|1|Explicação.
+C|infer|Leia: “Quase todos entregaram o relatório.” Julgue: pelo menos alguém deixou de entregar, como normalmente se entende.|1|Implicatura de “quase”.
+C|genero|Julgue: o texto argumentativo busca convencer o leitor acerca de um ponto de vista.|1|Definição.
+C|voc|Leia: “O fiscal fez vista grossa.” Julgue: a expressão indica fiscalização rigorosa.|0|Fingiu não ver.
+`);

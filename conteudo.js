@@ -15018,3 +15018,235 @@ M|adv|R|“Muito” é pronome indefinido em:|Há muito trabalho pendente.|Traba
 M|adj|F|Assinale o gentílico corretamente relacionado.|soteropolitano: Salvador|fluminense: cidade do Rio de Janeiro|potiguar: Paraíba|capixaba: Goiás|barriga-verde: Paraná|Salvador.
 M|interj|G|Assinale o período em que há locução interjetiva.|Valha-me Deus, o prazo venceu!|Deus valha os que estudam.|O prazo venceu, disse Deus.|Ele pediu a Deus que valesse.|Venceu o prazo ontem cedo.|Valha-me Deus.
 `);
+
+;
+NOVO(4,`
+C|adit|Em “Não só estudou, mas também revisou”, a correlação exprime adição com ênfase.|1|Aditiva correlata.
+C|adit|Em “Saiu e não avisou ninguém”, o “e” pode assumir valor adversativo.|1|Equivale a “mas”.
+C|adit|Em “Não veio nem telefonou”, o “nem” equivale a “e não”.|1|Aditiva negativa.
+C|adver|Substituir “porém” por “conquanto”, em “Estudou, porém errou”, preserva a correção e o sentido sem outras mudanças.|0|Conquanto é concessiva e pede subjuntivo.
+C|adver|Em “O prazo era curto; a equipe, entretanto, cumpriu”, o conectivo deslocado vem corretamente entre vírgulas.|1|Adversativa deslocada.
+C|adver|“Não obstante” pode ter valor adversativo ou concessivo, conforme o modo verbal que o acompanha.|1|Com subjuntivo, concessivo.
+C|conces|Em “Por mais que insistisse, não foi ouvido”, a oração inicial é concessiva.|1|Obstáculo que não impede.
+C|conces|“Posto que” é, na norma culta, conjunção causal equivalente a “porque”.|0|É concessiva; o uso causal é criticado.
+C|conces|Em “Embora chovia, saíram”, a forma verbal está de acordo com a norma.|0|Embora chovesse.
+C|conces|“Apesar de o réu negar, a prova é clara” mantém o sentido em “Ainda que o réu negue, a prova é clara”.|1|Concessão.
+C|causa|Em “Como faltou energia, adiaram a sessão”, “como” introduz causa.|1|Anteposta: causal.
+C|causa|Em “Ele se comporta como o pai”, “como” é conjunção causal.|0|Comparativa.
+C|causa|Em “Choveu, porque o chão está molhado”, o “porque” indica a causa real da chuva.|0|Explica a afirmação: é explicativo.
+C|causa|“Porquanto” pode substituir “porque” em textos formais sem alteração de sentido.|1|Causal ou explicativa.
+C|concl|Em “Há vagas; inscreva-se, pois”, o “pois” posposto ao verbo é conclusivo.|1|Equivale a “portanto”.
+C|concl|Em “Inscreva-se, pois há vagas”, o “pois” é conclusivo.|0|Antes do verbo: explicativo.
+C|concl|“Destarte” e “por conseguinte” exprimem conclusão.|1|Conclusivas formais.
+C|cond|Em “Desde que entregue o laudo, o pagamento sai”, há relação de condição.|1|Com subjuntivo.
+C|cond|Em “Desde que entregou o laudo, está calmo”, há relação de condição.|0|Com indicativo: tempo.
+C|cond|“Caso você for, avise” atende à norma-padrão.|0|Caso você vá.
+C|cond|“A menos que” introduz uma condição de sentido excludente.|1|Se não.
+C|conf|Em “Conforme se previa, a taxa caiu”, a oração exprime conformidade.|1|De acordo com.
+C|conf|Em “Fez a obra conforme o projeto”, “conforme” é conjunção, pois introduz oração.|0|Não há verbo depois: preposição acidental.
+C|temp|Em “Mal saiu o edital, abriram-se as inscrições”, “mal” indica tempo.|1|Logo que.
+C|temp|Em “Enquanto você dorme, eu reviso”, admite-se leitura de tempo simultâneo com contraste.|1|Simultaneidade.
+C|fim|Em “Falou baixo porque não acordassem a criança”, “porque” tem valor final.|1|Para que.
+C|prop|“À medida que” e “na medida em que” são locuções equivalentes, ambas proporcionais.|0|Na medida em que é causal.
+C|prop|A forma “à medida em que” é aceita pela norma-padrão.|0|Mistura indevida das duas locuções.
+C|comp|Em “Trabalhou tanto que adoeceu”, a oração “que adoeceu” é comparativa.|0|Consecutiva.
+C|comp|Em “Ela é mais rápida que o irmão”, há comparação com verbo elíptico.|1|Que o irmão (é).
+C|altern|Em “Quer chova, quer faça sol, iremos”, há alternância com sentido concessivo.|1|Ambas as hipóteses não impedem.
+C|altern|“Ora estuda, ora trabalha” indica fatos que se alternam no tempo.|1|Alternativa.
+C|adver|Em “Não é rico, senão remediado”, “senão” equivale a “mas sim”.|1|Valor adversativo.
+C|causa|Em “Já que insiste, eu explico”, a locução introduz a causa ou justificativa.|1|Causal.
+C|conces|“Se bem que” e “mesmo que” são locuções concessivas.|1|Ambas.
+C|concl|A substituição de “logo” por “contudo” em “Estudou, logo passou” mantém o sentido.|0|Conclusão x oposição.
+C|temp|Em “Sempre que posso, reviso”, há ideia de condição, e não de tempo.|0|Tempo habitual.
+C|fim|“A fim de que” exige verbo no subjuntivo quando introduz oração desenvolvida.|1|Para que possa.
+M|conces|G|“O candidato estudou pouco; ____, foi aprovado.” Se a lacuna for preenchida sem alterar a pontuação, o conectivo adequado é:|ainda assim|porquanto|conquanto|de sorte que|a menos que|Oposição ao esperado.
+M|conces|F|A reescrita que preserva o sentido de “Conquanto tenha recursos, a prefeitura não executa a obra” é:|Apesar de ter recursos, a prefeitura não executa a obra.|Como tem recursos, a prefeitura não executa a obra.|Desde que tenha recursos, a prefeitura não executa a obra.|A prefeitura tem recursos; logo, não executa a obra.|Para ter recursos, a prefeitura não executa a obra.|Concessão.
+M|causa|R|Em “Na medida em que não houve licitantes, o certame foi declarado deserto”, a locução exprime:|causa|proporção|finalidade|concessão|comparação|Equivale a “porque”.
+M|prop|V|Assinale a frase em que há ideia de proporção.|Quanto mais se investe, menos se gasta depois.|Investiu tanto quanto o vizinho gastou.|Investiu quanto pôde no ano passado.|Se investir, gastará menos depois.|Investiu para gastar menos depois.|Variação simultânea.
+M|concl|G|Assinale a opção em que “pois” tem valor conclusivo.|O sistema caiu; adie-se, pois, a prova.|Adie-se a prova, pois o sistema caiu.|Pois o sistema caiu de novo ontem.|Não adie, pois há um plano reserva.|Ele adiou? Pois bem, aceitemos.|Posposto ao verbo.
+M|adit|F|Há valor adversativo em:|Prometeu vir e não apareceu.|Chegou cedo e abriu a sala.|Estude e será aprovado.|Leu o edital e a lei.|Ele entrou e sentou-se.|E = mas.
+M|cond|R|Assinale a reescrita correta e de mesmo sentido para “Se o relatório for entregue, haverá pagamento”.|Entregue o relatório, haverá pagamento.|Embora entregue o relatório, haverá pagamento.|Como foi entregue o relatório, há pagamento.|Para entregar o relatório, haverá pagamento.|O relatório será entregue, logo há pagamento.|Oração reduzida com valor condicional.
+M|causa|V|No período “Não saia agora, que o trânsito está péssimo”, o “que” é:|conjunção explicativa|conjunção integrante|pronome relativo|conjunção consecutiva|conjunção comparativa|Justifica o conselho.
+M|comp|G|Assinale a oração consecutiva.|Falou tão baixo que ninguém ouviu.|Falou mais baixo que o colega.|Pediu que falassem baixo.|O tom em que falou era baixo.|Fale baixo, que há gente dormindo.|Consequência.
+M|temp|F|“Assim que o gestor assinar, o empenho será liberado.” O conectivo pode ser substituído, sem alterar o sentido, por:|logo que|ainda que|visto que|a fim de que|à medida que|Tempo imediato.
+M|conf|R|Em “Segundo apurou a comissão, não houve dolo”, o termo introduz:|conformidade|ordem numérica|causa|finalidade|condição|De acordo com.
+M|fim|V|A oração final está em:|Arquivou cópias para que nada se perdesse.|Arquivou cópias porque nada se perdia.|Arquivou tantas cópias que nada se perdeu.|Arquivou cópias como nada se perdesse.|Arquivou cópias, embora nada se perdesse.|Objetivo.
+M|conces|G|Assinale o par em que os dois conectivos são concessivos.|conquanto e malgrado|porquanto e conquanto|todavia e embora|posto que e portanto|contanto que e ainda que|Malgrado: apesar de.
+M|adver|F|Em “A proposta é boa, só que cara”, a locução “só que” equivale a:|porém|porque|portanto|caso|enquanto|Uso adversativo.
+C|adver|“No entanto” e “contudo” podem ser intercambiados sem alterar a relação de sentido.|1|Adversativas.
+C|conces|Em “Mesmo sendo novo, dirige bem”, a oração reduzida tem valor concessivo.|1|Embora seja.
+C|causa|Em “Por ter faltado, perdeu a vaga”, a oração reduzida exprime causa.|1|Porque faltou.
+C|temp|Em “Terminada a sessão, saíram”, a oração reduzida de particípio pode exprimir tempo.|1|Depois que.
+C|cond|Em “A persistirem os sintomas, procure o médico”, há valor condicional.|1|Se persistirem.
+C|fim|Em “Saiu a procurar o chefe”, a oração introduzida por “a” exprime finalidade ou propósito.|1|Para explicar.
+C|conf|“Consoante” e “segundo” podem ter valor conformativo.|1|Conformidade.
+C|comp|Em “Fala como se fosse o dono”, há comparação hipotética.|1|Como se.
+C|prop|Em “Quanto maior o prazo, menor a parcela”, há relação proporcional.|1|Correlação.
+C|altern|Em “Seja por cansaço, seja por descuido, errou”, a correlação “seja... seja” está correta.|1|Paralelismo.
+C|altern|A correlação “seja por cansaço ou por descuido” mantém o paralelismo recomendado pela norma formal.|0|Seja... seja.
+C|adit|Em “Tanto o autor quanto o réu recorreram”, há ideia aditiva.|1|Correlação aditiva.
+C|causa|Em “Tão logo chegou, protestou”, a locução “tão logo” é causal.|0|Temporal.
+C|concl|Em “Penso, logo existo”, “logo” é advérbio de tempo.|0|Conjunção conclusiva.
+M|conces|V|Assinale a frase em que “mesmo” tem valor concessivo.|Mesmo cansado, concluiu o parecer.|Ele mesmo concluiu o parecer.|Concluiu no mesmo dia.|É isso mesmo que consta.|Usou o mesmo modelo.|Embora cansado.
+M|temp|G|Em “Ele só percebeu o erro quando já era tarde”, se “quando” for trocado por “porque”, o sentido:|passa de temporal a causal|permanece temporal|passa de causal a temporal|passa a ser concessivo|passa a ser condicional|Relação muda.
+M|adver|R|Assinale o período em que a vírgula antes do conectivo adversativo está correta e o sentido é de oposição.|Há verba, mas falta projeto.|Há verba mas, falta projeto.|Há, verba mas falta projeto.|Há verba mas falta, projeto.|Há verba, e, mas falta projeto.|Vírgula antes da adversativa.
+M|causa|G|“O evento foi suspenso, visto que não havia segurança.” A reescrita que mantém o sentido é:|Por não haver segurança, o evento foi suspenso.|Apesar de não haver segurança, o evento foi suspenso.|A fim de não haver segurança, o evento foi suspenso.|Caso não houvesse segurança, o evento seria suspenso.|Não havia segurança, contudo o evento foi suspenso.|Causa.
+M|concl|F|O conectivo que completa “A decisão é definitiva; não cabe, ____, recurso” é:|portanto|porém|porque|embora|caso|Conclusão.
+M|comp|R|Em “Estudou como quem tem pressa”, “como” indica:|comparação|causa|conformidade|condição|finalidade|Compara o modo.
+M|fim|G|Em “Saiu cedo, de modo que chegou antes de todos”, a locução “de modo que” indica:|consequência|finalidade|condição|concessão|conformidade|Indicativo: consequência.
+M|adit|V|Há correlação aditiva em:|Não apenas leu, como ainda anotou o texto.|Ou lê o texto, ou anota as dúvidas.|Leu tanto que ficou cansado.|Leu, porém não anotou nada.|Leia, que a prova é amanhã.|Não apenas... como.
+`);
+
+;
+NOVO(5,`
+C|reto|Em “Entre mim e ti não há segredos”, o emprego dos pronomes está correto.|1|Após preposição, oblíquos tônicos.
+C|reto|Em “Este documento é para mim assinar”, o pronome está adequado.|0|Para eu assinar (sujeito).
+C|reto|Em “Para mim, assinar isso é arriscado”, o emprego de “mim” está correto.|1|Não é sujeito de assinar.
+C|obl|Em “Vi ele ontem”, o emprego do pronome segue a norma-padrão.|0|Vi-o.
+C|obl|Em “Enviaram-lhe o processo”, “lhe” é objeto indireto.|1|A ele.
+C|obl|Em “O diretor lhe cumprimentou”, o pronome está de acordo com a regência do verbo.|0|Cumprimentar é VTD: o cumprimentou.
+C|obl|Em “Consigo falar com o senhor?”, “consigo” é forma do verbo conseguir e não pronome.|1|Homônimo.
+C|obl|Em “Quero falar consigo”, referindo-se ao interlocutor, o uso é o recomendado pela norma culta brasileira.|0|Consigo é reflexivo.
+C|obl|Em “Não se deve permitir isso”, a próclise é obrigatória por causa do “não”.|1|Palavra negativa atrai.
+C|obl|Em “Me disseram que o prazo acabou”, a colocação atende à norma-padrão escrita.|0|Não se inicia frase com oblíquo átono.
+C|obl|Em “Farei-lhe uma proposta”, a ênclise está correta.|0|Futuro: far-lhe-ei.
+C|obl|Em “Quando se trata de prazos, há rigor”, a próclise se justifica pela conjunção subordinativa.|1|Atrai.
+C|obl|Em “Os autos, enviei-os ontem”, o pronome retoma objeto antecipado.|1|Objeto pleonástico.
+C|obl|Em “Há que se respeitar os prazos” e “Há que respeitar os prazos”, o “se” é indispensável.|0|A segunda é correta.
+C|trat|“Vossa Excelência conhecerá seus deveres” apresenta concordância adequada.|1|Tratamento leva 3ª pessoa.
+C|trat|Ao falar sobre um deputado ausente, deve-se dizer “Vossa Excelência não compareceu”.|0|Sua Excelência.
+C|trat|Com “Vossa Senhoria”, dirigida a um homem, o adjetivo fica no masculino: “Vossa Senhoria está ocupado”.|1|Silepse de gênero.
+C|poss|Em “O gerente disse ao técnico que seu relatório sumira”, o possessivo gera ambiguidade.|1|Do gerente ou do técnico.
+C|poss|Em “Pisaram-me o pé”, o pronome “me” tem valor possessivo.|1|Pisaram o meu pé.
+C|dem|Em “Este ponto que passo a expor é central”, o demonstrativo antecipa o que será dito.|1|Catafórico.
+C|dem|Em “Pedro e Paulo vieram: este de carro, aquele a pé”, “este” refere-se a Pedro.|0|A Paulo, o último citado.
+C|dem|Em “O que você pediu chegou”, o “O” é pronome demonstrativo.|1|Aquilo que.
+C|indef|Em “Qualquer servidor pode requerer”, o plural de “qualquer” é “quaisquer”.|1|Flexão interna.
+C|indef|Em “Fizeram bastante exigências”, a forma está correta.|0|Bastantes exigências.
+C|indef|Em “Nada há de novo”, “nada” é pronome indefinido.|1|Indefinido.
+C|rel|Em “A lei a que me refiro foi revogada”, a preposição é exigida pelo verbo da oração adjetiva.|1|Referir-se a.
+C|rel|Em “O servidor que o chefe confia saiu”, a regência está correta.|0|Em que o chefe confia.
+C|rel|Em “A empresa cujos os sócios fugiram faliu”, a construção é correta.|0|Cujos sócios.
+C|rel|Em “O autor, de cujo livro lhe falei, morreu”, a preposição antes de “cujo” é exigida por “falar”.|1|Falar de.
+C|rel|Em “A cidade onde nasci” e “O ano onde nasci”, o emprego de “onde” é igualmente correto.|0|Onde indica lugar.
+C|rel|Em “Esse é o juiz de quem todos gostam”, “quem” retoma pessoa.|1|Relativo.
+C|rel|Em “Tudo quanto pediu foi atendido”, “quanto” é pronome relativo.|1|Antecedente “tudo”.
+C|interr|Em “Quero saber quantos faltaram”, há interrogação indireta.|1|Pronome interrogativo.
+C|interr|Em “Quem avisa amigo é”, “quem” é pronome interrogativo.|0|Relativo sem antecedente.
+C|poss|Em “Ela mesma assinou o seu pedido” o possessivo “seu” só pode referir-se a “ela”.|0|Pode referir-se a outra pessoa, conforme o contexto.
+C|obl|Em “Ninguém me avisou” e “Avisaram-me”, as colocações pronominais estão corretas.|1|Próclise atraída e ênclise.
+C|dem|Em comunicação escrita, “nesta cidade” indica a cidade de quem escreve.|1|Este: perto do emissor.
+C|trat|Nas comunicações oficiais, o vocativo “Senhor” seguido do cargo é amplamente adotado pelo Manual de Redação da Presidência.|1|Senhor + cargo.
+M|obl|G|Assinale a frase em que a colocação pronominal está de acordo com a norma-padrão.|Ninguém lhe entregou o processo.|Entregaria-lhe o processo se pudesse.|Lhe entregaram o processo ontem.|Não entregaram-lhe o processo ainda.|Tinha entregado-lhe o processo.|Palavra negativa atrai.
+M|obl|F|Substituindo o termo destacado em “A comissão analisará <b>os recursos</b>”, a forma correta é:|analisá-los-á|analisará-os|os analisará-os|analisará-lhes|analisar-nos-á|Mesóclise no futuro.
+M|obl|R|Em “É preciso informar <b>aos candidatos</b> o local”, o termo destacado pode ser substituído por:|informar-lhes o local|informá-los o local|informar-os o local|informar eles o local|informá-lhes o local|Objeto indireto.
+M|rel|V|Assinale a frase em que o relativo está corretamente empregado.|O órgão a cujo diretor escrevi respondeu.|O órgão que o diretor escrevi respondeu.|O órgão cujo o diretor escrevi respondeu.|O órgão onde o diretor é este respondeu.|O órgão do qual o diretor escrevi respondeu.|Escrever a alguém.
+M|rel|G|Preencha: “Os valores ___ fizemos referência e o relatório ___ conclusões discordamos serão revistos.”|a que – de cujas|que – cujas|a que – cujas|de que – a cujas|a cujos – que|Referência a; discordar de.
+M|dem|F|“Honestidade e pontualidade são virtudes: ___ se revela nos prazos; ___, nas contas.” Considerando a ordem de menção, preencha:|esta – aquela|aquela – esta|essa – essa|esta – esta|isso – aquilo|Pontualidade = esta (última); honestidade = aquela.
+M|indef|R|Assinale a frase em que a palavra destacada é pronome indefinido.|Há <b>certas</b> falhas no sistema.|A resposta <b>certa</b> é a primeira.|Ele falou <b>certo</b> desta vez.|O <b>certo</b> é esperar o edital.|Chegará na hora <b>certa</b>.|Antes do nome, vago.
+M|reto|V|Está correto o emprego do pronome em:|Deixe-me ver o documento.|Deixe eu ver o documento.|Entre eu e o gestor há acordo.|Trouxe o parecer para mim ler.|Sem tu, não começamos.|Verbo causativo + oblíquo.
+M|trat|G|Assinale a alternativa correta quanto à concordância com pronome de tratamento.|Vossa Excelência assinará seu ato.|Vossa Excelência assinareis vosso ato.|Vossa Excelência assinarás teu ato.|Sua Excelência assinareis o ato.|Vossas Excelência assinarão o ato.|3ª pessoa.
+M|rel|F|Em “A certeza de que venceria o movia”, o “que” é:|conjunção integrante|pronome relativo|pronome indefinido|partícula expletiva|pronome interrogativo|Introduz oração completiva nominal.
+M|obl|R|O pronome átono exerce função de sujeito do infinitivo em:|Mandei-os sair da sala.|Entreguei-lhes os autos.|Queixou-se do atraso.|Vi o processo e li-o.|Dê-me o parecer hoje.|Sujeito acusativo.
+M|rel|G|Assinale a frase em que há ambiguidade provocada pelo relativo.|Falei com o filho do diretor, que viajará amanhã.|Falei com o diretor, cujo filho viajará amanhã.|O filho do diretor, o qual é médico e solteiro, e a filha, a qual é juíza, vieram.|A servidora que assinou o ato está de férias.|Li o relatório a que o diretor se referiu.|“Que” pode retomar filho ou diretor.
+C|obl|Em “Deu-se início aos trabalhos”, a ênclise no início de frase está correta.|1|Não se inicia com átono.
+C|obl|Em “Em se tratando de concurso, atenção”, a próclise é a forma correta após “em” com gerúndio.|1|Em + se + gerúndio.
+C|obl|Em “Deus lhe pague”, a próclise ocorre por se tratar de frase optativa.|1|Exprime desejo.
+C|obl|Em “Como se faz isso?”, a próclise se deve à palavra interrogativa.|1|Atrai.
+C|reto|Em “Todos saíram, exceto eu”, o emprego de “eu” é aceito pela norma, por não haver preposição.|1|Exceto não rege oblíquo.
+C|obl|Em “Fizeram-no sair”, “no” é variação do pronome “o” após forma verbal terminada em ditongo nasal.|1|M/ão/õe: no, na.
+C|obl|Em “O gestor quer-nos ouvir” e “O gestor quer ouvir-nos”, ambas as colocações são aceitas.|1|Locução verbal sem atrativo.
+C|poss|“Meu caro colega” usa o possessivo com valor afetivo.|1|Não indica posse.
+C|indef|Em “Todo dia há reunião” e “Todo o dia houve reunião”, o sentido é idêntico.|0|Cada dia x o dia inteiro.
+C|rel|Em “O fato ao qual aludi é grave”, a preposição decorre da regência de “aludir”.|1|Aludir a.
+C|rel|Em “A pessoa com quem simpatizo chegou”, a regência está correta.|1|Simpatizar com.
+C|rel|Em “O filme que assisti foi longo”, a norma-padrão aceita a ausência da preposição.|0|A que assisti.
+M|obl|G|Assinale a frase em que a ênclise é a colocação correta.|Recebido o ofício, encaminhe-se o processo.|Jamais diga-me isso outra vez.|Quem disse-lhe o resultado?|Tudo resolve-se com calma.|Espero que ouça-me bem.|Início de oração após vírgula.
+M|rel|F|Em “O prédio ___ fachada restauraram é do século XIX”, preenche-se com:|cuja|cuja a|que a|de cuja|onde a|Posse: cuja fachada.
+M|dem|R|Em “Aquele relatório que você mencionou na semana passada”, o demonstrativo indica:|distância no tempo ou no discurso|proximidade de quem fala|proximidade de quem ouve|antecipação de algo a dizer|quantidade indeterminada|Aquele: afastado.
+M|indef|G|“Algo” e “alguém” distinguem-se porque:|o primeiro se refere a coisa, o segundo a pessoa|o primeiro é variável, o segundo invariável|o primeiro é relativo, o segundo indefinido|o primeiro indica negação, o segundo afirmação|o primeiro é possessivo, o segundo demonstrativo|Indefinidos invariáveis.
+M|trat|R|Em documento dirigido diretamente a um ministro, o pronome possessivo que acompanha “Vossa Excelência” deve ser:|seu, sua|vosso, vossa|teu, tua|dele, dela|nosso, nossa|3ª pessoa.
+M|rel|V|Assinale a frase em que “o qual” evita ambiguidade.|Vi a mãe do aluno, a qual reclamou.|Vi o aluno, que reclamou.|Vi a mãe, que reclamou.|Vi o aluno o qual reclamou ontem.|Vi as mães, as quais reclamaram.|Gênero indica a mãe.
+M|obl|F|Assinale a opção em que o “se” é partícula apassivadora.|Alugam-se salas comerciais.|Precisa-se de salas comerciais.|Vive-se bem naquela cidade.|O gerente se feriu na sala.|Ele não sabe se alugará.|Concorda com “salas”.
+M|reto|G|“Entre ___ e a direção não há conflito; o problema é para ___ resolver.”|mim – eu|eu – mim|mim – mim|eu – eu|eu – comigo|Preposição; sujeito.
+M|poss|R|Assinale a reescrita que elimina a ambiguidade de “O juiz disse ao advogado que seu prazo acabara”, se o prazo é do advogado.|O juiz disse ao advogado que o prazo deste acabara.|O juiz disse ao advogado que seu prazo tinha acabado.|O juiz disse a seu advogado que o prazo acabara.|O juiz disse ao advogado que o prazo dele mesmo acabara.|O juiz disse ao advogado que o seu próprio prazo acabara.|Este: o último citado.
+M|indef|F|A frase em que “meio” é numeral fracionário é:|Comeu meio pão no intervalo.|Ela ficou meio tonta.|O meio ambiente sofre.|Não há meio de resolver.|Ele é meio desatento.|Metade.
+`);
+
+;
+NOVO(6,`
+C|pres|Em “Cabral chega ao Brasil em 1500”, o presente tem valor histórico.|1|Presente histórico.
+C|pres|Em “A Terra gira em torno do Sol”, o presente exprime verdade permanente.|1|Atemporal.
+C|pres|Em “Amanhã entrego o laudo”, o presente indica fato futuro.|1|Valor de futuro.
+C|perf|Em “Tenho estudado muito”, o pretérito perfeito composto indica ação concluída e pontual.|0|Ação repetida que chega ao presente.
+C|perf|A forma “interviu” é o pretérito perfeito de “intervir”.|0|Interveio.
+C|perf|Em “O fiscal reouve os bens apreendidos”, a forma de “reaver” está correta.|1|Reaver segue haver onde há v.
+C|perf|Em “Eles se entretiveram com o jogo”, a conjugação está correta.|1|Segue ter.
+C|imperf|Em “Eu queria um esclarecimento”, o imperfeito atenua o pedido.|1|Cortesia.
+C|imperf|A forma “vinha” é o imperfeito do indicativo de “vir”, e “via”, o de “ver”.|1|Correto.
+C|mqp|Em “Quando cheguei, ele já saíra”, “saíra” indica ação anterior a outra passada.|1|Mais-que-perfeito.
+C|mqp|“Tinha saído” e “saíra” são formas equivalentes quanto ao tempo expresso.|1|Composto e simples.
+C|mqp|Em “Ontem ele partira agora mesmo”, o emprego do mais-que-perfeito é adequado.|0|Sem referência passada posterior.
+C|futp|Em “Será que ele vem? Estará doente”, o futuro exprime dúvida ou suposição.|1|Futuro de probabilidade.
+C|futp|A forma “preverá” é o futuro do presente de “prever”.|1|Regular no futuro.
+C|futpret|Em “Segundo fontes, o ministro renunciaria”, o futuro do pretérito indica informação não confirmada.|1|Uso jornalístico.
+C|futpret|Em “Se eu teria dinheiro, viajaria”, os tempos estão bem correlacionados.|0|Se eu tivesse.
+C|psub|A forma “seje” é variante aceita de “seja”.|0|Não existe.
+C|psub|Em “Espero que ele esteje bem”, a forma verbal está correta.|0|Esteja.
+C|psub|“Talvez ela dê conta do serviço” apresenta o subjuntivo corretamente acentuado.|1|Dê.
+C|psub|O presente do subjuntivo de “caber” é “que eu caiba”.|1|Irregular.
+C|isub|Em “Se ele mantesse a calma, resolveria”, a conjugação está correta.|0|Mantivesse.
+C|isub|Em “Se o órgão requisesse, haveria resposta”, “requisesse” está correto.|0|Requerer: requeresse.
+C|isub|“Se você compusesse o relatório” apresenta a forma correta de “compor”.|1|Segue pôr.
+C|fsub|Em “Quando você ver o edital, avise”, a forma é a recomendada.|0|Vir.
+C|fsub|Em “Se eu vier cedo, aviso”, “vier” é futuro do subjuntivo de “vir”.|1|Vir: vier.
+C|fsub|Em “Se ele propor um acordo, aceitaremos”, a forma está correta.|0|Propuser.
+C|fsub|Em “Quando nós virmos o resultado”, a forma pode pertencer ao verbo “ver”.|1|Futuro do subjuntivo de ver.
+C|imper|O imperativo afirmativo de “tu” para “vir” é “vem”.|1|Sem o s do presente.
+C|imper|“Não vem agora” é a forma padrão do imperativo negativo de “tu”.|0|Não venhas.
+C|imper|“Faz favor de entrar” usa forma de 2ª pessoa e não combina com tratamento “você” na norma culta.|1|Você: faça.
+C|imper|Em textos legais, o infinitivo ou o futuro podem exprimir ordem.|1|Valor imperativo.
+C|pres|A forma “valho” é a primeira pessoa do presente do indicativo de “valer”.|1|Irregular.
+C|pres|“Eu adequo” é forma hoje registrada, embora gramáticas tradicionais considerem o verbo defectivo.|1|Uso admitido.
+C|pres|O verbo “pôr” pertence à terceira conjugação.|0|Segunda (poer).
+C|perf|“Ele passeiou” é a forma correta do perfeito de “passear”.|0|Passeou.
+C|pres|“Nós passeamos” e “eu passeio” estão corretamente grafados.|1|O i aparece só nas formas rizotônicas.
+C|imperf|Na voz passiva “Os autos eram analisados”, o auxiliar está no imperfeito.|1|Eram.
+C|psub|Em “Embora haja provas”, o verbo “haver” está no presente do subjuntivo.|1|Haja.
+M|isub|G|Assinale a frase em que todos os verbos estão corretamente conjugados.|Se ele intervier, nós nos absteremos.|Se ele intervir, nós nos absteremos.|Se ele intervier, nós nos absteremos se ele mantesse.|Se ele interviesse, nós nos abstinhamos ontem se pudesse.|Se ele intervisse, nós nos abstivéssemos.|Intervier, do verbo vir.
+M|fsub|F|Complete: “Quando o auditor ___ os livros e ___ as falhas, ___ um relatório.”|vir – propuser correções – fará|ver – propor correções – fará|vir – propor correções – fazerá|ver – propuser correções – fará|vier – propuzer correções – fará|Ver: vir; propor: propuser.
+M|perf|R|Há erro de conjugação em:|O perito não se conteu diante do fato.|O gestor reouve o documento.|A banca deteve o fraudador.|Eles puseram a mesa cedo.|O juiz interveio na sessão.|Conteve.
+M|imper|V|Passando para o imperativo na 2ª pessoa do singular “Você deve fazer sua parte”, tem-se:|Faze a tua parte.|Faça a tua parte.|Faze a sua parte.|Fazei a tua parte.|Fazes a tua parte.|Tu: faze/faz.
+M|futpret|G|Assinale a correlação verbal correta.|Caso houvesse verba, a obra começaria.|Caso haja verba, a obra começaria.|Caso houver verba, a obra começará.|Se houvesse verba, a obra começará.|Se há verba, a obra começasse.|Imperfeito do subjuntivo + futuro do pretérito.
+M|psub|F|Assinale a forma verbal no presente do subjuntivo.|que ele requeira|que ele requer|se ele requeresse|quando ele requerer|ele requererá|Requeira.
+M|mqp|R|Em “O relator afirmou que já examinara o caso”, a forma “examinara” pode ser substituída, sem mudança de sentido, por:|havia examinado|tem examinado|examinaria|há de examinar|estava examinando|Mais-que-perfeito composto.
+M|pres|V|O verbo destacado é defectivo em:|O governo <b>aboliu</b> a taxa.|O servidor <b>cabe</b> na vaga.|Ele <b>mede</b> a sala.|Nós <b>pedimos</b> vista.|Eles <b>fazem</b> falta.|Abolir não tem 1ª pessoa do presente.
+M|perf|G|Na frase “Eles se precaveram contra o golpe”, é correto afirmar:|a forma está correta, pois o verbo não segue “ver”|a forma correta seria “precaviram”, como em “viram”|a forma correta seria “precavieram”, como em “vieram”|o verbo é impessoal e deveria ficar no singular|a forma está no futuro do pretérito composto|Precaver é regular nas formas arrizotônicas.
+M|imperf|F|Assinale o período em que o imperfeito indica hábito no passado.|Na infância, eu lia o jornal todas as manhãs.|Eu lia o jornal quando o telefone tocou.|Eu queria saber o resultado, por favor.|Se ele pedisse, eu lia o jornal para ele.|Eu lia agora mesmo essa notícia, veja.|Repetição.
+M|fsub|R|Assinale a frase correta.|Se virdes o chefe, avisai-o.|Se veres o chefe, avisa-o.|Quando reouver os bens, avise, se ele reaver.|Se você se manter calmo, passará.|Se eles porem a mesa, comeremos.|Virdes: futuro do subjuntivo de ver.
+M|perf|V|A conjugação de “prover” no pretérito perfeito, 3ª pessoa do singular, é:|proveu|proviu|proveio|provisse|provera|Prover: proveu; provir: proveio.
+M|pres|G|“Ele provém de família pobre” e “Ele provê a família” têm, respectivamente, os infinitivos:|provir e prover|prover e provir|provar e prover|provir e provar|prover e prover|Provir de vir; prover.
+C|perf|Em “Eu vim ontem” e “Venho hoje”, as formas pertencem ao mesmo verbo.|1|Vir.
+C|pres|“Ele medeia o conflito” é a forma correta do verbo “mediar”.|1|Mediar segue odiar.
+C|pres|“Eu intermedio” é a forma padrão da primeira pessoa de “intermediar”.|0|Intermedeio.
+C|psub|O presente do subjuntivo de “ansiar” na primeira pessoa é “anseie”.|1|Segue odiar.
+C|fsub|Em “Se você quiser”, a forma é futuro do subjuntivo de “querer”.|1|Quiser, com s.
+C|fsub|Em “Quando ele trazer o parecer”, a forma está correta.|0|Trouxer.
+C|isub|“Se nós pudéssemos” e “se eles quisessem” estão corretos.|1|Poder e querer.
+C|futp|“Farão”, “dirão” e “trarão” são formas do futuro do presente.|1|Fazer, dizer, trazer.
+C|imper|O imperativo afirmativo de “vós” para “estudar” é “estudai”.|1|Sem o s.
+C|imper|“Sê forte” é o imperativo afirmativo de “tu” do verbo “ser”.|1|Forma irregular.
+C|pres|O verbo “haver”, no sentido de existir, admite flexão no plural: “haviam muitos erros”.|0|Impessoal.
+C|imperf|Em “Ele sempre chegava tarde”, o imperfeito indica hábito.|1|Repetição.
+C|perf|“Eles depuseram” é o perfeito de “depor”.|1|Segue pôr.
+C|psub|Em “Quero que você possa vir”, há dois verbos no subjuntivo.|0|Vir está no infinitivo.
+M|pres|F|Assinale a frase em que a forma verbal está correta.|Eu odeio atrasos e anseio por soluções.|Eu odio atrasos e anseio por soluções.|Eu odeio atrasos e ansio por soluções.|Eles medíam o conflito entre as partes.|Nós odeiamos atrasos no serviço.|Nas rizotônicas, ei.
+M|fsub|G|“Se ela ___ os documentos e você os ___, o processo andará.”|trouxer – conferir|trazer – conferir|trouxer – confira|traga – conferir|trouxesse – conferir|Trazer: trouxer.
+M|isub|R|Assinale a frase sem erro de conjugação.|Se eles mantivessem o prazo, não haveria multa.|Se eles mantessem o prazo, não haveria multa.|Se eles manterem o prazo, não haverá multa.|Se eles deterem o suspeito, haverá inquérito.|Se eles obterem a certidão, poderão assinar.|Manter segue ter.
+M|futpret|V|Em “Poderia me informar o horário?”, o futuro do pretérito exprime:|polidez num pedido|fato passado concluído|ordem categórica|certeza sobre o futuro|hábito no passado|Cortesia.
+M|imper|F|“Não ___ o prazo” (perder, tu) e “___ o edital” (ler, você).|percas – Leia|perde – Lê|perca – Lês|perdas – Ler|percais – Lede|Negativo: subjuntivo.
+M|mqp|G|Assinale a frase com mais-que-perfeito composto.|Já tínhamos enviado o ofício quando ligaram.|Temos enviado vários ofícios neste mês.|Enviaremos o ofício quando ligarem.|Teríamos enviado, se houvesse tempo.|Enviávamos ofícios quando ligaram.|Tinha + particípio.
+M|futp|R|“Até sexta, a comissão ___ o relatório”, no futuro do presente composto de “concluir”:|terá concluído|teria concluído|tinha concluído|tem concluído|tenha concluído|Ter no futuro.
+M|psub|V|Assinale a alternativa em que o verbo “valer” está no presente do subjuntivo.|Espero que isso valha a pena.|Isso vale a pena.|Se isso valesse, faria.|Quando valer, avise.|Valerá o esforço feito.|Valha.
+M|perf|G|“Os fiscais ___ na reunião e ___ a proposta.” (intervir; propor, perfeito)|intervieram – propuseram|interviram – proporam|interviram – propuseram|intervieram – proporam|intervinham – propõem|Seguem vir e pôr.
+`);

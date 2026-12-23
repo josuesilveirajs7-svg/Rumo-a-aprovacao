@@ -15947,3 +15947,121 @@ C|infer|Leia: “Quase todos entregaram o relatório.” Julgue: pelo menos algu
 C|genero|Julgue: o texto argumentativo busca convencer o leitor acerca de um ponto de vista.|1|Definição.
 C|voc|Leia: “O fiscal fez vista grossa.” Julgue: a expressão indica fiscalização rigorosa.|0|Fingiu não ver.
 `);
+
+;
+/* Lógica 101-103 em nível de banca: gabaritos calculados */
+(function(){
+const V4=['p','q','r','s'],vf=b=>b?'verdadeira':'falsa';
+const tb=(f,n)=>linhas(V4.slice(0,n)).map(v=>val(f,v));
+const eq=(f,g,n=3)=>tb(f,n).join()===tb(g,n).join();
+const dist=(a,b)=>a.reduce((s,x,i)=>s+(x!==b[i]),0);
+const L=(r,k)=>r()<.5?[k]:no([k]);
+const OPS=['e','o','c','b','x'];
+const bin=(r,a,b,ops=OPS)=>[pick(r,ops),a,b];
+const rand3=r=>{const v=mistura(['p','q','r'],r);const x=bin(r,L(r,v[0]),L(r,v[1]));const f=bin(r,x,L(r,v[2]));return r()<.2?no(f):r()<.5?f:bin(r,L(r,v[2]),x)};
+const S=f=>sim(f).replace(/~~/g,'');
+/* escolhe k fórmulas diferentes que cumprem o filtro */
+function pega(r,gerar,filtro,k,vistos){const out=[];for(let i=0;i<900&&out.length<k;i++){const f=gerar(r);if(!f)continue;const s=S(f);if(vistos.has(s)||!filtro(f))continue;vistos.add(s);out.push(f)}return out.length===k?out:null}
+const usa=(f,k)=>f[1]===undefined?f[0]===k:usa(f[1],k)||(f[2]!==undefined&&usa(f[2],k));
+const par=(f)=>S(f);
+
+/* ---- 101 ---- */
+const T2=[
+['p é condição necessária para q',se(Qz,P)],['p é condição suficiente para q',se(P,Qz)],['p somente se q',se(P,Qz)],['p, se q',se(Qz,P)],
+['todas as vezes que p, q',se(P,Qz)],['q, pois p',se(P,Qz)],['p é condição necessária e suficiente para q',bi(P,Qz)],['não p, mas q',ee(no(P),Qz)],
+['nem p nem q',ee(no(P),no(Qz))],['a falta de p é suficiente para q',se(no(P),Qz)],['p é necessário para que não ocorra q',se(no(Qz),P)],['q somente se não p',se(Qz,no(P))]];
+const T3=[
+['se p e não q, então r',se(ee(P,no(Qz)),Rz)],['p somente se q ou r',se(P,ou(Qz,Rz))],['r é condição necessária para p e q',se(ee(P,Qz),Rz)],
+['p é condição suficiente para q e não r',se(P,ee(Qz,no(Rz)))],['caso não p, q somente se r',se(no(P),se(Qz,Rz))],['p ou q é condição necessária para r',se(Rz,ou(P,Qz))],
+['p, se q, mas não r',ee(se(Qz,P),no(Rz))],['não é verdade que p somente se q, mas r',ee(no(se(P,Qz)),Rz)]];
+const simb=(lista,n)=>(r)=>{const m=atomos(r,n),[txt,f]=pick(r,lista),vis=new Set([S(f)]);
+const w=pega(r,r2=>n===2?bin(r2,L(r2,'p'),L(r2,'q')):(r2()<.5?se(bin(r2,L(r2,'p'),L(r2,'q'),['e','o']),L(r2,'r')):bin(r2,L(r2,'p'),bin(r2,L(r2,'q'),L(r2,'r'),['e','o','c']),['c','e'])),g=>!eq(f,g),4,vis);if(!w)return;
+const defs=['p','q','r'].slice(0,n).map(k=>`${k}: “${cap(m[k][0])}”`).join('; ');
+return{t:'simb',e:`Considere ${defs}. A afirmação “${txt}” é corretamente representada por:`,o:[f,...w].map(S),c:`“${txt}” corresponde a ${S(f)}. Cuidado com o sentido da seta: a condição suficiente fica antes; a necessária, depois.`}};
+/* atribuição única a partir de informações */
+function cenario(r){for(let i=0;i<200;i++){const v=mistura(V4,r);
+const a=ee(L(r,v[0]),L(r,v[1])),b=ou(L(r,v[2]),L(r,v[3]));
+const tipo=pick(r,['falsa','tres']);
+if(tipo==='falsa'){const F=pick(r,[se(a,b),se(L(r,v[0]),se(L(r,v[1]),b)),ou(ou(L(r,v[0]),L(r,v[1])),b),se(a,se(L(r,v[2]),L(r,v[3])))]);
+const sol=linhas(V4).filter(x=>!val(F,x));if(sol.length===1)return{x:sol[0],txt:`Sabe-se que a proposição ${S(F)} é falsa.`};continue}
+const fs=[[se(L(r,v[0]),L(r,v[1])),false],[bin(r,L(r,v[1]),L(r,v[2]),['o','b','x']),true],[bin(r,L(r,v[2]),L(r,v[3]),['c','b','e','x']),r()<.7]];
+const sol=linhas(V4).filter(x=>fs.every(([f,b])=>val(f,x)===b));
+if(sol.length===1)return{x:sol[0],txt:`Sabe-se que ${S(fs[0][0])} é ${vf(fs[0][1])}, que ${S(fs[1][0])} é ${vf(fs[1][1])} e que ${S(fs[2][0])} é ${vf(fs[2][1])}.`}}}
+const comp=r=>{const v=mistura(V4,r);return bin(r,bin(r,L(r,v[0]),L(r,v[1])),L(r,v[2]))};
+const valorM=(r)=>{const c=cenario(r);if(!c)return;const vis=new Set();const ok=pega(r,comp,f=>val(f,c.x),1,vis),er=pega(r,comp,f=>!val(f,c.x),4,vis);if(!ok||!er)return;
+return{t:'valor',e:`${c.txt} Nessas condições, é verdadeira a proposição:`,o:[ok[0],...er].map(S),c:`Das informações: ${V4.map(k=>k+' = '+(c.x[k]?'V':'F')).join(', ')}. Só ${S(ok[0])} resulta verdadeira.`}};
+const valorC=(r,quer)=>{const c=cenario(r);if(!c)return;const g=pega(r,comp,f=>val(f,c.x)===quer,1,new Set());if(!g)return;
+return{t:'valor',e:`${c.txt} Logo, a proposição ${S(g[0])} é verdadeira.`,v:quer,c:`${V4.map(k=>k+' = '+(c.x[k]?'V':'F')).join(', ')}; portanto ${S(g[0])} é ${vf(quer)}.`}};
+const F101=[
+['“Existe um número inteiro x tal que x + 3 = 10” é uma proposição.',true,'O quantificador fecha a sentença.'],
+['“x + 3 = 10” é uma proposição falsa enquanto não se atribui valor a x.',false,'É sentença aberta, não tem valor lógico.'],
+['“Ele foi o primeiro governador do estado”, sem contexto que indique quem é “ele”, é sentença aberta.',true,'Depende do referente.'],
+['“Todo número primo é ímpar” não é proposição porque é falsa.',false,'Proposição pode ser falsa.'],
+['“A frase que estou dizendo agora é falsa” é um exemplo de paradoxo, e não de proposição.',true,'Não admite V nem F.'],
+['“Há vida fora da Terra” é uma proposição, ainda que hoje não se saiba o seu valor lógico.',true,'Só pode ser V ou F.'],
+['“Não matarás” é proposição por estar no futuro do indicativo.',false,'Tem valor de ordem.'],
+['“Será que o edital sai este mês?” é proposição, pois a resposta será sim ou não.',false,'Perguntas não são proposições.'],
+['“O servidor chegou cedo, mas saiu tarde” é proposição composta por conjunção.',true,'“Mas” equivale a “e”.'],
+['“Pedro e Paulo são irmãos” é necessariamente a conjunção de duas proposições independentes.',false,'Expressa uma relação única entre os dois.']].map(([e,v,c])=>({t:'prop',e,v,c}));
+
+/* ---- 102 ---- */
+const rand4=r=>{const v=mistura(V4,r);return bin(r,bin(r,L(r,v[0]),L(r,v[1])),bin(r,L(r,v[2]),L(r,v[3])))};
+const cont=(quer)=>(r)=>{const f=rand4(r),k=tb(f,4).filter(x=>x===quer).length;if(k<2||k>14)return;const alt=mistura([-4,-3,-2,-1,1,2,3,4].map(d=>k+d).filter(x=>x>=0&&x<=16),r).slice(0,4);
+return{t:'col',e:`Na tabela-verdade da proposição ${S(f)}, o número de linhas em que ela é ${vf(quer)} é igual a:`,o:[k,...alt].map(String),c:`São 16 linhas (4 proposições), das quais ${k} resultam ${quer?'V':'F'}.`}};
+const nF=f=>tb(f,3).filter(x=>!x).length, nV=f=>8-nF(f);
+const lit=r=>mistura(['p','q','r'],r).map(k=>L(r,k));
+const TAUT=[(a,b,c)=>se(ee(se(a,b),se(b,c)),se(a,c)),(a,b,c)=>se(ee(se(a,b),no(b)),no(a)),(a,b,c)=>se(ee(ou(a,b),no(a)),b),(a,b,c)=>bi(se(a,se(b,c)),se(ee(a,b),c)),(a,b,c)=>bi(se(ou(a,b),c),ee(se(a,c),se(b,c))),(a,b,c)=>se(ee(ee(se(a,c),se(b,c)),ou(a,b)),c),(a,b,c)=>bi(no(se(a,ou(b,c))),ee(a,ee(no(b),no(c)))),(a,b,c)=>se(se(a,b),se(ou(a,c),ou(b,c))),(a,b,c)=>se(ee(a,b),ou(se(c,a),no(b))),(a,b,c)=>bi(ee(a,ou(b,c)),ou(ee(a,b),ee(a,c))),(a,b,c)=>se(se(a,b),se(ee(a,c),ee(b,c))),(a,b,c)=>ou(se(a,b),se(b,c))];
+const quase=r=>{const[a,b,c]=lit(r);const x=pick(r,[se(ee(se(a,b),se(c,b)),se(a,c)),se(ee(se(a,b),no(a)),no(b)),se(ee(se(a,b),b),a),bi(se(se(a,b),c),se(ee(a,b),c)),bi(se(ee(a,b),c),ee(se(a,c),se(b,c))),se(se(a,b),se(no(a),no(b))),bin(r,bin(r,a,b),bin(r,b,c)),bin(r,bin(r,a,b),c)]);return x};
+const classM=(quer)=>(r)=>{const[a,b,c]=lit(r);let ok=pick(r,TAUT)(a,b,c);if(!quer)ok=no(ok);const vis=new Set([S(ok)]);
+const w=pega(r,r2=>{let f=quase(r2);return quer?f:no(f)},f=>quer?(nF(f)>=1&&nF(f)<=2):(nV(f)>=1&&nV(f)<=2),4,vis);if(!w)return;
+return{t:'class',e:`Entre as proposições a seguir, assinale a que é uma ${quer?'tautologia':'contradição'}.`,o:[ok,...w].map(S),c:`${S(ok)} é ${quer?'verdadeira':'falsa'} nas 8 linhas. As demais têm pelo menos uma linha diferente.`}};
+const classC=(r,quer)=>{const[a,b,c]=lit(r);const f=quer?pick(r,TAUT)(a,b,c):quase(r);if(quer!==(nF(f)===0))return;if(!quer&&nF(f)>2)return;return{t:'class',e:`A proposição ${S(f)} é uma tautologia.`,v:quer,c:quer?'Resulta V nas 8 linhas.':`Há ${nF(f)} linha(s) falsa(s): é contingência.`}};
+const colM=(r)=>{const f=rand3(r),t=tb(f,3);if(nF(f)<2||nV(f)<2)return;const vis=new Set([S(f)]);const w=pega(r,rand3,g=>{const d=dist(t,tb(g,3));return d>=1&&d<=2},4,vis);if(!w)return;
+return{t:'col',e:`Considere as linhas na ordem usual (p, q, r de VVV até FFF). A proposição cuja coluna final é ${t.map(x=>x?'V':'F').join(' ')} é:`,o:[f,...w].map(S),c:`Só ${S(f)} reproduz a coluna. As outras diferem em uma ou duas linhas.`}};
+const F102=[
+['Uma proposição composta apenas por p, q e p → q tem tabela-verdade com 8 linhas, pois aparecem três expressões.',false,'Contam as proposições simples distintas: p e q, 4 linhas.'],
+['Acrescentar a negação de uma proposição já presente não altera o número de linhas da tabela.',true,'Só novas proposições simples dobram as linhas.'],
+['Com duas proposições simples é possível obter 16 colunas finais diferentes.',true,'2 elevado a 4.'],
+['Uma tabela-verdade com 32 linhas corresponde a 5 proposições simples distintas.',true,'2^5 = 32.'],
+['A negação de uma contingência é uma contradição.',false,'Continua contingência.'],
+['A disjunção entre uma contingência e a sua negação é uma tautologia.',true,'p ∨ ~p.'],
+['Se A é tautologia e B é contingência, então A → B é uma contingência.',true,'Equivale a B.'],
+['Se A é contradição, então A → B é tautologia, qualquer que seja B.',true,'Antecedente sempre falso.']].map(([e,v,c])=>({t:/linhas|colunas/.test(e)?'nlin':'class',e,v,c}));
+
+/* ---- 103 ---- */
+const E=[ /* [original, equivalente, armadilhas] */
+(a,b,c)=>[se(ou(a,b),c),ee(se(a,c),se(b,c)),[ou(se(a,c),se(b,c)),se(ee(a,b),c),se(c,ou(a,b)),se(no(ou(a,b)),no(c)),ee(se(c,a),se(c,b))]],
+(a,b,c)=>[se(a,ee(b,c)),ee(se(a,b),se(a,c)),[ou(se(a,b),se(a,c)),se(ee(b,c),a),se(no(a),no(ee(b,c))),ou(a,ee(b,c)),ee(se(b,a),se(c,a))]],
+(a,b,c)=>[se(a,se(b,c)),se(ee(a,b),c),[se(se(a,b),c),se(ou(a,b),c),se(c,ee(a,b)),ee(se(a,b),se(b,c)),se(b,ee(a,c))]],
+(a,b,c)=>[se(ee(a,b),c),ou(ou(no(a),no(b)),c),[ou(ee(no(a),no(b)),c),se(no(c),ee(no(a),no(b))),ou(ee(a,b),c),ou(ou(a,b),no(c)),ee(se(a,c),se(b,c))]],
+(a,b,c)=>[se(a,ou(b,c)),se(ee(no(b),no(c)),no(a)),[se(ou(no(b),no(c)),no(a)),se(ou(b,c),a),se(no(a),ee(no(b),no(c))),ee(no(a),ou(b,c)),ee(se(a,b),se(a,c))]],
+(a,b,c)=>[ou(a,ee(b,c)),ee(ou(a,b),ou(a,c)),[ou(ee(a,b),ee(a,c)),ou(ee(a,b),c),ee(a,ou(b,c)),se(a,ee(b,c)),ee(ou(a,b),c)]],
+(a,b,c)=>[se(ee(a,no(b)),c),se(no(c),se(a,b)),[se(c,se(a,b)),se(no(c),ee(a,no(b))),se(se(a,b),no(c)),ou(se(a,b),c),ee(no(c),se(a,b))]],
+(a,b,c)=>[ee(se(a,b),se(c,b)),se(ou(a,c),b),[se(ee(a,c),b),se(b,ou(a,c)),se(a,se(c,b)),ou(ou(a,c),b),ee(ou(a,c),b)]]];
+const eqS=(quer)=>(r)=>{const[a,b,c]=lit(r);const[orig,cert,arm]=pick(r,E)(a,b,c);const w=mistura(arm.filter(g=>!eq(orig,g)),r).slice(0,4);if(w.length<4)return;
+if(quer===undefined)return{t:'outras',e:`É logicamente equivalente à proposição ${S(orig)}:`,o:[cert,...w].map(S),c:`${S(orig)} ≡ ${S(cert)}. As demais trocam o conectivo ou invertem a implicação.`};
+const outra=quer?cert:w[0];return{t:'outras',e:`As proposições ${S(orig)} e ${S(outra)} são logicamente equivalentes.`,v:quer,c:quer?'Têm a mesma tabela-verdade.':`A equivalência correta seria ${S(cert)}.`}};
+const F2=[
+['se p, então q',se(P,Qz),se(no(Qz),no(P))],['p é condição suficiente para q',se(P,Qz),ou(no(P),Qz)],['p é condição necessária para q',se(Qz,P),se(no(P),no(Qz))],
+['p somente se q',se(P,Qz),se(no(Qz),no(P))],['p ou q',ou(P,Qz),se(no(P),Qz)],['se não p, então q',se(no(P),Qz),ou(P,Qz)],
+['p se, e somente se, q',bi(P,Qz),ee(se(P,Qz),se(Qz,P))],['não é verdade que p e não q',no(ee(P,no(Qz))),se(P,Qz)],['ou p ou q',xo(P,Qz),bi(P,no(Qz))],['se p, então não q',se(P,no(Qz)),ou(no(P),no(Qz))]];
+const frM=(r)=>{const m=atomos(r,2),[,orig,cert]=pick(r,F2);const vis=new Set([frase(cert,m),frase(orig,m)]),w=[];
+for(const g of mistura([se(P,Qz),se(Qz,P),se(no(P),no(Qz)),se(no(Qz),no(P)),ou(P,Qz),ou(no(P),Qz),ou(P,no(Qz)),ou(no(P),no(Qz)),ee(P,Qz),ee(P,no(Qz)),ee(no(P),Qz),se(no(P),Qz),se(P,no(Qz)),bi(P,Qz),bi(no(P),Qz)],r)){const t=frase(g,m);if(w.length<4&&!eq(orig,g)&&!vis.has(t)){vis.add(t);w.push(g)}}
+if(w.length<4)return;return{t:'cond',e:`Uma proposição logicamente equivalente a “${cap(frase(orig,m))}” é:`,o:[cert,...w].map(f=>cap(frase(f,m))+'.'),c:`Em símbolos: ${S(orig)} ≡ ${S(cert)}.`}};
+const F103=[
+['A recíproca de uma condicional é sempre equivalente a ela.',false,'Equivalente é a contrapositiva.'],
+['A contrapositiva da recíproca de p → q é ~p → ~q, chamada de inversa.',true,'Inversa e recíproca são equivalentes entre si.'],
+['A inversa e a recíproca de uma condicional são equivalentes entre si.',true,'Uma é contrapositiva da outra.'],
+['~p → ~q é equivalente a p → q.',false,'Equivale a q → p.'],
+['p ↔ q é equivalente a (p ∧ q) ∨ (~p ∧ ~q).',true,'Mesmo valor nos dois casos.'],
+['p ↔ q é equivalente a ~p ↔ ~q.',true,'Negar os dois lados preserva a bicondicional.']].map(([e,v,c])=>({t:'cond',e,v,c}));
+
+function monta(n,seed,fixas,gens){const T=TOPICOS[n],B=banco(),r=sorteio(seed),bc=['FGV','FCC','Cesgranrio','Vunesp'],seen=new Set();let tot=0,ce=0,m=0;
+const poe=q=>{if(!q||tot>=100)return;const k=q.v===undefined?q.e+q.o.slice().sort().join('|'):q.e;if(seen.has(k))return;
+if(q.v===undefined){if(new Set(q.o).size!==5)return;B.m(bc[m++%4],q.t,q.e,q.o,q.c)}else{B.c(q.t,q.e,q.v,q.c);ce++}seen.add(k);tot++};
+fixas.forEach(poe);for(let i=0;tot<100&&i<30000;i++){const g=gens[i%gens.length];poe(g(r,r()<.55))}
+const qs=B.fecha(seed+7);qs.forEach(q=>{q.dif=true;q.id+=3000});T.questoes=qs;T.chave+='_h2'}
+monta(101,90101,F101,[simb(T2,2),simb(T3,3),valorM,valorC,valorM,valorC,simb(T3,3),valorM]);
+monta(102,90102,F102,[cont(true),colM,classM(true),classC,cont(false),colM,classM(false),classC]);
+monta(103,90103,F103,[frM,eqS(),eqS(true),frM,eqS(),(r,q)=>eqS(q)(r)]);
+})();

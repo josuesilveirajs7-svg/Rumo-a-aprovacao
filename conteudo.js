@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -14796,6 +14796,230 @@ C|vet|A eliminação das larvas de um depósito interrompe a transmissão já em
 C|czk|A confirmação de Zika em uma gestante só deve gerar acompanhamento especial se ela tiver tido febre.|0|O risco ao feto independe de febre.
 C|ctr|O índice de Breteau considera o número de recipientes positivos em relação a cem imóveis pesquisados.|1|Diferente do predial, que conta imóveis positivos.
 C|ctr|A Qdenga e a Butantan-DV têm em comum o esquema de dose única.|0|A Qdenga exige duas doses, com intervalo de três meses.
+`);
+
+;
+T(1103,'con=Conceitos e normas=Classificações e Portaria 1.138.;;rai=Raiva=Animal, humana e condutas.;;lei=Leishmaniose e Chagas=Vetores e controle.;;rat=Roedores e suas doenças=Leptospirose, peste e hantavirose.;;out=Outras e peçonhentos=Carrapato, caramujo, escorpião e mais.',[['Questões ACE: leptospirose e leishmaniose','KDwOVWC3QSs'],['Leptospirose para concursos de ACE e ACS','yxzSicw8kGc']],`
+A raiva é transmitida por mamíferos.|A raiva é transmitida por picada de mosquito.|rai
+O cão é reservatório urbano da leishmaniose visceral.|O gato é o vetor da leishmaniose visceral.|lei
+O barbeiro transmite o Trypanosoma cruzi.|O barbeiro transmite a leptospirose.|lei
+A leptospirose se relaciona à urina de roedores.|A leptospirose se transmite pelo ar limpo.|rat
+A peste envolve pulgas de roedores.|A peste é causada por vírus.|rat
+A febre maculosa é transmitida por carrapato.|A febre maculosa é transmitida por maruim.|out
+O caramujo participa da esquistossomose.|O caramujo transmite a raiva.|out
+Zoonose envolve animais e pessoas.|Zoonose é doença só de plantas.|con`,
+`## Conceitos que a banca cobra
+**Zoonose** é a infecção ou doença transmissível, de forma natural, entre animais vertebrados e seres humanos.
+### Pelo sentido da transmissão
+| Termo | Sentido | Exemplo |
+| antropozoonose | do animal para a pessoa | raiva, brucelose |
+| zooantroponose | da pessoa para o animal | tuberculose humana em animais |
+| anfixenose | circula nos dois sentidos | estafilococose |
+### Pelo ciclo do agente
+| Tipo | O que exige | Exemplo |
+| direta | um só vertebrado mantém o ciclo | raiva |
+| ciclozoonose | mais de um vertebrado, sem invertebrado | teníase e cisticercose |
+| metazoonose | um invertebrado (vetor ou hospedeiro) | leishmaniose, esquistossomose |
+| saprozoonose | uma fase no ambiente | larva migrans |
+## Quem é quem
+| Papel | Definição |
+| reservatório | mantém o agente na natureza |
+| hospedeiro definitivo | onde ocorre a fase sexuada ou adulta do parasito |
+| hospedeiro intermediário | onde ocorre a fase larvar ou assexuada |
+| vetor biológico | o agente se desenvolve ou se multiplica nele |
+| vetor mecânico | só carrega o agente, sem transformação |
+| hospedeiro amplificador | produz carga alta que facilita novas infecções |
+| sentinela | animal cuja infecção avisa da circulação do agente |
+**Animal sinantrópico** vive junto do ser humano sem que este queira: rato, pombo, barata, escorpião.
+## Portaria 1.138/2014
+Define as ações de vigilância, prevenção e controle de **zoonoses e de acidentes por animais peçonhentos e venenosos** de relevância para a saúde pública. Animal de relevância é o que se apresenta como vetor, hospedeiro, reservatório, portador, amplificador ou suspeito de zoonose, como suscetível, como venenoso ou peçonhento ou como causador de agravo com risco de doença.
+Entre as ações: educação em saúde, investigação epidemiológica, vacinação animal, diagnóstico laboratorial, manejo ambiental, controle de populações de animais de relevância, coleta de amostras e, quando indicada, eutanásia.
+= A unidade de zoonoses não é abrigo nem serviço para qualquer animal solto: a atuação depende de **relevância para a saúde pública**.
+## Raiva
+Vírus do gênero **Lyssavirus**. Atinge o sistema nervoso e tem letalidade próxima de 100%. Transmite-se pela saliva, na mordida, arranhadura ou lambedura de mucosa ou de ferida.
+| Ciclo | Quem mantém |
+| aéreo | morcegos |
+| urbano | cão e gato |
+| rural | morcego hematófago e animais de produção |
+| silvestre | canídeos silvestres, saguis, morcegos |
+No Brasil, a raiva por variante canina caiu muito; os casos humanos recentes vêm sobretudo de **animais silvestres**. No Ceará, atenção aos **saguis**.
+### Conduta após exposição
+- **Lavar** o ferimento com água e sabão, o quanto antes. É a primeira medida.
+- **Cão ou gato sadio e observável:** observar por **10 dias**, sem vacina nem soro, mesmo em agressão grave.
+- **Animal suspeito, raivoso, morto ou desaparecido:** tratar como alto risco.
+- **Morcego:** qualquer contato é exposição grave.
+- **Esquema da vacina** (quem nunca se vacinou): 4 doses, nos dias **0, 3, 7 e 14**, por via intradérmica ou intramuscular.
+- **Pré-exposição:** 2 doses, nos dias 0 e 7.
+- **Soro:** 40 UI/kg (equino), o máximo infiltrado na lesão; no dia 0 ou até o **7º dia** do início da vacina. Quem já completou esquema antes **não** recebe soro.
+- **Reexposição** de quem tem esquema completo: 2 doses (dias 0 e 3).
+= A observação de 10 dias vale para **cão e gato**. Não vale para morcego, sagui, raposa nem rato.
+### Ações animais
+Vacinação de cães e gatos, investigação de agressões, observação do agressor, envio de amostra de **encéfalo** ao laboratório e vigilância de morcegos encontrados caídos ou em locais incomuns. Morcego caído não se toca com a mão nua.
+## Leishmaniose visceral (calazar)
+| Item | Dado |
+| agente | Leishmania infantum (protozoário) |
+| vetor | Lutzomyia longipalpis, o mosquito-palha |
+| reservatório urbano | cão |
+| no ser humano | febre longa, aumento do baço e do fígado, anemia, emagrecimento |
+A fêmea do flebotomíneo se cria em **matéria orgânica úmida no solo**, não em água parada. Pica ao entardecer e à noite. Não há transmissão direta comum do cão para a pessoa.
+### Controle (manual de 2026)
+- **Cão:** inquérito com **TR-DPP** (triagem) e **ELISA** (confirmação); eutanásia quando indicada.
+- **Tratamento do cão:** possível com miltefosina, mas **não é ação de saúde pública**, pois não elimina o parasito.
+- **Coleira com deltametrina 4%:** estratégia complementar, a partir de 3 meses de idade, com troca a cada 6 meses.
+- **Vacina canina:** proteção individual; não há evidência de efeito em massa.
+- **Vetor:** borrifação residual com alfacipermetrina, nas paredes internas e externas e nos abrigos de animais.
+- **Ambiente:** retirar folhas, fezes e restos orgânicos, podar e reduzir a umidade.
+### Leishmaniose tegumentar
+Feridas na pele e nas mucosas, por outras espécies de Leishmania, também transmitidas por flebotomíneos. Úlcera de bordas elevadas e indolor é a apresentação clássica.
+## Doença de Chagas
+Agente **Trypanosoma cruzi**. Vetor: **triatomíneo** (barbeiro). No Ceará, destacam-se *Triatoma brasiliensis* e *T. pseudomaculata*.
+| Via | Como |
+| vetorial | fezes do barbeiro entram pela picada coçada ou por mucosa |
+| oral | alimento contaminado (surtos com açaí e caldo de cana) |
+| vertical | da mãe para o filho |
+| outras | transfusão, transplante e acidente de laboratório |
+A fase **aguda** tem febre prolongada e pode ter o sinal de Romaña. A **crônica** pode ser indeterminada, cardíaca ou digestiva. O tratamento usa benznidazol.
+**Vigilância entomológica:** o morador leva o inseto, sem tocar nele com a mão, a um **Posto de Informação de Triatomíneos (PIT)**; o agente pesquisa frestas, galinheiros e anexos.
+## Roedores
+| Espécie | Onde vive | Traço |
+| ratazana (Rattus norvegicus) | tocas no chão, esgotos, lixo | desconfia de objeto novo (neofobia) |
+| rato de telhado (Rattus rattus) | forros, sótãos, árvores | bom escalador, cauda longa |
+| camundongo (Mus musculus) | dentro de móveis e armários | curioso, explora o novo |
+- **Antirratização:** mudar o ambiente para tirar abrigo, água e comida. É a base.
+- **Desratização:** eliminar os roedores, em geral com raticida **anticoagulante**, de efeito tardio. O antídoto é a **vitamina K1**.
+- Formulações: **bloco parafinado** (local úmido, bueiro), **granulado ou pellet** (local seco), **pó de contato** (trilhas e tocas, longe de alimento).
+## Leptospirose
+Bactéria **Leptospira**, eliminada na urina, sobretudo de ratazanas. Entra pela pele com lesão, pela pele íntegra muito tempo imersa ou por mucosas. Sobe após **enchentes**. Incubação em média de 5 a 14 dias (de 1 a 30).
+Febre, dor de cabeça e **dor na panturrilha**. A forma grave (síndrome de Weil) tem icterícia, lesão renal e sangramento; pode haver hemorragia pulmonar. Não se espera o exame para tratar.
+## Peste
+Bactéria **Yersinia pestis**, passada por **pulgas** (Xenopsylla cheopis) de roedores. Há focos antigos no Ceará (Chapada do Araripe, Ibiapaba e Baturité). Cães e gatos servem de **sentinelas** por sorologia.
+= Ordem que a banca cobra: **primeiro combater as pulgas, depois os ratos**. Matar o rato antes faz a pulga procurar gente.
+## Hantavirose
+Vírus eliminado por **roedores silvestres**, inalado em poeira com urina, fezes e saliva. Começa como gripe e pode evoluir rápido para insuficiência respiratória. Em galpão fechado: **ventilar** por 30 minutos e limpar **úmido**, com desinfetante, sem varrer a seco.
+## Febre maculosa
+Bactéria **Rickettsia rickettsii**, pelo **carrapato-estrela** (Amblyomma). Capivaras e cavalos mantêm os carrapatos. Febre, dor no corpo e manchas. Tratamento imediato com **doxiciclina**, já na suspeita. Retirar o carrapato com pinça, sem esmagar.
+## Outras
+| Doença | Ponto de prova |
+| esquistossomose | caramujo Biomphalaria; cercária entra pela pele; praziquantel; exame Kato-Katz |
+| teníase | comer carne crua ou mal passada com cisticerco |
+| cisticercose | ingerir ovos de Taenia solium |
+| toxoplasmose | felinos são hospedeiros definitivos; carne crua, água e solo; risco na gestação |
+| esporotricose | fungo Sporothrix; arranhadura de gato; itraconazol |
+## Animais peçonhentos
+Peçonhento **inocula** o veneno; venenoso intoxica por contato ou ingestão.
+| Animal | Quadro principal |
+| Tityus (escorpião) | dor intensa; grave sobretudo em criança |
+| Loxosceles (aranha-marrom) | necrose de início lento |
+| Phoneutria (armadeira) | dor imediata |
+| Latrodectus (viúva-negra) | contrações musculares |
+| Bothrops (jararaca) | dor, inchaço e sangramento |
+| Crotalus (cascavel) | pálpebras caídas e urina escura |
+| Micrurus (coral) | paralisia, inclusive respiratória |
+**Primeiros cuidados:** lavar, manter o acidentado calmo e levar ao serviço. **Não** fazer torniquete, corte nem sucção.
+**Escorpião:** controle por limpeza, vedação e **captura**. O controle químico não é recomendado, pois desaloja o animal. Tityus serrulatus e T. stigmurus reproduzem-se sem macho (partenogênese).
+## Notificação
+Acidentes por animais peçonhentos e atendimentos antirrábicos vão para o **SINAN**. Raiva humana, peste, hantavirose e febre maculosa são de notificação **imediata**, assim como a morte de macacos e outras **epizootias** de importância.`,'🐾','ZOONOSES','Cão e gato: 10 dias. Morcego: sempre grave. Peste: pulga antes do rato.','🔁|Conceitos|reservatório e vetor','🦇|Raiva|0, 3, 7 e 14','🐕|Calazar|mosquito-palha e cão','🪲|Chagas|barbeiro','🐀|Ratos|lepto e peste','🕷️|Carrapato|maculosa','🦂|Peçonhentos|sem torniquete','🐌|Caramujo|esquistossomose');
+DIFICIL(1103,`
+M|con|G|Um agricultor com tuberculose transmite o bacilo ao próprio rebanho; meses depois, um tratador adquire a bactéria desses animais. Considerando o conjunto dos dois eventos, a classificação pelo sentido da transmissão é:|anfixenose|antropozoonose|zooantroponose|saprozoonose|ciclozoonose|O agente passa nos dois sentidos.
+M|con|F|O complexo teníase-cisticercose, que depende de seres humanos e suínos sem nenhum invertebrado, é uma:|ciclozoonose|metazoonose|saprozoonose|zoonose direta|anfixenose|Dois vertebrados no ciclo.
+M|con|V|Um parasito precisa passar parte obrigatória do desenvolvimento no solo antes de se tornar infectante. Trata-se de:|saprozoonose|metazoonose|ciclozoonose|zoonose direta|zooantroponose|Fase no ambiente.
+M|con|G|Uma mosca pousa em fezes e depois em alimentos, levando bactérias sem que elas se multipliquem em seu corpo. A mosca atua como:|vetor mecânico|vetor biológico|reservatório natural|hospedeiro definitivo|hospedeiro intermediário|Apenas transporta.
+M|con|F|No ciclo do Toxoplasma gondii, o gato é hospedeiro definitivo porque nele ocorre:|a reprodução sexuada do parasito|a formação exclusiva de cistos nos músculos|a fase larvar, sem reprodução do parasito|o transporte mecânico dos oocistos nos pelos|a destruição do parasito pela imunidade|Os oocistos saem nas fezes dos felinos.
+M|con|V|Macacos encontrados mortos em uma mata levam o município a investigar febre amarela antes de haver casos humanos. Os macacos funcionam como:|sentinelas da circulação do vírus|vetores biológicos do vírus amarílico|vetores mecânicos entre matas vizinhas|hospedeiros finais, sem valor para o alerta|reservatórios urbanos do ciclo com Aedes|A epizootia antecede os casos.
+M|con|C|Segundo a Portaria nº 1.138/2014, um animal é considerado de relevância para a saúde pública quando:|representa risco de zoonose ou de acidente e agravo|está solto em via pública, qualquer que seja o risco|não tem tutor identificado nem coleira de registro|causa incômodo à vizinhança por barulho ou sujeira|sofre maus-tratos comprovados pela fiscalização|O critério é sanitário.
+M|con|G|Um morador exige que a unidade de zoonoses recolha um cão sadio, vacinado e sem histórico de agressão porque late à noite. A conduta compatível com a Portaria nº 1.138/2014 é:|não recolher, por não haver relevância para a saúde pública|recolher e encaminhar o animal à eutanásia preventiva|recolher por dez dias para observação clínica de raiva|recolher, pois o incômodo sonoro é agravo de notificação|recolher e exigir sorologia para leishmaniose visceral|Incômodo não é risco sanitário.
+C|con|O rato, o pombo e o escorpião são exemplos de animais sinantrópicos, porque se adaptaram a viver junto ao ser humano independentemente da vontade deste.|1|É a definição de sinantropia.
+C|con|Todo animal sinantrópico é, por definição, um animal peçonhento de relevância para a saúde pública.|0|Ratos e pombos são sinantrópicos e não peçonhentos.
+C|con|No vetor biológico, o agente se multiplica ou completa uma fase do desenvolvimento antes de ser transmitido.|1|Diferença para o mecânico.
+C|con|Na esquistossomose mansoni, o ser humano é o hospedeiro intermediário e o caramujo, o definitivo.|0|É o inverso: o verme adulto vive no ser humano.
+C|con|A leishmaniose visceral é classificada como zoonose direta, pois passa do cão à pessoa sem participação de invertebrado.|0|Depende do flebotomíneo: metazoonose.
+C|con|A Portaria nº 1.138/2014 alcança tanto as zoonoses quanto os acidentes causados por animais peçonhentos e venenosos relevantes para a saúde pública.|1|Art. 1º.
+C|con|A eutanásia de animais, quando indicada em situação de relevância sanitária, pode integrar as ações de controle de zoonoses.|1|Prevista na portaria.
+C|con|Um animal venenoso se distingue do peçonhento por possuir aparelho próprio para inocular ativamente o veneno.|0|Quem inocula é o peçonhento.
+C|con|O reservatório é o meio em que o agente se mantém na natureza e do qual depende para persistir.|1|Pode ser animal, pessoa ou ambiente.
+C|con|O hospedeiro amplificador caracteriza-se por eliminar o agente sem apresentar carga suficiente para infectar vetores.|0|Ele produz carga alta.
+C|con|Uma unidade de vigilância de zoonoses deve atuar como abrigo permanente de qualquer animal abandonado no município.|0|A atuação depende de relevância sanitária.
+C|con|Educação em saúde e manejo ambiental integram as ações de controle de zoonoses, ao lado da vacinação animal.|1|Ações combinadas.
+M|rai|G|Uma criança é mordida no rosto por um cão domiciliado, sadio e que pode ser observado, em área com raiva controlada. A conduta é:|lavar o ferimento e observar o cão por 10 dias, sem vacina nem soro|aplicar soro e quatro doses de vacina, por ser lesão em área nobre|aplicar quatro doses de vacina e suspender se o cão seguir vivo|aplicar soro imediatamente e vacina apenas se o cão adoecer|observar o cão por 30 dias antes de decidir sobre a profilaxia|A observação dispensa profilaxia, mesmo em agressão grave.
+M|rai|F|Um pescador acorda com um morcego sobre o braço e não encontra marcas de mordida. O animal foge. A conduta indicada é:|lavar o local e iniciar soro e vacina|apenas lavar o local, pois não há ferida visível|iniciar somente a vacina, sem indicação de soro|aguardar sintomas antes de qualquer imunobiológico|observar o local por 10 dias antes de vacinar|Contato com morcego é sempre grave.
+M|rai|V|Um sagui morde o dedo de uma turista e permanece preso, aparentemente sadio. Sobre a conduta:|a observação de 10 dias não se aplica; faz-se soro e vacina|observa-se o sagui por 10 dias, como se faz com cães|faz-se apenas vacina, pois o animal está aparentemente sadio|dispensa-se profilaxia, pois saguis não transmitem raiva|observa-se o sagui por 3 dias e, se viver, nada se faz|Silvestres: alto risco sempre.
+M|rai|C|O esquema de vacina pós-exposição atualmente adotado no Brasil para pessoa nunca vacinada é de:|quatro doses, nos dias 0, 3, 7 e 14|cinco doses, nos dias 0, 3, 7, 14 e 28|três doses, nos dias 0, 7 e 28|duas doses, nos dias 0 e 7|sete doses, em dias consecutivos|Mudança de 2022.
+M|rai|G|Uma veterinária que completou esquema antirrábico há dois anos sofre mordedura profunda por cão raivoso. A conduta é:|duas doses de vacina, nos dias 0 e 3, sem soro|quatro doses de vacina acompanhadas de soro|soro antirrábico apenas, infiltrado na lesão|nenhuma medida além de lavar o ferimento|quatro doses de vacina, sem o soro|Imunizado não recebe soro.
+M|rai|F|Um paciente nunca vacinado iniciou a vacina sem receber o soro, embora indicado. Ele retorna no 9º dia após a primeira dose. O soro:|não é mais indicado, pois passou do 7º dia|deve ser aplicado agora, pois vale até o 14º dia|deve ser aplicado em dobro para compensar o atraso|substitui as doses de vacina que ainda faltam|só é indicado se o animal agressor tiver morrido|Prazo até o 7º dia.
+M|rai|V|Um homem de 70 kg precisa de soro antirrábico equino e tem ferida na mão. A orientação correta é:|40 UI/kg, infiltrando na lesão o máximo possível|20 UI/kg, todo por via intramuscular no glúteo|40 UI/kg, todo na veia em infusão lenta|40 UI/kg, no mesmo local em que se aplica a vacina|10 UI/kg, repetido a cada dose de vacina|O restante vai IM em local diferente da vacina.
+M|rai|G|Um gato agressor em observação desaparece no 4º dia. Para a pessoa mordida, a conduta passa a ser:|tratar como exposição a animal de alto risco|encerrar o caso, pois três dias bastam para excluir raiva|reiniciar a contagem de 10 dias quando o gato voltar|aguardar até o 10º dia para decidir sobre a profilaxia|pedir sorologia da pessoa antes de qualquer vacina|Sem observação, não há como excluir.
+C|rai|A lavagem do ferimento com água e sabão é medida relevante porque reduz a quantidade de vírus no local da inoculação.|1|Primeira conduta.
+C|rai|A observação de 10 dias é aplicável a cães, gatos, raposas e saguis, desde que o animal permaneça sob controle.|0|Só cães e gatos.
+C|rai|No ciclo rural, o morcego hematófago é transmissor importante da raiva para bovinos e equinos.|1|Desmodus rotundus.
+C|rai|A lambedura de mucosa por animal suspeito não configura exposição, por não haver rompimento da pele.|0|Mucosa é porta de entrada.
+C|rai|A pré-exposição é feita com duas doses, nos dias 0 e 7, e se destina a pessoas com risco permanente, como veterinários.|1|Esquema desde 2022.
+C|rai|Quem tem esquema de pré-exposição incompleto ou sem comprovação deve ser tratado como não vacinado.|1|Recebe soro se indicado.
+C|rai|O soro antirrábico pode ser repetido a cada nova agressão grave, mesmo em quem já o recebeu com esquema completo.|0|Com esquema completo, não se usa soro.
+C|rai|Para o diagnóstico laboratorial da raiva animal, a amostra de eleição é o encéfalo.|1|Coletado após a morte.
+C|rai|Um morcego encontrado caído durante o dia deve ser recolhido com as mãos protegidas apenas por lenço e solto à noite.|0|Não tocar; acionar a zoonose, que o envia para exame.
+C|rai|A redução da raiva canina no Brasil tornou dispensável a vigilância de animais silvestres.|0|Os casos recentes vêm deles.
+C|rai|Arranhaduras profundas ou múltiplas causadas por cão são classificadas como exposição grave, ainda que não haja mordida.|1|Profundidade e número de lesões agravam.
+C|rai|Mordedura na planta do pé por cão desaparecido é exposição grave, com indicação de soro e vacina.|1|Extremidades são graves.
+M|lei|G|Após casos de calazar em um bairro, um agente propõe esvaziar pratos de plantas e tambores como principal medida contra o vetor. A proposta é:|inadequada, pois o flebotomíneo se cria em matéria orgânica úmida no solo|adequada, pois as larvas do flebotomíneo vivem em água limpa e parada|adequada apenas na estação seca, quando o vetor procura os recipientes|inadequada, pois o vetor do calazar é um carrapato de cães e cavalos|adequada se os recipientes forem também tratados com larvicida|Manejo é de matéria orgânica.
+M|lei|F|Pelo manual de 2026, o inquérito sorológico canino utiliza:|TR-DPP na triagem e ELISA na confirmação|ELISA na triagem e Rifi na confirmação|Rifi na triagem e TR-DPP na confirmação|PCR na triagem e Kato-Katz na confirmação|gota espessa na triagem e ELISA depois|A Rifi não é recomendada.
+M|lei|V|Um tutor afirma que, tratando o cão com miltefosina, o problema de saúde pública está resolvido. A afirmação está:|errada, pois o cão pode continuar infectando o vetor|certa, pois o fármaco elimina o parasito do cão tratado|certa, se o animal usar também a coleira por um mês|errada, pois não há fármaco registrado para uso em cães|certa, pois o cão tratado adquire imunidade definitiva|Melhora clínica não é cura parasitológica.
+M|lei|C|Sobre a coleira impregnada com deltametrina a 4% no controle da leishmaniose visceral:|é complementar e deve ser trocada a cada seis meses|substitui a borrifação e é trocada a cada dois anos|é usada a partir de um ano de idade e nunca trocada|trata o cão infectado e dispensa o inquérito sorológico|protege apenas o cão, sem efeito sobre a transmissão|Uso em cães a partir de 3 meses.
+M|lei|G|O controle químico do vetor do calazar, quando indicado, é feito por:|borrifação residual em paredes e abrigos de animais|fumacê veicular semanal em toda a área urbana|larvicida nos reservatórios de água domiciliar|iscas anticoagulantes junto aos abrigos de cães|moluscicida nas coleções de água do peridomicílio|Alfacipermetrina.
+M|lei|F|Um morador encontra um inseto semelhante ao barbeiro dentro do quarto. A orientação correta é:|capturar sem tocar com a mão e levar ao posto de informação|esmagar o inseto e descartar os restos no lixo comum|borrifar inseticida doméstico e aguardar novo aparecimento|levar o inseto na palma da mão à unidade de saúde|guardar o inseto em água sanitária até a próxima visita|O exemplar precisa ser identificado.
+M|lei|V|A infecção por Trypanosoma cruzi pela via vetorial ocorre tipicamente quando:|as fezes do triatomíneo entram pela pele lesada ou mucosa|a saliva do triatomíneo é injetada durante a picada|o triatomíneo regurgita o parasito na corrente sanguínea|o ovo do triatomíneo eclode sob a pele da pessoa|a urina do reservatório contamina ferimentos abertos|Coçar leva o parasito para dentro.
+M|lei|C|Um surto de doença de Chagas aguda atinge várias pessoas que consumiram o mesmo suco artesanal, sem relato de picada. A via mais provável é:|oral|vertical|vetorial|transfusional|respiratória|Alimento contaminado.
+C|lei|A fêmea de Lutzomyia longipalpis é a hematófaga e apresenta maior atividade do entardecer à noite.|1|Proteção à noite.
+C|lei|O cão sem sintomas não tem importância na transmissão do calazar, pois só o animal emagrecido infecta o vetor.|0|Assintomáticos também infectam.
+C|lei|A vacinação canina em massa é recomendada pelo Ministério da Saúde como medida de controle do calazar.|0|É proteção individual, sem evidência em massa.
+C|lei|A leishmaniose visceral cursa tipicamente com febre prolongada, aumento do baço, anemia e perda de peso.|1|Quadro clássico.
+C|lei|A leishmaniose tegumentar e a visceral são transmitidas por flebotomíneos, mas diferem nas espécies de Leishmania e no quadro clínico.|1|Mesma família de vetores.
+C|lei|Inquéritos caninos censitários, em áreas com transmissão, são anuais e mantidos por vários anos consecutivos.|1|Ao menos quatro.
+C|lei|O mosquito-palha pode ser controlado principalmente com peixes larvófagos colocados em caixas d'água.|0|Não se cria em água.
+C|lei|Triatoma brasiliensis é espécie de importância para a vigilância da doença de Chagas no semiárido do Nordeste.|1|Frequente no Ceará.
+C|lei|A transmissão do Trypanosoma cruzi da gestante para o filho não ocorre, porque o parasito não atravessa a placenta.|0|Há transmissão vertical.
+C|lei|Na fase crônica, a doença de Chagas pode permanecer sem manifestações ou comprometer coração e tubo digestivo.|1|Forma indeterminada, cardíaca e digestiva.
+C|lei|A presença de barbeiros em galinheiros é irrelevante, pois aves são refratárias ao Trypanosoma cruzi e afastam o vetor.|0|Aves não se infectam, mas alimentam e mantêm o vetor.
+C|lei|A retirada de folhas, frutos caídos e fezes de animais do quintal ajuda a reduzir criadouros de flebotomíneos.|1|Matéria orgânica.
+M|rat|G|Em área com roedores e suspeita de peste, a sequência correta de ação é:|combater as pulgas e só depois os roedores|eliminar os roedores e só depois as pulgas|desratizar e aguardar a morte natural das pulgas|vacinar os cães e depois aplicar raticida|aplicar raticida e moluscicida no mesmo dia|A pulga sem rato procura gente.
+M|rat|F|Uma equipe vai desratizar uma galeria úmida e sujeita a alagamento. A formulação mais indicada é:|bloco parafinado, fixado acima da água|pó de contato espalhado no piso alagado|isca granulada solta sobre o fundo|pellets soltos ao longo da corrente|isca líquida misturada à água do local|Resiste à umidade.
+M|rat|V|Após colocar iscas, a equipe nota que as ratazanas as evitam nos primeiros dias. A explicação é:|a neofobia, desconfiança de objetos novos no ambiente|a resistência genética ao anticoagulante já instalada|a ausência de olfato suficiente para localizar a isca|a preferência da espécie por viver somente em forros|a imunidade adquirida por ingestões anteriores|Comportamento da espécie.
+M|rat|C|Uma criança ingere raticida anticoagulante. O antídoto específico usado pelo serviço de saúde é:|vitamina K1|atropina|naloxona|soro antiescorpiônico|flumazenil|Restaura a coagulação.
+M|rat|G|Dez dias depois de limpar a casa após uma enchente, um homem tem febre, dor forte nas panturrilhas e olhos amarelados. A conduta adequada é:|tratar já na suspeita, sem esperar o laboratório|aguardar a sorologia positiva para iniciar antibiótico|aplicar vacina antirrábica e observar por 10 dias|indicar somente repouso, pois é quadro viral benigno|esperar a febre ceder para colher exames|Leptospirose grave.
+M|rat|F|Um trabalhador vai limpar um paiol fechado há meses, com fezes de roedores silvestres. O procedimento correto é:|ventilar antes e limpar com pano úmido e desinfetante|varrer a seco rapidamente e depois abrir as janelas|usar ventilador para espalhar e retirar a poeira|aspirar o pó com aspirador doméstico, de portas fechadas|queimar incenso no local antes de varrer|Evita aerossol de hantavírus.
+M|rat|V|Entre as medidas abaixo, a que é antirratização é:|acondicionar o lixo e vedar frestas e ralos|colocar blocos raticidas nos bueiros|aplicar pó de contato nas tocas ativas|instalar ratoeiras nas trilhas do depósito|distribuir iscas peletizadas no forro|Muda o ambiente, sem matar.
+M|rat|C|Presença de fezes e trilhas em forros, com animal de cauda longa e bom escalador, sugere:|Rattus rattus|Rattus norvegicus|Mus musculus|cutia|preá|Rato de telhado.
+C|rat|A Leptospira pode penetrar pela pele íntegra quando há imersão prolongada em água contaminada.|1|Além de lesões e mucosas.
+C|rat|A leptospirose é causada por um vírus eliminado nas fezes secas de roedores e inalado com a poeira.|0|É bactéria; a descrição é da hantavirose.
+C|rat|O período de incubação da leptospirose pode chegar a cerca de um mês após a exposição.|1|De 1 a 30 dias.
+C|rat|Os raticidas anticoagulantes têm ação imediata, matando o roedor no local da isca para que os demais aprendam a evitá-la.|0|Ação tardia, para não gerar aversão.
+C|rat|Cães e gatos são usados como sentinelas da circulação da peste por meio de inquéritos sorológicos.|1|Caçam roedores.
+C|rat|Há no Ceará áreas historicamente reconhecidas como focos de peste, como a Chapada do Araripe.|1|Também Ibiapaba e Baturité.
+C|rat|A peste é doença eliminada do mundo, razão pela qual saiu da notificação compulsória no Brasil.|0|Segue notificável e de forma imediata.
+C|rat|A desratização isolada, sem corrigir o ambiente, resolve de modo permanente a infestação.|0|Sem antirratização a população se recompõe.
+C|rat|O pó de contato raticida não deve ser aplicado onde possa contaminar alimentos ou água.|1|Risco de contaminação.
+C|rat|A hantavirose pode começar como um quadro gripal e evoluir rapidamente para insuficiência respiratória.|1|Forma cardiopulmonar.
+C|rat|O camundongo caracteriza-se por forte neofobia, evitando por semanas qualquer objeto novo.|0|É curioso; a neofobia é da ratazana.
+C|rat|A lama que fica após a enchente pode conter leptospiras e requer proteção de pés e mãos na limpeza.|1|Botas e luvas.
+M|out|G|Uma pessoa apresenta febre alta e manchas uma semana após acampar junto a um rio com capivaras, com picadas de carrapato. A conduta é:|iniciar doxiciclina já na suspeita clínica|aguardar o resultado sorológico antes de tratar|aplicar soro antiofídico e manter em observação|indicar anti-histamínico e reavaliar em 15 dias|tratar com praziquantel em dose única|A demora aumenta a letalidade.
+M|out|F|Um lavrador é picado por uma serpente e chega com dor, inchaço progressivo e sangramento nas gengivas. O gênero mais provável é:|Bothrops|Micrurus|Crotalus|Loxosceles|Tityus|Jararacas: ação local e coagulante.
+M|out|V|Após picada de serpente, o paciente tem pálpebras caídas, dor muscular e urina escura, com pouca alteração local. Suspeita-se de:|cascavel|jararaca|coral-verdadeira|surucucu|aranha-armadeira|Neurotóxico e miotóxico: Crotalus.
+M|out|C|Um condomínio pede a aplicação de inseticida contra escorpiões. A orientação técnica é:|não recomendar e priorizar captura, limpeza e vedação|aplicar mensalmente em todas as caixas de gordura|aplicar apenas piretroide nas paredes externas|substituir o inseticida por moluscicida nos ralos|aplicar raticida anticoagulante nas frestas|O químico desaloja o animal.
+M|out|G|Sobre a diferença entre teníase e cisticercose causadas por Taenia solium:|a cisticercose humana decorre da ingestão de ovos|a teníase decorre da ingestão de ovos presentes na água|a cisticercose decorre de comer carne suína mal passada|as duas decorrem da penetração de larvas pela pele|a teníase só ocorre por contato com fezes de gatos|Carne com cisticerco dá teníase.
+M|out|F|Em um município, gatos com feridas que não cicatrizam e tutores com lesões nodulares nos braços sugerem:|esporotricose|toxoplasmose|leptospirose|hantavirose|esquistossomose|Sporothrix.
+M|out|V|Uma gestante sem anticorpos para toxoplasmose tem um gato em casa. A orientação mais adequada é:|evitar carne crua e não limpar a caixa de areia|entregar o gato para eutanásia preventiva|tomar vacina contra toxoplasmose no pré-natal|evitar apenas acariciar gatos, sem outros cuidados|tomar praziquantel a cada trimestre|O risco maior está em carne, água e solo.
+M|out|C|No controle da esquistossomose, a transmissão à pessoa se dá pela:|penetração de cercárias pela pele na água|ingestão de miracídios presentes em hortaliças|picada do caramujo durante o banho de rio|inalação de ovos ressecados na poeira|mordida de peixes que se alimentam de caramujos|Cercárias saem da Biomphalaria.
+C|out|O carrapato-estrela deve ser retirado com pinça, sem esmagamento nem uso de calor ou substâncias.|1|Evita liberar mais agente.
+C|out|Em acidente ofídico, o torniquete é recomendado para retardar a chegada do veneno ao coração.|0|Agrava a lesão local.
+C|out|A lesão provocada por Loxosceles costuma evoluir lentamente, podendo formar necrose.|1|Aranha-marrom.
+C|out|Tityus serrulatus pode reproduzir-se por partenogênese, o que favorece sua dispersão.|1|Sem necessidade de macho.
+C|out|Acidentes escorpiônicos tendem a ser mais graves em adultos jovens do que em crianças.|0|Crianças têm maior risco.
+C|out|A coral-verdadeira, do gênero Micrurus, pode causar paralisia com insuficiência respiratória.|1|Veneno neurotóxico.
+C|out|O felino é o hospedeiro definitivo do Toxoplasma gondii e elimina oocistos nas fezes.|1|Único grupo.
+C|out|O praziquantel é o medicamento usado no tratamento da esquistossomose mansoni.|1|Dose oral.
+C|out|A Biomphalaria é o vetor que transmite a esquistossomose ao picar o banhista.|0|É hospedeiro intermediário e não pica.
+C|out|Os acidentes por animais peçonhentos são registrados no SINAN.|1|Agravo de notificação.
+C|out|A febre maculosa é causada por um protozoário transmitido por flebotomíneos.|0|É bactéria Rickettsia, por carrapato.
+C|out|Capivaras podem participar da manutenção de carrapatos e da amplificação da Rickettsia rickettsii.|1|Áreas de risco.
 `);
 
 ;

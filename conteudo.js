@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo','Vigilância e epidemiologia']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -15205,6 +15205,189 @@ C|vis|Orientar o morador a escovar semanalmente os recipientes que permanecem em
 C|vis|Uma visita bem-sucedida é a que termina no menor tempo possível, ainda que sem orientar o morador.|0|Qualidade, não só quantidade.
 M|ter|V|Depois de várias ovitrampas positivas em um setor antes sem registro, o uso mais adequado do dado é:|dirigir visitas e controle para a área de positividade|esperar o surgimento de casos para iniciar qualquer ação|recolher as armadilhas, pois elas atraíram o mosquito|aplicar fumacê em toda a cidade, sem vistoria prévia|encerrar a vigilância no setor, já caracterizado|A armadilha serve para agir cedo.
 C|ter|O quarteirão numerado funciona como unidade para organizar o itinerário e localizar imóveis e pendências.|1|Organização do campo.
+`);
+
+;
+T(1105,'pol=Política e vigilâncias=PNVS e campos de atuação.;;ntf=Notificação=Lista, prazos e sistemas.;;oco=Ocorrência e cadeia=Endemia, epidemia e transmissão.;;ind=Indicadores=Cálculo e interpretação.;;inv=Investigação e prevenção=Surto, rastreio e testes.',[['Questão comentada: ACE e vigilância epidemiológica','08ZUBGtzREk'],['Vigilância em saúde para agente de endemias','v5FZty_xNb4']],`
+A notificação pode ser feita na suspeita.|A notificação só é feita após confirmação.|ntf
+A incidência conta casos novos.|A incidência conta todos os casos.|ind
+Surto é aumento localizado.|Surto é sinônimo de pandemia.|oco
+A vigilância gera informação para ação.|A vigilância apenas arquiva dados.|pol
+A vacina é prevenção primária.|A vacina é prevenção terciária.|inv`,
+`## Política Nacional de Vigilância em Saúde
+Instituída pela **Resolução CNS 588/2018**. A vigilância em saúde é o processo contínuo e sistemático de coleta, consolidação, análise e disseminação de dados sobre eventos de saúde, para planejar e executar medidas de saúde pública. É **função essencial do SUS**, universal e transversal.
+| Vigilância | Foco |
+| epidemiológica | mudanças nos fatores que determinam doenças e agravos e medidas de controle |
+| sanitária | riscos de ambientes, produção, circulação de bens e serviços |
+| em saúde ambiental | mudanças no meio ambiente que afetam a saúde |
+| em saúde do trabalhador | agravos e riscos da população trabalhadora |
+**Princípios:** conhecimento do território, integralidade, descentralização com direção única, regionalização, equidade, universalidade, participação, cooperação intersetorial, direito à informação e organização sem duplicidade.
+**Análise de situação de saúde:** acompanhamento contínuo de indicadores para identificar prioridades. **Risco:** probabilidade de um evento causar dano. **Vulnerabilidade:** condições que dificultam absorver o impacto.
+## Notificação compulsória
+É a comunicação **obrigatória** à autoridade de saúde, feita por médicos, outros profissionais de saúde ou responsáveis por serviços **públicos e privados**, diante de **suspeita ou confirmação**. Qualquer cidadão pode comunicar.
+| Tipo | Prazo |
+| imediata | até 24 horas |
+| semanal | até 7 dias |
+| negativa | informa semanalmente que não houve casos |
+| Exemplos imediatos | Exemplos semanais |
+| raiva humana, febre maculosa, hantavirose, peste | tuberculose, hanseníase |
+| óbito por dengue | caso comum de dengue |
+| sarampo, cólera, botulismo | hepatites virais, leishmaniose |
+### Mudanças de 2026
+- **Portaria 11.211/2026:** incluiu **caxumba** e **Oropouche**, retirou a covid-19 como item separado (segue dentro da SRAG) e mudou nomes e prazos.
+- **Portaria 12.508/2026:** inclui a **brucelose humana**, de notificação semanal, e ajusta nomes. Vale a partir de **1º de janeiro de 2027**.
+= Atenção à data: prova de edital publicado antes de 2027 não cobra a brucelose como regra em vigor.
+## Sistemas de informação
+| Sistema | Registra |
+| SINAN | agravos de notificação |
+| SIM | óbitos, pela Declaração de Óbito |
+| SINASC | nascidos vivos, pela Declaração de Nascido Vivo |
+| SIH | internações |
+| SIA | atendimentos ambulatoriais |
+| GAL | exames dos laboratórios de saúde pública |
+## Como a doença ocorre
+| Termo | Sentido |
+| endemia | presença habitual, dentro do esperado |
+| epidemia | casos claramente acima do esperado |
+| surto | aumento localizado e delimitado |
+| pandemia | epidemia espalhada por vários continentes |
+| esporádico | casos raros e isolados |
+O **diagrama de controle** compara os casos atuais com a faixa esperada de anos anteriores. Passar do **limite superior** indica epidemia. A contagem é por **semana epidemiológica**, de domingo a sábado.
+### Cadeia de transmissão
+agente → reservatório → porta de saída → modo de transmissão → porta de entrada → suscetível. Romper **qualquer elo** interrompe a cadeia.
+| Período | Definição |
+| incubação | da infecção aos primeiros sintomas |
+| transmissibilidade | quando o infectado pode transmitir |
+## Indicadores
+| Indicador | Cálculo |
+| incidência | casos novos ÷ população exposta |
+| prevalência | casos existentes (novos e antigos) ÷ população |
+| mortalidade | óbitos ÷ população |
+| letalidade | óbitos pela doença ÷ doentes |
+| taxa de ataque | doentes ÷ expostos, em surto |
+| mortalidade infantil | óbitos de menores de 1 ano ÷ nascidos vivos × 1.000 |
+| mortalidade proporcional | óbitos por uma causa ÷ total de óbitos |
+A prevalência **sobe** com mais casos novos ou com maior duração; **cai** com cura rápida ou óbito.
+## Investigação de surto
+Confirmar o diagnóstico e a existência do surto, **definir caso**, buscar casos, descrever por **pessoa, tempo e lugar**, formular hipóteses, testar, controlar e comunicar. **As medidas de controle não esperam o fim da investigação.**
+| Classificação | Ideia |
+| suspeito | tem sinais compatíveis |
+| confirmado | por laboratório ou por vínculo clínico-epidemiológico |
+| descartado | não preenche os critérios |
+| Vigilância | Como obtém os dados |
+| passiva | espera as notificações chegarem |
+| ativa | vai procurar os casos |
+| sentinela | unidades escolhidas acompanham eventos específicos |
+## Prevenção
+| Nível | Exemplo |
+| primordial | evitar que o fator de risco se instale |
+| primária | vacina, saneamento, eliminar criadouro |
+| secundária | diagnóstico precoce e rastreamento |
+| terciária | reabilitação |
+| quaternária | evitar intervenção desnecessária |
+## Testes
+**Sensibilidade:** acerta quem **tem** a doença. **Especificidade:** acerta quem **não** tem. Para triagem, prefere-se alta sensibilidade; para confirmar, alta especificidade.`,'📊','VIGILÂNCIA E EPIDEMIOLOGIA','Informação para ação. Imediata em 24 horas, semanal em 7 dias.','🏛️|PNVS|588/2018','🚨|Notificar|24 h ou 7 dias','💻|Sistemas|SINAN e SIM','📈|Epidemia|acima do esperado','➗|Indicadores|novos x existentes','🔎|Surto|pessoa, tempo, lugar','🛡️|Prevenção|níveis','🧪|Testes|sensível e específico');
+DIFICIL(1105,`
+M|pol|G|A secretaria identifica que trabalhadores de uma fábrica de baterias apresentam níveis elevados de chumbo e que o solo vizinho está contaminado. As vigilâncias diretamente envolvidas são:|do trabalhador e em saúde ambiental|sanitária de alimentos e nutricional|epidemiológica de imunopreveníveis e sanitária|do trabalhador e farmacológica|ambiental e de portos e fronteiras|Dois campos: trabalhador e entorno.
+M|pol|F|Segundo a PNVS, a ação voltada a eliminar ou prevenir riscos ligados à produção e circulação de bens e à prestação de serviços é a vigilância:|sanitária|epidemiológica|em saúde ambiental|em saúde do trabalhador|sentinela|Definição do art. 6º.
+M|pol|V|Um gestor cria duas equipes que investigam o mesmo surto sem trocar informações. A conduta contraria sobretudo o princípio de:|organização sem duplicidade de meios|universalidade do acesso aos serviços|direito do cidadão à informação|participação da comunidade|hierarquia entre as três esferas|E a integração das vigilâncias.
+M|pol|C|A probabilidade de um evento adverso causar dano a uma população, em certo lugar e período, define:|risco|vulnerabilidade|endemia|letalidade|agravo|Distinto de vulnerabilidade.
+M|pol|G|O acompanhamento contínuo de indicadores para identificar problemas prioritários e orientar o planejamento chama-se:|análise de situação de saúde|investigação de surto|busca ativa de casos|controle social do sistema|auditoria assistencial|PNVS.
+C|pol|A Política Nacional de Vigilância em Saúde foi instituída por resolução do Conselho Nacional de Saúde em 2018.|1|Resolução 588.
+C|pol|A vigilância em saúde restringe-se às doenças transmissíveis, cabendo os agravos não transmissíveis apenas à assistência.|0|Abrange também os não transmissíveis.
+C|pol|A PNVS trata a vigilância como função essencial do SUS, de caráter universal e transversal.|1|Art. 2º.
+C|pol|A integração com a atenção primária é diretriz que busca aproximar vigilância e cuidado no território.|1|Art. 8º.
+C|pol|A vigilância ambiental ocupa-se exclusivamente da qualidade do ar em áreas industriais.|0|Abrange vários fatores do ambiente.
+C|pol|A PNVS reserva a participação da comunidade à assistência, excluindo-a do planejamento da vigilância.|0|Participação é princípio.
+C|pol|Vulnerabilidade refere-se a condições de pessoas e territórios que dificultam enfrentar os efeitos de um risco.|1|Definição.
+C|pol|O trabalhador informal está fora do alcance da vigilância em saúde do trabalhador.|0|Alcança toda a população trabalhadora.
+C|pol|As ações de laboratório de saúde pública integram a vigilância em saúde.|1|Art. 6º.
+C|pol|A produção de informação pela vigilância deve resultar em ação de saúde pública.|1|Informação para ação.
+M|ntf|F|Um laboratório privado identifica agravo de notificação imediata numa sexta-feira à noite. A obrigação é:|notificar em até 24 horas, mesmo sendo serviço privado|aguardar o médico assistente, único responsável legal|notificar na semana seguinte, junto com os demais|notificar apenas se o paciente for usuário do SUS|informar somente o paciente, por causa do sigilo|Vale para públicos e privados.
+M|ntf|G|Para um caso suspeito de sarampo, o momento correto de notificar é:|na suspeita, sem esperar o laboratório|após dois exames laboratoriais positivos|no encerramento do caso, com alta médica|quando surgir o segundo caso na família|no fechamento da semana epidemiológica|Imediata.
+M|ntf|V|Uma unidade sentinela não registrou nenhum caso na semana e envia essa informação. Trata-se de:|notificação negativa|notificação imediata|busca ativa de casos|subnotificação do agravo|encerramento de surto|Mostra que o sistema está atento.
+M|ntf|C|A Portaria GM/MS nº 12.508/2026 incluiu na lista nacional a:|brucelose humana, de notificação semanal|caxumba, de notificação imediata apenas|febre do Oropouche, de notificação negativa|toxoplasmose adquirida, imediata em 24 horas|leptospirose, de notificação somente mensal|Vigora em 2027.
+M|ntf|G|Sobre a vigência da inclusão da brucelose pela Portaria nº 12.508, publicada em novembro de 2026:|passa a valer em 1º de janeiro de 2027|vale desde a data de assinatura do ato|retroage a janeiro de 2026 para os casos|depende de lei municipal em cada cidade|só valerá após resolução do conselho local|Art. 4º.
+M|ntf|F|Um agente identifica na visita um morador com febre e suspeita de agravo notificável. A conduta adequada é:|encaminhar à unidade e comunicar a equipe de saúde|coletar sangue no local e enviar ao laboratório|prescrever antitérmico e reavaliar em uma semana|aguardar o próximo ciclo para confirmar a suspeita|registrar no boletim entomológico e encerrar|O ACE identifica e encaminha.
+M|ntf|V|Para calcular a mortalidade infantil com dados nacionais, combinam-se:|SIM e SINASC|SINAN e SIH|SIA e SIM|GAL e SINASC|SIH e SIA|Óbitos e nascidos vivos.
+M|ntf|C|O resultado de um exame feito em laboratório central de saúde pública é gerenciado no:|GAL|SIA|SINASC|SIM|SIOPS|Gerenciador de Ambiente Laboratorial.
+C|ntf|A notificação compulsória alcança profissionais de saúde e responsáveis por serviços públicos e privados.|1|Obrigação legal.
+C|ntf|A notificação imediata deve ser feita em até 7 dias a partir do conhecimento do caso.|0|Até 24 horas.
+C|ntf|Um cidadão sem formação em saúde está impedido de comunicar um caso suspeito à autoridade sanitária.|0|Pode comunicar.
+C|ntf|O óbito por dengue é de notificação imediata, ao passo que o caso comum segue a notificação semanal.|1|Gravidade muda o prazo.
+C|ntf|A febre maculosa e a hantavirose estão entre os agravos de notificação imediata.|1|Alta letalidade.
+C|ntf|A Portaria nº 11.211/2026 incluiu a caxumba e a febre do Oropouche na lista nacional.|1|Maio de 2026.
+C|ntf|A identidade do paciente notificado pode ser divulgada à imprensa quando o agravo for de notificação imediata.|0|Há sigilo.
+C|ntf|O SINAN é alimentado pela notificação e pela investigação dos agravos.|1|Sistema próprio.
+C|ntf|O SIM tem como documento de entrada a Declaração de Nascido Vivo.|0|É a Declaração de Óbito.
+C|ntf|A subnotificação faz o número de casos registrados ficar abaixo do real e prejudica as decisões.|1|Efeito direto.
+C|ntf|Estados e municípios podem acrescentar à lista agravos de interesse local, sem retirar os nacionais.|1|Lista complementar.
+C|ntf|A ausência de notificações em um município comprova que não há circulação da doença.|0|Pode haver falha do sistema.
+M|oco|G|Durante dez anos, um município registrou cerca de 40 casos mensais de uma doença. Neste mês foram 41. A situação caracteriza:|endemia|epidemia|surto|pandemia|caso esporádico|Dentro do esperado.
+M|oco|F|Uma doença eliminada há 20 anos reaparece com dois casos autóctones em uma cidade. O evento pode ser considerado epidemia porque:|o número supera o esperado, que era zero|dois casos definem epidemia em qualquer doença|toda doença eliminada causa pandemia ao voltar|houve casos em mais de um continente ao ano|a letalidade é o critério que define epidemia|Critério é o excesso sobre o esperado.
+M|oco|V|No diagrama de controle, a epidemia é sinalizada quando a incidência:|ultrapassa o limite superior da faixa esperada|fica abaixo da média dos anos anteriores|iguala o limite inferior da faixa esperada|coincide com a linha média em uma semana|cai por três semanas epidemiológicas seguidas|Limite superior.
+M|oco|C|Eliminar os criadouros do Aedes para conter a dengue atua sobre qual elo da cadeia?|modo de transmissão, pelo vetor|porta de saída do ser humano doente|período de incubação intrínseco|imunidade individual do suscetível|agente etiológico no laboratório|Reduz o vetor.
+M|oco|G|O intervalo entre a infecção de uma pessoa e o aparecimento dos primeiros sintomas é o período de:|incubação|transmissibilidade|latência do reservatório|convalescença|incubação extrínseca|Intrínseco.
+M|oco|F|Trinta convidados de um casamento adoecem após o jantar, sem casos no restante da cidade. O evento é:|surto|endemia|pandemia|tendência secular|variação sazonal|Delimitado em tempo e lugar.
+C|oco|Uma doença pode ser endêmica em uma região e causar epidemia na mesma região em determinado período.|1|Excede o esperado.
+C|oco|Para haver epidemia é necessário um número de casos muito grande, independentemente do padrão anterior.|0|Depende do esperado.
+C|oco|Pandemia se define pela alta letalidade, ainda que os casos fiquem restritos a um país.|0|Define-se pela disseminação.
+C|oco|A semana epidemiológica começa no domingo e termina no sábado.|1|Padrão usado.
+C|oco|Uma pessoa sem sintomas pode transmitir um agente e participar da cadeia de transmissão.|1|Portador assintomático.
+C|oco|Interromper a cadeia exige atuar necessariamente sobre todos os seus elos ao mesmo tempo.|0|Romper um elo já interrompe.
+C|oco|Caso autóctone é aquele adquirido no próprio local de residência ou notificação.|1|Oposto de importado.
+C|oco|A sazonalidade descreve variações que se repetem em certas épocas do ano.|1|Ex.: chuvas e dengue.
+C|oco|O período de transmissibilidade sempre começa somente após o surgimento dos sintomas.|0|Pode começar antes.
+C|oco|Surto e epidemia compartilham a ideia de excesso de casos, diferindo sobretudo na abrangência.|1|Surto é delimitado.
+C|oco|Um caso importado comprova a existência de transmissão local da doença.|0|Infecção ocorreu fora.
+C|oco|A tendência secular refere-se ao comportamento de uma doença ao longo de muitos anos.|1|Longo prazo.
+C|oco|Reservatório e vetor são termos equivalentes na cadeia de transmissão.|0|Papéis diferentes.
+C|oco|A imunidade de grande parte da população reduz a chance de o agente encontrar suscetíveis.|1|Imunidade coletiva.
+M|ind|G|Em 20.000 habitantes, 80 já tinham a doença em janeiro. No ano surgiram 120 casos novos. A incidência sobre a população em risco foi de aproximadamente:|6,0 por 1.000|10,0 por 1.000|4,0 por 1.000|0,6 por 1.000|12,0 por 1.000|120/19.920 x 1.000.
+M|ind|F|Em um surto, 60 dos 150 participantes de um almoço adoeceram. A taxa de ataque foi de:|40%|60%|25%|90%|150%|60/150.
+M|ind|V|Um município teve 2.000 nascidos vivos e 30 óbitos de menores de um ano. O coeficiente de mortalidade infantil é:|15 por 1.000|30 por 1.000|1,5 por 1.000|66 por 1.000|150 por 1.000|30/2.000 x 1.000.
+M|ind|C|De 500 óbitos em um ano, 125 foram por doenças do aparelho circulatório. O valor de 25% corresponde à:|mortalidade proporcional|letalidade da doença|taxa de ataque secundário|incidência acumulada|prevalência pontual|Óbitos por causa sobre total.
+M|ind|G|Um novo medicamento reduz as mortes, mas não cura uma doença crônica de incidência estável. Espera-se:|aumento da prevalência|queda da prevalência|queda da incidência|aumento da letalidade|prevalência inalterada|Maior duração.
+M|ind|F|Entre 200 doentes, 10 morreram, numa cidade de 100.000 habitantes. A letalidade e a mortalidade são:|5% e 10 por 100.000|10% e 5 por 100.000|5% e 200 por 100.000|0,01% e 5% da população|20% e 10 por 100.000|10/200 e 10/100.000.
+C|ind|A letalidade expressa a gravidade da doença entre os que adoecem.|1|Óbitos sobre doentes.
+C|ind|A prevalência é o indicador de escolha para medir o risco de adoecer de novo caso em um período.|0|É a incidência.
+C|ind|Curas mais rápidas tendem a reduzir a prevalência, mantida a incidência.|1|Menor duração.
+C|ind|A mortalidade usa como denominador apenas as pessoas que adoeceram.|0|Usa a população.
+C|ind|A prevalência é útil para planejar recursos destinados a doenças crônicas.|1|Conta a carga existente.
+C|ind|Uma doença com letalidade alta tem, obrigatoriamente, mortalidade alta na população.|0|Se for rara, a mortalidade é baixa.
+C|ind|No cálculo da incidência, convém excluir do denominador quem já tem a doença e não pode adoecer de novo.|1|População em risco.
+C|ind|O coeficiente de mortalidade infantil tem como denominador a população total do município.|0|Nascidos vivos.
+C|ind|Indicadores permitem comparar lugares de tamanhos diferentes melhor do que números absolutos.|1|São relativos.
+C|ind|Um aumento de casos registrados pode decorrer de melhora na detecção, sem aumento real da doença.|1|Atenção ao viés.
+M|inv|G|Em um surto de diarreia, a equipe suspeita da água, mas ainda não tem o laudo. A conduta correta é:|adotar medidas de controle enquanto a investigação segue|esperar o laudo definitivo antes de qualquer ação|encerrar a investigação por falta de confirmação|divulgar a culpa do abastecimento à imprensa|notificar somente depois de o surto terminar|Controle não espera.
+M|inv|F|Um agente vai de casa em casa procurando pessoas com sintomas após a confirmação de um caso. Isso é:|busca ativa|vigilância passiva|rastreamento terciário|notificação negativa|vigilância sentinela|Vai atrás dos casos.
+M|inv|V|A descrição inicial de um surto deve organizar os casos por:|pessoa, tempo e lugar|renda, religião e partido|idade, peso e altura apenas|custo, leito e prontuário|agente, dose e tratamento|Epidemiologia descritiva.
+M|inv|C|Para triar uma população e perder o menor número possível de doentes, escolhe-se o teste com:|alta sensibilidade|alta especificidade|menor custo por exame|resultado mais demorado|baixa sensibilidade|Menos falsos negativos.
+M|inv|G|A instalação de telas, a vacinação, o teste do pezinho e a fisioterapia pós-AVC exemplificam prevenção primária nos itens:|telas e vacinação|vacinação e teste do pezinho|teste do pezinho e fisioterapia|telas e fisioterapia|somente a vacinação|Pezinho é secundária.
+C|inv|Definir o que será considerado caso é etapa necessária para contar e comparar os doentes em um surto.|1|Definição padronizada.
+C|inv|Um caso pode ser confirmado por vínculo clínico-epidemiológico, mesmo sem exame laboratorial próprio.|1|Critério previsto.
+C|inv|A vigilância passiva caracteriza-se pela procura sistemática de casos nos domicílios.|0|É a ativa.
+C|inv|Um teste muito específico gera poucos resultados falso-positivos.|1|Bom para confirmar.
+C|inv|O rastreamento de pessoas sem sintomas é medida de prevenção secundária.|1|Diagnóstico precoce.
+C|inv|A prevenção quaternária corresponde à reabilitação das sequelas de uma doença.|0|É evitar excesso de intervenção.
+C|inv|A vigilância sentinela exige que todos os serviços do país notifiquem cada caso atendido.|0|Usa unidades selecionadas.
+C|inv|Comunicar os resultados e as recomendações faz parte da investigação epidemiológica.|1|Etapa final.
+C|inv|A investigação de um surto só começa depois que o diagnóstico laboratorial de todos os casos estiver pronto.|0|Começa na suspeita.
+C|inv|A curva epidêmica, que mostra casos ao longo do tempo, ajuda a levantar hipóteses sobre a fonte.|1|Forma da curva.
+C|inv|Uma fonte comum e pontual tende a produzir aumento rápido de casos, seguido de queda.|1|Padrão típico.
+C|inv|Eliminar um criadouro antes de haver casos é ação de prevenção primária.|1|Evita a infecção.
+M|pol|F|Fiscais interditam um lote de repelente sem registro, vendido no comércio local. A ação pertence à vigilância:|sanitária|epidemiológica|em saúde ambiental|em saúde do trabalhador|nutricional|Controle de produtos.
+M|pol|V|Ao planejar o ano, a equipe dá mais ações ao bairro sem saneamento e com maior incidência. O princípio da PNVS mais diretamente aplicado é a:|equidade|universalidade|descentralização|direção única|publicidade|Mais para quem precisa mais.
+M|pol|G|Sobre a relação entre vigilância em saúde e Rede de Atenção, é diretriz da PNVS:|inserir ações de vigilância em todos os pontos de atenção|restringir a vigilância ao nível estadual de gestão|separar a vigilância das equipes de atenção primária|concentrar as ações somente nos hospitais de referência|executar a vigilância apenas durante as emergências|Art. 8º.
+C|pol|A comunicação de risco à população integra as estratégias previstas para a vigilância em saúde.|1|Art. 9º.
+C|pol|A resposta a emergências em saúde pública está fora do escopo da PNVS, por ser atribuição exclusiva da defesa civil.|0|É diretriz da política.
+M|ind|C|Em 10.000 pessoas, há 300 doentes numa data, dos quais 60 adoeceram naquele ano. A prevalência nessa data é de:|30 por 1.000|6 por 1.000|24 por 1.000|36 por 1.000|3 por 1.000|300/10.000.
+M|ind|G|Em um surto, o primeiro caso gerou contato com 25 suscetíveis, e 5 adoeceram. A taxa de ataque secundário é:|20%|25%|5%|4%|80%|5/25.
+C|ind|Em uma doença de curta duração, incidência e prevalência anuais podem diferir porque os casos curados deixam de ser prevalentes.|1|Duração curta.
+C|ind|Duas cidades com o mesmo número absoluto de casos têm, necessariamente, a mesma incidência.|0|Depende da população.
+M|inv|F|Um exame é positivo em 90 de 100 doentes e negativo em 80 de 100 sadios. Sensibilidade e especificidade são:|90% e 80%|80% e 90%|90% e 20%|10% e 80%|85% e 85%|Doentes e sadios separados.
+M|inv|V|A sequência que respeita a lógica de uma investigação de surto é:|confirmar o surto, definir caso, descrever e testar hipóteses|testar hipóteses, definir caso, confirmar o surto e descrever|publicar o relatório, buscar casos e confirmar o diagnóstico|descrever os casos, encerrar o surto e definir o que é caso|controlar, encerrar, confirmar o surto e criar hipóteses|O controle corre em paralelo.
+C|inv|A descrição dos casos por lugar pode incluir mapas que ajudam a localizar a fonte provável.|1|Distribuição espacial.
 `);
 
 ;

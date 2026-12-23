@@ -15482,3 +15482,235 @@ M|conc|F|A reescrita com oração reduzida que mantém o sentido de “Embora te
 M|expl|V|A pontuação e o conectivo indicam explicação em:|Feche a janela, que o vento está forte.|Fechou a janela porque o vento estava forte.|Fechou a janela quando o vento aumentou.|Fechou a janela para que o vento não entrasse.|O vento era tal que fecharam a janela.|Após ordem.
 M|adver|G|Assinale a opção cujas orações são coordenadas assindéticas.|Cheguei, vi o quadro, saí calado.|Cheguei e vi o quadro na parede.|Cheguei, mas não vi o quadro.|Cheguei porque queria ver o quadro.|Cheguei quando tiraram o quadro.|Sem conjunção.
 `);
+
+;
+NOVO(10,`
+C|voc|Em “Candidato, leia o enunciado”, a vírgula isola o vocativo e sua retirada tornaria a frase incorreta.|1|Vocativo sempre isolado.
+C|voc|Em “Espero, meus amigos que todos venham”, o vocativo está corretamente pontuado.|0|Falta a segunda vírgula.
+C|voc|Em “Venha cá, Pedro” e “Venha cá Pedro”, ambas as pontuações atendem à norma.|0|Só a primeira.
+C|apos|Em “Brasília, capital do país, fica no Planalto Central”, o aposto pode ser isolado também por travessões.|1|Equivalentes.
+C|apos|Em “O poeta Patativa do Assaré nasceu no Cariri”, faltam vírgulas para isolar o nome próprio.|0|Aposto especificativo não se isola.
+C|apos|Os dois-pontos podem anunciar um aposto explicativo ou enumerativo.|1|Uso normativo.
+C|adv|Em “Ontem cheguei cedo”, a ausência de vírgula após “Ontem” é aceitável.|1|Adjunto curto: facultativa.
+C|adv|Em “Depois de várias horas de intenso debate na comissão o projeto foi aprovado”, a vírgula após “comissão” é recomendada.|1|Adjunto longo anteposto.
+C|adv|Em “O gestor assinou, ontem o contrato”, a vírgula está corretamente empregada.|0|Separa verbo do objeto; ou duas ou nenhuma.
+C|adv|A vírgula é obrigatória com qualquer adjunto adverbial deslocado, ainda que de uma só palavra.|0|Curto: facultativa.
+C|enum|Em “Comprou canetas, papéis, e pastas”, a vírgula antes de “e” é recomendada na enumeração simples.|0|Não se usa.
+C|enum|O ponto e vírgula pode separar itens de enumeração em textos legais.|1|Incisos.
+C|enum|Em “Os candidatos, chegaram cedo”, a vírgula separa indevidamente sujeito e verbo.|1|Erro.
+C|enum|A norma admite vírgula entre o verbo e seu objeto direto na ordem direta.|0|Não se separa.
+C|adver|Em “Choveu muito; o rio, porém, não transbordou”, a pontuação está correta.|1|Adversativa deslocada.
+C|adver|A conjunção “mas” no início da oração adversativa deve ser seguida obrigatoriamente de vírgula.|0|A vírgula vem antes.
+C|adver|Em “Estudou e, contudo, não passou”, as vírgulas isolam corretamente o conectivo.|1|Deslocado.
+C|adj|Em “Os rios, que são poluídos, devem ser recuperados”, afirma-se que todos os rios citados são poluídos.|1|Explicativa.
+C|adj|Em “Os rios que são poluídos devem ser recuperados”, afirma-se que todos os rios são poluídos.|0|Restritiva.
+C|adj|Pode-se colocar apenas uma vírgula no fim de uma oração adjetiva restritiva longa sem qualquer infração à norma tradicional.|0|A norma não recomenda separar sujeito e verbo.
+C|corr|Expressões como “isto é” e “ou seja” vêm, em regra, entre vírgulas.|1|Explicativas.
+C|corr|Em “Ele saiu, aliás fugiu”, falta a vírgula após “aliás”.|1|Retificativa isolada.
+C|elip|Em “Ela prefere o campo; ele, a praia”, a vírgula indica a omissão do verbo.|1|Zeugma.
+C|elip|Em “Na sala, dois fiscais”, a vírgula pode marcar a elipse do verbo haver.|1|Elipse.
+C|orad|Em “Quando o sinal tocar, entreguem as provas”, a vírgula é exigida pela anteposição da oração adverbial.|1|Antecipada.
+C|orad|Em “Entreguem as provas quando o sinal tocar”, é obrigatória a vírgula antes de “quando”.|0|Ordem direta: facultativa.
+C|orad|Oração reduzida anteposta, como em “Encerrada a sessão, saímos”, separa-se por vírgula.|1|Regra.
+C|orad|Em “Espero, que venham todos”, a vírgula está correta por separar duas orações.|0|Não se separa a substantiva.
+C|adj|O travessão duplo pode substituir as vírgulas de uma intercalação, dando-lhe maior destaque.|1|Uso estilístico.
+C|enum|Em “Não veio, nem avisou”, a vírgula antes de “nem” é sempre considerada erro.|0|Admitida com valor enfático.
+C|adver|Antes de “e” que liga orações de sujeitos diferentes, a vírgula é admitida.|1|Sujeitos distintos.
+C|corr|As aspas podem indicar estrangeirismo, ironia ou citação.|1|Funções.
+C|apos|As reticências podem indicar interrupção ou hesitação na fala.|1|Uso.
+C|elip|O ponto e vírgula separa orações coordenadas que já tenham vírgulas internas.|1|Organização.
+C|voc|Em “Senhor diretor, os autos chegaram”, o termo isolado é aposto.|0|Vocativo.
+M|orad|G|Assinale a frase pontuada corretamente.|Se houver recurso, o prazo será suspenso.|Se houver, recurso o prazo será suspenso.|Se houver recurso o prazo, será suspenso.|O prazo, será suspenso, se houver recurso.|O prazo será, suspenso se houver recurso.|Condicional anteposta.
+M|adj|F|A supressão das vírgulas altera o sentido em:|Os alunos, que estudaram, passaram.|Ontem, os alunos fizeram a prova.|Os alunos, porém, saíram cedo.|Alunos, leiam com atenção o texto.|Na sala, os alunos aguardavam.|Explicativa vira restritiva.
+M|adv|V|Há erro de pontuação em:|A banca divulgou, o gabarito ontem.|Ontem, a banca divulgou o gabarito.|A banca, ontem, divulgou o gabarito.|A banca divulgou ontem o gabarito.|A banca divulgou o gabarito, ontem.|Separa verbo do objeto.
+M|corr|G|Os dois-pontos foram usados para introduzir uma explicação em:|Não fui: estava doente.|Disse o juiz: “Silêncio”.|Trouxe: caneta e lápis.|Atenção: piso molhado.|Prezado senhor: segue o laudo.|Causa da ausência.
+M|elip|F|Assinale a frase em que a vírgula marca verbo subentendido.|Eu pedi café; meu colega, suco.|Eu pedi café, mas não veio.|Ontem, pedi café sem açúcar.|Pedi café, suco e água gelada.|Garçom, traga-me um café.|Zeugma.
+M|enum|R|O ponto e vírgula está bem empregado em:|O norte pede chuva; o sul, estiagem.|O norte; pede chuva ao céu.|Disse que; viria cedo hoje.|Comprou; dois livros e um caderno.|Se chover; não iremos à praia.|Coordenadas com elipse.
+M|adver|V|A reescrita corretamente pontuada de “Ele é competente porém é lento” é:|Ele é competente, porém é lento.|Ele é competente porém, é lento.|Ele, é competente porém é lento.|Ele é, competente porém é lento.|Ele é competente porém é, lento.|Vírgula antes.
+M|apos|G|Assinale o uso correto dos travessões.|O edital — enfim publicado — traz mudanças.|O edital — enfim publicado, traz mudanças.|O — edital enfim publicado — traz mudanças.|O edital enfim — publicado traz — mudanças.|O edital — enfim publicado traz — mudanças.|Intercalação.
+M|adj|F|Em “Visitei minha irmã que mora em Sobral”, a ausência de vírgula sugere que o falante:|tem mais de uma irmã|tem apenas uma irmã|mora também em Sobral|não visitou a irmã|fala com a própria irmã|Restritiva.
+M|orad|R|A vírgula é facultativa em:|Saímos quando a chuva passou.|Quando a chuva passou de vez para todos, saímos.|Pedro, saímos quando a chuva passou.|Saímos, Pedro, quando a chuva passou.|Saímos, ou seja, fomos embora.|Adverbial posposta.
+C|voc|Em “Ó céus que desgraça!”, falta vírgula após o vocativo.|1|Ó céus, que desgraça.
+C|apos|Em “Só queria isto, paz”, o aposto poderia vir após dois-pontos.|1|Equivalente.
+C|apos|Em “A Rua do Ouvidor é famosa”, deveria haver vírgula antes de “do Ouvidor”.|0|Especificativo.
+C|adv|Em “Em 2025, o órgão abriu vagas”, a vírgula após o adjunto curto pode ser omitida.|1|Facultativa.
+C|adv|Em “O relator, por cautela, adiou o voto”, a retirada de apenas uma das vírgulas mantém a correção.|0|Ou as duas ou nenhuma.
+C|enum|Entre sujeito longo e verbo, a norma admite vírgula para marcar a pausa da fala.|0|Não admite.
+C|adver|Em “Não é caro, mas sim barato”, a vírgula antes de “mas” está correta.|1|Adversativa.
+C|adj|Em “O Sol, que é uma estrela, aquece a Terra”, as vírgulas são necessárias.|1|Informação sobre ser único.
+C|adj|Em “O homem que mente perde a confiança”, caberiam vírgulas sem alteração do sentido.|0|Passaria a todo homem.
+C|corr|Em “Trouxeram os documentos, por exemplo, a certidão”, a expressão explicativa está isolada.|1|Entre vírgulas.
+C|elip|Em “Uns querem férias; outros, aumento”, a vírgula é indevida.|0|Marca o verbo omitido.
+C|orad|Em “Se possível responda hoje”, a norma recomenda vírgula após “possível”.|1|Oração reduzida anteposta.
+C|enum|O uso de “etc.” após a conjunção “e” é recomendado.|0|Etc. já inclui “e”.
+C|adver|Em “Queria ir, no entanto, não pôde”, há ambiguidade possível quanto a quem a adversativa se liga, e o ponto e vírgula ajudaria.|1|“Queria ir; no entanto, não pôde”.
+C|orad|Orações adverbiais deslocadas para o meio do período são isoladas por vírgulas.|1|Intercaladas.
+M|adv|G|Assinale a alternativa corretamente pontuada.|O fiscal, sem avisar ninguém, deixou a sala.|O fiscal sem avisar ninguém, deixou a sala.|O fiscal, sem avisar ninguém deixou a sala.|O fiscal sem avisar, ninguém deixou a sala sua.|O, fiscal sem avisar ninguém deixou a sala.|Intercalação.
+M|enum|F|Há vírgula separando indevidamente termos ligados em:|Os servidores aprovados, assinaram o termo.|Aprovados, os servidores assinaram o termo.|Os servidores, aprovados, assinaram o termo.|Os servidores assinaram, felizes, o termo.|Hoje, os servidores assinaram o termo.|Sujeito x verbo.
+M|apos|R|Os dois-pontos podem ser substituídos por uma conjunção explicativa em:|Não sairemos: está chovendo muito.|Comprei três itens: pão, leite e café.|O chefe disse: “Voltem amanhã”.|Só há um caminho: o estudo.|Atenção: não toque nos fios.|= porque está chovendo.
+M|adj|V|Assinale a frase em que as vírgulas são exigidas.|Fortaleza que é a capital do Ceará tem praias.|A cidade que visitei ontem tem praias belas.|O servidor que falta sem motivo é punido.|As provas que corrigi já foram entregues.|O livro de que falei está na estante.|Explicativa: nome único.
+M|corr|F|Há expressão retificativa isolada em:|O prazo é de dez, ou melhor, quinze dias.|O prazo é de dez dias, ministro.|O prazo, de dez dias, venceu.|Passados dez dias, o prazo venceu.|O prazo de dez dias venceu ontem.|Ou melhor.
+M|elip|R|Há zeugma marcado por vírgula em:|Meu irmão estuda Direito; eu, Medicina.|Meu irmão, o mais velho, estuda Direito.|Meu irmão, estude mais um pouco.|Meu irmão estuda, mas não passa.|Meu irmão, porém, estuda Direito.|Omite “estudo”.
+M|voc|G|Assinale a alternativa em que o termo isolado é vocativo, e não aposto.|Doutor, o laudo chegou.|O perito, doutor em química, chegou.|Silva, o perito, assinou o laudo.|O laudo, peça central, sumiu.|Ele só quer isto, sossego.|Chamamento.
+C|apos|Em “O resto, móveis e papéis, foi descartado”, as vírgulas isolam um aposto explicativo de “O resto”.|1|Explica o termo.
+C|adv|Em “Os candidatos, naquele dia, estavam nervosos”, as vírgulas são facultativas, desde que usadas ou suprimidas em par.|1|Adjunto curto.
+C|corr|Em “O réu, ou melhor o acusado, depôs”, a pontuação está completa.|0|Falta vírgula após “ou melhor”.
+`);
+
+;
+NOVO(11,`
+C|suj|Em “Chegou o diretor e os assessores”, a concordância no singular é admitida por o sujeito composto vir depois do verbo.|1|Atrativa.
+C|suj|Em “O preço dos combustíveis subiram”, a concordância está correta.|0|Núcleo: preço.
+C|suj|Em “Eu e tu faremos o relatório”, o verbo vai para a primeira pessoa do plural.|1|Prevalência.
+C|suj|Em “Nem um nem outro candidato compareceu”, o singular é aceito.|1|Exclusão.
+C|imp|Em “Devem haver soluções”, a locução está de acordo com a norma.|0|Deve haver.
+C|imp|Em “Fazem cinco anos que me formei”, o verbo está corretamente flexionado.|0|Faz.
+C|imp|Em “Podem existir falhas”, o auxiliar no plural está correto.|1|Existir é pessoal.
+C|imp|Em “Houveram muitos protestos”, a forma é aceita na língua formal.|0|Houve.
+C|se|Em “Alugam-se apartamentos”, o verbo concorda com o sujeito paciente.|1|Passiva sintética.
+C|se|Em “Precisam-se de motoristas”, a concordância está correta.|0|Precisa-se.
+C|se|Em “Não se podem ignorar esses dados”, a concordância está correta.|1|Esses dados podem ser ignorados.
+C|se|Em “Assistiram-se aos jogos com atenção”, a forma é correta.|0|Assistiu-se aos jogos.
+C|esp|Em “Mais de um servidor se inscreveu”, o singular está correto.|1|Regra.
+C|esp|Em “Mais de um deputado se agrediram”, o plural se justifica pela reciprocidade.|1|Reciprocidade.
+C|esp|Em “Fui eu que fiz o parecer”, o verbo concorda com o antecedente “eu”.|1|Que.
+C|esp|Em “Fui eu quem fiz” e “Fui eu quem fez”, ambas as concordâncias são registradas.|1|Quem: 3ª pessoa preferida.
+C|esp|Em “1% dos eleitores faltaram”, o plural é aceito por concordar com o especificador.|1|Porcentagem.
+C|esp|Em “Os Estados Unidos anunciou a medida”, a concordância está correta.|0|Anunciaram, com artigo plural.
+C|esp|Em “Vossa Excelência estais enganado”, a concordância está correta.|0|Está.
+C|esp|Em “A maioria dos presentes aprovou” e “aprovaram”, as duas formas são aceitas.|1|Partitivo.
+C|nom|Em “Seguem anexo as certidões”, a concordância está correta.|0|Anexas.
+C|nom|Em “É necessária paciência”, sem artigo, o adjetivo deveria ficar no masculino para atender à regra usual.|1|É necessário paciência.
+C|nom|Em “Comprou camisa e calça escuras”, o adjetivo no plural refere-se aos dois nomes.|1|Concordância total.
+C|nom|Em “As próprias interessadas assinaram”, a concordância está correta.|1|Próprio varia.
+C|nom|Em “Ela estava meia nervosa”, o emprego está de acordo com a norma.|0|Meio.
+C|inv|Em “Os vigias estão alerta”, a forma invariável está correta na tradição gramatical.|1|Advérbio.
+C|inv|Em “Havia menas vagas”, “menas” é o feminino de “menos”.|0|Menos é invariável.
+C|inv|Em “Muito obrigada, disse ela”, a flexão está correta.|1|Concorda com quem fala.
+C|inv|Em “Os documentos custaram caros”, a concordância está correta.|0|Advérbio: caro.
+C|inv|Em “Elas moram só” e “Elas moram sós”, o sentido é necessariamente o mesmo.|0|Só (somente) x sós (sozinhas).
+C|inv|Em “Bastantes pessoas reclamaram”, a flexão de “bastante” é correta.|1|Pronome.
+C|se|Em “Trata-se de questões complexas”, o singular é obrigatório.|1|VTI.
+C|suj|Em “Cada um dos servidores receberam o aviso”, a concordância está correta.|0|Recebeu.
+C|esp|Em “Qual de nós fará o relatório?”, o singular é obrigatório.|1|Qual no singular.
+C|esp|Em “Quais de nós faremos” e “Quais de nós farão”, ambas as formas são aceitas.|1|Plural interrogativo.
+C|imp|Em “Choveram elogios ao trabalho”, o plural está correto.|1|Sentido figurado.
+C|esp|Em “Deu duas horas no relógio da praça”, a concordância está correta, sendo “relógio” o sujeito.|0|“No relógio” é adjunto; deram.
+M|imp|G|Assinale a alternativa em que a concordância está correta.|Deve fazer dois meses que não há reuniões.|Devem fazer dois meses que não há reuniões.|Deve fazer dois meses que não hão reuniões.|Devem haver dois meses sem reuniões aqui.|Fazem dois meses que não houveram reuniões.|Impessoal contamina o auxiliar.
+M|se|F|Há erro de concordância em:|Consertam-se relógios e revisa-se canetas.|Vendem-se carros e aceitam-se propostas.|Precisa-se de vendedores experientes.|Obedece-se às normas internas.|Não se veem falhas no laudo.|Revisam-se canetas.
+M|suj|R|Assinale a frase com concordância correta.|A falta de recursos impede as obras.|A falta de recursos impedem as obras.|Os efeitos da crise preocupa o setor.|Existe, segundo os dados, várias falhas.|Sobrou, depois do evento, muitas pastas.|Núcleo: falta.
+M|nom|G|Assinale a alternativa correta.|É proibida a entrada de animais.|É proibido a entrada de animais.|São proibido entradas de animais.|É proibida entrada de animais.|É permitido a saída antecipada.|Com artigo, concorda.
+M|inv|F|A palavra “meio” está empregada corretamente em:|Ao meio-dia e meia, ela saiu meio chateada.|Ao meio-dia e meio, ela saiu meio chateada.|Ao meio-dia e meia, ela saiu meia chateada.|Tomou meio garrafa de água gelada.|Ficaram meios confusos com o aviso.|Meia (hora); advérbio invariável.
+M|esp|R|Complete: “Um dos que mais ___ foi o relator, pois ___ anos que ele não ___ faltar.”|trabalharam – faz – costuma|trabalharam – fazem – costuma|trabalhou – faz – costumam|trabalharam – faz – costumam|trabalhou – fazem – costuma|Um dos que: plural preferido.
+M|nom|V|Assinale a frase em que o adjetivo concorda corretamente.|Encontrei abertas a porta e a janela.|Encontrei abertos a porta e a janela.|Encontrei aberto a porta e a janela.|Encontrei abertas o portão e a janela.|Encontrei aberta o portão e a porta.|Predicativo anteposto: plural feminino.
+M|se|G|Na frase “Não se ___ os resultados sem que se ___ os métodos”, preenche-se com:|conhecem – conheçam|conhece – conheça|conhecem – conheça|conhece – conheçam|conhecem – conhecessem|Passivas.
+M|inv|R|Assinale a opção correta.|Elas mesmas enviaram anexas as planilhas.|Elas mesmo enviaram anexas as planilhas.|Elas mesmas enviaram anexo as planilhas.|Elas mesma enviaram anexa as planilhas.|Elas mesmas enviaram em anexas as planilhas.|Mesmo e anexo variam.
+M|imp|F|Há erro em:|Haviam anos que o sistema falhava.|Havia anos que o sistema falhava.|Fazia anos que o sistema falhava.|Existiam anos difíceis naquela época.|Passaram-se anos sem manutenção.|Impessoal.
+M|suj|V|O verbo pode ficar no singular ou no plural em:|Faltou ao ato o prefeito e o vice.|O prefeito e o vice faltaram ao ato.|Os vereadores faltaram ao ato ontem.|Faltaram ao ato todos os vereadores.|Há vereadores que faltaram ao ato.|Composto posposto.
+C|suj|Em “Os Lusíadas exalta o povo português”, o singular é aceito por se referir à obra.|1|Silepse com título.
+C|suj|Em “Pai e filho se abraçaram”, o plural é obrigatório em razão da reciprocidade.|1|Recíproco.
+C|suj|Em “Tudo eram flores”, a concordância com o predicativo é admitida.|1|Verbo ser.
+C|esp|Em “Hoje são 15 de março” e “Hoje é dia 15”, ambas as construções são corretas.|1|Datas.
+C|esp|Em “Daqui ao centro é três quilômetros”, a concordância está correta.|0|São.
+C|esp|Em “Quinze quilos é muito”, o singular está correto.|1|Expressão de quantidade.
+C|imp|Em “Vai para dez anos que não há concurso”, o verbo fica no singular.|1|Impessoal.
+C|imp|Em “Haja vista os dados”, a expressão admite “vista” invariável.|1|Consagrado.
+C|se|Em “Buscam-se por soluções”, a concordância está correta.|0|Busca-se por.
+C|nom|Em “Ela mesmo assinou”, a concordância está correta.|0|Mesma.
+C|nom|Em “Água é bom para a saúde”, o adjetivo no masculino está correto.|1|Sem artigo.
+C|inv|Em “Os soldados fizeram o possível para ficar quites”, a flexão de “quite” é correta.|1|Quite varia em número.
+C|inv|Em “Ela própria pagou a taxa e ficou quite”, há correção.|1|Própria e quite.
+C|esp|Em “Nós, o povo, queremos”, o verbo concorda com o sujeito “Nós”.|1|O aposto não interfere.
+C|suj|Em “Nem eu nem ela fomos”, o plural na primeira pessoa é correto.|1|Nem... nem.
+C|suj|Em “O diretor com os assessores visitaram a obra”, o plural é admitido.|1|Com = e.
+M|suj|G|Assinale a alternativa correta.|Fomos nós quem pagou a conta.|Fomos nós quem pagaram a conta.|Foi nós que pagou a conta.|Fomos nós que pagou a conta.|Fui eu que pagou a conta.|Quem: 3ª pessoa.
+M|nom|R|Assinale a frase correta.|Segue anexa a fotocópia solicitada.|Segue anexo a fotocópia solicitada.|Vão inclusos a certidão pedida.|Ela disse muito obrigado ao juiz.|As cópias vão anexo ao ofício.|Concorda.
+M|inv|V|“Só” é adjetivo, variável, em:|Os fiscais ficaram sós na sala.|Os fiscais só ficaram na sala.|Só os fiscais ficaram na sala.|Os fiscais ficaram só na sala.|Ficaram na sala só fiscais.|Sozinhos.
+M|se|G|A frase em que o verbo deve obrigatoriamente ficar no singular é:|Não se depende de favores.|Não se aceita propostas tardias.|Não se corrige erros antigos.|Não se publica os editais hoje.|Não se ouve as queixas do povo.|VTI: depender de.
+M|imp|R|Reescrevendo “Existem várias razões” com o verbo “haver”, tem-se:|Há várias razões.|Hão várias razões.|Haviam várias razões.|Há-de várias razões.|Haverão várias razões.|Impessoal.
+M|esp|V|Complete: “A multidão de torcedores ___ o estádio e, depois, todos ___ embora.”|invadiu – foram|invadiram – foi|invadiu – foi|invadiram – vai|invade – foi|Coletivo; “todos” plural.
+M|suj|F|Assinale a concordância inadequada.|Precisa ser revisto os contratos.|Precisam ser revistos os contratos.|É preciso revisar os contratos.|Os contratos precisam de revisão.|Há contratos a serem revistos.|Sujeito plural.
+C|imp|Em “Há de haver respostas”, o auxiliar fica no singular.|1|Haver impessoal.
+C|nom|Em “Ficou provado a culpa dos envolvidos”, a concordância está correta.|0|Provada.
+C|se|Em “Sabe-se que os prazos venceram”, o singular se justifica por o sujeito ser oracional.|1|Oração subjetiva.
+`);
+
+;
+NOVO(12,`
+C|vtd|Em “A decisão implicará em mais despesas”, a regência segue a norma tradicional.|0|Implicar (acarretar) é VTD.
+C|vtd|Em “O rapaz namora com a vizinha”, a preposição é recomendada pela norma tradicional.|0|Namorar é VTD.
+C|vtd|Em “Cumprimentei-o à saída”, o pronome está correto.|1|VTD.
+C|vtd|Em “Visitei-lhe no hospital”, a regência está correta.|0|Visitei-o.
+C|vtd|Em “O gestor estima os colaboradores”, o verbo é transitivo direto.|1|VTD.
+C|vti|Em “Assistimos ao julgamento”, o emprego da preposição é exigido no sentido de ver.|1|Assistir a.
+C|vti|Em “O médico assistiu o paciente”, a ausência de preposição é correta no sentido de prestar auxílio.|1|VTD.
+C|vti|Em “Aspirou o ar puro” e “Aspirou ao cargo”, o verbo tem o mesmo sentido.|0|Sorver x desejar.
+C|vti|Em “O fiscal visou o documento”, a regência é correta no sentido de dar visto.|1|VTD.
+C|vti|Em “A norma visa o bem comum”, a norma tradicional exige a preposição “a”.|1|Visar (ter em vista): a.
+C|vti|Em “O pedido foi obedecido”, a voz passiva é admitida apesar de “obedecer” ser transitivo indireto.|1|Exceção consagrada.
+C|vti|Em “A comissão procedeu o inquérito”, a regência está correta.|0|Procedeu ao.
+C|vti|Em “O argumento não procede”, o verbo é intransitivo.|1|Ter fundamento.
+C|prep|Em “O fato de que falei é grave”, a preposição decorre da regência de “falar”.|1|Falar de.
+C|prep|Em “Moro à rua das Flores”, a norma tradicional prefere “na rua”.|1|Morar em.
+C|prep|Em “Cheguei em Brasília ontem”, a regência atende à norma culta.|0|Cheguei a.
+C|prep|Em “Simpatizei-me com o novo chefe”, o uso do pronome é correto.|0|Simpatizar não é pronominal.
+C|prep|Em “Os valores em que acreditamos”, a regência está correta.|1|Acreditar em.
+C|duplo|Em “Prefiro estudar do que trabalhar”, a regência está correta.|0|Prefiro estudar a trabalhar.
+C|duplo|Em “Informei-lhe do resultado”, há dois objetos indiretos, o que a norma rejeita.|1|Informei-o do / informei-lhe o.
+C|duplo|Em “Paguei ao fornecedor” e “Paguei a fatura”, a regência está correta.|1|Pessoa com a; coisa direto.
+C|duplo|Em “Perdoei o devedor”, a norma tradicional recomenda “Perdoei ao devedor”.|1|Pessoa: indireto.
+C|duplo|Em “Avisei o chefe de que sairia”, a construção está correta.|1|Avisar alguém de.
+C|pron|Em “Esqueci do compromisso”, a regência segue a norma formal.|0|Esqueci o / esqueci-me do.
+C|pron|Em “Esqueceu-me o nome dele”, o sujeito é “o nome dele”.|1|Construção literária.
+C|pron|Em “Lembro-me que era tarde”, falta a preposição “de” segundo a norma.|1|Lembrar-se de.
+C|pron|Em “Ele se queixou do atendimento”, o verbo pronominal rege “de”.|1|Queixar-se de.
+C|nom|Em “Estava ansioso por notícias”, a regência nominal é correta.|1|Ansioso por.
+C|nom|Em “Tem aversão por injustiça” e “a injustiça”, ambas as preposições são registradas.|1|Aversão a / por.
+C|nom|Em “Ficou imune com a doença”, a regência está correta.|0|Imune a.
+C|nom|Em “É compatível a função”, a regência recomendada é “compatível com”.|1|Com.
+C|nom|Em “Residente à avenida”, a norma tradicional recomenda “na avenida”.|1|Residir em.
+C|vtd|Em “Convidei-lhe para a posse”, a regência está correta.|0|Convidei-o.
+C|vti|Em “Quero a meus pais”, o verbo “querer” tem o sentido de estimar.|1|VTI.
+C|vti|Em “Custou-me entender a lei”, a construção está de acordo com a norma.|1|Custar = ser difícil.
+C|duplo|Em “Agradeci o convite ao diretor”, há objeto direto e indireto.|1|VTDI.
+C|prep|Em “O cargo a que concorro”, o verbo “concorrer” admite a preposição “a”.|1|Concorrer a.
+C|nom|A expressão “em nível de” é recomendada no lugar de “a nível de”.|1|Uso formal.
+M|duplo|G|Assinale a frase com regência correta.|Informamos aos inscritos o local da prova.|Informamos aos inscritos do local da prova.|Informamos os inscritos o local da prova.|Informamos-lhes sobre o local da prova.|Informamos-nos aos inscritos o local.|Algo a alguém.
+M|vti|F|O verbo “assistir” significa “caber, pertencer” em:|Assiste ao servidor o direito de recorrer.|O servidor assistiu ao julgamento ontem.|O servidor assistiu o colega ferido.|O servidor assiste em Fortaleza há anos.|O servidor assistiu à aula pela tela.|Caber a.
+M|vtd|R|A preposição está empregada indevidamente em:|O atraso implicou em prejuízos.|O atraso resultou em prejuízos.|O atraso redundou em prejuízos.|O atraso levou a prejuízos.|O atraso contribuiu para prejuízos.|Implicar é direto.
+M|prep|V|Preencha: “O projeto ___ que me refiro e o autor ___ quem simpatizo foram premiados.”|a – com|de – com|a – de|que – por|em – a|Referir-se a; simpatizar com.
+M|pron|G|Assinale a alternativa correta.|Lembrei-me da data da posse.|Lembrei da data de me posse.|Lembrei-me a data da posse.|Esqueci-me a data da posse.|Esqueci da data da posse.|Pronominal + de.
+M|nom|F|A regência nominal está correta em:|O réu estava alheio aos debates.|O réu estava alheio com os debates.|O réu era apto em recorrer sozinho.|O réu ficou contíguo de sua cela.|O réu mostrou respeito sobre o juiz.|Alheio a.
+M|vti|R|Assinale a frase em que “visar” rege a preposição “a” segundo a norma tradicional.|O programa visa à redução de filas.|O gerente visou o cheque recebido.|O atirador visou o centro do alvo.|O fiscal visou todas as páginas.|O cônsul visou o passaporte.|Objetivar.
+M|duplo|V|Há erro de regência em:|Prefiro mais o turno da manhã.|Prefiro o turno da manhã.|Prefiro o dia à noite.|Prefiro estudar a descansar.|Prefiro isto àquilo.|Preferir já é comparativo.
+M|prep|G|A frase que respeita a norma culta é:|Fomos ao tribunal pela manhã.|Fomos no tribunal pela manhã.|Chegamos no tribunal cedo demais.|Levamos o caso em o juiz local.|Voltamos em casa antes da hora.|Ir a.
+M|vtd|F|Assinale a opção em que o pronome “lhe” está mal empregado.|Eu lhe abracei na chegada.|Eu lhe entreguei o laudo.|Eu lhe obedeci sem discutir.|Eu lhe paguei a diária.|Eu lhe disse a verdade.|Abraçar é VTD.
+M|nom|R|“Compatível”, “favorável” e “ansioso” regem, na ordem:|com – a – por|a – com – de|de – por – a|com – de – em|por – a – com|Regências.
+M|pron|V|Em “Os fatos de que me lembro”, a preposição aparece porque:|o verbo “lembrar-se” é pronominal e rege “de”|o substantivo “fatos” exige a preposição “de”|o pronome “que” não pode vir sem preposição|o verbo “lembrar” é sempre intransitivo|a oração é substantiva completiva nominal|Lembrar-se de.
+C|vtd|Em “O chefe chamou-o de incompetente” e “chamou-lhe incompetente”, ambas as regências são registradas.|1|Chamar admite as duas.
+C|vtd|Em “Amo a meus filhos”, a preposição torna o objeto indireto.|0|OD preposicionado.
+C|vti|Em “O povo aspira por justiça” e “aspira à justiça”, há registro de ambas.|1|Desejar.
+C|vti|Em “Ela respondeu ao questionário”, a regência está correta.|1|Responder a.
+C|vti|Em “Atenda o telefone” e “Atenda ao telefone”, ambas são aceitas.|1|Atender admite.
+C|prep|Em “Sentou-se na mesa para jantar”, a norma recomenda “à mesa”.|1|Junto de.
+C|prep|Em “Entrou e saiu da sala”, a construção é impecável quanto à regência.|0|Verbos de regências diferentes: entrou na sala e saiu dela.
+C|duplo|Em “Certifiquei-o da decisão”, a regência está correta.|1|Alguém de algo.
+C|pron|Em “Não me lembro o número”, a regência está de acordo com a norma formal.|0|Lembro do / não me lembra.
+C|pron|Em “Ele se esqueceu de avisar”, a preposição é necessária.|1|Pronominal.
+C|nom|Em “Está habituado com o barulho” e “habituado ao barulho”, ambas são registradas.|1|A ou com.
+C|nom|Em “Tenho dúvida sobre o prazo”, a preposição é admitida.|1|Sobre, acerca de, quanto a.
+C|nom|Em “O projeto é passível de críticas”, a regência é correta.|1|Passível de.
+C|vtd|Em “Ajudou-lhe a subir”, a norma recomenda “Ajudou-o a subir”.|1|VTD.
+C|vti|Em “Isso não lhe agrada”, a regência está correta.|1|Agradar a.
+C|duplo|Em “Pediu para que saíssem”, a norma tradicional recomenda essa forma no lugar de “pediu que”.|0|Pediu que.
+C|prep|Em “O prédio situa-se à Avenida Central”, a norma tradicional prefere “na Avenida”.|1|Situar-se em.
+C|nom|Em “Era curioso de saber” e “curioso por saber”, há registro de ambas.|1|De, por.
+M|duplo|G|Assinale a alternativa em que “pagar” está empregado corretamente.|Paguei aos fornecedores a última parcela.|Paguei os fornecedores a última parcela.|Paguei os fornecedores com atraso.|Paguei-os a parcela na sexta.|Paguei a parcela os fornecedores.|Pessoa: a.
+M|vti|F|Há erro de regência em:|O servidor visa uma promoção no cargo.|O servidor aspira a uma promoção.|O servidor almeja uma promoção.|O servidor deseja uma promoção.|O servidor assiste à reunião.|Visar a.
+M|vtd|R|Assinale a frase em que o pronome “o” está corretamente usado.|Convidaram-no para a solenidade.|Obedeceram-no sem discussão.|Perdoaram-no a dívida inteira.|Telefonaram-no ontem à noite.|Agradaram-no dar o parecer.|Convidar é VTD.
+M|prep|V|Complete: “A repartição ___ que fui e a rua ___ que moro ficam no Centro.”|a – em|em – em|a – a|de – em|para – a|Ir a; morar em.
+M|nom|G|Há erro de regência nominal em:|Estava desejoso com vencer o certame.|Estava apto a exercer a função.|Era favorável ao novo horário.|Tinha orgulho de sua equipe.|Ficou satisfeito com o laudo.|Desejoso de.
+M|pron|F|Assinale a frase correta segundo a norma culta.|Esqueci o recibo sobre a mesa.|Esqueci do recibo sobre a mesa.|Esqueci-me o recibo sobre a mesa.|Esqueceu-me do recibo na mesa.|Me esqueci o recibo na mesa.|Sem pronome, sem preposição.
+M|duplo|R|“Informar” está mal empregado em:|Informei-lhe de que sairia.|Informei-o de que sairia.|Informei-lhe que sairia.|Informei ao chefe que sairia.|Informei o chefe de que sairia.|Dois indiretos.
+M|vti|V|“Proceder” significa “originar-se” e rege “de” em:|O boato procede de fonte anônima.|A reclamação do autor não procede.|O juiz procedeu ao interrogatório.|Ele procede com muita cautela.|A banca procederá à correção.|Vir de.
+`);

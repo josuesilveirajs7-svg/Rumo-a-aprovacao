@@ -15250,3 +15250,235 @@ M|futp|R|“Até sexta, a comissão ___ o relatório”, no futuro do presente c
 M|psub|V|Assinale a alternativa em que o verbo “valer” está no presente do subjuntivo.|Espero que isso valha a pena.|Isso vale a pena.|Se isso valesse, faria.|Quando valer, avise.|Valerá o esforço feito.|Valha.
 M|perf|G|“Os fiscais ___ na reunião e ___ a proposta.” (intervir; propor, perfeito)|intervieram – propuseram|interviram – proporam|interviram – propuseram|intervieram – proporam|intervinham – propõem|Seguem vir e pôr.
 `);
+
+;
+NOVO(7,`
+C|pref|Em “desleal”, há derivação prefixal, pois “leal” existe como palavra autônoma.|1|Só prefixo.
+C|pref|“Anteontem” e “antebraço” apresentam o mesmo prefixo, com ideia de anterioridade ou posição à frente.|1|Ante-.
+C|pref|Em “importar” e “exportar”, os prefixos indicam movimentos de sentidos opostos.|1|Para dentro x para fora.
+C|pref|O prefixo de “imberbe” e o de “imergir” têm o mesmo sentido.|0|Negação x movimento para dentro.
+C|suf|Em “felizmente”, o sufixo “-mente” forma advérbio a partir de adjetivo.|1|Sufixo adverbial.
+C|suf|Em “boiada” e “facada”, o sufixo “-ada” tem o mesmo valor semântico.|0|Coleção x golpe.
+C|suf|Em “realizar”, o sufixo forma verbo a partir de adjetivo.|1|-izar.
+C|suf|“Pedreiro” é derivado sufixal, assim como “açucareiro”, ainda que o sufixo indique ideias diferentes.|1|Profissão x recipiente.
+C|psuf|“Infelizmente” é exemplo de derivação parassintética.|0|Existem “infeliz” e “felizmente”.
+C|psuf|Em “deslealdade”, há derivação prefixal e sufixal.|1|Há “desleal” e “lealdade”.
+C|paras|“Entardecer” e “enriquecer” são formados por parassíntese.|1|Sem “entarde” nem “tardecer”.
+C|paras|“Desigualdade” é formada por parassíntese.|0|Existem “desigual” e “igualdade”.
+C|paras|Em “esfarelar”, prefixo e sufixo se unem simultaneamente ao radical.|1|Farelo.
+C|paras|“Desalmado” pode ser analisado como parassintético, pois não existem “desalma” nem “almado” no uso corrente.|1|Análise escolar usual.
+C|regr|Em “o resgate dos reféns”, o substantivo deriva regressivamente do verbo “resgatar”.|1|Ação.
+C|regr|“Âncora” é derivado regressivo do verbo “ancorar”.|0|O concreto é primitivo: o verbo é derivado.
+C|regr|“Sarampo” e “choro” são formados por regressão.|0|Sarampo não vem de verbo; choro, sim.
+C|regr|O substantivo “atraso” provém de “atrasar” por derivação regressiva.|1|Deverbal.
+C|impr|Em “Recebi um não”, há mudança de classe sem alteração da forma.|1|Advérbio → substantivo.
+C|impr|Em “O relator é um burro”, a palavra destacada como “burro” exemplifica derivação imprópria.|0|Continua substantivo, em metáfora.
+C|impr|Em “Falou baixo”, o adjetivo foi empregado como advérbio.|1|Conversão.
+C|impr|Nomes próprios como “Pereira” e “Coelho” exemplificam derivação imprópria a partir de comuns.|1|Comum → próprio.
+C|just|Em “pontapé”, há composição por justaposição, sem perda fonética.|1|Ponta + pé.
+C|just|“Girassol” é composto por aglutinação, pois se acrescentou um “s”.|0|Justaposição: nada se perde.
+C|aglu|Em “embora”, há aglutinação de “em boa hora”.|1|Perda fonética.
+C|aglu|“Fidalgo” e “pernalta” são compostos por aglutinação.|1|Filho de algo; perna alta.
+C|aglu|“Vaivém” é formado por aglutinação.|0|Justaposição.
+C|hib|“Sociologia” é um hibridismo, por unir elemento latino a elemento grego.|1|Sócio + logia.
+C|hib|“Automóvel” reúne radical grego e radical latino.|1|Auto + móvel.
+C|hib|“Democracia” é exemplo de hibridismo.|0|Os dois elementos são gregos.
+C|abrev|“Pneu” e “quilo” são reduções de “pneumático” e “quilograma”.|1|Abreviação.
+C|abrev|“INSS” é exemplo de sigla, processo distinto da composição por aglutinação.|1|Siglagem.
+C|abrev|Palavras derivadas de siglas, como “celetista”, mostram que a sigla pode receber sufixo.|1|CLT + -ista.
+C|onom|O verbo “miar” tem origem onomatopaica.|1|Imita o gato.
+C|onom|“Zunzum” imita um som e pode funcionar como substantivo.|1|Onomatopeia.
+C|suf|Em “cafezal”, a letra “z” é consoante de ligação.|1|Café + z + al.
+C|suf|Em “chaleira”, o “l” é consoante de ligação entre radical e sufixo.|1|Chá + l + eira.
+C|regr|Em “a janta”, há derivação regressiva a partir de “jantar”.|1|Deverbal.
+C|impr|Em “Os bons vencem”, o adjetivo foi substantivado pelo artigo.|1|Imprópria.
+C|aglu|“Aguardente” é composta por justaposição.|0|Aglutinação: água + ardente.
+M|paras|G|Assinale a alternativa em que todas as palavras são parassintéticas.|amanhecer, embarcar, esfriar|infelizmente, amanhecer, empobrecer|deslealdade, anoitecer, rever|reler, engordar, felizmente|desigualdade, esquentar, inútil|Prefixo e sufixo simultâneos.
+M|regr|F|Há derivação regressiva em:|O combate durou horas.|O martelo sumiu da caixa.|A planta secou no vaso.|O perfume encheu a sala.|A telha caiu do telhado.|Combater → combate.
+M|impr|R|Assinale a frase em que há derivação imprópria.|O amanhã não nos pertence.|Amanhã sairá o resultado.|Amanheceu chovendo muito.|Deixe para amanhã cedo.|Depois de amanhã voltaremos.|Advérbio substantivado.
+M|pref|V|Assinale o par em que os prefixos têm sentidos equivalentes.|hipertensão – superlotação|hipoderme – hipertrofia|antebraço – antiaéreo|emigrar – imigrar|circunferência – transatlântico|Excesso/posição superior.
+M|hib|G|Assinale a palavra formada por hibridismo.|burocracia|filosofia|agricultura|cronômetro|aqueduto|Francês bureau + grego.
+M|just|F|O par formado, respectivamente, por justaposição e aglutinação é:|passatempo – planalto|planalto – passatempo|girassol – guarda-chuva|vinagre – couve-flor|embora – pontapé|Sem perda x com perda.
+M|psuf|R|Assinale a palavra formada por prefixação e sufixação, mas não por parassíntese.|reflorestamento|enlouquecer|anoitecer|esclarecer|abotoar|Há florestamento e reflorestar.
+M|suf|V|O sufixo indica ação ou resultado da ação em:|julgamento|boiada|livraria|beleza|dentista|-mento.
+M|abrev|G|Assinale a alternativa em que os processos são, respectivamente, abreviação e sigla.|foto – ONU|ONU – foto|moto – guarda-roupa|OVNI – pneu|cine – fidalgo|Redução x iniciais.
+M|onom|F|Há onomatopeia em:|O reco-reco animava a roda.|O guarda-roupa estalava.|O beija-flor voou cedo.|O passatempo acabou.|O pontapé foi violento.|Imita o som.
+M|aglu|R|Assinale a série formada apenas por aglutinação.|boquiaberto, vinagre, outrora|girassol, outrora, pernalta|passatempo, planalto, embora|couve-flor, fidalgo, aguardente|pontapé, vinagre, outrora|Perda de fonemas.
+M|suf|G|Em “Ele é um sabichão que adora um livreco”, os sufixos exprimem, respectivamente:|valor irônico e valor depreciativo|aumento físico e afeto sincero|profissão e coleção|ação e resultado|origem e posse|Grau com sentido afetivo.
+M|impr|V|Em “O réu é o tal”, o termo “tal” resulta de:|mudança de classe gramatical|acréscimo de sufixo|redução da palavra|união de radicais|prefixação negativa|Imprópria.
+M|pref|F|O prefixo tem sentido de negação em:|anormal|adjunto|admirar|aproximar|apor|a(n)- grego.
+M|paras|V|“Ensurdecer” é parassintética porque:|não existem “ensurdo” nem “surdecer”|possui apenas um sufixo verbal|resulta da união de dois radicais|é redução de outra palavra|provém de um substantivo por regressão|Teste da retirada.
+C|pref|Em “subaquático”, o prefixo indica posição superior.|0|Inferior: sob.
+C|pref|“Perímetro” e “periferia” trazem prefixo grego com ideia de em torno.|1|Peri-.
+C|suf|Os sufixos “-ez” e “-eza” formam substantivos abstratos a partir de adjetivos.|1|Altivez, beleza.
+C|suf|Em “chuvisco”, o sufixo exprime aumento.|0|Diminuição.
+C|paras|“Reabastecer” é parassintética, porque tem prefixo e sufixo.|0|Há “abastecer”.
+C|psuf|“Imperdoável” é parassintética.|0|Existe “perdoável”.
+C|regr|“Sustento”, em relação a “sustentar”, é exemplo de formação regressiva.|1|Deverbal.
+C|impr|Em “Um sim bastou”, ocorre derivação sufixal.|0|Imprópria.
+C|just|“Malmequer” e “guarda-noturno” são compostos por aglutinação.|0|Justaposição.
+C|aglu|“Planalto” se forma por justaposição, já que as duas palavras continuam reconhecíveis.|0|Perde-se o “o”: aglutinação.
+C|hib|“Televisão” combina elemento grego e latino.|1|Tele + visão.
+C|abrev|“Extra”, no lugar de “extraordinário”, é exemplo de redução.|1|Abreviação.
+C|onom|“Tilintar” é palavra de origem onomatopaica.|1|Som de metal.
+C|suf|Em “amável” e “lavável”, o sufixo indica possibilidade ou capacidade de receber a ação.|1|-vel.
+M|psuf|G|Assinale o par em que a primeira palavra é parassintética e a segunda não.|envelhecer – infelicidade|infelicidade – envelhecer|amanhecer – entristecer|reler – desleal|empalidecer – apodrecer|Existe “felicidade”.
+M|regr|V|Assinale a alternativa em que os dois substantivos são deverbais.|apelo, recuo|martelo, apelo|recuo, escova|alface, ataque|perfume, telefone|Apelar, recuar.
+M|suf|F|O sufixo tem valor aumentativo em:|casarão|coração|oração|porção|canção|Casa + r + ão.
+M|pref|R|Os prefixos de “sinfonia” e de “compor” têm em comum a ideia de:|reunião, simultaneidade|negação, privação|movimento para fora|posição inferior|repetição|Sin- e com-.
+M|impr|G|Há derivação imprópria em:|Os olhos dela são um porquê sem resposta.|Os olhos dela choraram a despedida.|O choro dela durou a noite inteira.|A despedida foi desconfortável.|O olhar entristecido comoveu.|Conjunção substantivada.
+`);
+
+;
+NOVO(8,`
+C|suj|Em “Choveram críticas ao edital”, o sujeito é “críticas”.|1|Sentido figurado: concorda.
+C|suj|Em “Faz três meses que não há sessão”, as duas orações têm sujeito indeterminado.|0|São sem sujeito.
+C|suj|Em “Precisa-se de fiscais”, o sujeito é “de fiscais”.|0|Indeterminado.
+C|suj|Em “Vendem-se terrenos”, “terrenos” é o sujeito paciente.|1|Passiva sintética.
+C|suj|Em “Nas ruas vazias, ecoava o som dos passos”, o sujeito está posposto.|1|O som dos passos.
+C|suj|Em “Disseram que o resultado sairá”, o sujeito da primeira oração é indeterminado.|1|3ª plural sem referente.
+C|od|Em “O fiscal viu o erro”, “o erro” pode ser sujeito na voz passiva.|1|OD.
+C|od|Em “Amar a Deus”, o termo “a Deus” é objeto indireto.|0|OD preposicionado.
+C|od|Em “Esse relatório, já o li”, há objeto direto pleonástico.|1|Retomado por “o”.
+C|oi|Em “Aspiro ao cargo”, “ao cargo” é objeto indireto.|1|VTI.
+C|oi|Em “Obedeceu-lhe prontamente”, “lhe” é objeto direto.|0|Indireto.
+C|pred|Em “Os candidatos saíram confiantes”, “confiantes” é predicativo do sujeito.|1|Predicado verbo-nominal.
+C|pred|Em “Acharam o parecer confuso”, “confuso” é adjunto adnominal.|0|Predicativo do objeto.
+C|pred|Em “A sala continua fechada”, o predicado é nominal.|1|Verbo de ligação.
+C|cn|Em “A invenção do rádio mudou o mundo”, “do rádio” é complemento nominal.|1|Paciente.
+C|cn|Em “A invenção do cientista foi útil”, “do cientista” é complemento nominal.|0|Agente: adjunto adnominal.
+C|cn|Em “Votou contrariamente ao projeto”, “ao projeto” completa um advérbio e é complemento nominal.|1|CN de advérbio.
+C|cn|Em “Temos necessidade de apoio”, “de apoio” é objeto indireto.|0|Completa nome: CN.
+C|adjn|Em “Comprei duas canetas azuis”, há dois adjuntos adnominais.|1|Duas e azuis.
+C|adjn|Termo preposicionado ligado a substantivo concreto é sempre adjunto adnominal.|1|CN pede abstrato.
+C|adv|Em “Morreu de fome”, “de fome” é adjunto adverbial de causa.|1|Causa.
+C|adv|Em “Saiu com o martelo e quebrou o vidro com o martelo”, admite-se noção de instrumento.|1|Instrumento.
+C|adv|Em “Ele está muito cansado”, “muito” é adjunto adnominal.|0|Adverbial de intensidade.
+C|agp|Em “A cidade estava cercada de montanhas”, “de montanhas” é agente da passiva.|1|Pratica a ação.
+C|agp|Em “A decisão foi tomada por unanimidade”, “por unanimidade” é agente da passiva.|0|Modo: não pratica a ação.
+C|agp|Na voz ativa correspondente, o agente da passiva torna-se sujeito.|1|Transposição.
+C|apos|Em “O senhor, Carlos, pode entrar”, “Carlos” pode ser vocativo ou aposto conforme o contexto.|1|Depende de a quem se fala.
+C|apos|Em “Só quero uma coisa: justiça”, “justiça” é aposto.|1|Explicativo.
+C|apos|Em “Livros, provas, anotações, tudo sumiu”, “tudo” é aposto resumidor.|1|Resume.
+C|apos|Em “A cidade de Fortaleza cresceu”, “de Fortaleza” é complemento nominal.|0|Aposto especificativo.
+C|voc|Em “Meu filho estuda muito”, “Meu filho” é vocativo.|0|Sujeito.
+C|voc|O vocativo não se liga sintaticamente a outro termo da oração.|1|Isolado.
+C|od|Em “Comeu do bolo”, há objeto direto preposicionado com valor partitivo.|1|Parte do bolo.
+C|oi|Em “Deu-me o livro”, “me” é objeto indireto e “o livro”, direto.|1|VTDI.
+C|suj|Em “É preciso estudar”, o sujeito é a oração “estudar”.|1|Oracional.
+C|pred|Em “Chamaram-no de herói”, “de herói” é predicativo do objeto.|1|Verbo chamar.
+C|cn|Em “O respeito aos idosos é dever”, “aos idosos” é complemento nominal.|1|Alvo.
+C|adjn|Em “O amor da pátria pelos filhos”, “da pátria” é adjunto adnominal.|1|Quem ama.
+M|suj|G|Assinale a oração sem sujeito.|Há de haver soluções para o caso.|Hão de existir soluções para o caso.|Surgiram soluções para o caso.|Propuseram soluções para o caso.|Buscam-se soluções para o caso.|Haver existencial, mesmo em locução.
+M|suj|F|Assinale o período em que o sujeito é indeterminado.|Trata-se de medidas urgentes.|Aprovaram-se medidas urgentes.|Chegaram as medidas urgentes.|Há medidas urgentes em pauta.|Saíram ontem as novas medidas.|VTI + se.
+M|cn|R|O termo destacado é complemento nominal em:|A leitura <b>do edital</b> é obrigatória.|A leitura <b>do aluno</b> é fluente.|A caneta <b>do aluno</b> falhou.|O prédio <b>do tribunal</b> fechou.|Gostou <b>do edital</b> publicado.|Edital é paciente.
+M|adjn|V|O termo destacado é adjunto adnominal em:|A resposta <b>do ministro</b> surpreendeu.|A resposta <b>ao ministro</b> surpreendeu.|Estava certo <b>da resposta</b>.|Lembrou-se <b>da resposta</b>.|Saiu depois <b>da resposta</b>.|Agente.
+M|pred|G|Há predicado verbo-nominal em:|O juiz julgou o pedido improcedente.|O juiz julgou o pedido ontem.|O pedido era improcedente.|O pedido chegou ao juiz.|O juiz negou o pedido do réu.|Ação + predicativo.
+M|od|F|Assinale a opção em que “que” funciona como objeto direto.|O parecer que assinei seguiu.|O parecer que chegou seguiu.|O parecer de que falei seguiu.|O parecer a que aludi seguiu.|O parecer que é longo seguiu.|Assinei o parecer.
+M|oi|R|O pronome “lhe” tem valor de posse em:|Roubaram-lhe a carteira.|Entregaram-lhe a carteira.|Obedeceram-lhe sem reclamar.|Pagaram-lhe o que deviam.|Contaram-lhe a novidade.|A carteira dele.
+M|adv|V|Há adjunto adverbial de concessão em:|Apesar da chuva, o ato ocorreu.|Por causa da chuva, o ato mudou.|Com a chuva, o ato acabou cedo.|Em caso de chuva, leve capa.|Para a chuva, levou capa.|Apesar de.
+M|agp|G|A transposição correta para a voz passiva de “A banca anulará as questões” é:|As questões serão anuladas pela banca.|As questões seriam anuladas pela banca.|As questões foram anuladas pela banca.|A banca será anulada pelas questões.|As questões anular-se-iam pela banca.|Mesmo tempo verbal.
+M|apos|F|Há aposto enumerativo em:|Levou o essencial: documento e caneta.|Documento e caneta são essenciais.|Levou documento e caneta à prova.|Levou, sem demora, a caneta azul.|Candidato, leve documento e caneta.|Após dois-pontos.
+M|voc|R|Assinale a frase com vocativo corretamente isolado.|Atenção, candidatos, o tempo acabou.|Os candidatos, saíram da sala.|Atenção candidatos o, tempo acabou.|O tempo dos candidatos, acabou.|Candidatos saíram, cedo da sala.|Chamamento entre vírgulas.
+M|suj|V|Em “Restam poucas vagas”, a função de “poucas vagas” é:|sujeito|objeto direto|objeto indireto|predicativo|complemento nominal|Restar é intransitivo.
+M|cn|G|Assinale a alternativa em que o termo introduzido por preposição completa um adjetivo.|O órgão está apto a funcionar.|O órgão voltou a funcionar.|O órgão obrigou o fiscal a sair.|O órgão começou a funcionar.|O órgão foi a Brasília ontem.|Apto a algo.
+M|pred|F|Na frase “O réu permaneceu calado durante a audiência”, “calado” e “durante a audiência” são, respectivamente:|predicativo do sujeito e adjunto adverbial|adjunto adverbial e predicativo do sujeito|objeto direto e adjunto adnominal|predicativo do objeto e aposto|adjunto adnominal e agente da passiva|Ligação + tempo.
+M|od|R|O verbo é transitivo direto e indireto em:|Informei o resultado aos candidatos.|Informei-me cedo naquele dia.|Os candidatos chegaram cedo.|O resultado parecia justo a todos.|Gostamos muito do resultado.|OD + OI.
+C|suj|Em “Bateram dez horas no relógio”, o sujeito é “dez horas”.|1|O verbo concorda.
+C|suj|Em “Bateu à porta um estranho”, o sujeito é “à porta”.|0|Um estranho.
+C|suj|Em “Anoiteceu rapidamente”, o sujeito é oculto.|0|Sem sujeito.
+C|od|Em “O povo aclamou-o rei”, o pronome “o” é objeto indireto.|0|Direto.
+C|oi|Em “Preciso de ajuda”, “de ajuda” é complemento nominal.|0|Completa verbo: OI.
+C|pred|Em “Ele está no escritório”, há predicativo do sujeito.|0|Adjunto adverbial de lugar.
+C|adjn|Em “a casa de meu pai”, “de meu pai” é complemento nominal.|0|Posse: adjunto adnominal.
+C|adv|Em “Falou sobre o orçamento”, “sobre o orçamento” é adjunto adverbial de assunto.|1|Assunto.
+C|agp|Em “Ele é estimado dos colegas”, “dos colegas” é agente da passiva.|1|Também com “de”.
+C|apos|O aposto vem obrigatoriamente entre vírgulas.|0|O especificativo não.
+C|voc|Em “Ó Deus, ouvi-me”, “Deus” exerce a função de sujeito.|0|Vocativo.
+C|cn|Em “A obediência às leis é essencial”, “às leis” é complemento nominal.|1|Alvo.
+C|od|O objeto direto pode ser representado por uma oração inteira.|1|Substantiva objetiva direta.
+M|suj|G|Assinale a alternativa em que o sujeito é composto.|Faltaram ao ato o prefeito e o vice.|Faltaram ao ato muitos vereadores.|Há no ato o prefeito e o vice.|Convidaram o prefeito e o vice.|O prefeito faltou ao ato e ao jantar.|Dois núcleos.
+M|pred|R|O verbo está empregado como verbo de ligação em:|O gestor anda preocupado.|O gestor anda pela repartição.|O gestor anda três quadras.|O gestor anda de bicicleta.|O gestor anda depressa demais.|Estado.
+M|od|G|Há objeto direto preposicionado em:|Estimo a meus colegas.|Obedeço a meus colegas.|Confio em meus colegas.|Refiro-me a meus colegas.|Dei o aviso a meus colegas.|Estimar é VTD.
+M|cn|F|A função de “aos cofres públicos” em “O dano aos cofres públicos foi apurado” é:|complemento nominal|objeto indireto|adjunto adverbial|adjunto adnominal|predicativo do sujeito|Completa “dano”.
+M|adjn|V|Assinale o termo que NÃO é adjunto adnominal em “Os dois velhos arquivos de ferro sumiram ontem”.|ontem|os|dois|velhos|de ferro|Adjunto adverbial.
+M|agp|R|Não admite transposição para a voz passiva:|Os candidatos gostaram da prova.|Os candidatos fizeram a prova.|A banca corrigiu as redações.|O fiscal recolheu os cartões.|O edital fixou as regras.|VTI.
+M|apos|G|Assinale o aposto especificativo.|O rio Jaguaribe transbordou.|O Jaguaribe, rio cearense, transbordou.|O rio do sertão transbordou.|Jaguaribe, o rio transbordou.|O rio, ontem, transbordou.|Individualiza “rio”.
+M|oi|V|Há objeto indireto pleonástico em:|Ao servidor, não lhe deram resposta.|Ao servidor não deram resposta.|O servidor não o quis.|A resposta, deram-na ontem.|O servidor queixou-se ao chefe.|Repetido por “lhe”.
+`);
+
+;
+NOVO(9,`
+C|adit|Em “Chegou, sentou e começou a prova”, há orações coordenadas assindéticas e uma sindética aditiva.|1|Vírgula e “e”.
+C|adver|Em “Estudou muito, mas não passou”, a segunda oração é coordenada sindética adversativa.|1|Mas.
+C|concl|Em “É servidor; deve, portanto, cumprir a lei”, há coordenada conclusiva.|1|Portanto.
+C|expl|Em “Não chore, que tudo passa”, a oração iniciada por “que” é subordinada causal.|0|Explicativa, após imperativo.
+C|expl|Em “Deve ter chovido, pois a rua está alagada”, a segunda oração é explicativa.|1|Justifica a suposição.
+C|subj|Em “É provável que haja recurso”, a oração destacada “que haja recurso” é subjetiva.|1|É o sujeito.
+C|subj|Em “Sabe-se que o prazo acabou”, a oração “que o prazo acabou” é objetiva direta.|0|Subjetiva (passiva).
+C|obd|Em “Perguntei se haveria segunda chamada”, há oração substantiva objetiva direta.|1|Se integrante.
+C|obd|Em “Não sei quem assinou”, a oração “quem assinou” é adjetiva.|0|Substantiva objetiva direta.
+C|obi|Em “Lembre-se de que o prazo vence hoje”, a oração é objetiva indireta.|1|Lembrar-se de.
+C|compl|Em “Tenho receio de que anulem a prova”, a oração é completiva nominal.|1|Completa “receio”.
+C|compl|Em “Sou favorável a que se apure o fato”, a oração é objetiva indireta.|0|Completiva nominal (favorável).
+C|rest|Em “Os servidores que aderiram receberão o bônus”, apenas parte dos servidores receberá.|1|Restritiva.
+C|expa|Em “Os servidores, que aderiram, receberão o bônus”, a informação se aplica a todos os servidores citados.|1|Explicativa.
+C|expa|A retirada das vírgulas de uma oração adjetiva explicativa nunca altera o sentido.|0|Torna-se restritiva.
+C|cond|Em “Sem que haja quórum, não se vota”, há oração condicional.|1|Se não houver.
+C|cond|Em “Não sei se haverá quórum”, há oração adverbial condicional.|0|Substantiva.
+C|conc|Em “Por menos que se esforce, aprende”, há concessão.|1|Concessiva.
+C|temp|Em “Depois que assinou, saiu”, a primeira oração é temporal.|1|Tempo.
+C|fin|Em “Falou alto para que todos ouvissem”, há oração final.|1|Objetivo.
+C|cons|Em “Era tal o barulho que ninguém ouvia”, há oração consecutiva.|1|Tal... que.
+C|cons|Em “Correu que nem um atleta”, há oração consecutiva.|0|Comparação.
+C|subj|Em “Convém revisar o texto”, “revisar o texto” é oração subjetiva reduzida de infinitivo.|1|Sujeito.
+C|obd|Em “Afirmou estar pronto”, “estar pronto” é oração objetiva direta reduzida.|1|Que estava.
+C|temp|Em “Chegando o edital, avisarei”, a oração reduzida de gerúndio pode indicar tempo ou condição.|1|Contexto.
+C|rest|Em “Vi o homem correndo”, a forma “correndo” pode equivaler a uma oração adjetiva: “que corria”.|1|Gerúndio adjetivo.
+C|adver|Orações coordenadas são sintaticamente independentes entre si.|1|Nenhuma é termo da outra.
+C|conc|Em “Embora cansado, continuou”, há oração concessiva com verbo subentendido.|1|Embora estivesse.
+C|cond|Em “Tivesse estudado, passaria”, há oração condicional sem conjunção.|1|Se tivesse.
+C|expa|Em “Fortaleza, que é capital, cresce”, a oração adjetiva restringe o nome “Fortaleza”.|0|Explicativa.
+C|compl|A distinção entre completiva nominal e objetiva indireta depende do termo que a oração completa: nome ou verbo.|1|Critério.
+C|obi|Em “Gosto de que me avisem”, há oração objetiva indireta.|1|Gostar de.
+C|concl|Em “Não veio; logo, desistiu”, a segunda oração é coordenada conclusiva.|1|Logo.
+C|fin|Em “Estudou a fim de passar”, há oração final reduzida de infinitivo.|1|A fim de.
+C|temp|Em “Ao sair o resultado, avise”, há oração temporal reduzida.|1|Quando sair.
+C|cons|Em “Choveu de tal modo que a rua alagou”, a oração “que a rua alagou” é causal.|0|Consecutiva.
+M|subj|G|Assinale a alternativa em que a oração destacada é substantiva subjetiva.|Importa <b>que todos compareçam</b>.|Espero <b>que todos compareçam</b>.|Insisto em <b>que todos compareçam</b>.|Tenho desejo de <b>que todos compareçam</b>.|Há vagas para <b>que todos compareçam</b>.|Sujeito de “importa”.
+M|obd|F|A palavra “se” é conjunção integrante em:|Ignoro se o edital foi retificado.|Se o edital mudar, avise.|Ele se inscreveu no último dia.|Vendem-se apostilas na entrada.|Feriu-se ao abrir a porta.|Introduz substantiva.
+M|rest|R|Assinale a frase cujo sentido indica que o falante tem mais de um irmão.|Meu irmão que mora em Sobral virá.|Meu irmão, que mora em Sobral, virá.|Meu irmão, morador de Sobral, virá.|Meu irmão virá, pois mora em Sobral.|Meu irmão, o de sempre, virá a Sobral.|Restritiva.
+M|expl|V|Há oração coordenada explicativa em:|Entre logo, porque vai começar.|Entrou porque ia começar a prova.|Perguntou por que ia começar cedo.|Não sei o porquê de começar tão cedo.|Começou porque o fiscal mandou.|Após imperativo.
+M|conc|G|Assinale o período que contém oração concessiva.|Ainda que chova, haverá ato público.|Como vai chover, não haverá ato.|Se chover, não haverá ato público.|Chove tanto que não haverá ato.|Quando chove, não há ato público.|Ainda que.
+M|cons|F|A oração “que” tem valor consecutivo em:|Gritou tanto que perdeu a voz.|Pediu tanto que o deixassem sair.|Disse que não perderia a voz.|A voz que perdeu voltou.|Fale baixo, que perde a voz.|Tanto... que.
+M|compl|R|Assinale a oração completiva nominal.|Estamos convictos de que houve falha.|Desconfiamos de que houve falha.|Afirmamos que houve falha.|O fato é que houve falha.|Consta que houve falha.|Completa adjetivo.
+M|obi|V|Há oração objetiva indireta em:|O gestor necessita de que o ajudem.|O gestor tem necessidade de que o ajudem.|O gestor pediu que o ajudassem.|É necessário que ajudem o gestor.|O gestor, que pede ajuda, saiu.|Verbo necessitar.
+M|temp|G|Na frase “Mal o sinal tocou, todos saíram”, a primeira oração é:|subordinada adverbial temporal|coordenada sindética adversativa|subordinada adverbial condicional|subordinada substantiva subjetiva|coordenada sindética explicativa|Mal = logo que.
+M|cond|F|Há ideia de condição em:|Não assine sem ler o contrato.|Assinou o contrato sem ler.|Saiu sem que ninguém visse.|Leu o contrato para assinar.|Leu o contrato antes de assinar.|Se não ler.
+M|fin|R|“Que” introduz oração final em:|Fez sinal que se calassem.|Sei que se calaram.|Falou tanto que se calaram.|Os que se calaram saíram.|Calem-se, que vou falar.|Para que.
+M|adver|V|A relação entre as orações de “Prometeu muito e nada fez” é de:|oposição|explicação|conclusão|alternância|finalidade|E adversativo.
+M|expa|G|Em “O relator, que se declarou suspeito, afastou-se”, a oração entre vírgulas:|acrescenta explicação sobre o relator já identificado|identifica qual relator, entre vários, se afastou|exprime a finalidade do afastamento do relator|indica a condição para o relator se afastar|funciona como sujeito do verbo “afastou-se”|Explicativa.
+M|adit|F|Assinale o período composto apenas por coordenação.|Abriu a pasta, leu o laudo e assinou.|Abriu a pasta para que lesse o laudo.|Ao abrir a pasta, leu o laudo.|Leu o laudo que estava na pasta.|Disse que leu o laudo da pasta.|Sem subordinação.
+C|adit|A conjunção “e” liga sempre orações de sentido aditivo.|0|Pode ser adversativo ou consecutivo.
+C|expl|A oração explicativa e a causal são sintaticamente idênticas, pois ambas são subordinadas.|0|A explicativa é coordenada.
+C|subj|Em “Parece que vai chover”, a oração “que vai chover” é objetiva direta.|0|Subjetiva.
+C|obd|Em “A verdade é que ninguém leu”, a segunda oração é objetiva direta.|0|Predicativa.
+C|compl|Em “A notícia de que haverá concurso animou a todos”, a oração é adjetiva.|0|Completiva nominal (ou apositiva), com “que” integrante.
+C|rest|O “que” das orações adjetivas é conjunção integrante.|0|Pronome relativo.
+C|expa|Em “Meu pai, que é médico, chegou”, a supressão da oração adjetiva mantém a identificação do pai.|1|Explicativa.
+C|cond|Em “Caso chova, adiem”, a conjunção exige o subjuntivo.|1|Caso chova.
+C|conc|Em “Ele saiu porque quis, embora ninguém pedisse”, a última oração é causal.|0|Concessiva.
+C|temp|Em “Desde que assumiu, mudou tudo”, a oração é condicional.|0|Temporal.
+C|fin|Em “Estudou porque queria passar”, há oração final.|0|Causal.
+C|cons|A oração consecutiva geralmente se liga a um termo intensivo da principal, como “tão” ou “tanto”.|1|Correlação.
+C|obi|Em “Aconselhei-o a que estudasse”, a oração é objetiva indireta.|1|Aconselhar alguém a algo.
+C|concl|“Pois” antes do verbo introduz conclusão.|0|Explicação.
+M|obd|G|Assinale a oração substantiva predicativa.|O problema é que faltam fiscais.|Consta que faltam fiscais.|Sei que faltam fiscais.|A certeza de que faltam fiscais cresce.|Há tantos erros que faltam fiscais.|Após verbo de ligação.
+M|compl|V|Assinale a oração substantiva apositiva.|Só peço isto: que sejam pontuais.|Peço que sejam pontuais hoje.|Meu pedido é que sejam pontuais.|É preciso que sejam pontuais.|Tenho pressa de que sejam pontuais.|Explica “isto”.
+M|subj|F|Na frase “Quem estuda passa”, a oração “Quem estuda” é:|subordinada substantiva subjetiva|subordinada adverbial temporal|subordinada adjetiva restritiva|coordenada sindética explicativa|subordinada substantiva objetiva direta|Sujeito de “passa”.
+M|cons|R|Há relação de causa e consequência, com a consequência expressa em oração subordinada, em:|Fazia tanto calor que desligaram o forno.|Desligaram o forno porque fazia calor.|Como fazia calor, desligaram o forno.|Fazia calor; logo, desligaram o forno.|Desligaram o forno, pois fazia calor.|Consecutiva.
+M|rest|G|A oração “que foi aprovada ontem”, em “A lei que foi aprovada ontem vigora hoje”, é:|subordinada adjetiva restritiva|subordinada adjetiva explicativa|substantiva completiva nominal|substantiva objetiva direta|adverbial temporal|Sem vírgulas; identifica.
+M|conc|F|A reescrita com oração reduzida que mantém o sentido de “Embora tenha estudado, errou” é:|Apesar de ter estudado, errou.|Por ter estudado, errou.|Ao ter estudado, errou.|A ter estudado, erraria.|Depois de estudar, errou.|Concessão.
+M|expl|V|A pontuação e o conectivo indicam explicação em:|Feche a janela, que o vento está forte.|Fechou a janela porque o vento estava forte.|Fechou a janela quando o vento aumentou.|Fechou a janela para que o vento não entrasse.|O vento era tal que fecharam a janela.|Após ordem.
+M|adver|G|Assinale a opção cujas orações são coordenadas assindéticas.|Cheguei, vi o quadro, saí calado.|Cheguei e vi o quadro na parede.|Cheguei, mas não vi o quadro.|Cheguei porque queria ver o quadro.|Cheguei quando tiraram o quadro.|Sem conjunção.
+`);

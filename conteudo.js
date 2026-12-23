@@ -5483,7 +5483,7 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 
 ;
 /* Agente de Combate às Endemias */
-DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores']);
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE','Arboviroses e Aedes aegypti','Zoonoses e vetores','Trabalho de campo']);
 T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
 A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
 O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
@@ -15020,6 +15020,191 @@ C|out|A Biomphalaria é o vetor que transmite a esquistossomose ao picar o banhi
 C|out|Os acidentes por animais peçonhentos são registrados no SINAN.|1|Agravo de notificação.
 C|out|A febre maculosa é causada por um protozoário transmitido por flebotomíneos.|0|É bactéria Rickettsia, por carrapato.
 C|out|Capivaras podem participar da manutenção de carrapatos e da amplificação da Rickettsia rickettsii.|1|Áreas de risco.
+`);
+
+;
+T(1104,'vis=Visita domiciliar=Conduta e roteiro.;;ter=Território e vigilância=Mapa, ciclos, pontos e armadilhas.;;dep=Depósitos e índices=Classificação e cálculos.;;trat=Controle e tratamento=Mecânico, larvicida e UBV.;;sit=Situações e registro=Recusa, lei, segurança e anotações.',[['Visita domiciliar e o trabalho do ACE','JOrG_BYNFW0'],['Questão comentada: ACE e visita domiciliar','uzd5FL99Qr0']],`
+O agente se identifica antes de entrar.|O agente entra sem se identificar.|vis
+Pontos estratégicos têm visita quinzenal.|Pontos estratégicos têm visita anual.|ter
+Pneu é depósito D1.|Pneu é depósito A1.|dep
+O controle mecânico vem antes do larvicida.|O larvicida substitui o controle mecânico.|trat
+A visita gera registro.|A visita dispensa registro.|sit`,
+`## O que é o trabalho de campo
+É a ação do ACE no território: vistoriar, orientar, eliminar ou tratar criadouros, coletar amostras e **registrar**. A base é a **visita domiciliar**, com educação em saúde. O controle mecânico é feito **com o morador**, sob orientação do agente, para que ele continue depois.
+## Reconhecimento geográfico
+Antes de atuar, o município precisa do **mapa do território**: localidades, quarteirões numerados, imóveis por tipo e pontos estratégicos. O mapa é atualizado conforme a cidade muda.
+| Tipo de imóvel | Exemplo |
+| residência | casa, apartamento |
+| comércio | loja, mercado |
+| terreno baldio | lote sem construção |
+| ponto estratégico | borracharia, ferro-velho, cemitério |
+| outros | escola, igreja, órgão público |
+**Imóvel especial** é o de grande circulação ou permanência de pessoas, como escolas e unidades de saúde.
+## Visita domiciliar
+| Passo | O que fazer |
+| chegada | identificar-se, com uniforme e crachá, e explicar o motivo |
+| entrada | pedir permissão e, se possível, seguir com um morador adulto |
+| vistoria | de fora para dentro, de forma sistemática, sem pular cômodos ou quintal |
+| conduta | eliminar, vedar, escovar, orientar e tratar só o necessário |
+| saída | registrar, informar o que foi achado e combinar o retorno |
+= O agente não mexe em objetos pessoais, não comenta o que viu com vizinhos e não entra sem autorização, salvo nas hipóteses e na forma da lei.
+## Rotina e periodicidade
+| Item | Regra |
+| visita casa a casa tradicional | a cada 60 dias (ciclos bimestrais) |
+| diretrizes de 2025, áreas prioritárias | todos os imóveis, em intervalo menor que 60 dias quando possível |
+| diretrizes de 2025, áreas não prioritárias | visita orientada pelas ovitrampas |
+| pontos estratégicos | vigilância **quinzenal** |
+| LIRAa ou LIA | no município todo, ao menos uma vez por ano, antes do período epidêmico |
+A **estratificação de risco** divide a cidade em áreas prioritárias e não prioritárias: nem todo território recebe a mesma intensidade.
+## Pontos estratégicos
+Locais com **muitos depósitos preferidos** para a desova ou muito vulneráveis: borracharias, ferros-velhos, cemitérios, depósitos de material de construção, garagens de ônibus. Têm busca de focos quinzenal e tratamento residual ou focal periódico.
+## Ovitrampas
+Vaso **preto** com água e uma **palheta** de madeira prensada onde a fêmea deposita os ovos. Distância de **300 a 400 m** entre armadilhas. Leitura semanal ou quinzenal nas áreas prioritárias e mensal nas outras. Detectam a presença do vetor cedo, inclusive com infestação baixa.
+## Tipos de depósitos
+| Grupo | O que é | Exemplos |
+| A1 | água elevada | caixa d'água ligada à rede |
+| A2 | água ao nível do solo | tonel, tambor, cisterna, poço |
+| B | móveis | vasos, pratinhos, frascos, bebedouros, pingadeiras |
+| C | fixos | calhas, lajes, ralos, piscinas sem tratamento, tanques de obra |
+| D1 | pneus e rodantes | pneu, câmara de ar |
+| D2 | lixo | garrafas, latas, plásticos, sucata |
+| E | naturais | bromélias, buracos em árvores e rochas |
+## Índices
+| Índice | Fórmula |
+| Infestação Predial (IIP) | imóveis positivos ÷ imóveis pesquisados × 100 |
+| Breteau (IB) | recipientes positivos ÷ imóveis pesquisados × 100 |
+| Tipo de Recipiente (ITR) | recipientes positivos de um tipo ÷ total de recipientes positivos × 100 |
+= Exemplo: 500 imóveis, 10 positivos, 18 recipientes positivos, 9 deles em tonéis. IIP 2%, IB 3,6, ITR dos tonéis 50%.
+**LIRAa** é levantamento **por amostra** e rápido. IIP: menos de 1% satisfatório; 1% a 3,9% alerta; 4% ou mais risco.
+## Coleta de amostras
+Larvas e pupas vão em **tubitos com álcool 70%**, identificados com endereço, tipo de depósito e data. Sem identificação, a amostra perde valor. A espécie é confirmada no laboratório.
+## Controle do vetor
+| Método | Exemplo |
+| mecânico | eliminar, tampar, escovar, furar, dar destino ao lixo |
+| biológico | Bti (bactéria), peixes larvófagos onde couber |
+| químico | larvicida e inseticida |
+| legal | notificação, multa, ingresso forçado |
+O **controle mecânico é o principal**. O **larvicida** entra só no recipiente que não pode ser eliminado, vedado ou manejado.
+| Tratamento | Onde age |
+| focal | larvicida dentro do depósito |
+| perifocal | inseticida de ação residual nas paredes do recipiente e ao redor, em pontos estratégicos |
+| BRI-Aedes | borrifação residual nas paredes internas de imóveis especiais |
+| UBV | gotas muito finas contra o mosquito **adulto**, em bloqueio |
+### Onde não se aplica larvicida
+Recipientes descartáveis, utensílios de cozinha, aquários com peixes, pratinhos de planta, bebedouros de animais e depósitos naturais. Vaso sanitário, caixa de descarga e ralo ficam de fora, salvo em imóvel desocupado.
+Antes de tratar, **medir o volume**: a dose depende dele, não da quantidade de larvas. Retangular: comprimento × largura × altura, em metros, × 1.000 = litros. Cilindro: 3,14 × raio² × altura × 1.000.
+## Bloqueio de transmissão
+Diante de caso suspeito: inspecionar, eliminar focos num raio mínimo de **150 m** e aplicar UBV. A UBV em toda a cidade durante a epidemia é **ineficaz**.
+## Imóvel fechado, recusa e ingresso forçado
+**Fechado** ou com recusa é **pendência**: registrar, voltar em outro dia e horário e acionar o supervisor. A Lei 13.301/2016 permite **ingresso forçado**, quando essencial para conter a doença, em três situações:
+| Situação | Definição |
+| abandono | flagrante ausência prolongada de uso |
+| ausência | ninguém localizado em duas visitas comunicadas, em dias e períodos alternados, no intervalo de 10 dias |
+| recusa | negativa ou impedimento do acesso |
+O agente faz **relatório circunstanciado** e pode pedir apoio policial. A integridade do imóvel deve ser preservada.
+## Registro e segurança
+Boletim preenchido na hora, com dados verdadeiros: imóveis visitados, fechados, recusados, depósitos inspecionados, positivos, eliminados e tratados. Registrar visita não feita é fraude e distorce os índices. Usar o **equipamento de proteção** indicado, não subir em local alto sem segurança e não entrar onde há risco.`,'📋','TRABALHO DE CAMPO','Identificar, vistoriar, eliminar, tratar só o necessário e registrar.','🚪|Visita|identificação','🗺️|Mapa|quarteirões','📅|Ciclos|60 dias e PE 15','🪤|Ovitrampa|ovos','🛢️|Depósitos|A B C D E','🧹|Mecânico|primeiro','💧|Larvicida|pelo volume','🔒|Fechado|voltar e registrar');
+DIFICIL(1104,`
+M|vis|C|Ao chegar a uma casa, o agente é atendido por um menino de dez anos, sozinho, que o convida a entrar. A conduta mais adequada é:|não entrar e registrar a pendência para retorno com um adulto presente|entrar e vistoriar apenas o quintal, sem passar pelos cômodos internos|entrar, pois o convite de um morador autoriza a vistoria completa|pedir ao menino que assine o boletim e fazer a vistoria rapidamente|registrar o imóvel como recusa e comunicar ao ingresso forçado|A autorização deve vir de adulto.
+M|vis|G|Durante a vistoria, um agente encontra larvas em um vaso, esvazia e escova o recipiente sozinho e sai sem comentar. A principal falha foi:|não envolver o morador, que repetirá o criadouro sem aprender|não aplicar larvicida no vaso antes de fazer a escovação|não acionar a polícia para registrar a existência do foco|não borrifar inseticida residual nas paredes da residência|não interditar o imóvel até o resultado do laboratório|A visita é também educativa.
+M|vis|F|Ao voltar de uma casa, um agente comenta com a vizinha que o morador acumula muito lixo e tem focos. A conduta:|viola o dever de sigilo sobre o que viu no interior do imóvel|é correta, pois o foco é assunto de interesse coletivo|é correta se a vizinha morar no mesmo quarteirão do foco|só é irregular se o nome completo do morador for citado|é permitida como ação de educação em saúde na vizinhança|A informação vai para os registros e a chefia.
+M|vis|V|A sequência de vistoria que melhor atende ao trabalho sistemático é:|da área externa para a interna, sem pular ambientes|somente nos locais que o morador indicar como suspeitos|primeiro os quartos e, havendo tempo, o quintal e a laje|apenas onde houver água visível no momento da chegada|em ordem aleatória, para não criar hábito no morador|Vistoria completa e ordenada.
+C|vis|A identificação com uniforme e crachá e a explicação do objetivo antecedem o pedido de entrada no imóvel.|1|Gera confiança e segurança.
+C|vis|O acompanhamento de um morador durante a vistoria deve ser evitado, pois atrasa o serviço e reduz o rendimento diário.|0|Acompanhar é oportunidade educativa.
+C|vis|O agente pode abrir armários e gavetas pessoais, sem consultar o morador, sempre que suspeitar de criadouro.|0|Não mexe em objetos pessoais.
+C|vis|A visita domiciliar é momento de educação em saúde, e não apenas de fiscalização de criadouros.|1|É a sua principal força.
+C|vis|Se o imóvel não apresentar focos na visita, o agente deve dispensar a orientação, para priorizar os positivos.|0|Orientar previne.
+C|vis|Ao final da visita, convém informar ao morador o que foi encontrado e o que ele precisa manter.|1|Fecha a ação educativa.
+C|vis|A recusa de um cômodo pelo morador autoriza o agente a registrar a vistoria do imóvel como completa.|0|O registro deve ser verdadeiro.
+C|vis|Uma linguagem adaptada ao morador, sem termos técnicos desnecessários, favorece a adesão às medidas.|1|Comunicação em saúde.
+C|vis|O agente deve prometer ao morador que o larvicida dispensa a limpeza do recipiente nas semanas seguintes.|0|O controle mecânico continua.
+C|vis|Animais soltos e agressivos justificam que o agente não entre até que sejam contidos pelo responsável.|1|Segurança do agente.
+C|vis|O ACE pode solicitar pagamento simbólico para aplicar larvicida em depósito de grande volume.|0|Serviço público gratuito.
+C|vis|A vistoria deve incluir calhas e lajes apenas quando houver condição segura de acesso.|1|Sem segurança, registra-se e encaminha.
+M|ter|G|Uma borracharia e uma escola ficam no mesmo bairro. Na lógica das normas, são classificadas, respectivamente, como:|ponto estratégico e imóvel especial|imóvel especial e ponto estratégico|terreno baldio e imóvel especial|ponto estratégico e residência|imóvel especial e terreno baldio|PE: muitos depósitos; IE: muita gente.
+M|ter|F|A periodicidade de vigilância recomendada para os pontos estratégicos é:|quinzenal|bimestral|semestral|anual|trimestral|Diretrizes de 2025.
+M|ter|V|Pelas diretrizes de 2025, em áreas não prioritárias a visita domiciliar:|orienta-se pela positividade das ovitrampas|é extinta e substituída pela nebulização anual|passa a ser diária em todos os imóveis|depende de pedido formal do próprio morador|ocorre somente após o óbito por dengue|Uso do monitoramento para dirigir ações.
+M|ter|C|Em um município sem infestação conhecida, a ferramenta capaz de detectar precocemente a chegada do vetor é a:|ovitrampa em pontos estratégicos e de vigilância|nebulização de ultra baixo volume em toda a cidade|sorologia mensal de todos os moradores do centro|contagem anual de casos notificados no SINAN|aplicação de larvicida em caixas d'água|Detecta ovos.
+M|ter|G|Ao iniciar o trabalho em um loteamento recém-ocupado, a primeira providência é:|atualizar o reconhecimento geográfico da área|aplicar UBV em todas as ruas do loteamento|calcular o índice de Breteau do ano anterior|instalar estações disseminadoras em cada casa|solicitar o ingresso forçado nos imóveis|Sem mapa não há planejamento.
+C|ter|O reconhecimento geográfico inclui a numeração dos quarteirões e a identificação dos imóveis e pontos estratégicos.|1|Base do planejamento.
+C|ter|A estratificação de risco pretende que todas as áreas recebam ações com a mesma intensidade e frequência.|0|Prioriza onde o risco é maior.
+C|ter|A ovitrampa é um recipiente claro, para afastar a fêmea, e serve para capturar mosquitos adultos.|0|É escura e colhe ovos.
+C|ter|O espaçamento entre ovitrampas indicado nas diretrizes é da ordem de 300 a 400 metros.|1|Conforme a capacidade local.
+C|ter|Nas áreas prioritárias, a leitura das ovitrampas pode ser semanal ou quinzenal.|1|Nas demais, mensal.
+C|ter|A visita casa a casa em ciclos de 60 dias corresponde à rotina tradicional do programa.|1|Seis ciclos ao ano.
+C|ter|Cemitérios e ferros-velhos são exemplos de imóveis que dispensam vigilância por não terem moradores.|0|São pontos estratégicos.
+C|ter|Terrenos baldios não integram o reconhecimento geográfico, por não haver responsável presente.|0|Integram e precisam de vistoria.
+C|ter|O mapa do território deve ser revisto quando surgem construções, demolições ou novos loteamentos.|1|Atualização contínua.
+C|ter|As ovitrampas podem indicar a presença do vetor mesmo quando a pesquisa larvária é negativa.|1|Maior sensibilidade.
+C|ter|Imóvel especial é o nome dado à residência que recusou a visita por duas vezes consecutivas.|0|É local de grande circulação ou permanência.
+C|ter|Equipamentos urbanos de grande circulação, como unidades de saúde, podem receber borrifação residual intradomiciliar.|1|BRI-Aedes.
+C|ter|A existência de ovitrampas elimina a necessidade de qualquer visita a pontos estratégicos.|0|São ações complementares.
+M|dep|C|Um agente encontra larvas em um tambor de água no chão, em um pneu e em um pratinho de planta. A classificação, na ordem, é:|A2, D1 e B|A1, D2 e C|A2, D2 e B|C, D1 e E|A1, D1 e B|Solo, rodante, móvel.
+M|dep|G|Calha entupida e bromélia com água classificam-se, respectivamente, como:|C e E|B e E|C e D2|B e D2|A1 e E|Fixo e natural.
+M|dep|F|Em 800 imóveis pesquisados, 20 estavam positivos, com 36 recipientes positivos. O IIP e o Índice de Breteau são, respectivamente:|2,5% e 4,5|4,5% e 2,5|2,5% e 1,8|1,8% e 4,5|4,0% e 7,2|20/800 e 36/800, vezes 100.
+M|dep|V|De 40 recipientes positivos em um bairro, 14 eram do grupo D2. O Índice por Tipo de Recipiente desse grupo é:|35%|14%|28%|40%|54%|14/40 x 100.
+M|dep|C|Um bairro tem IIP de 4,2% no levantamento. A classificação é:|risco de surto|satisfatório|estado de alerta|sem infestação|índice inconclusivo|4% ou mais.
+M|dep|G|Um levantamento mostra predominância de depósitos D2. A ação mais diretamente indicada é:|melhorar a coleta e o destino dos resíduos|distribuir capas para caixas d'água elevadas|tratar bromélias com larvicida biológico|corrigir o desnível das lajes dos prédios|instalar telas em cisternas domiciliares|D2 é lixo.
+C|dep|A caixa d'água elevada, ligada à rede de abastecimento, é classificada como depósito A1.|1|Água elevada.
+C|dep|Uma cisterna ao nível do solo integra o grupo C, por ser uma estrutura fixa.|0|Armazenamento ao solo é A2.
+C|dep|Garrafas e latas descartadas no quintal integram o grupo D2.|1|Lixo.
+C|dep|O Índice de Breteau pode superar o número de imóveis positivos, pois um imóvel pode ter vários recipientes positivos.|1|Conta recipientes.
+C|dep|O IIP considera, no numerador, o total de recipientes com larvas encontrados.|0|Considera imóveis positivos.
+C|dep|O LIRAa exige a vistoria de todos os imóveis da cidade para calcular os índices.|0|É amostral.
+C|dep|IIP de 0,6% é considerado satisfatório.|1|Abaixo de 1%.
+C|dep|As amostras de larvas são acondicionadas em tubitos com álcool 70% e identificadas.|1|Endereço, depósito e data.
+C|dep|A coleta de larvas dispensa identificação quando o agente entrega o material no mesmo dia.|0|Sem identificação perde valor.
+C|dep|Pratos de vasos e pingadeiras de geladeira pertencem ao grupo dos depósitos móveis.|1|Grupo B.
+C|dep|Um ralo de área externa com água acumulada é depósito natural.|0|É fixo, grupo C.
+C|dep|O levantamento de índices deve ser feito apenas durante o pico da epidemia, quando há mais larvas.|0|Antes, para orientar a prevenção.
+C|dep|A predominância de um tipo de depósito orienta a escolha das ações de controle no território.|1|Uso do ITR.
+C|dep|A confirmação da espécie do mosquito é feita pelo agente no local, pela cor da água do recipiente.|0|Identificação laboratorial.
+M|trat|G|Um reservatório retangular de 2 m de comprimento e 1 m de largura tem 0,5 m de água. O volume a considerar no tratamento é:|1.000 litros|100 litros|500 litros|2.000 litros|10.000 litros|2 x 1 x 0,5 = 1 m³.
+M|trat|F|Um tonel cilíndrico com 0,6 m de diâmetro tem 1 m de água. O volume aproximado é:|283 litros|1.130 litros|600 litros|188 litros|360 litros|3,14 x 0,09 x 1 = 0,283 m³.
+M|trat|V|Em qual situação o larvicida é a conduta correta?|Tambor de água em uso, que não pode ser vedado ou eliminado|Garrafa descartável vazia jogada no fundo do quintal|Pratinho de planta com água acumulada da rega|Bebedouro do cachorro na varanda da casa|Aquário com peixes dentro da sala de estar|Os demais se eliminam, lavam ou não se tratam.
+M|trat|C|Após a notificação de caso suspeito, a busca e o tratamento de focos devem alcançar, no mínimo, um raio de:|150 metros|50 metros|500 metros|1.000 metros|10 metros|Bloqueio.
+M|trat|G|Um prefeito exige fumacê diário em toda a cidade como única medida contra a dengue. O parecer técnico correto é:|é ineficaz como medida geral e não atinge ovos e larvas|é eficaz, pois elimina ovos aderidos aos recipientes|é eficaz se aplicado sempre ao meio-dia em todas as ruas|substitui a visita domiciliar e o controle mecânico|é indicado porque deixa efeito residual por três meses|UBV atinge adultos.
+M|trat|F|O tratamento que aplica inseticida residual nas paredes de recipientes e ao redor, em pontos estratégicos, é o:|perifocal|focal|espacial|biológico|mecânico|Ação residual.
+C|trat|O controle mecânico é a medida principal, e o larvicida é complementar.|1|Ordem de prioridade.
+C|trat|A dose de larvicida é definida pelo número de larvas visíveis no depósito.|0|Pelo volume.
+C|trat|O Bti é um larvicida de origem biológica, à base de bactéria.|1|Bacillus thuringiensis israelensis.
+C|trat|A UBV tem como alvo principal o mosquito adulto em voo.|1|Sem efeito sobre ovos.
+C|trat|Utensílios de cozinha com água e larvas devem receber larvicida e voltar ao uso.|0|Esvaziar e lavar.
+C|trat|Vaso sanitário em casa desocupada pode receber tratamento, quando não houver outra forma de manejo.|1|Exceção prevista.
+C|trat|Depósitos naturais, como bromélias, são o alvo prioritário de larvicida pelo agente.|0|Não se aplica nas diretrizes.
+C|trat|A aplicação de larvicida em uma área dispensa o morador de manter os recipientes vedados.|0|Ações somadas.
+C|trat|A adoção de novas tecnologias, como Wolbachia, não autoriza interromper o controle mecânico.|1|Nota técnica de 2026.
+C|trat|Escovar as paredes do recipiente é necessário porque os ovos permanecem aderidos após o esvaziamento.|1|Ovos resistentes.
+C|trat|A resistência do vetor a inseticidas justifica monitorar a eficácia e usar o químico com critério.|1|Manejo de resistência.
+C|trat|Quanto maior a dose acima da recomendada, mais seguro e eficaz se torna o tratamento da água.|0|Segue a dose do Ministério.
+C|trat|A borrifação residual intradomiciliar é indicada para imóveis especiais, como escolas.|1|BRI-Aedes.
+C|trat|A nebulização deve ser repetida indefinidamente, mesmo com a transmissão já em queda.|0|Encerra conforme os dados.
+M|sit|V|Um imóvel é visitado duas vezes, no mesmo dia, com uma hora de intervalo, sem ninguém em casa. Para fins da Lei 13.301/2016, a ausência:|não está caracterizada, pois exigem-se dias e períodos alternados|está caracterizada, pois bastam duas tentativas quaisquer|está caracterizada se o vizinho confirmar que não há ninguém|só se caracteriza após cinco visitas no intervalo de um ano|não existe na lei, que trata somente da recusa|Duas visitas comunicadas em 10 dias.
+M|sit|G|São hipóteses legais de ingresso forçado:|abandono, ausência e recusa|abandono, inadimplência e recusa|ausência, denúncia anônima e multa|recusa, venda do imóvel e reforma|abandono, óbito e inventário|Lei 13.301, quando essencial.
+M|sit|C|Realizado um ingresso forçado, o agente público deve:|emitir relatório circunstanciado no local|lavrar boletim de ocorrência como autor|recolher o imóvel ao patrimônio municipal|manter o imóvel aberto até o dono voltar|dispensar o registro, por se tratar de urgência|Art. 3º.
+M|sit|F|No fim do dia, um agente não conseguiu visitar oito casas e pensa em anotá-las como vistoriadas sem focos. Essa prática:|é fraude e distorce os índices que orientam as ações|é aceitável se o quarteirão vinha negativo no ciclo anterior|é permitida quando as casas parecem limpas pela fachada|é correta se a meta diária estiver prestes a ser descumprida|só é irregular se depois surgir caso de dengue nelas|Registro deve ser fiel.
+M|sit|G|Diante de um morador que recusa a entrada, a primeira conduta do agente é:|explicar o motivo, registrar e acionar o supervisor|forçar o portão para vistoriar o quintal de imediato|chamar a polícia antes de qualquer conversa com ele|anotar o imóvel como fechado e encerrar o assunto|ameaçar o morador com prisão em flagrante delito|O ingresso forçado segue a lei.
+C|sit|Imóvel fechado e recusa devem ser registrados como pendências, para nova tentativa.|1|Recuperação de pendências.
+C|sit|O retorno a imóvel fechado deve ocorrer preferencialmente no mesmo horário da primeira tentativa.|0|Alternar dia e horário.
+C|sit|Na ausência definida pela Lei 13.301/2016, as duas visitas devem ser comunicadas e caber no intervalo de dez dias.|1|Art. 1º, § 2º.
+C|sit|O ingresso forçado pode ser feito por qualquer vizinho que identifique um foco.|0|Só agente público designado e identificado.
+C|sit|O agente pode requerer auxílio policial no ingresso forçado, quando necessário.|1|Previsto na lei.
+C|sit|No ingresso forçado, deve-se buscar preservar a integridade do imóvel e as condições de segurança.|1|Art. 2º.
+C|sit|Imóvel em abandono é o que ficou fechado durante o horário comercial de um dia.|0|Exige flagrante ausência prolongada de uso.
+C|sit|O boletim deve ser preenchido de memória ao fim da semana, para não atrasar as visitas.|0|Na hora da visita.
+C|sit|O uso do equipamento de proteção indicado é necessário no manuseio de larvicidas e inseticidas.|1|Saúde do trabalhador.
+C|sit|Para alcançar a meta, o agente deve subir em caixas d'água mesmo sem escada segura.|0|Segurança vem primeiro.
+C|sit|Dados de imóveis fechados e recusas ajudam a avaliar a cobertura real do ciclo.|1|Muitas pendências comprometem o resultado.
+C|sit|O ingresso forçado é a regra e deve ser usado sempre que o morador estiver no trabalho.|0|Medida excepcional.
+C|sit|Uma recusa impede qualquer providência posterior do poder público sobre o imóvel.|0|Há medidas legais.
+C|sit|O supervisor acompanha o trabalho de campo, confere a qualidade e apoia a solução das pendências.|1|Função da supervisão.
+C|sit|Campanhas de comunicação à população tendem a reduzir as recusas às visitas.|1|Aumentam a confiança.
+M|vis|G|Um morador pede que o agente apenas pergunte se há água parada, sem entrar, e anote a casa como visitada. A resposta adequada é:|explicar que a visita exige vistoria e, sem ela, registrar a pendência|aceitar, pois a declaração do morador equivale à vistoria do agente|aceitar e marcar o imóvel como inspecionado e negativo para focos|negar e solicitar de imediato o ingresso forçado com a polícia|negar e aplicar multa ao morador no momento da abordagem|Não se registra o que não foi visto.
+M|vis|F|Em uma casa, o agente vê uma caixa d'água sem tampa, em local alto e sem acesso seguro. A conduta correta é:|registrar a situação, orientar o morador e acionar o supervisor|subir pelo telhado para não deixar o depósito sem vistoria|anotar o depósito como tratado para que a equipe não retorne|pedir ao morador que suba sem proteção e colete as larvas|ignorar, pois depósitos elevados não criam o Aedes aegypti|Sem segurança não se sobe.
+C|vis|Orientar o morador a escovar semanalmente os recipientes que permanecem em uso complementa a eliminação de criadouros.|1|Ciclo de 7 a 10 dias.
+C|vis|Uma visita bem-sucedida é a que termina no menor tempo possível, ainda que sem orientar o morador.|0|Qualidade, não só quantidade.
+M|ter|V|Depois de várias ovitrampas positivas em um setor antes sem registro, o uso mais adequado do dado é:|dirigir visitas e controle para a área de positividade|esperar o surgimento de casos para iniciar qualquer ação|recolher as armadilhas, pois elas atraíram o mosquito|aplicar fumacê em toda a cidade, sem vistoria prévia|encerrar a vigilância no setor, já caracterizado|A armadilha serve para agir cedo.
+C|ter|O quarteirão numerado funciona como unidade para organizar o itinerário e localizar imóveis e pendências.|1|Organização do campo.
 `);
 
 ;

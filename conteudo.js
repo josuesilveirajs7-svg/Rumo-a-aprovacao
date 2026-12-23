@@ -5685,7 +5685,7 @@ Dengue, chikungunya e Zika são de notificação compulsória. **Óbitos** suspe
 
 ;
 /* Fisioterapia */
-DD('Fisioterapia',1201,['Ortopedia','Neurologia','Cardiorrespiratória']);
+DD('Fisioterapia',1201,['Ortopedia','Neurologia','Cardiorrespiratória','Fisioterapia no SUS','Ética profissional']);
 
 ;
 const AP=(n,x)=>{const a=TOPICOS[n].teoria;LIVRO(n,x);TOPICOS[n].teoria=a+TOPICOS[n].teoria};
@@ -16351,6 +16351,305 @@ C|car|Tromboflebite recente, com ou sem embolia, é contraindicação.|1|Lista.
 C|car|Hipertensão pulmonar grave está entre as contraindicações.|1|Lista.
 C|car|A queda da pressão sistólica com o esforço é resposta esperada e segura.|0|Sinal de risco.
 C|car|Nos dois primeiros dias após síndrome coronariana aguda, o treino é contraindicado.|1|Recomendação.
+`);
+
+;
+T(1204,'emu=eMulti na APS=Modalidades e ações.;;pcd=Rede da pessoa com deficiência=Componentes e atenção.;;cer=CER e oficina=Tipos e funções.;;ad=Atenção domiciliar=AD1, AD2 e AD3.;;eqp=Equipes do domicílio=EMAD, EMAP e cuidador.',[['Rede de cuidados à pessoa com deficiência (aula antiga, anterior à norma de 2023)','l02hxycr-78']],`
+eMulti Ampliada vincula 10 a 12 equipes.|eMulti Ampliada vincula 1 a 4 equipes.|emu
+CER II reúne duas modalidades.|CER II é a segunda fase do tratamento.|cer
+AD1 é responsabilidade da atenção primária.|AD1 é responsabilidade exclusiva da EMAD.|ad
+EMAP tem ao menos 90 horas semanais.|EMAP tem ao menos 40 horas semanais.|eqp
+A oficina ortopédica pode ser fixa ou itinerante.|A oficina ortopédica só pode ser fixa.|cer`,
+`## eMulti (Portaria GM/MS 635/2023)
+Equipes de várias profissões que atuam de forma complementar e integrada às demais equipes da atenção primária, com corresponsabilidade pela população e pelo território.
+| Modalidade | Equipes vinculadas | Horas da eMulti | Máximo por categoria |
+| Ampliada | 10 a 12 | 300 | 120 |
+| Complementar | 5 a 9 | 200 | 80 |
+| Estratégica | 1 a 4 | 100 | 40 |
+- Carga individual mínima: **10 h** para médico, **20 h** para os demais. Nenhuma modalidade exige médico.
+- **Ações:** atendimento individual, em grupo e domiciliar; atividades coletivas; apoio matricial; discussão de casos; atendimento compartilhado; ações à distância; projetos terapêuticos; práticas intersetoriais.
+- Municípios pequenos podem formar arranjo intermunicipal.
+## Rede de Cuidados à Pessoa com Deficiência (Portaria GM/MS 1.526/2023)
+- **Componentes:** atenção primária; especializada ambulatorial; especializada hospitalar e de urgência e emergência.
+- **Diretrizes:** cuidado integral, foco na funcionalidade, autonomia, acessibilidade, enfrentamento do capacitismo.
+- **Atenção primária:** identificação precoce, acompanhamento de recém-nascidos de alto risco até 2 anos, educação em saúde, apoio a famílias e cuidadores.
+- **Ambulatorial:** CER, CEO, oficina ortopédica e transporte adaptado; elabora o **Projeto Terapêutico Singular** com a pessoa.
+- **Hospitalar:** reabilitação, alta responsável, leitos de reabilitação.
+## CER e oficina ortopédica
+- **CER:** diagnóstico, tratamento, concessão, adaptação e manutenção de tecnologia assistiva.
+| Tipo | Modalidades |
+| CER II | duas |
+| CER III | três |
+| CER IV | quatro: auditiva, física, intelectual e visual |
+- **Oficina ortopédica:** órteses, próteses e meios de locomoção; fixa ou itinerante (terrestre ou fluvial); vinculada a serviço de reabilitação física ou CER.
+## Atenção domiciliar (atualizada pela Portaria GM/MS 3.005/2024)
+| Modalidade | Perfil |
+| AD1 | condição crônica estável, restrito ao leito ou lar, visitas espaçadas; atenção primária |
+| AD2 | cuidado intensificado e temporário, ao menos semanal |
+| AD3 | critérios de AD2 e maior complexidade: ventilação, nutrição parenteral, diálise, transfusão |
+**Não admite:** necessidade de cuidado presencial ou monitorização contínua, propedêutica ou cirurgia urgente, instabilidade hemodinâmica ou respiratória (há exceção em cuidado paliativo de fim de vida).
+## Equipes
+| Equipe | Composição de carga |
+| EMAD tipo 1 | médico 40 h, enfermeiro 60 h, fisioterapeuta ou assistente social 30 h, técnicos 120 h |
+| EMAD tipo 2 | médico 20 h, enfermeiro 30 h, fisioterapeuta ou assistente social 30 h, técnicos 120 h |
+| EMAP | ao menos 3 de nível superior, 90 h |
+| EMAP-R | ao menos 3 de nível superior, 60 h |
+- População mínima para o serviço: 20 mil habitantes, só ou agrupado. EMAD 1: 40 a 100 mil; EMAD 2: 20 a 40 mil.
+- Exige pessoa de referência; **cuidador é obrigatório** para vulneráveis ou dependentes nas atividades básicas.
+## Fontes
+- Ministério da Saúde: página de composição da eMulti e Nota Técnica 10/2023
+- Portaria GM/MS 1.526/2023 (BVS/MS)
+- Portaria GM/MS 3.005/2024 (cópia publicada pela Prefeitura de São Paulo)`,'🏥','FISIOTERAPIA NO SUS','eMulti 300-200-100; CER por número de modalidades; AD1 na atenção primária.','👥|eMulti|3 modalidades','♿|Rede PcD|funcionalidade','🏛️|CER|II, III e IV','🦿|Oficina|órteses','🏠|AD|1, 2 e 3','🧑‍⚕️|Equipes|EMAD e EMAP');
+DIFICIL(1204,`
+M|emu|F|Um município quer uma eMulti vinculada a 7 equipes. A modalidade compatível é a:|Complementar|Ampliada|Estratégica|Intermediária|Básica|5 a 9.
+M|emu|G|A carga horária mínima de equipe da eMulti Ampliada é de:|300 horas|100 horas|200 horas|120 horas|400 horas|Modalidade maior.
+M|emu|V|Na eMulti Estratégica, uma mesma categoria profissional pode somar no máximo:|40 horas|20 horas|80 horas|100 horas|120 horas|Tabela.
+M|emu|C|Há 3 equipes a vincular. O par correto de modalidade e carga da eMulti é:|Estratégica, 100 horas|Estratégica, 200 horas|Complementar, 100 horas|Ampliada, 300 horas|Complementar, 200 horas|1 a 4.
+M|emu|G|A carga individual mínima de um fisioterapeuta na eMulti é de:|20 horas semanais|10 horas semanais|30 horas mensais|40 horas semanais|12 horas semanais|Não médicos.
+M|emu|F|O máximo por categoria profissional na eMulti Complementar é de:|80 horas|40 horas|60 horas|100 horas|120 horas|Tabela.
+M|emu|V|Entre as ações previstas para a eMulti, está o:|apoio matricial às equipes|plantão hospitalar noturno|atendimento pré-hospitalar móvel|regulação de leitos de UTI|julgamento ético profissional|Ação prioritária.
+M|emu|C|Municípios de pequeno porte que não sustentam sozinhos as equipes podem:|formar arranjo intermunicipal|contratar sem vínculo com equipes|transferir a eMulti ao hospital|dispensar a carga horária mínima|substituir a equipe de saúde da família|Previsto.
+C|emu|A eMulti Complementar vincula de 5 a 9 equipes e tem carga mínima de 200 horas, podendo cada categoria somar até 80.|1|Tabela.
+C|emu|Na eMulti Ampliada, uma mesma categoria profissional pode somar até 150 horas semanais.|0|Máximo 120.
+C|emu|A eMulti Estratégica vincula de 1 a 5 equipes, com carga de 100 horas.|0|1 a 4.
+C|emu|A carga individual mínima de 20 horas semanais alcança também o profissional médico.|0|Médico: 10 h.
+C|emu|Nenhuma modalidade de eMulti tem o médico como exigência da composição mínima.|1|Nota técnica.
+C|emu|Um arranjo intermunicipal permite a municípios menores compartilharem uma eMulti.|1|Previsto.
+C|emu|A eMulti atua de modo substitutivo às equipes de atenção primária a que se vincula.|0|Complementar e integrada.
+C|emu|Com 10 equipes vinculadas, a modalidade cabível é a Complementar.|0|Ampliada.
+C|emu|O apoio matricial e o atendimento compartilhado figuram entre as ações prioritárias da eMulti.|1|Nota técnica.
+M|pcd|G|Pela norma de 2023, os componentes da rede incluem a atenção primária, a ambulatorial especializada e a:|hospitalar e de urgência e emergência|atenção psicossocial especializada|vigilância em saúde ambiental|assistência farmacêutica básica|regulação estadual de vagas|Três componentes.
+M|pcd|F|O acompanhamento de recém-nascidos de alto risco pela atenção primária, na rede, vai até:|os 2 anos de idade|os 28 dias de vida|os 6 meses de idade|os 5 anos de idade|os 12 anos de idade|Atenção primária.
+M|pcd|V|O plano construído com a pessoa, a partir de avaliação multidisciplinar e compartilhado com a atenção primária, é o:|Projeto Terapêutico Singular|Plano Diretor de Regionalização|Protocolo Clínico e Diretriz|Programa de Gestão de Risco|Termo de Compromisso de Gestão|PTS.
+M|pcd|C|Entre as diretrizes da rede está o enfrentamento:|ao capacitismo|à judicialização|ao absenteísmo|à automedicação|ao sedentarismo|Diretriz.
+M|pcd|G|A organização do cuidado na rede tem como foco central a:|funcionalidade da pessoa|cura da doença de base|classificação do benefício|renda familiar do usuário|idade no momento da lesão|Diretriz.
+M|pcd|F|Alta responsável e leitos de reabilitação situam-se no componente:|hospitalar e de urgência|de atenção primária|de oficina itinerante|de vigilância sanitária|de assistência social|Art. 22.
+C|pcd|A norma de 2023 organiza a rede em atenção primária, especializada ambulatorial e especializada hospitalar e de urgência e emergência.|1|Art. 11.
+C|pcd|As oficinas ortopédicas integram o componente de atenção primária da rede.|0|Especializada ambulatorial.
+C|pcd|O acompanhamento de recém-nascidos de alto risco pela atenção primária estende-se até os 5 anos.|0|Até 2.
+C|pcd|O Projeto Terapêutico Singular parte de avaliação multidisciplinar e é compartilhado com a atenção primária.|1|Art. 15.
+C|pcd|Os Centros de Especialidades Odontológicas situam-se no componente hospitalar da rede.|0|Ambulatorial.
+C|pcd|A identificação precoce de deficiências é reservada aos Centros Especializados em Reabilitação.|0|Também atenção primária.
+C|pcd|Alta responsável e leitos de reabilitação são elementos do componente hospitalar.|1|Art. 22.
+C|pcd|As diretrizes priorizam o diagnóstico da doença como eixo do cuidado, em lugar da funcionalidade.|0|Funcionalidade.
+C|pcd|O transporte sanitário adaptado aparece no âmbito da atenção ambulatorial especializada.|1|Art. 14.
+M|cer|F|Um centro habilitado para reabilitação física e intelectual é um:|CER II|CER III|CER IV|CEO tipo II|centro de convivência|Duas modalidades.
+M|cer|G|Um CER com quatro modalidades reúne auditiva, física, intelectual e:|visual|ostomia|mental|cardíaca|respiratória|CER IV.
+M|cer|V|A oficina ortopédica deve estar vinculada a:|serviço de reabilitação física ou CER|unidade de pronto atendimento|laboratório de saúde pública|centro de atenção psicossocial|central de regulação estadual|Vinculação.
+M|cer|C|Para alcançar comunidades ribeirinhas, a oficina ortopédica pode ser:|itinerante fluvial|itinerante aérea|exclusivamente fixa|domiciliar privada|hospitalar noturna|Terrestre ou fluvial.
+M|cer|G|Qual função pertence ao CER, além de diagnosticar e tratar?|conceder, adaptar e manter tecnologia assistiva|realizar cirurgias ortopédicas eletivas|internar pacientes em fase aguda|julgar recursos de benefício previdenciário|distribuir medicamentos de alto custo|Art. 19.
+C|cer|O CER II admite seis combinações de modalidades, e o CER III, quatro.|1|Portaria.
+C|cer|O CER III admite seis combinações de modalidades.|0|Quatro.
+C|cer|A ostomia é uma das quatro modalidades que compõem o CER IV na norma de 2023.|0|Auditiva, física, intelectual e visual.
+C|cer|A oficina ortopédica itinerante pode ser terrestre ou fluvial.|1|Art. 21.
+C|cer|A oficina ortopédica pode funcionar sem vinculação a serviço de reabilitação física ou CER.|0|Deve vincular-se.
+C|cer|Conceder e manter tecnologia assistiva são funções do CER, além do diagnóstico.|1|Art. 19.
+C|cer|O CER integra a atenção especializada hospitalar da rede.|0|Ambulatorial.
+C|cer|A classificação do CER como II, III ou IV reflete o porte populacional atendido.|0|Número de modalidades.
+C|cer|Um CER III reúne três modalidades de reabilitação.|1|Definição.
+M|ad|G|Idosa restrita ao leito, crônica estável, precisa de visitas espaçadas. A modalidade é:|AD1|AD2|AD3|internação hospitalar|hospital-dia|Estável.
+M|ad|F|Usuário precisa de reabilitação sequencial por agudização de doença crônica, ao menos semanal. A modalidade é:|AD2|AD1|AD3 obrigatoriamente|ambulatorial sem domicílio|internação de longa permanência|Intensificado.
+M|ad|V|Paciente em ventilação mecânica domiciliar que preenche critérios de AD2 enquadra-se em:|AD3|AD1|AD2 apenas|atenção primária exclusiva|serviço de urgência móvel|Complexidade.
+M|ad|C|A responsabilidade pela AD1 é da:|atenção primária|equipe EMAD|equipe EMAP|urgência móvel|atenção hospitalar|Art. 538.
+M|ad|G|Situação que, em regra, impede a admissão na atenção domiciliar:|necessidade de monitorização contínua|restrição ao leito por sequela estável|cuidado paliativo com sintomas a ajustar|prematuro necessitando ganho de peso|reabilitação temporária semanal|Art. 544.
+M|ad|F|Paciente instável, em fim de vida, com diretiva antecipada de morrer em casa. A norma:|admite exceção, se a equipe puder cuidar|proíbe a admissão sem qualquer exceção|exige AD1 pela atenção primária|transfere à urgência obrigatoriamente|admite apenas com monitor contínuo|Exceção.
+C|ad|Na AD1, a responsabilidade pelo cuidado é da atenção primária.|1|Art. 538.
+C|ad|A AD2 exige visitas com frequência mínima quinzenal.|0|Ao menos semanal.
+C|ad|A AD3 é autônoma e dispensa o preenchimento dos critérios da AD2.|0|Exige AD2.
+C|ad|A diretiva antecipada de morrer em casa pode afastar a inelegibilidade por instabilidade no cuidado paliativo de fim de vida.|1|Art. 544.
+C|ad|A necessidade de propedêutica urgente é compatível com a admissão em AD3.|0|Impede.
+C|ad|Ventilação domiciliar, diálise e transfusão são exemplos associados à AD3.|1|Art. 540.
+C|ad|A AD1 destina-se a quadro agudo que exige procedimentos parenterais frequentes.|0|Isso é AD2.
+C|ad|A necessidade de monitorização contínua torna o usuário inelegível para a atenção domiciliar.|1|Art. 544.
+C|ad|O cuidado paliativo com sintomas descontrolados que exigem visitas é situação típica de AD1.|0|AD2.
+M|eqp|C|Na EMAD tipo 1, a carga semanal de fisioterapeuta ou assistente social é de:|30 horas|20 horas|40 horas|60 horas|120 horas|Art. 547.
+M|eqp|F|A EMAP exige, no mínimo, profissionais de nível superior e carga total de:|três, com 90 horas|dois, com 60 horas|quatro, com 120 horas|três, com 40 horas|cinco, com 90 horas|Art. 548.
+M|eqp|G|A EMAP-R tem carga total mínima de:|60 horas semanais|30 horas semanais|90 horas semanais|120 horas semanais|200 horas semanais|Art. 548-A.
+M|eqp|V|A carga médica semanal na EMAD tipo 2 é de:|20 horas|10 horas|30 horas|40 horas|60 horas|Art. 547.
+M|eqp|C|Um município isolado com 30 mil habitantes, atendidas as demais exigências, pode ter:|uma EMAD tipo 2|uma EMAD tipo 1|duas EMAD tipo 1|nenhum serviço próprio|apenas equipe hospitalar|20 a 40 mil.
+M|eqp|G|A população mínima geral para implantar o serviço, só ou em agrupamento, é de:|20 mil habitantes|10 mil habitantes|40 mil habitantes|100 mil habitantes|50 mil habitantes|Art. 555.
+C|eqp|Na EMAD tipo 2, a carga de enfermeiro é de 30 horas semanais.|1|Art. 547.
+C|eqp|Na EMAD tipo 1, a carga de enfermeiro é de 40 horas semanais.|0|60 horas.
+C|eqp|A EMAD tipo 1 cabe a população de 20 a 40 mil habitantes.|0|40 a 100 mil.
+C|eqp|A EMAP soma no mínimo 90 horas semanais, com ao menos 20 por integrante.|1|Art. 548.
+C|eqp|A EMAP-R exige carga mínima de 90 horas semanais.|0|60 horas.
+C|eqp|A cobertura de atenção primária exigida é de ao menos 60% para município isolado.|1|Art. 555.
+C|eqp|O cuidador é facultativo mesmo para o usuário funcionalmente dependente.|0|Obrigatório.
+C|eqp|Na EMAD tipo 2, a carga do fisioterapeuta ou assistente social cai para 20 horas.|0|Permanece 30.
+C|eqp|Para municípios em agrupamento, a cobertura de atenção primária exigida sobe para 80%.|1|Art. 555.
+M|emu|C|Município tem 9 equipes para vincular. Assinale o par correto de modalidade e teto por categoria:|Complementar, 80 horas|Ampliada, 120 horas|Complementar, 120 horas|Ampliada, 80 horas|Estratégica, 40 horas|5 a 9.
+M|emu|G|Uma eMulti Ampliada foi montada com 130 horas de uma só categoria. O problema está em:|exceder o teto de 120 horas por categoria|ficar abaixo de 150 horas por categoria|exigir médico em toda composição mínima|vincular equipes em número inferior a 5|somar mais de 100 horas de equipe|Teto.
+M|emu|F|Qual conjunto descreve apenas ações prioritárias da eMulti?|apoio matricial, discussão de casos e ações à distância|regulação de leitos, perícia médica e transporte|internação domiciliar, cirurgia e hemodiálise|fiscalização sanitária, autuação e interdição|julgamento ético, cobrança e registro profissional|Lista.
+M|emu|V|Uma eMulti com 4 equipes vinculadas deve cumprir carga mínima de equipe de:|100 horas|200 horas|300 horas|80 horas|40 horas|Estratégica.
+M|pcd|G|Assinale a associação correta entre ação e componente da rede:|identificação precoce na atenção primária|oficina ortopédica na atenção primária|CER no componente hospitalar|leitos de reabilitação na atenção primária|CEO no componente de urgência|Arts. 12 a 22.
+M|pcd|C|Pessoa precisa de tecnologia assistiva após avaliação multidisciplinar. O ponto de atenção indicado é o:|Centro Especializado em Reabilitação|leito hospitalar de reabilitação|serviço de urgência odontológica|posto de vacinação da unidade básica|serviço de atenção domiciliar AD1|Art. 19.
+M|pcd|F|O capacitismo, a funcionalidade e a acessibilidade aparecem na norma de 2023 como matéria das:|diretrizes da rede|modalidades de CER|equipes de domicílio|cargas horárias da eMulti|regras de oficina itinerante|Art. 5.
+M|pcd|V|Qual NÃO é componente da rede na norma de 2023?|vigilância sanitária|atenção primária à saúde|especializada ambulatorial|especializada hospitalar|urgência e emergência|Art. 11.
+M|cer|F|Um serviço reúne auditiva, física e visual. A habilitação corresponde a:|CER III|CER II|CER IV|CEO especializado|oficina ortopédica fixa|Três.
+M|cer|C|Sobre CER II e oficina ortopédica, a afirmação correta é:|a oficina pode ser vinculada a CER com reabilitação física|a oficina substitui uma das modalidades do CER|a oficina transforma um CER II em CER III|a oficina dispensa vínculo quando é itinerante|a oficina pertence ao componente hospitalar|Art. 21.
+M|cer|V|A sigla OPM, no contexto das oficinas, designa:|órteses, próteses e meios auxiliares de locomoção|orientação, prevenção e mobilidade assistida|órgãos de planejamento municipal|oficinas permanentes de manutenção|organização de pacientes em mobilidade|OPM.
+M|cer|G|Assinale a modalidade que NÃO integra a composição do CER IV:|cardiorrespiratória|auditiva|física|intelectual|visual|Quatro.
+M|cer|F|O CER é definido como referência para a rede:|no território|apenas estadual|somente hospitalar|de urgência móvel|exclusivamente privada|Art. 19.
+M|ad|C|Restrito ao leito, em diálise domiciliar, preenche AD2 e requer cuidado multiprofissional frequente. Classifica-se em:|AD3|AD1|AD2|inelegível por usar equipamento|hospitalar obrigatória|Art. 540.
+M|ad|G|Assinale a situação típica de AD2:|condição aguda que exige procedimento parenteral frequente|condição crônica estável com visita muito espaçada|necessidade de cirurgia em caráter de urgência|necessidade de monitorização sem interrupção|instabilidade hemodinâmica sem paliação|Art. 539.
+M|ad|F|Cidadão elegível por quadro clínico reside em município sem serviço habilitado. Pela norma, ele:|não é admitido no programa|é admitido como AD3 provisória|é admitido com equipe de cidade vizinha qualquer|passa a AD1 pela equipe de urgência|ganha cuidador pago pelo serviço|Art. 544.
+M|ad|V|Recusa que leva à alta administrativa exige:|concordância do paciente ou responsável e formulário assinado|apenas anotação verbal da equipe de apoio|decisão judicial anterior à saída|parecer do conselho profissional|aviso ao serviço de urgência móvel|Art. 550.
+M|eqp|G|Assinale a composição de carga correta para a EMAD tipo 2:|médico 20 h e enfermeiro 30 h|médico 40 h e enfermeiro 60 h|médico 30 h e enfermeiro 20 h|médico 10 h e enfermeiro 30 h|médico 20 h e enfermeiro 60 h|Art. 547.
+M|eqp|F|Município de 70 mil habitantes, cumpridos os demais requisitos, enquadra-se para:|EMAD tipo 1|EMAD tipo 2|apenas EMAP-R|nenhuma equipe|apenas AD1 sem serviço|40 a 100 mil.
+M|eqp|C|Uma EMAP com 3 profissionais, sendo um com 15 h, e total de 90 h:|é irregular, pois cada um exige 20 h|é regular, pois o total foi alcançado|é regular se houver um médico de apoio|é irregular, pois exige 120 h|é irregular, pois exige cinco membros|Art. 548.
+M|eqp|V|A diferença de carga total entre EMAP e EMAP-R mínimas é de:|30 horas|20 horas|60 horas|10 horas|90 horas|90 menos 60.
+M|emu|G|Equipe vinculada a eMulti Ampliada soma 11 equipes apoiadas. A carga mínima e o teto por categoria são:|300 e 120 horas|200 e 80 horas|300 e 80 horas|200 e 120 horas|100 e 40 horas|Tabela.
+M|pcd|G|Recém-nascido de alto risco, 18 meses, segue em acompanhamento na unidade básica. Pela norma, isso:|está dentro do período previsto, que vai até 2 anos|excede o período previsto, que vai até 1 ano|cabe somente ao CER até os 5 anos de idade|cabe somente ao hospital após a alta da UTI|depende de inscrição na atenção domiciliar AD3|Até 2 anos.
+M|pcd|F|A elaboração do Projeto Terapêutico Singular deve ter como base:|avaliação multidisciplinar construída com a pessoa|laudo médico isolado anexado ao prontuário|classificação de renda da família atendida|ordem de chegada na fila de regulação|protocolo único igual para toda deficiência|Art. 15.
+M|cer|C|Um CER habilitado em intelectual e visual passa a oferecer também física. Ele passa a ser:|CER III|CER II|CER IV|oficina ortopédica|CEO ampliado|Três modalidades.
+M|cer|G|A oficina ortopédica itinerante terrestre ou fluvial tem por finalidade ampliar o acesso a:|órteses, próteses e meios de locomoção|leitos de reabilitação hospitalar|sedação para atendimento odontológico|vacinas para o público com deficiência|visitas médicas de atenção domiciliar|Art. 21.
+M|ad|G|Idoso estável que passa a precisar, por tempo limitado, de visitas ao menos semanais por agudização. A mudança correta é:|de AD1 para AD2|de AD1 para AD3|de AD2 para AD1|permanecer em AD1|internar obrigatoriamente|Art. 539.
+M|eqp|G|Três municípios, cada um com 8 mil habitantes, agrupados somam 24 mil. Quanto ao critério populacional do serviço:|atingem o mínimo de 20 mil em agrupamento|não atingem, pois o mínimo é 40 mil|não podem agrupar-se para esse fim|só podem ter equipe de urgência móvel|atingem o perfil da EMAD tipo 1|Art. 555.
+`);
+
+;
+T(1205,'lei=Leis da profissão=Decreto 938 e Lei 6.316.;;pac=Paciente e deveres=Arts. 3 a 15.;;col=Colegas e sigilo=Arts. 16 a 35.;;pub=Honorários, ensino e divulgação=Arts. 36 a 57.;;pro=Prontuário e imagem=Resoluções 414 e 532.',[['Código de Ética: questões de concurso','_Fxk_tJQAuo'],['Código de Ética completo','3y-ZbqnRczQ'],['Legislação em Fisioterapia: questões','MBuKBB84QOI']],`
+O prontuário é guardado por no mínimo 5 anos.|O prontuário é guardado por no mínimo 2 anos.|pro
+A suspensão vai até 3 anos.|A suspensão vai até 5 anos.|lei
+Os arts. 37 e 39 foram revogados.|O art. 39 ainda proíbe preço ínfimo.|pub
+O COFFITO julga recursos.|O CREFITO é a última instância.|lei
+Imagem de paciente exige autorização prévia.|Imagem de antes e depois é livre.|pro`,
+`## Decreto-Lei 938/1969
+- Fisioterapeuta é profissional de **nível superior**.
+- **Atividade privativa:** executar métodos e técnicas fisioterápicos para restaurar, desenvolver e conservar a capacidade física.
+- Pode dirigir ou assessorar serviços, lecionar e supervisionar.
+## Lei 6.316/1975
+- **COFFITO:** normatiza, supervisiona os regionais, julga recursos, fixa anuidades, é o tribunal superior de ética.
+- **CREFITOs:** expedem carteira, fiscalizam, cobram, julgam infrações e aplicam penas.
+- Conselho Federal: 9 efetivos; mandatos de 4 anos.
+- **Penas:** advertência, repreensão, multa (até 10 anuidades), suspensão (até 3 anos), cancelamento. Há gradação, salvo gravidade ou reincidência.
+- **Recurso** ao COFFITO em 30 dias, com efeito suspensivo.
+## Código de Ética (Resolução 424/2013)
+- **Deveres:** inscrição no CREFITO, atualizar cadastro todo ano, sigilo, assumir responsabilidade técnica em urgência, informar o paciente, respeitar autonomia e pudor.
+- **Proibições:** negar assistência em urgência; tratamento desnecessário ou sem consentimento; atendimento à distância fora do regulamentado; abandonar o paciente; terapia infalível ou secreta; prescrever sem consulta, salvo urgência.
+- **Colegas:** não desviar paciente; atender paciente de colega só a pedido dele, em urgência ou por procura espontânea; devolver o paciente após substituição.
+- **Ensino:** procedimentos privativos só para acadêmicos e profissionais.
+- **Justa causa para quebra de sigilo:** ordem judicial ou previsão legal.
+- **Gratuidade permitida:** parentes e dependentes, colega (salvo material), pessoa hipossuficiente.
+- **Atenção:** os **arts. 37 e 39** (parâmetro de honorários e preço ínfimo) foram **revogados**; a Resolução 615/2025 registra a revogação, ligada a processo no CADE.
+- **Anúncio deve ter:** nome, profissão e número de inscrição.
+- **Prescrição:** 5 anos da constatação oficial do fato.
+## Prontuário (Resolução 414/2012)
+- **Itens:** identificação, história, exame físico, exames complementares, diagnóstico e prognóstico, plano, evolução, identificação do profissional.
+- Guarda de **no mínimo 5 anos** do último registro; descarte preservando sigilo.
+- O prontuário **pertence ao paciente**, que pode acessá-lo.
+## Imagem (Resolução 532/2021)
+- Permite divulgar imagens, textos e áudios autênticos com **termo de consentimento** prévio.
+- Exige nome, número de inscrição e data; veda sensacionalismo, promessa infalível e casos de terceiros.
+## Fontes
+- Planalto: Decreto-Lei 938/1969 e Lei 6.316/1975
+- COFFITO e CREFITOs: Resoluções 424, 414, 532 e 615`,'⚖️','ÉTICA PROFISSIONAL','Penas até 3 anos; prontuário 5 anos; 37 e 39 revogados.','📜|Decreto 938|privativo','🏛️|Lei 6.316|penas','🧑|Paciente|sigilo','🤝|Colegas|lealdade','📣|Divulgação|TCLE','📁|Prontuário|5 anos');
+DIFICIL(1205,`
+M|lei|G|Pelo Decreto-Lei 938, a atividade privativa do fisioterapeuta visa restaurar, desenvolver e conservar a capacidade:|física|mental|laboral|funcional e social|cognitiva|Art. 3.
+M|lei|F|A finalidade ligada à capacidade mental, no mesmo decreto, pertence ao:|terapeuta ocupacional|fisioterapeuta|psicomotricista|fonoaudiólogo|auxiliar de fisioterapia|Art. 4.
+M|lei|V|Cabe aos Conselhos Regionais, segundo a Lei 6.316:|julgar infrações e aplicar penalidades|aprovar o orçamento do Conselho Federal|funcionar como tribunal superior de ética|fixar o modelo nacional de carteira|decidir recursos das penas aplicadas|Regionais.
+M|lei|C|A multa disciplinar pode chegar a:|10 vezes o valor da anuidade|3 vezes o valor da anuidade|5 salários mínimos vigentes|20 vezes o valor da anuidade|uma anuidade apenas|Art. 17.
+M|lei|G|O prazo máximo da suspensão do exercício profissional é de:|3 anos|1 ano|5 anos|180 dias|10 anos|Art. 17.
+M|lei|F|O recurso voluntário contra pena aplicada pelo CREFITO é interposto em:|30 dias, ao COFFITO|15 dias, ao COFFITO|30 dias, ao Ministério do Trabalho|60 dias, ao próprio CREFITO|10 dias, à Justiça Federal|Art. 17.
+M|lei|V|Qual NÃO está no rol de penas da Lei 6.316?|detenção|advertência|repreensão|suspensão|cancelamento do registro|Penas.
+M|lei|C|A ordem correta das penas, da mais branda à mais grave, é:|advertência, repreensão, multa, suspensão, cancelamento|multa, advertência, repreensão, suspensão, cancelamento|repreensão, advertência, multa, cancelamento, suspensão|advertência, multa, repreensão, suspensão, cancelamento|advertência, repreensão, suspensão, multa, cancelamento|Art. 17.
+C|lei|Cabe ao COFFITO funcionar como tribunal superior de ética e julgar os recursos das penalidades.|1|Art. 5.
+C|lei|A expedição da carteira profissional é competência do Conselho Federal.|0|Regionais.
+C|lei|O pedido de reconsideração, na Lei 6.316, tem prazo de 15 dias.|0|30 dias.
+C|lei|Os membros dos Conselhos Regionais são eleitos por voto direto, secreto e obrigatório.|1|Art. 3.
+C|lei|A suspensão do exercício profissional pode chegar a 5 anos.|0|3 anos.
+C|lei|Faltar, sem justificativa, a 3 sessões consecutivas no ano acarreta perda do mandato de conselheiro.|1|Art. 4.
+C|lei|Do total arrecadado pelos Regionais, 30% cabem ao Conselho Federal.|0|20%.
+C|lei|O Decreto-Lei 938 atribui ao terapeuta ocupacional a restauração da capacidade física.|0|Mental.
+C|lei|A anuidade deve ser paga até 31 de março de cada ano.|1|Art. 15 da lei.
+M|pac|G|Único fisioterapeuta do setor diante de urgência. Pelo Código, ele deve:|assumir a responsabilidade técnica do serviço|aguardar a chefia antes de qualquer conduta|encaminhar sem prestar atendimento|atender apenas com termo registrado em cartório|recusar por falta de designação formal|Art. 9.
+M|pac|F|Sobre o cadastro no sistema COFFITO/CREFITOs, o profissional deve atualizá-lo ao menos:|uma vez por ano|a cada dois anos|a cada cinco anos|somente ao mudar de cidade|a cada seis meses|Art. 3.
+M|pac|V|Diante de tratamento sem consentimento formal do paciente ou responsável, o Código:|proíbe executá-lo ou colaborar|permite se houver benefício provável|permite com ciência da equipe|exige apenas registro posterior|deixa a critério do profissional|Art. 10.
+M|pac|C|Prescrever tratamento sem consulta é vedado, salvo em:|urgência indiscutível|pedido do familiar|retorno após um ano|paciente conveniado|agenda lotada no serviço|Art. 15.
+M|pac|G|Sobre consulta ou tratamento à distância, o Código:|veda, salvo casos regulamentados pelo COFFITO|libera com consentimento verbal|libera para qualquer retorno|veda mesmo quando regulamentado|permite apenas no serviço público|Art. 15.
+M|pac|F|O abandono do paciente no meio do tratamento é ressalvado quando há:|motivo relevante|atraso nos honorários de um mês|preferência por outro perfil|falta única a uma sessão|fim do horário do expediente|Art. 15.
+M|pac|V|Diante de erro por imperícia de colega, o primeiro passo previsto é:|advertir o faltoso|expor o caso nas redes|suspender o colega de imediato|omitir para preservar a equipe|informar diretamente à imprensa|Art. 6.
+C|pac|O Código admite opor exceção ao atendimento à distância apenas nos casos regulamentados pelo COFFITO.|1|Art. 15.
+C|pac|A vedação de prescrever sem consulta não comporta qualquer exceção.|0|Salvo urgência.
+C|pac|O sigilo do fisioterapeuta deve ser exigido também da equipe sob sua direção.|1|Art. 9.
+C|pac|A atualização cadastral no sistema COFFITO/CREFITOs é exigida a cada dois anos.|0|Anual.
+C|pac|Diante de dano por negligência de colega, a representação ao CREFITO é vedada antes de ação judicial.|0|Pode representar.
+C|pac|A responsabilidade técnica em urgência cabe ao fisioterapeuta designado ou ao único do setor.|1|Art. 9.
+C|pac|O tratamento desnecessário é vedado, mas colaborar com ele sem executá-lo é permitido.|0|Colaborar também.
+C|pac|A alta fisioterapêutica depende de autorização prévia de outro profissional.|0|Art. 12.
+C|pac|Prestar assistência com prioridade por urgência e sem discriminação é dever fundamental.|1|Art. 14.
+M|col|G|Ao substituir colega temporariamente ausente, o fisioterapeuta deve:|devolver o paciente quando a ausência terminar|manter o paciente se houver melhora clínica|dividir o paciente em sessões alternadas|encaminhar o paciente a um terceiro|deixar o paciente escolher sem informar o colega|Art. 24.
+M|col|F|Qual situação permite atender paciente que se sabe estar sob cuidado de colega?|procura espontânea do paciente|honorário menor oferecido|convite da recepção do local|campanha promocional própria|interesse em caso raro|Art. 25.
+M|col|V|Chamado por colega para auxiliar no diagnóstico, o fisioterapeuta considera o paciente:|sob os cuidados do solicitante|sob sua responsabilidade exclusiva|sem vínculo com profissional algum|vinculado à instituição apenas|apto a alta imediata|Art. 22.
+M|col|C|Erro cometido dentro de equipe institucional:|não exime o profissional, conforme a culpa|é responsabilidade só da instituição|recai somente sobre o chefe da equipe|é dividido em partes sempre iguais|extingue-se com o consentimento|Art. 18.
+M|col|G|É justa causa para revelar fato sigiloso:|determinação judicial|pedido de um vizinho|curiosidade da chefia|interesse jornalístico|solicitação de colega sem vínculo|Art. 32.
+M|col|F|Sobre ensinar procedimentos próprios da Fisioterapia a leigo, o Código:|veda, restringindo a acadêmicos e profissionais|permite se o leigo for cuidador remunerado|permite em curso pago com certificado|permite com termo de responsabilidade|silencia sobre o assunto|Art. 30.
+M|col|V|Substituir o título de fisioterapeuta por expressões genéricas como terapeuta corporal é:|proibido|permitido em anúncios|permitido em clínica própria|exigido no serviço público|facultativo com especialização|Art. 30.
+C|col|Atender paciente sob cuidado de colega é permitido a pedido deste, em urgência ou por procura espontânea.|1|Art. 25.
+C|col|Desviar paciente de instituição para outro serviço é vedado apenas quando houver cobrança.|0|Desvio antiético.
+C|col|O uso de título acadêmico stricto sensu na identificação é vedado pelo artigo sobre títulos.|0|É ressalvado.
+C|col|A culpa do profissional por erro em equipe é apurada conforme o seu grau de participação.|1|Art. 18.
+C|col|Justa causa para revelar sigilo restringe-se à ordem judicial.|0|Também previsão legal.
+C|col|Deixar de formalizar ao CREFITO a recusa de instituição em efetuar registro obrigatório é vedado.|1|Art. 30.
+C|col|Ensinar procedimentos fisioterapêuticos a não acadêmicos é permitido em curso de extensão.|0|Vedado.
+C|col|A vedação de depreciar entidades de classe não alcança o fisioterapeuta docente.|0|Alcança.
+C|col|Pagar pontualmente as obrigações financeiras ligadas ao exercício é dever previsto.|1|Art. 29.
+M|pub|G|Entre os dados abaixo, o anúncio profissional deve conter obrigatoriamente:|número de inscrição no Conselho|endereço e telefone completos|lista de convênios atendidos|logomarca do Conselho Federal|título acadêmico de doutorado|Art. 48.
+M|pub|F|Sobre os artigos 37 e 39 da Resolução 424, hoje é correto dizer que:|foram revogados|vigoram sem alteração|passaram a ser facultativos por região|valem só no serviço público|foram suspensos apenas no consultório|Res. 615.
+M|pub|V|Pode deixar de cobrar honorários, entre outros casos, de:|pessoa comprovadamente hipossuficiente|qualquer paciente em campanha promocional|paciente em instituição pública com complemento|cliente que indicar outros clientes|usuário de convênio com glosa|Art. 38.
+M|pub|C|Atendendo gratuitamente um colega, o Código ressalva a cobrança:|do material gasto|de metade das sessões|da taxa de avaliação|do valor integral após um mês|do deslocamento e da hora clínica|Art. 38.
+M|pub|G|Em instituição pública, receber do paciente complemento de honorários é:|proibido|permitido com recibo|permitido se o paciente oferecer|permitido fora do expediente|obrigatório para procedimentos extras|Art. 40.
+M|pub|F|A pretensão punitiva por infração ética prescreve em:|5 anos da constatação oficial do fato|2 anos da data do atendimento|10 anos da inscrição no Conselho|3 anos da denúncia anônima|1 ano do registro em prontuário|Art. 54.
+M|pub|V|Processo disciplinar parado, pendente de julgamento, é arquivado após mais de:|3 anos|1 ano|5 anos|6 meses|10 anos|Art. 54.
+C|pub|O nome, a profissão e o número de inscrição são elementos obrigatórios do anúncio.|1|Art. 48.
+C|pub|A vedação de preço ínfimo do art. 39 continua em vigor.|0|Revogado.
+C|pub|A prescrição da pretensão punitiva conta-se da data do fato, e não da sua constatação oficial.|0|Da constatação.
+C|pub|A notificação válida do representado interrompe a prescrição.|1|Art. 54.
+C|pub|O endereço, o horário e os convênios são de inclusão proibida no anúncio.|0|Permitidos.
+C|pub|Responder por trabalhos acadêmicos de alunos sob supervisão é dever do docente.|1|Art. 41.
+C|pub|A pesquisa pode sobrepor o interesse científico à segurança das pessoas, havendo consentimento.|0|Art. 42.
+C|pub|Infratores do Código sujeitam-se às penas do art. 17 da Lei 6.316.|1|Art. 53.
+C|pub|A gratuidade ao colega alcança inclusive o material gasto no atendimento.|0|Ressalvado o material.
+M|pro|G|O prazo mínimo de guarda do prontuário conta-se:|do último registro|da primeira avaliação|da alta médica|do óbito do paciente|da abertura do convênio|Res. 414.
+M|pro|F|Qual é o prazo mínimo de guarda do prontuário fisioterapêutico?|5 anos|2 anos|10 anos|20 anos|1 ano|Art. 6.
+M|pro|V|O paciente pede acesso ao próprio prontuário. O fisioterapeuta:|deve permitir, salvo risco a ele ou a terceiros|pode negar, pois o documento é do profissional|só permite com ordem judicial|só permite após cinco anos|deve exigir justificativa por escrito aprovada|Arts. 4 e 5.
+M|pro|C|Pela Resolução 532, para divulgar imagem de paciente exige-se:|termo de consentimento livre e esclarecido|consentimento verbal na recepção|apenas ocultar o nome do paciente|autorização posterior em até 30 dias|registro da imagem no Conselho|TCLE.
+M|pro|G|Além do nome e do número de inscrição, a publicação autorizada deve trazer:|a data|o preço|o diagnóstico|o endereço do paciente|o número do convênio|Art. 4.
+M|pro|F|Qual publicação é vedada mesmo com termo assinado?|a que promete resultado infalível|a que mostra evolução autêntica|a que traz o número de inscrição|a feita em rede social própria|a que indica a data do registro|Art. 3.
+C|pro|A guarda do prontuário pode ser ampliada por lei ou determinação judicial.|1|Art. 6.
+C|pro|O prazo de guarda de cinco anos conta-se da primeira consulta.|0|Do último registro.
+C|pro|O prontuário pertence ao serviço de saúde, cabendo ao paciente apenas receber um resumo.|0|Pertence ao paciente.
+C|pro|O acesso do paciente pode ser limitado quando houver risco a ele ou a terceiros.|1|Art. 5.
+C|pro|A Resolução 532 dispensa a data na publicação quando há número de inscrição.|0|Exige a data.
+C|pro|O consentimento para divulgar imagem pode ser colhido depois da publicação.|0|Prévio.
+C|pro|Expressões que caracterizem concorrência desleal são vedadas na divulgação de imagens.|1|Art. 3.
+C|pro|Exames complementares são registro facultativo no prontuário.|0|Obrigatório.
+C|pro|A identificação do profissional no prontuário inclui assinatura, registro no CREFITO e data.|1|Art. 1.
+M|lei|G|Penalidade aplicada pelo CREFITO de suspensão tem revisão pelo COFFITO também:|de ofício, além do recurso voluntário|somente por ação judicial prévia|apenas se houver multa acumulada|somente com aval do sindicato|nunca, pois a decisão é final|Art. 17.
+M|lei|C|Quem não vota, sem justificativa, na eleição do CREFITO fica sujeito a:|multa de até uma anuidade|suspensão de até um ano|repreensão em publicação oficial|cancelamento da inscrição|perda do direito de recurso|Art. 3.
+M|lei|F|O Conselho Federal é eleito por:|colégio com um representante de cada Regional|voto direto de todos os inscritos no país|indicação do Ministério da Saúde|sorteio entre os conselheiros regionais|assembleia das associações de classe|Art. 2.
+M|lei|V|É competência do COFFITO, e não dos Regionais:|fixar anuidades e multas|expedir a carteira profissional|fiscalizar na própria jurisdição|cobrar anuidades amigavelmente|julgar a infração em primeira instância|Art. 5.
+M|lei|G|Após graduação, as escolas devem enviar os registros ao Conselho Regional em até:|6 meses|30 dias|2 meses|1 ano|180 dias úteis|Art. 22.
+M|pac|C|Assinale a conduta compatível com o Código diante de urgência, sem consulta prévia:|prescrever tratamento diante de urgência indiscutível|recusar, pois a consulta prévia é absoluta|orientar apenas por rede social aberta|aguardar o consentimento por escrito de parentes|indicar método secreto de efeito rápido|Art. 15.
+M|pac|G|Assinale a única alternativa que descreve DEVER, e não proibição:|informar o paciente sobre o prognóstico|negar assistência em urgência|prescrever tratamento desnecessário|divulgar descoberta sem eficácia|induzir convicção religiosa|Art. 14.
+M|pac|F|O prontuário pode sair do alcance restrito à equipe quando houver:|determinação legal ou da direção|curiosidade de um acompanhante|pedido informal de outro paciente|interesse comercial de fornecedor|solicitação da imprensa local|Art. 13.
+M|pac|V|Permitir o uso do próprio nome para mercantilizar a saúde, sem receber nada, é:|vedado mesmo sendo gratuito|permitido por não haver ganho|permitido com registro em cartório|vedado apenas no setor público|facultado após cinco anos de formado|Art. 10.
+M|pac|G|Encargos sem capacidade técnica segura devem ser:|recusados pelo profissional|aceitos com supervisão verbal de leigo|aceitos se o paciente insistir|aceitos quando houver urgência administrativa|delegados a um auxiliar sem formação|Art. 5.
+M|col|C|Assinale a hipótese que configura infração nas relações entre colegas:|captar para si paciente de colega de modo antiético|atender a pedido do próprio colega|atender o paciente em urgência nítida|atender quem o procurou espontaneamente|devolver o paciente após a substituição|Art. 25.
+M|col|G|Encaminhado o paciente a especialista, quem encaminhou:|não deve ditar a conduta do especialista|define os recursos a usar em cada sessão|fixa o valor cobrado pelo especialista|mantém o direito de vetar o plano|assina junto os registros do outro|Art. 23.
+M|col|F|Uma empresa exige título genérico, terapeuta holístico, no lugar de fisioterapeuta. A substituição é:|vedada pelo Código|válida se constar no contrato|válida para atendimento coletivo|válida fora do serviço de saúde|facultativa a critério do paciente|Art. 30.
+M|col|V|Sobre quem presta serviço a empresa que desrespeita a autonomia profissional, o Código:|veda trabalhar nessa entidade|permite com aumento de remuneração|permite por contrato temporário|permite se houver outro colega no local|silencia e remete à lei trabalhista|Art. 30.
+M|col|G|A responsabilidade técnica exercida pelo fisioterapeuta deve seguir:|resolução específica do COFFITO|regimento interno de qualquer sindicato|norma da entidade pagadora apenas|parecer do médico da instituição|decisão do próprio empregador|Art. 31.
+M|pub|C|Assinale o que o art. 48 torna apenas facultativo no anúncio:|título de especialidade reconhecido|nome do profissional anunciante|a profissão de fisioterapeuta|número de inscrição no Conselho|os três dados de identificação mínima|Art. 48.
+M|pub|G|Sobre divulgação dos honorários, o art. 40 veda:|afixar o valor fora do local de atendimento|informar o valor a quem está em consulta|emitir recibo com o valor cobrado|deixar de cobrar de pessoa carente|registrar o pagamento na contabilidade|Art. 40.
+M|pub|F|Trabalho acadêmico de aluno sob supervisão gera para o docente:|responsabilidade pelo trabalho|isenção total de responsabilidade|direito automático de autoria exclusiva|dever de publicar em seu próprio nome|obrigação de cobrar pela orientação|Art. 41.
+M|pub|V|Na pesquisa, o consentimento escrito deve informar:|natureza, riscos e benefícios|apenas o nome do financiador|somente o prazo de publicação|o valor dos honorários do autor|o número de inscrição do participante|Art. 42.
+M|pub|G|Assinale o marco que também interrompe a prescrição, além da instauração ou notificação:|decisão condenatória recorrível|protocolo de qualquer denúncia anônima|troca do conselheiro relator|pedido de cópia dos autos|publicação da pauta administrativa|Art. 54.
+M|pro|C|Último registro em março de 2021, sem outra exigência. A guarda mínima vai até março de:|2026|2023|2031|2041|2024|Cinco anos.
+M|pro|G|Assinale o item que integra o conteúdo obrigatório do prontuário:|diagnóstico e prognóstico fisioterapêuticos|comprovante de renda do paciente|valor dos honorários ajustados|autorização de divulgação em mídia|número do convênio do profissional|Art. 1.
+M|pro|F|Profissional publica antes e depois autorizado por termo, sem data. A publicação:|está irregular, pois a data é exigida|está regular, pois há o consentimento|está irregular, pois imagem é sempre vedada|está regular se houver o preço|é permitida apenas em perfil fechado|Res. 532.
+M|pro|V|Após o prazo de guarda, sem interesse em mantê-lo, o prontuário deve ser:|destruído de modo a preservar o sigilo|entregue a qualquer outro serviço|arquivado em local de livre acesso|descartado no lixo comum sem cuidado|enviado ao paciente de outro profissional|Art. 6.
+M|pro|G|Fisioterapeuta publica caso clínico atendido por colega, com autorização do paciente. A conduta:|é vedada, por ser caso de terceiros|é livre, pois houve consentimento|é livre se citar o nome do colega|é vedada apenas se houver foto|é livre em evento de ensino pago|Res. 532.
 `);
 
 ;

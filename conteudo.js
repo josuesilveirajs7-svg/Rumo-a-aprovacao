@@ -7703,7 +7703,7 @@ const r=sorteio(1313);T.questoes=mistura(Q,r);
 function DIFICIL(n,txt){const T=TOPICOS[n],BC={G:'FGV',F:'FCC',R:'Cesgranrio',V:'Vunesp'};let k=0;
 const novas=txt.trim().split('\n').map((l,i)=>{const p=l.split('|'),x={id:2000+i,dif:true,t:p[1]};
 if(p[0]==='M'){Object.assign(x,{f:'ME',b:BC[p[2]],e:p[3],o:p.slice(4,9),c:p[9],pos:(k++*3+n)%5})}else Object.assign(x,{f:'CE',b:'Cebraspe',e:p[2],v:p[3]==='1',c:p[4]});return x});
-T.chave+='_h'+([1101,1102,901,902,903,904,801,802,803,804,805,806,601,602,603,604,605,606,607,1001,1002,1003,1004,1005,1006,701,702,703,704,705,706,707].includes(n)?'2':'');T.questoes=mistura(T.questoes.filter(q=>q.dif).concat(novas),sorteio(n*977+13))}
+T.chave+='_h'+([1101,1102,901,902,903,904,801,802,803,804,805,806,601,602,603,604,605,606,607,1001,1002,1003,1004,1005,1006,701,702,703,704,705,706,707,501,502,503,504].includes(n)?'2':'');T.questoes=mistura(T.questoes.filter(q=>q.dif).concat(novas),sorteio(n*977+13))}
 
 ;
 DIFICIL(1,`
@@ -11050,83 +11050,55 @@ C|vig|A Anvisa e a ANS têm exatamente as mesmas atribuições.|0|Vigilância sa
 
 ;
 DIFICIL(501,`
-M|ori|G|A expedição que, em 1603, tentou colonizar o Ceará e ergueu o Forte de São Tiago na região da Barra do Ceará foi comandada por:|Pero Coelho de Sousa|Matias Beck|Martim Soares Moreno|Manuel Francês|Álvaro de Azevedo Barreto|Pero Coelho veio primeiro; a tentativa fracassou em meio a seca e conflitos.
-M|ori|F|O Forte de São Sebastião, erguido em 1612 na foz do rio Ceará, está associado a:|Martim Soares Moreno|Pero Coelho|Matias Beck|Adolfo Herbster|Manuel Francês|Não confunda: São Tiago é de Pero Coelho; São Sebastião, de Soares Moreno.
-M|ori|R|O personagem histórico que inspirou o guerreiro branco de “Iracema”, de José de Alencar, foi:|Martim Soares Moreno|Matias Beck|Pero Coelho|Francisco José do Nascimento|Antônio Sales|No romance, Martim une-se a Iracema.
-M|ori|V|O Forte Schoonenborch, de 1649, foi construído:|pelos holandeses, sob Matias Beck, junto ao riacho Pajeú|pelos franceses, na foz do rio Jaguaribe|pelos portugueses, na Barra do Ceará|pelos ingleses, no Mucuripe|pelos espanhóis, na Parangaba|Holandeses e Pajeú são as palavras-chave.
-M|ori|G|Após a saída dos holandeses, em 1654, o forte passou a chamar-se:|Fortaleza de Nossa Senhora da Assunção|Forte de São Tiago|Forte de São Sebastião|Forte de Santo Antônio|Forte de Nova Bragança|É a origem do nome da cidade.
-M|ori|F|Sobre o 13 de abril de 1726, é correto afirmar que marca:|a elevação do povoado à categoria de vila|a chegada de Pero Coelho|a elevação da vila a cidade|a abolição da escravidão|a separação do Ceará de Pernambuco|Vila em 1726; cidade em 1823.
-M|ori|R|A instalação da vila de Fortaleza, em 1726, foi conduzida pelo capitão-mor:|Manuel Francês|Bernardo Manuel de Vasconcelos|Matias Beck|Martim Soares Moreno|Antônio Rodrigues Ferreira|Vasconcelos é do período de 1799.
-M|ori|V|A primeira vila da capitania com a qual Fortaleza disputou a condição de sede foi:|Aquiraz|Sobral|Crato|Icó|Aracati|Aquiraz sediava a administração, o que gerou a disputa.
-M|ori|G|A sequência correta dos acontecimentos é:|Forte de São Tiago, Forte de São Sebastião, Forte Schoonenborch, elevação a vila|Forte Schoonenborch, Forte de São Tiago, vila, Forte de São Sebastião|vila, Forte Schoonenborch, Forte de São Tiago, cidade|Forte de São Sebastião, vila, Forte de São Tiago, Forte Schoonenborch|cidade, vila, Forte de São Sebastião, Forte Schoonenborch|1603, 1612, 1649, 1726.
-M|ori|F|A controvérsia sobre a “fundação” de Fortaleza decorre principalmente de:|haver marcos diferentes, ligados a portugueses e holandeses, em datas e locais distintos|não existir nenhum documento sobre a vila|a cidade ter sido planejada no século XX|a data oficial ser a da abolição|Aquiraz ter fundado Fortaleza em 1823|Alguns defenderam 1612, outros 1649; a data adotada é a da vila.
-M|mod|R|A autonomia do Ceará em relação a Pernambuco, ocorrida em 1799, favoreceu Fortaleza porque:|permitiu o comércio mais direto e fortaleceu a sede do governo|transferiu a capital para Recife|extinguiu o porto|devolveu o território aos holandeses|encerrou a produção de algodão|Fortaleza cresce como centro administrativo e comercial.
-M|mod|V|Ao ser elevada a cidade, em 1823, Fortaleza recebeu a denominação de:|Cidade de Fortaleza de Nova Bragança|Nova Lisboa|Nova Lusitânia|Cidade de Iracema|Vila Real de São José|Ato de D. Pedro I.
-M|mod|G|O movimento de 1824, de caráter republicano e federalista, que teve participação cearense e cujos líderes foram executados no atual Passeio Público, foi a:|Confederação do Equador|Revolução Pernambucana de 1817|Sabinada|Balaiada|Revolta de Princesa|A praça é conhecida como Praça dos Mártires.
-M|mod|F|O engenheiro que elaborou plantas de Fortaleza no século XIX, consolidando o traçado em xadrez e a expansão com boulevards, foi:|Adolfo Herbster|Oscar Niemeyer|Lúcio Costa|Burle Marx|Acácio Gil Borsoi|Herbster é o nome do urbanismo oitocentista.
-M|mod|R|A estrada de ferro que ligou Fortaleza ao interior, iniciada na década de 1870 e importante para o escoamento da produção, foi a:|Estrada de Ferro de Baturité|Estrada de Ferro Carajás|Madeira-Mamoré|Transnordestina|Ferrovia Norte-Sul|Reforçou a centralidade da capital.
-M|mod|V|A expansão do algodão cearense no século XIX foi favorecida, na década de 1860, pela:|queda da oferta dos Estados Unidos durante a Guerra de Secessão|descoberta de ouro no Pajeú|abertura do Canal do Panamá|Segunda Guerra Mundial|crise do café em São Paulo em 1929|Com a guerra, a Europa buscou outros fornecedores.
-M|mod|G|O líder jangadeiro conhecido como Dragão do Mar chamava-se:|Francisco José do Nascimento|Antônio Sales|João Cordeiro|Antônio Rodrigues Ferreira|Rodolfo Teófilo|Símbolo da recusa em embarcar escravizados.
-M|mod|F|A primeira localidade cearense a libertar seus escravizados, em 1883, o que lhe valeu o nome atual, foi:|Acarape, hoje Redenção|Aquiraz|Messejana|Sobral|Maranguape, hoje Liberdade|Daí o nome Redenção.
-M|mod|R|O 25 de março, Data Magna do Ceará, celebra:|a abolição da escravidão na província, em 1884|a elevação de Fortaleza a vila|a assinatura da Lei Áurea|a fundação do Forte Schoonenborch|a separação de Pernambuco|A Lei Áurea é de 13 de maio de 1888.
-M|mod|V|A seca de 1877 a 1879 teve como efeito marcante sobre Fortaleza:|a chegada em massa de retirantes, com epidemias e pressão sobre a cidade|o esvaziamento completo da capital|a industrialização imediata|o fim do porto|a transferência da capital para o Cariri|A população flutuante multiplicou-se.
-M|mod|G|Os chamados “campos de concentração” no Ceará, destinados a conter retirantes, são associados às secas de:|1915 e 1932|1726 e 1799|1824 e 1884|1958 apenas|1983 e 1998|Buscavam impedir a chegada dos flagelados à capital.
-M|mod|F|A obra de Rachel de Queiroz ambientada na grande seca do começo do século XX é:|O Quinze|A Fome|Iracema|Luzia-Homem|Dona Guidinha do Poço|A Fome é de Rodolfo Teófilo; Luzia-Homem, de Domingos Olímpio.
-M|mod|R|A Padaria Espiritual, criada em 1892, divulgava suas ideias no periódico:|O Pão|O Forno|A Quinzena|O Libertador|Clã|Grupo irreverente, ligado a Antônio Sales.
-M|mod|V|A Academia Cearense de Letras destaca-se historicamente por:|ter sido fundada antes da Academia Brasileira de Letras|ter sido criada por D. Pedro I|ser posterior à Segunda Guerra|ter sucedido a Padaria Espiritual em 1922|ter sede em Aquiraz|1894, três anos antes da ABL.
-M|mod|G|A oligarquia derrubada em Fortaleza por um movimento popular em 1912 era liderada por:|Nogueira Accioly|Franco Rabelo|Virgílio Távora|Padre Cícero|Menezes Pimentel|Franco Rabelo assumiu depois e caiu em 1914.
-M|mod|F|A Sedição de Juazeiro, de 1914, teve como resultado:|a queda do governo de Franco Rabelo|a volta dos holandeses|a abolição da escravidão|a criação da UFC|a separação do Cariri como estado|Marchou em direção a Fortaleza, com apoio ligado a Padre Cícero.
-M|mod|R|Durante a Segunda Guerra Mundial, Fortaleza recebeu militares norte-americanos, com base aérea ligada à área do:|Pici|Mucuripe holandês|Passeio Público|Cocó|Conjunto Ceará|O Estoril, na Praia de Iracema, virou clube dos soldados.
-M|mod|V|A Universidade Federal do Ceará, marco da modernização no século XX, foi criada na década de:|1950|1890|1920|1970|1990|Criada em 1954 e instalada em 1955, com Martins Filho.
-M|mod|G|O Theatro José de Alencar, inaugurado em 1910, é conhecido pela:|estrutura metálica importada da Escócia, em estilo art nouveau|construção holandesa em madeira|arquitetura modernista de Brasília|origem como forte militar|fachada em taipa do século XVII|Patrimônio nacional tombado.
-M|mod|F|A Praça do Ferreira homenageia:|o boticário Antônio Rodrigues Ferreira, que presidiu a Câmara e atuou na reforma urbana|um general holandês|o líder dos jangadeiros|um presidente da República|o primeiro governador de 1799|Coração simbólico do Centro.
+M|ori|G|A respeito das primeiras tentativas de ocupação do Ceará, é correto afirmar que a expedição de 1603:|ergueu o Forte de São Tiago na Barra do Ceará e não se consolidou|ergueu o Forte de São Sebastião na foz do Jaguaribe e fundou a vila|construiu o Schoonenborch junto ao Pajeú, a serviço dos holandeses|instalou a primeira Câmara na Parangaba, sob comando de jesuítas|fundou Aquiraz e transferiu para lá a administração da capitania|Pero Coelho de Sousa; seca e conflitos.
+M|ori|F|O Forte de São Sebastião (1612) distingue-se do de São Tiago porque é associado a:|Martim Soares Moreno, que voltou à foz do rio Ceará|Pero Coelho, que retornou ao Jaguaribe após a seca|Matias Beck, que buscava minas de prata no interior|Manuel Francês, que instalou ali a primeira vila|Álvaro de Azevedo, que rebatizou o forte holandês|Soares Moreno participou também da primeira expedição.
+M|ori|V|A sequência correta das denominações e acontecimentos do forte junto ao Pajeú é:|Schoonenborch em 1649 e, após 1654, Nossa Senhora da Assunção|Nossa Senhora da Assunção em 1649 e, após 1654, Schoonenborch|São Sebastião em 1649 e, após 1654, São Tiago do Ceará|São Tiago em 1612 e, após 1644, Schoonenborch reformado|Schoonenborch em 1637 e, após 1644, Vila de Nova Bragança|Holandês primeiro, português depois.
+M|ori|R|A primeira presença holandesa no Ceará (1637) e a segunda (1649) diferem porque a primeira:|terminou em conflito com indígenas, e a segunda deu origem ao Schoonenborch|ergueu o Schoonenborch, e a segunda foi expulsa por Pero Coelho|fundou a vila de Fortaleza, e a segunda limitou-se à extração de sal|foi comandada por Matias Beck, e a segunda por Martim Soares Moreno|deu origem a Aquiraz, e a segunda ocupou apenas o litoral do Jaguaribe|1644 marca o fim da primeira.
+M|ori|G|A disputa entre Aquiraz e Fortaleza no período colonial dizia respeito a:|qual localidade sediaria a vila e a administração da capitania|qual porto receberia os navios vindos diretamente de Amsterdã|qual vila controlaria as minas de ouro descobertas no Pajeú|qual câmara aplicaria a abolição antes do restante da província|qual cidade abrigaria a primeira universidade do Nordeste|Aquiraz chegou a sediar a vila.
+M|ori|F|Sobre a pecuária no Ceará colonial e sua relação com Fortaleza, é correto afirmar:|a riqueza do gado e do charque favoreceu vilas como Aracati, à frente da capital|o charque era produzido sobretudo na capital e exportado pelo Mucuripe holandês|a capital concentrava as fazendas, e as vilas do interior viviam do algodão|a pecuária surgiu no século XIX, depois da construção da ferrovia de Baturité|o gado era criado no litoral de Fortaleza, abastecendo as minas do Cariri|Fortaleza era modesta.
+M|mod|R|A ascensão de Fortaleza no século XIX é melhor explicada por uma combinação que inclui:|autonomia de 1799, algodão, porto, ferrovia e concentração administrativa|mineração de ouro, cana em larga escala e instalação de siderúrgicas|transferência da capital colonial de Aquiraz feita pelos holandeses|zona franca, turismo internacional e cabos submarinos de telégrafo|criação da universidade, industrialização pesada e refino de petróleo|Fatores políticos e econômicos.
+M|mod|V|Em relação à abolição no Ceará, assinale a sequência cronológica correta:|greve dos jangadeiros, liberdade em Acarape, abolição provincial|liberdade em Acarape, greve dos jangadeiros, abolição provincial|abolição provincial, greve dos jangadeiros, liberdade em Acarape|greve dos jangadeiros, abolição provincial, liberdade em Acarape|Lei Áurea, abolição provincial, liberdade em Fortaleza|1881, janeiro de 1883, março de 1884.
+M|mod|G|O pioneirismo abolicionista cearense costuma ser relacionado pela historiografia a:|mobilização popular, sociedades libertadoras e venda de cativos na seca|decreto do imperador, lucro com o algodão e pressão militar holandesa|ausência completa de escravizados na província desde o período colonial|iniciativa exclusiva dos grandes senhores de engenho do litoral leste|intervenção britânica direta no porto e ocupação da cidade por marinheiros|A seca intensificou o tráfico interprovincial.
+M|mod|F|A seca de 1877 a 1879 e a de 1915 têm em comum o fato de:|terem levado massas de retirantes à capital, pressionando a cidade|terem ocorrido durante o Império e motivado a Confederação do Equador|terem provocado o fim da exportação pelo porto e da ferrovia de Baturité|terem sido as primeiras a criar campos de concentração oficiais no Ceará|terem reduzido a população urbana, com retorno em massa ao sertão|1915 teve campo no Alagadiço; 1877 foi no Império.
+M|mod|V|Sobre a Padaria Espiritual, é correto afirmar:|foi agremiação irreverente de 1892 que publicava o jornal O Pão|foi academia formal de 1894, anterior à ABL, que publicava O Pão|foi sociedade abolicionista de 1880 que editava O Libertador|foi grupo modernista de 1922 que publicava a revista Clã|foi confraria religiosa de 1824 ligada à Praça dos Mártires|Não confunda com a Academia Cearense.
+M|mod|G|O movimento popular de 1912 e a Sedição de Juazeiro de 1914 relacionam-se porque:|o primeiro afastou Accioly, e o segundo derrubou Franco Rabelo|o primeiro elegeu Accioly, e o segundo o manteve no governo estadual|o primeiro derrubou Franco Rabelo, e o segundo afastou Accioly|ambos pretendiam separar o Cariri e criar um novo estado independente|ambos foram reprimidos pela Confederação do Equador no Passeio Público|Rabelo governou entre os dois.
+M|mod|F|Quanto à presença norte-americana na Fortaleza da Segunda Guerra, é correto:|houve base aérea na área do Pici e uso do Estoril como clube|houve base naval no Pecém e uso do Passeio Público como quartel|houve ocupação militar do Theatro José de Alencar como hospital|houve construção do porto do Pajeú por engenheiros dos Estados Unidos|houve transferência da capital para Parnamirim durante o conflito|Parnamirim é no Rio Grande do Norte.
+M|mod|R|Os chamados currais do governo, nas secas do século XX, tinham como objetivo:|confinar retirantes e impedir que alcançassem a capital|abrigar o gado confiscado dos fazendeiros para leilão|organizar frentes de exportação de algodão pelo porto|alistar voluntários para combater a Sedição de Juazeiro|proteger moradores da capital contra surtos de varíola|1915 e 1932.
+M|mod|V|Sobre Rodolfo Teófilo, assinale a alternativa correta:|promoveu vacinação contra a varíola e escreveu A Fome|liderou a greve dos jangadeiros e escreveu Luzia-Homem|fundou a UFC e escreveu o romance A Normalista|governou a província em 1877 e escreveu O Quinze|planejou o traçado em xadrez e escreveu Iracema|Farmacêutico, sanitarista e escritor.
+M|mod|G|O traçado de Fortaleza associado a Adolfo Herbster caracteriza-se por:|malha ortogonal e grandes vias de expansão em boulevard|ruas sinuosas acompanhando o curso do riacho Pajeú|setores residenciais em superquadras com eixos viários|anéis concêntricos a partir da Praça dos Mártires|ocupação radial planejada a partir do porto do Pecém|Xadrez e boulevards do século XIX.
+M|mod|F|Analise:<br>I. A vila foi instalada em 1726.<br>II. O título de cidade é de 1823.<br>III. A autonomia do Ceará é posterior ao título de cidade.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|I, apenas|I, II e III|Autonomia em 1799.
+M|mod|R|Analise sobre a Confederação do Equador:<br>I. Teve caráter republicano e federalista.<br>II. Contestava o centralismo de D. Pedro I.<br>III. Ocorreu antes da Independência.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|1824, depois de 1822.
+M|ori|V|Uma questão afirma que Fortaleza nasceu holandesa e que seu nome homenageia o governador Schoonenborch. A análise correta é:|o forte holandês é marco do núcleo, mas o nome vem da fortaleza portuguesa|a afirmação é inteiramente certa, pois o nome holandês foi apenas traduzido|a afirmação é errada, pois nunca houve construção holandesa junto ao Pajeú|o nome vem das falésias, e o forte holandês ficava na foz do Jaguaribe|o nome homenageia Soares Moreno, e o forte é posterior à criação da vila|Nossa Senhora da Assunção.
+M|mod|G|O porto da cidade mudou, no século XX, da área da Praia de Iracema para o Mucuripe principalmente porque:|a operação junto ao Centro era precária e exigia melhores condições|a ferrovia de Baturité deixou de chegar ao litoral após a Sedição|o forte holandês precisou ser reconstruído sobre o antigo ancoradouro|a abolição inviabilizou o trabalho dos jangadeiros na Praia de Iracema|os norte-americanos proibiram a navegação civil em caráter permanente|A obra no Mucuripe veio a partir dos anos 1930 e 1940.
+M|mod|F|Sobre Messejana e Parangaba, é correto afirmar:|já tiveram autonomia como vila ou município e foram incorporadas|são municípios atuais da Região Metropolitana limítrofes à capital|surgiram como conjuntos habitacionais construídos a partir de 1970|foram sedes holandesas anteriores à construção do Schoonenborch|pertenciam a Aquiraz até a Constituição Federal de 1988|Têm origem em aldeamentos indígenas.
+M|mod|V|A Praça do Ferreira e o Passeio Público associam-se, respectivamente, a:|um boticário reformador e os mártires da Confederação do Equador|um líder jangadeiro e os retirantes mortos na seca de 1915|um general holandês e os soldados da Guerra do Paraguai|um presidente da província e os abolicionistas de 1884|um poeta popular e os combatentes da Sedição de Juazeiro|Antônio Rodrigues Ferreira; Praça dos Mártires.
 C|ori|Antes da colonização europeia, o território onde está Fortaleza já era habitado por povos indígenas.|1|Há presença indígena anterior.
 C|ori|A tentativa de Pero Coelho consolidou de imediato uma colonização próspera e contínua.|0|Fracassou.
 C|ori|O Forte de São Tiago e o Forte Schoonenborch são o mesmo edifício, no mesmo local.|0|Locais e épocas diferentes.
 C|ori|Os jesuítas Francisco Pinto e Luís Figueira participaram das primeiras investidas na região, no começo do século XVII.|1|Expedição de 1607.
-C|ori|Os holandeses estiveram no Ceará em mais de um momento no século XVII.|1|1637 e 1649.
 C|ori|A primeira presença holandesa terminou após conflito com indígenas, em 1644.|1|O forte foi destruído.
-C|ori|Matias Beck buscava, entre outros objetivos, explorar metais preciosos.|1|Procurava prata.
-C|ori|A expedição de Matias Beck desembarcou na região do Mucuripe.|1|Em 1649.
 C|ori|O nome Fortaleza deriva das falésias que protegiam o litoral.|0|Deriva da fortificação.
 C|ori|Em 1654, os portugueses destruíram o forte holandês e abandonaram o local.|0|Ocuparam e renomearam.
-C|ori|A vila criada em 1726 chamou-se Vila da Fortaleza de Nossa Senhora da Assunção.|1|Nome oficial.
 C|ori|A elevação a vila implicava instituições como Câmara e pelourinho.|1|Símbolos da administração municipal.
 C|ori|Fortaleza completou 300 anos em 2023.|0|Em 2026.
 C|ori|Durante o período colonial, Fortaleza já era o maior centro econômico do Ceará, à frente das vilas do gado.|0|Era modesta ante Aracati e Icó.
-C|ori|A economia colonial cearense teve forte ligação com a pecuária no interior.|1|Gado e charque.
 C|ori|A Barra do Ceará é associada às primeiras tentativas portuguesas de ocupação.|1|Fortes de São Tiago e São Sebastião.
-C|mod|O Ceará tornou-se capitania autônoma em 1799.|1|Separação de Pernambuco.
 C|mod|Fortaleza foi elevada a cidade antes de ser vila.|0|Vila em 1726, cidade em 1823.
 C|mod|A exportação de algodão pelo porto ajudou Fortaleza a superar outros centros da província.|1|Século XIX.
 C|mod|O traçado em xadrez atribuído ao planejamento oitocentista é visível no Centro.|1|Herança de plantas do século XIX.
-C|mod|A recusa dos jangadeiros ao embarque de escravizados ocorreu em 1881.|1|Marco abolicionista.
 C|mod|A abolição no Ceará ocorreu após a Lei Áurea.|0|Quatro anos antes.
-C|mod|O apelido Terra da Luz relaciona-se ao pioneirismo abolicionista.|1|Atribuído a José do Patrocínio.
-C|mod|A Sociedade Cearense Libertadora atuou na campanha abolicionista.|1|Criada em 1880.
 C|mod|Fortaleza libertou seus escravizados em 1883, antes da declaração para toda a província.|1|Maio de 1883.
-C|mod|A Padaria Espiritual era uma agremiação literária marcada pela irreverência.|1|1892.
 C|mod|As secas não tiveram qualquer influência no crescimento urbano de Fortaleza.|0|Impulsionaram as migrações.
 C|mod|Rodolfo Teófilo destacou-se por campanhas de vacinação contra a varíola em Fortaleza.|1|Farmacêutico e escritor.
-C|mod|O Passeio Público é também chamado de Praça dos Mártires.|1|Pelos executados de 1825.
 C|mod|O movimento de 1912 levou Nogueira Accioly ao poder pela primeira vez.|0|Tirou-o do poder.
 C|mod|O porto do Mucuripe substituiu, no século XX, a precária operação portuária junto à Praia de Iracema.|1|Deslocou a atividade.
 C|mod|A presença norte-americana em Fortaleza ocorreu durante a Guerra do Paraguai.|0|Segunda Guerra.
-C|mod|A Coluna da Hora é um marco associado à Praça do Ferreira.|1|Relógio do Centro.
 C|mod|O Theatro José de Alencar foi inaugurado durante o período colonial.|0|Em 1910, na República.
-C|mod|O romance “Iracema” foi publicado no século XIX.|1|1865.
 C|mod|A industrialização pesada, com siderúrgicas, marcou Fortaleza já no início do século XIX.|0|A base era comércio e algodão.
 C|mod|O Bode Ioiô tornou-se figura folclórica da Fortaleza das primeiras décadas do século XX.|1|Está empalhado no Museu do Ceará.
-C|mod|Messejana e Parangaba já foram municípios antes de se integrarem a Fortaleza.|1|Hoje são bairros.
 C|ori|A data oficial de aniversário de Fortaleza foi escolhida por ser a da construção do forte holandês.|0|É a da elevação a vila.
 C|mod|A Lei Áurea, de 1888, foi assinada em Fortaleza.|0|No Rio de Janeiro.
 C|mod|O Dragão do Mar dá nome a um centro cultural em Fortaleza.|1|Centro Dragão do Mar de Arte e Cultura.
-C|ori|O riacho Pajeú está ligado ao núcleo inicial da cidade.|1|O forte e a vila cresceram junto dele.
-M|mod|R|O Dragão do Mar e seus companheiros contribuíram para a abolição ao:|recusar o transporte de escravizados até os navios no porto de Fortaleza|comandar tropas na Guerra do Paraguai|assinar a Lei Áurea|fundar a Academia Cearense de Letras|construir a Estrada de Ferro de Baturité|Sem jangadas, o tráfico interprovincial travou.
-M|mod|V|Assinale a associação correta:|1881, greve dos jangadeiros; 1884, abolição no Ceará|1881, abolição no Ceará; 1884, Lei Áurea|1884, greve dos jangadeiros; 1881, Padaria Espiritual|1888, abolição no Ceará; 1892, Lei Áurea|1823, abolição; 1884, elevação a cidade|Datas que a banca embaralha.
-M|ori|G|Assinale a correspondência correta:|Pero Coelho: Forte de São Tiago|Matias Beck: Forte de São Sebastião|Soares Moreno: Forte Schoonenborch|Manuel Francês: Forte de São Tiago|Herbster: Forte Schoonenborch|Cada forte com seu responsável.
-M|mod|F|Sobre os fatores que fizeram Fortaleza tornar-se o principal centro do Ceará no século XIX, assinale o conjunto correto:|autonomia da província, porto, algodão e ferrovia|mineração, café e indústria naval|petróleo, turismo e zona franca|cana em larga escala e ouro|borracha produzida no litoral e siderurgia|Combinação política e econômica.
-M|mod|R|O historiador-escritor de Fortaleza que presidiu campanhas sanitárias e escreveu o romance “A Fome” foi:|Rodolfo Teófilo|Antônio Sales|Capistrano de Abreu|Domingos Olímpio|José de Alencar|Retratou a seca de 1877.
 C|ori|Pero Coelho chegou ao Ceará depois de Matias Beck.|0|Chegou em 1603; Beck em 1649.
 C|ori|Martim Soares Moreno era holandês.|0|Português.
 C|ori|O Forte Schoonenborch foi erguido no século XVI.|0|Século XVII.
@@ -11141,58 +11113,67 @@ C|mod|A Padaria Espiritual foi fundada em Sobral.|0|Em Fortaleza.
 C|mod|A oligarquia Accioly dominou a política cearense por vários anos na Primeira República.|1|Até 1912.
 C|mod|O Ceará foi a última província a abolir a escravidão.|0|Foi pioneiro.
 C|mod|A população de Fortaleza cresceu no século XX em parte pelo êxodo rural.|1|Secas e concentração de serviços.
-C|mod|O Theatro José de Alencar fica na Praça José de Alencar, no Centro.|1|Localização.
 C|mod|O Passeio Público só foi criado após a década de 1990.|0|Data do século XIX.
 C|mod|A abolição em Fortaleza, em 1883, ocorreu depois da Data Magna estadual.|0|Antes dela.
 C|mod|A Estrada de Ferro de Baturité ajudou a drenar a produção do interior para a capital.|1|Reforçou o porto.
-M|ori|V|Sobre o povoamento de Fortaleza, assinale a afirmativa correta:|o núcleo cresceu junto à fortificação próxima ao Pajeú, depois elevado a vila|surgiu como cidade planejada no século XX|nasceu de um quilombo no Cariri|formou-se apenas após a abolição|teve origem em uma missão no Jaguaribe|O forte foi o ponto de aglutinação.
-M|mod|G|Uma questão afirma que o Ceará aboliu a escravidão em 13 de maio de 1888, pioneiro no país. O erro está:|na data, pois a abolição cearense foi em 25 de março de 1884|apenas em chamar o Ceará de pioneiro|em citar o Ceará, que nunca teve escravidão|na ausência de erro|em a abolição cearense ter sido em 1881|13/05/1888 é a Lei Áurea.
 C|ori|A presença holandesa no Ceará no século XVII relaciona-se à ocupação holandesa no Nordeste.|1|Partia de Pernambuco.
 C|ori|Após 1654, os holandeses continuaram governando o Ceará por mais um século.|0|Saíram em 1654.
 C|mod|A Praça do Ferreira fica no bairro Mucuripe.|0|No Centro.
+C|ori|Martim Soares Moreno, ligado ao Forte de São Sebastião, já havia integrado a expedição de Pero Coelho.|1|Veio jovem em 1603.
+C|ori|A expedição jesuítica de 1607, de Francisco Pinto e Luís Figueira, fundou a vila de Fortaleza.|0|A vila é de 1726.
+C|ori|O Forte Schoonenborch foi erguido por Matias Beck na foz do rio Ceará, no lugar do forte de São Sebastião.|0|Junto ao Pajeú.
+C|ori|A instalação da vila em 1726 ocorreu sob o reinado de D. João V.|1|Período joanino.
+C|mod|A separação do Ceará de Pernambuco, em 1799, ocorreu quando o Brasil já era independente.|0|Independência em 1822.
+C|mod|A libertação dos escravizados em Fortaleza, em maio de 1883, antecedeu a de Acarape.|0|Acarape foi em janeiro de 1883.
+C|mod|A greve dos jangadeiros de 1881 atingiu o embarque de cativos destinados a outras províncias.|1|Tráfico interprovincial.
+C|mod|A Academia Cearense de Letras, de 1894, é anterior à Academia Brasileira de Letras, de 1897.|1|Três anos antes.
+C|mod|O campo de concentração do Alagadiço, em Fortaleza, está associado à seca de 1877.|0|À de 1915.
+C|mod|Franco Rabelo foi o governador deposto pelo movimento popular de 1912.|0|Foi Accioly.
+C|mod|A Estrada de Ferro de Baturité ampliou a capacidade de Fortaleza atrair a produção antes escoada por outros portos.|1|Centralização.
+C|mod|O boom algodoeiro cearense da década de 1860 relaciona-se à Guerra do Paraguai, que fechou o mercado norte-americano.|0|Guerra de Secessão.
+C|mod|A UFC foi criada em 1954 e teve Martins Filho como primeiro reitor.|1|Instalada em 1955.
+C|mod|O Theatro José de Alencar foi inaugurado antes da Proclamação da República.|0|Em 1910.
+C|ori|O aniversário de 13 de abril remete à instalação da vila, e não à chegada dos portugueses ao Ceará.|1|1726.
+C|mod|A Sociedade Cearense Libertadora, criada em 1880, editou o jornal O Libertador.|1|Campanha abolicionista.
+M|ori|G|Sobre os povos indígenas e a ocupação inicial do território, é correto afirmar:|já habitavam a região e resistiram em vários momentos à ocupação|chegaram à região depois da construção do forte holandês no Pajeú|não tiveram qualquer participação nos conflitos do século XVII|foram trazidos pelos portugueses de Pernambuco em 1726 para a vila|abandonaram o litoral antes da chegada da expedição de Pero Coelho|Presença anterior e conflitos.
+M|ori|F|A elevação à categoria de vila, em 1726, implicava:|organização municipal própria, com Câmara e pelourinho|autonomia da capitania em relação a Pernambuco|criação de universidade e de alfândega direta com Lisboa|fim da administração colonial no território cearense|concessão do título de cidade por D. Pedro I|Instituições de vila.
+M|mod|V|O pelourinho, símbolo de uma vila colonial, representava:|a autoridade e a justiça da administração municipal|a posse holandesa sobre o litoral do Ceará|a libertação dos escravizados na província|a condição de sede episcopal da localidade|a abertura do porto às nações amigas|Marco jurisdicional.
+M|mod|R|A alcunha Terra da Luz, atribuída ao Ceará, liga-se a:|pioneirismo na abolição, expressão atribuída a José do Patrocínio|alta insolação, expressão criada pelos holandeses no século XVII|primeira rede elétrica do país, inaugurada no Passeio Público|farol do Mucuripe, o primeiro construído na América portuguesa|produção de cera de carnaúba usada em velas exportadas à Europa|Abolição de 1884.
+M|mod|G|Na Primeira República, a oligarquia Accioly caracterizou-se por:|longo domínio familiar, encerrado por revolta popular em 1912|breve governo, encerrado pela Sedição de Juazeiro em 1914|oposição ao Padre Cícero e apoio à greve dos jangadeiros|apoio à Confederação do Equador e execução dos seus líderes|governo interventor nomeado após a Revolução de 1930|Nogueira Accioly.
+M|mod|F|A Confederação do Equador, no Ceará, deixou como marca urbana:|o nome de Praça dos Mártires dado ao Passeio Público|a construção do Forte Schoonenborch junto ao riacho|a inauguração do Theatro José de Alencar no Centro|a instalação da Coluna da Hora na Praça do Ferreira|a abertura da Estrada de Ferro de Baturité|Execuções de 1825.
+M|mod|V|Sobre o Bode Ioiô, é correto afirmar:|é personagem folclórico do início do século XX, preservado no Museu do Ceará|é lenda colonial sobre o primeiro morador da vila de Fortaleza, em 1726|é símbolo da greve dos jangadeiros, homenageado no Dragão do Mar|é personagem de O Quinze, inspirado num retirante da seca de 1915|é apelido dado ao governador deposto pelo movimento de 1912|Irreverência fortalezense.
+M|mod|R|A relação entre secas e crescimento urbano de Fortaleza pode ser descrita como:|as migrações do sertão incharam a capital e ampliaram periferias|as secas esvaziaram a capital, que perdeu população para o interior|a capital ficou imune, pois o porto impediu a chegada de migrantes|o crescimento só ocorreu em anos de chuva abundante e safra recorde|as secas transferiram o comércio da capital para Aracati e Icó|Êxodo rural.
+M|mod|G|Analise:<br>I. Acarape libertou seus escravizados antes de a província fazê-lo.<br>II. A Data Magna é 25 de março.<br>III. O Ceará aboliu depois da Lei Áurea.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|III é falsa.
+M|ori|F|Analise sobre os fortes:<br>I. São Tiago: Pero Coelho.<br>II. São Sebastião: Soares Moreno.<br>III. Schoonenborch: Matias Beck.<br>Está correto o que se afirma em:|I, II e III|I e II, apenas|I e III, apenas|II e III, apenas|III, apenas|Todas corretas.
+M|mod|V|O Centro de Fortaleza concentra marcos do século XIX e início do XX. Assinale o que NÃO se encaixa:|Forte Schoonenborch em sua construção original|Passeio Público ou Praça dos Mártires|Theatro José de Alencar|Praça do Ferreira reformada|Palacete Senador Alencar|O forte holandês é do século XVII e não se conserva.
+M|mod|R|O fator que mais diferencia a Fortaleza do século XVIII da do fim do século XIX é:|a passagem de vila modesta a principal centro comercial|a passagem de cidade industrial a vila agrícola decadente|a mudança da sede do litoral para o sertão central|a troca da administração portuguesa pela holandesa|a perda do porto em favor da vila de Aquiraz|Algodão, porto e ferrovia.
+M|ori|G|O principal curso de água associado ao núcleo que originou a cidade é o:|riacho Pajeú|rio Jaguaribe|rio Acaraú|rio Pacoti|rio Curu|Forte e vila junto a ele.
+M|mod|F|A Sedição de Juazeiro contou com o apoio de:|lideranças ligadas ao Padre Cícero e a Floro Bartolomeu|jangadeiros liderados por Francisco José do Nascimento|intelectuais da Padaria Espiritual e Antônio Sales|militares norte-americanos instalados na base do Pici|abolicionistas da Sociedade Cearense Libertadora|1914.
+M|mod|V|Sobre a ligação entre o romance Iracema e a história local, é correto:|recria alegoricamente a origem do Ceará com um colonizador histórico|narra a expedição de Matias Beck e a construção do forte holandês|descreve a seca de 1877 e a chegada dos retirantes à capital|retrata a abolição em Acarape e a greve dos jangadeiros de 1881|registra o movimento de 1912 contra a oligarquia Accioly|Martim Soares Moreno.
 `);
 
 ;
 DIFICIL(502,`
-M|fis|G|Sobre a posição geográfica de Fortaleza, assinale a afirmativa correta:|é capital litorânea do Nordeste, banhada pelo Atlântico ao norte|situa-se no sertão central, sem litoral|tem o oceano a oeste e o Piauí a leste|é banhada por um mar interior|fica no extremo sul do Ceará|O mar está ao norte e nordeste da cidade.
-M|fis|F|O clima predominante em Fortaleza é:|tropical, quente, com estação chuvosa concentrada|equatorial, com chuvas iguais o ano todo|semiárido frio|subtropical úmido|tropical de altitude|Pouca variação térmica; o que muda é a chuva.
-M|fis|V|A quadra chuvosa de Fortaleza concentra-se tipicamente entre:|fevereiro e maio|junho e setembro|setembro e dezembro|julho e agosto|outubro e novembro|Primeiro semestre.
-M|fis|R|O principal sistema atmosférico responsável pelas chuvas da quadra chuvosa no Ceará é a:|Zona de Convergência Intertropical|Massa Polar Atlântica|Zona de Convergência do Atlântico Sul|Massa Tropical Continental|corrente de jato subtropical|A ZCIT desce para o hemisfério sul no outono.
-M|fis|G|A pequena amplitude térmica anual de Fortaleza explica-se principalmente por:|baixa latitude e influência marítima|elevada altitude|frentes frias frequentes|continentalidade acentuada|vegetação de coníferas|Perto do Equador e junto ao mar.
-M|fis|F|Os ventos que sopram com regularidade do quadrante leste e ajudam a amenizar o calor são os:|alísios|minuanos|contra-alísios polares|ventos de monção asiática|pampeiros|Somam-se à brisa marinha.
-M|fis|R|A força e a constância dos ventos em Fortaleza costumam ser maiores:|no segundo semestre, na estação seca|no auge da quadra chuvosa|apenas em abril|somente durante frentes frias|em nenhum período|Os ventos enfraquecem quando a ZCIT está próxima.
-M|fis|V|O relevo de Fortaleza caracteriza-se principalmente por:|planície litorânea e tabuleiros de baixa altitude|chapadas acima de 900 metros|serras cristalinas elevadas|planaltos basálticos|depressões abaixo do nível do mar|Terreno suave.
-M|fis|G|Os tabuleiros pré-litorâneos de Fortaleza estão associados principalmente à:|Formação Barreiras|Formação Serra Geral|Bacia do Parnaíba|Formação Santana|cobertura de basalto|Sedimentos costeiros.
-M|fis|F|Na planície litorânea, são feições típicas:|praias e campos de dunas|cânions profundos|geleiras e morainas|falésias de granito com mil metros|cavernas calcárias extensas|Ambiente sedimentar costeiro.
-M|fis|R|A bacia hidrográfica que drena boa parte das porções leste e sul de Fortaleza é a do rio:|Cocó|Jaguaribe|Acaraú|Curu|Parnaíba|Cocó é o grande rio urbano.
-M|fis|V|O Maranguapinho é afluente do rio:|Ceará|Cocó|Pacoti|Jaguaribe|Pajeú|Drena a porção oeste.
-M|fis|G|A área de Fortaleza que escoa diretamente para o mar, na qual está o riacho Pajeú, integra a chamada:|Vertente Marítima|bacia do Acaraú|bacia do Curu|bacia do Banabuiú|bacia do Salgado|Pequenos cursos urbanos.
-M|fis|F|A foz do rio que marca o limite entre Fortaleza e Caucaia fica na:|Barra do Ceará|Sabiaguaba|Praia do Futuro|Enseada do Mucuripe|Praia de Iracema|É o rio Ceará.
-M|fis|R|O rio Cocó deságua no Atlântico na altura:|da Sabiaguaba e Caça e Pesca|da Barra do Ceará|do Pirambu|do Meireles|do Mucuripe|Estuário com manguezal.
-M|fis|V|A vegetação típica do estuário do Cocó é o:|manguezal|campo de altitude|cerradão|mata de araucária|palmeiral de babaçu|Ambiente de água salobra.
-M|fis|G|São ambientes importantes para o amortecimento de cheias em área urbana:|lagoas e várzeas dos rios|aterros e canalizações estreitas|estacionamentos impermeabilizados|edificações sobre leitos|retirada da mata ciliar|A ocupação dessas áreas agrava alagamentos.
-M|fis|F|Assinale o conjunto formado apenas por lagoas de Fortaleza:|Messejana, Parangaba e Maraponga|Juturnaíba, Araruama e Mirim|Mundaú, Manguaba e Patos|Banabuiú, Orós e Castanhão|Itaipu, Furnas e Sobradinho|As demais são de outras regiões.
-M|fis|R|O fenômeno das ilhas de calor em Fortaleza tende a se intensificar com:|a impermeabilização do solo, o adensamento e a perda de áreas verdes|a ampliação dos parques|a preservação dos manguezais|a proteção das dunas|a manutenção das lagoas|Urbanização e microclima.
-M|fis|V|A maresia afeta edificações e equipamentos em Fortaleza porque:|os ventos transportam sais marinhos que aceleram a corrosão|a água da chuva é muito fria|o solo é vulcânico|há neve no inverno|o ar é extremamente seco o ano todo|Destaque na Praia do Futuro.
-M|fis|G|O porto situado em Fortaleza é o do:|Mucuripe|Pecém|Suape|Itaqui|Camocim|Pecém fica fora da capital.
-M|fis|F|A unidade de conservação estadual que protege grande parte do vale do principal rio de Fortaleza é o:|Parque Estadual do Cocó|Parque Nacional de Ubajara|Parque Nacional de Jericoacoara|Parque Estadual das Carnaúbas|Parque Nacional de Sete Cidades|Importante área verde urbana.
-M|fis|R|Na Sabiaguaba, as unidades de conservação municipais são:|Parque Natural Municipal das Dunas e Área de Proteção Ambiental|Estação Ecológica e Floresta Nacional|Reserva Biológica federal e Parque Nacional|Reserva Extrativista e Floresta Estadual|Monumento Natural das Falésias e Flona|Criadas em 2006.
-M|ter|V|Assinale o município que faz limite com Fortaleza:|Eusébio|Sobral|Aracati|Crateús|Itapipoca|Vizinho a sudeste.
-M|ter|G|Assinale o conjunto composto apenas por municípios limítrofes de Fortaleza:|Caucaia, Maracanaú e Aquiraz|Caucaia, Quixadá e Aquiraz|Maracanaú, Sobral e Eusébio|Itaitinga, Juazeiro do Norte e Pacatuba|Eusébio, Iguatu e Caucaia|Quixadá, Sobral, Juazeiro e Iguatu são distantes.
-M|ter|F|Pelo Censo 2022, a população de Fortaleza é de aproximadamente:|2,4 milhões de habitantes|1,2 milhão|3,9 milhões|5 milhões|900 mil|2.428.708 habitantes.
-M|ter|R|Comparando os Censos de 2010 e 2022, a população de Fortaleza:|teve leve redução|dobrou|cresceu mais de 30%|caiu pela metade|ultrapassou 4 milhões|De cerca de 2,45 para 2,43 milhões.
-M|ter|V|No ranking de municípios mais populosos do Censo 2022, Fortaleza ficou em:|4º lugar|1º lugar|2º lugar|7º lugar|10º lugar|Atrás de São Paulo, Rio e Brasília.
-M|ter|G|Entre as capitais brasileiras, no Censo 2022, Fortaleza destacou-se por:|ter a maior densidade demográfica|ter a maior área territorial|ser a menos populosa do Nordeste|não possuir bairros|ter a maior população rural|Muita gente em território pequeno.
-M|ter|F|A área territorial de Fortaleza é de cerca de:|312 km²|3.120 km²|31 km²|12.000 km²|148.000 km²|148 mil km² é a ordem de grandeza do Ceará.
-M|ter|R|A densidade demográfica aproximada de Fortaleza, obtida de 2,4 milhões de habitantes em 312 km², é de:|7,8 mil hab/km²|78 hab/km²|780 hab/km²|78 mil hab/km²|59 hab/km²|59 hab/km² é a ordem da densidade do Ceará.
-M|ter|V|Fortaleza está administrativamente organizada, desde 2021, em:|12 Secretarias Regionais|7 Regionais|5 distritos estaduais|39 Regionais|121 Regionais|Antes eram sete.
-M|ter|G|Os bairros das Regionais de Fortaleza são agrupados em:|39 territórios|12 distritos|7 zonas|19 municípios|121 territórios|121 é o número de bairros.
-M|ter|F|O número de bairros oficiais de Fortaleza é:|121|39|12|84|184|184 é o número de municípios do Ceará.
-M|ter|R|A lei que instituiu o redesenho em 12 Regionais e 39 territórios foi:|a Lei Complementar municipal nº 278, de 2019|a Constituição Federal de 1988|o Estatuto da Cidade|uma portaria federal de 2021|a Lei de Responsabilidade Fiscal|Regulamentada por decreto no fim de 2020.
-M|ter|V|Sobre a Região Metropolitana de Fortaleza, é correto afirmar:|reúne a capital e outros municípios com funções integradas|coincide com o território da capital|abrange todo o Ceará|é um novo estado|possui prefeito próprio eleito|Não é ente federativo.
-M|ter|G|Município da Região Metropolitana conhecido pelo distrito industrial:|Maracanaú|Iguatu|Tauá|Russas|Camocim|Polo industrial vizinho.
-M|ter|F|A conurbação entre Fortaleza e municípios vizinhos significa que:|as manchas urbanas se uniram, mantendo-se os limites políticos|os municípios foram extintos|há um só prefeito|a área rural aumentou|os limites foram fechados|Continuidade física e fluxos diários.
-M|ter|R|O movimento diário de moradores de cidades vizinhas que trabalham ou estudam em Fortaleza chama-se:|migração pendular|transumância|êxodo rural|imigração|diáspora|Ida e volta no mesmo dia.
+M|fis|G|A concentração das chuvas de Fortaleza no primeiro semestre decorre sobretudo:|do deslocamento sazonal da ZCIT para posição mais ao sul|da chegada regular de massas polares vindas do Atlântico Sul|do efeito orográfico de serras elevadas dentro do município|do enfraquecimento da maritimidade nos meses de verão e outono|da inversão dos ventos alísios, que passam a soprar de oeste|ZCIT.
+M|fis|F|A relação entre ventos e estação chuvosa em Fortaleza é corretamente descrita por:|ventos mais fortes no segundo semestre e mais fracos na quadra chuvosa|ventos mais fortes na quadra chuvosa, quando a ZCIT está mais próxima|ventos constantes o ano todo, sem variação sazonal perceptível|ventos de oeste na estação seca, trazendo umidade do interior|ausência de ventos entre agosto e outubro, com calmaria prolongada|A ZCIT é zona de calmaria relativa.
+M|fis|V|O relevo e a geologia de Fortaleza combinam:|planície litorânea com dunas e tabuleiros da Formação Barreiras|planaltos basálticos da Serra Geral e chapadas sedimentares altas|serras cristalinas extensas e cânions escavados pelo rio Cocó|depressão sertaneja com inselbergs e solos derivados de basalto|chapada do Araripe no sul e falésias graníticas na orla leste|Terreno baixo e sedimentar.
+M|fis|R|Sobre a hidrografia de Fortaleza, assinale a associação correta:|Maranguapinho, afluente do rio Ceará; Pajeú, na Vertente Marítima|Maranguapinho, afluente do Cocó; Pajeú, na bacia do rio Ceará|Cocó, afluente do Pacoti; Maranguapinho, na Vertente Marítima|Pajeú, afluente do Jaguaribe; Cocó, na divisa com Caucaia|Ceará, deságua na Sabiaguaba; Cocó, deságua na Barra do Ceará|Quatro bacias: Cocó, Ceará/Maranguapinho, Pacoti e Vertente Marítima.
+M|fis|G|A alternativa que descreve corretamente a relação entre urbanização e alagamentos é:|impermeabilizar várzeas reduz a infiltração e antecipa o pico das cheias|canalizar e aterrar lagoas aumenta a capacidade de retenção da água|remover a mata ciliar diminui o assoreamento e amplia a calha dos rios|adensar as margens melhora a drenagem por aumentar o escoamento lento|pavimentar dunas amplia a recarga do aquífero nos bairros litorâneos|Escoamento superficial maior.
+M|fis|F|O Parque Estadual do Cocó e as unidades da Sabiaguaba têm em comum o fato de:|protegerem ambientes como manguezal e dunas na porção leste da cidade|serem administrados pela União e situados na divisa com o Piauí|protegerem remanescentes de mata atlântica de altitude no sul|terem sido criados para abrigar o complexo portuário do Mucuripe|ficarem integralmente no município de Caucaia, na Barra do Ceará|Cocó é estadual; Sabiaguaba, municipal.
+M|fis|V|A maritimidade e a baixa latitude produzem em Fortaleza:|temperaturas elevadas com pequena variação ao longo do ano|temperaturas amenas com inverno frio e verão muito quente|grande amplitude térmica diária e anual, típica do sertão|chuvas bem distribuídas entre os dois semestres do ano|estações do ano bem definidas pela temperatura média mensal|Equatorialidade térmica.
+M|fis|G|A maresia representa problema relevante para equipamentos ao ar livre porque:|o aerossol salino, levado pelo vento, acelera a corrosão de metais|a baixa umidade resseca componentes e gera descargas estáticas|a grande amplitude térmica dilata e trinca as peças metálicas|as chuvas ácidas industriais predominam durante todo o ano|a areia das dunas neutraliza os revestimentos anticorrosivos|Proximidade do mar.
+M|ter|F|Comparando Fortaleza com o Ceará no Censo 2022, é correto afirmar:|a capital tem cerca de 7,8 mil hab/km², e o estado, cerca de 59|a capital tem cerca de 59 hab/km², e o estado, cerca de 7,8 mil|a capital reúne mais da metade da população em 312 mil km²|a capital cresceu 30% desde 2010, acima da média do estado|a capital tem 3,9 milhões de habitantes, quase metade do estado|2,43 mi em 312 km².
+M|ter|R|Sobre a variação populacional entre 2010 e 2022, Fortaleza:|teve leve redução, permanecendo como quarta mais populosa do país|teve forte crescimento e ultrapassou Brasília no ranking nacional|teve leve redução e caiu para a sétima posição entre os municípios|manteve-se estável e passou a ser a segunda cidade do país|cresceu pouco e deixou de ser a capital mais densa do Brasil|2,45 para 2,43 milhões.
+M|ter|V|A organização em 12 Regionais e 39 territórios é:|forma de desconcentração administrativa, sem criar novos entes|forma de descentralização política, com câmaras em cada regional|criação de autarquias com orçamento e personalidade próprios|divisão do município em distritos com prefeitos eleitos pelo povo|delegação de serviços a particulares mediante contrato de gestão|Mesma pessoa jurídica.
+M|ter|G|A hierarquia correta do modelo territorial de Fortaleza é:|12 Regionais, que reúnem 39 territórios, que agrupam 121 bairros|39 Regionais, que reúnem 12 territórios, que agrupam 121 bairros|12 territórios, que reúnem 39 Regionais, que agrupam 121 bairros|121 territórios, que reúnem 39 bairros, divididos em 12 Regionais|7 Regionais, que reúnem 39 territórios, que agrupam 121 bairros|Sete era o modelo anterior.
+M|ter|F|Assinale a alternativa em que os três municípios fazem limite com Fortaleza:|Eusébio, Itaitinga e Pacatuba|Eusébio, Horizonte e Pacajus|Caucaia, São Gonçalo e Paracuru|Maracanaú, Baturité e Redenção|Aquiraz, Cascavel e Beberibe|Limítrofes: Caucaia, Maracanaú, Pacatuba, Itaitinga, Eusébio, Aquiraz.
+M|ter|R|Os conceitos de Região Metropolitana e conurbação distinguem-se porque:|a primeira é instituída por lei; a segunda é a união física das cidades|a primeira é a união física das cidades; a segunda depende de lei|a primeira extingue os municípios; a segunda preserva seus limites|a primeira é criada pelo prefeito; a segunda, pela Câmara Municipal|a primeira exige plebiscito nacional; a segunda, apenas um decreto|Art. 25, § 3º: lei complementar estadual.
+M|ter|V|A instituição de regiões metropolitanas compete:|aos Estados, mediante lei complementar|à União, mediante emenda constitucional|aos Municípios, mediante consórcio público|ao Congresso, mediante decreto legislativo|às Câmaras, mediante lei orgânica conjunta|Art. 25, § 3º.
+M|ter|G|A segregação socioespacial em Fortaleza manifesta-se corretamente em:|concentração de renda em bairros como Meireles e Aldeota e periferias carentes|distribuição homogênea de infraestrutura entre as doze Regionais da capital|ausência de favelas e comunidades urbanas segundo o Censo Demográfico 2022|concentração das maiores rendas nos conjuntos habitacionais da periferia oeste|IDH uniforme entre os bairros, apesar das diferenças de densidade populacional|Desigualdade intraurbana.
+M|fis|F|Analise:<br>I. A quadra chuvosa costuma ir de fevereiro a maio.<br>II. A ZCIT é o principal sistema causador dessas chuvas.<br>III. A amplitude térmica anual é elevada.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|I, apenas|I, II e III|III é falsa.
+M|fis|V|Anos com o Atlântico Tropical Sul mais quente que o Norte tendem, no Ceará, a:|favorecer a descida da ZCIT e uma quadra mais chuvosa|manter a ZCIT ao norte e produzir seca generalizada|eliminar os ventos alísios e gerar inverno rigoroso|não influenciar as chuvas, que dependem só de frentes frias|deslocar a quadra chuvosa para o segundo semestre do ano|Dipolo do Atlântico.
+M|fis|G|O fenômeno El Niño, quando intenso, costuma se associar no Nordeste setentrional a:|redução das chuvas na quadra|aumento expressivo das cheias|queda brusca das temperaturas|antecipação das chuvas para julho|fim da maresia no litoral|Subsidência sobre a região.
+M|ter|F|Pelo art. 182 da Constituição, o plano diretor é obrigatório para cidades com:|mais de vinte mil habitantes|mais de duzentos mil eleitores|mais de cinquenta mil habitantes|qualquer número de habitantes|mais de quinhentos mil habitantes|§ 1º.
 C|fis|Fortaleza não possui litoral, sendo abastecida de água do mar por canais.|0|Tem extenso litoral.
 C|fis|A cidade está próxima à Linha do Equador, o que contribui para as temperaturas elevadas o ano inteiro.|1|Baixa latitude.
 C|fis|Em Fortaleza, as quatro estações do ano são bem definidas, com inverno frio.|0|Distinguem-se períodos chuvoso e seco.
@@ -11201,128 +11182,115 @@ C|fis|O fenômeno El Niño costuma favorecer chuvas acima da média no Ceará.|0
 C|fis|O aquecimento relativo do Atlântico Sul tropical tende a favorecer as chuvas no Ceará.|1|Desloca a ZCIT mais ao sul.
 C|fis|A umidade relativa do ar em Fortaleza costuma ser elevada pela proximidade do oceano.|1|Maritimidade.
 C|fis|Em Fortaleza, predominam altitudes superiores a mil metros.|0|Altitudes baixas.
-C|fis|As dunas exercem papel na recarga de águas subterrâneas.|1|Areia muito permeável.
-C|fis|A ocupação de dunas e margens de rios pode agravar problemas ambientais.|1|Erosão e alagamento.
 C|fis|O rio Jaguaribe atravessa o Centro de Fortaleza.|0|Deságua em Fortim, no litoral leste.
 C|fis|O riacho Pajeú está hoje em grande parte canalizado ou encoberto na área central.|1|Urbanização do Centro.
 C|fis|O Parque do Cocó é uma área sem importância ambiental por estar em zona urbana.|0|É área protegida relevante.
-C|fis|Os manguezais funcionam como berçário de várias espécies marinhas.|1|Função ecológica.
 C|fis|O rio Cocó nasce na própria Praia do Futuro.|0|Nasce fora da capital, na região de Pacatuba.
 C|fis|O Pacoti é rio associado à porção leste da região, entre áreas de Aquiraz, Eusébio e Fortaleza.|1|Área do estuário do Pacoti.
 C|fis|A erosão costeira em Fortaleza relaciona-se, entre outros fatores, a intervenções como obras portuárias.|1|O Mucuripe alterou o transporte de sedimentos.
-C|fis|Os espigões são estruturas usadas no litoral para conter a erosão.|1|Retêm sedimentos.
 C|fis|A vegetação de restinga pode ser encontrada em áreas litorâneas preservadas de Fortaleza.|1|Sabiaguaba, por exemplo.
 C|fis|O porto do Pecém localiza-se na Praia de Iracema.|0|Fica na RMF, a oeste da capital.
 C|fis|A brisa marinha decorre das diferenças de aquecimento entre continente e oceano.|1|Circulação local.
 C|fis|Áreas verdes contribuem para reduzir a temperatura local e favorecer a infiltração.|1|Serviços ambientais.
 C|fis|O Parque Estadual do Cocó restringe-se a um único bairro.|0|Estende-se por vários bairros.
-C|fis|As praias do Meireles e de Iracema ficam na orla de Fortaleza.|1|Orla central.
 C|ter|Fortaleza faz divisa com o estado do Piauí.|0|Não há divisa estadual.
-C|ter|Caucaia limita-se com Fortaleza a oeste.|1|Separadas em parte pelo rio Ceará.
-C|ter|Aquiraz, a leste e sudeste, já foi sede da capitania.|1|Primeira vila.
 C|ter|Sobral integra o limite sul da capital.|0|Fica no norte do estado, distante.
 C|ter|As Regionais são municípios autônomos, com Câmara própria.|0|São divisões administrativas.
 C|ter|A descentralização por Regionais busca aproximar os serviços da população.|1|Finalidade do modelo.
 C|ter|Messejana é atualmente um município da Região Metropolitana.|0|É bairro de Fortaleza.
 C|ter|Parangaba é bairro de Fortaleza que já teve condição de vila e município.|1|Incorporado no século XX.
-C|ter|A população de Fortaleza é quase toda urbana.|1|Território urbanizado.
 C|ter|Fortaleza é o município de maior área do Ceará.|0|É pequeno em área.
 C|ter|Ser a capital mais densa significa ter, obrigatoriamente, a maior população do país.|0|Densidade é população por área.
-C|ter|Fortaleza concentra mais de um quarto da população do Ceará.|1|2,4 de 8,8 milhões.
 C|ter|A renda em Fortaleza distribui-se de forma homogênea entre os bairros.|0|Há forte desigualdade territorial.
 C|ter|O Censo 2022 mostrou presença expressiva de moradores em favelas e comunidades urbanas.|1|Parcela relevante da população.
 C|ter|O Índice de Desenvolvimento Humano por bairro em Fortaleza apresenta contrastes entre áreas nobres e periferias.|1|Desigualdade intraurbana.
-C|ter|O Meireles e a Aldeota são associados a padrões de renda mais elevados.|1|Áreas valorizadas.
 C|ter|A expansão urbana de Fortaleza ocorreu sem relação com migrações vindas do interior.|0|Migrações foram decisivas.
-C|ter|A Região Metropolitana de Fortaleza foi instituída na década de 1970.|1|1973.
 C|ter|A RMF é formada apenas pela capital e por Caucaia.|0|São muitos municípios.
 C|ter|O Aeroporto Internacional Pinto Martins está localizado em Fortaleza.|1|Na área da Serrinha e arredores.
-C|ter|A região do Pici abriga campus da Universidade Federal do Ceará.|1|Campus do Pici.
-C|ter|O bairro Benfica é conhecido por concentrar equipamentos universitários.|1|Reitoria da UFC.
 C|ter|O Centro é o único polo de comércio e serviços da cidade.|0|Há outros polos.
 C|ter|A numeração 12 refere-se aos territórios, e 39, às Regionais.|0|É o inverso.
 C|ter|A divisão em territórios considera critérios como afinidade entre bairros e equipamentos públicos.|1|Critérios do modelo.
-M|fis|G|Em um ano em que a ZCIT permanece afastada, mais ao norte, durante o outono, espera-se em Fortaleza:|chuvas abaixo do normal|neve|cheias recordes obrigatórias|inverno subtropical|fim dos ventos alísios|Sem a ZCIT, a quadra falha.
-M|ter|F|Uma prova afirma que Fortaleza tem “7 Regionais, 121 territórios e 39 bairros”. A correção é:|12 Regionais, 39 territórios e 121 bairros|7 Regionais, 39 territórios e 121 bairros|12 Regionais, 121 territórios e 39 bairros|39 Regionais, 12 territórios e 121 bairros|12 Regionais, 39 bairros e 121 territórios|Os três números que a banca embaralha.
 C|fis|A canalização e a impermeabilização aumentam a capacidade de infiltração da água no solo urbano.|0|Reduzem a infiltração.
-C|fis|A retirada de mata ciliar pode favorecer o assoreamento dos rios urbanos.|1|Solo desprotegido.
 C|fis|O lançamento irregular de esgoto compromete a balneabilidade de trechos do litoral.|1|Poluição hídrica.
 C|fis|Os ventos regulares tornam a região favorável, em escala estadual, à geração eólica.|1|Potencial do litoral cearense.
 C|fis|A lagoa da Parangaba está situada no município de Sobral.|0|Em Fortaleza.
 C|ter|Fortaleza não possui limite com o município de Itaitinga.|0|Há limite ao sul.
-C|ter|O município de Pacatuba está entre os vizinhos da capital ao sul.|1|Limítrofe.
 C|ter|Plano Diretor é instrumento básico da política de desenvolvimento e expansão urbana municipal.|1|Previsão constitucional.
 C|ter|Um município com mais de vinte mil habitantes está dispensado de ter plano diretor.|0|É obrigatório.
-C|ter|A verticalização é marcante em bairros como Meireles e Aldeota.|1|Edifícios altos.
 C|ter|A segregação socioespacial expressa o acesso desigual à infraestrutura urbana.|1|Conceito cobrado.
 C|ter|O Conjunto Ceará é um exemplo de grande conjunto habitacional na periferia oeste.|1|Construído a partir dos anos 1970.
+C|fis|A ZCIT atinge posição mais ao sul no outono do hemisfério sul, o que explica o pico de chuvas entre março e abril.|1|Regime da quadra.
+C|fis|Por estar próxima ao Equador, Fortaleza apresenta grande variação na duração dos dias entre verão e inverno.|0|Variação pequena.
+C|fis|Os ventos mais intensos do segundo semestre coincidem com o período de menor chuva.|1|Estação seca.
+C|fis|O rio Cocó é afluente do rio Ceará, com o qual deságua na Barra do Ceará.|0|Deságua na Sabiaguaba.
+C|fis|A Formação Barreiras, de origem sedimentar, sustenta os tabuleiros da capital.|1|Sedimentos.
+C|fis|O Parque Estadual do Cocó é unidade municipal administrada pela Secretaria Regional.|0|É estadual.
+C|fis|A impermeabilização do solo eleva o escoamento superficial e reduz a recarga do aquífero.|1|Drenagem urbana.
+C|fis|A ilha de calor é fenômeno natural que independe da forma de ocupação do solo.|0|Decorre da urbanização.
+C|ter|A redução populacional entre 2010 e 2022 fez Fortaleza perder a condição de capital mais densa do país.|0|Segue a mais densa.
+C|ter|As Secretarias Regionais possuem personalidade jurídica de direito público.|0|São órgãos.
+C|ter|A redivisão de sete para doze Regionais teve base na Lei Complementar municipal nº 278, de 2019.|1|Implantada em 2021.
+C|ter|O IBGE estimou para 2025 população superior à contada no Censo 2022.|1|Cerca de 2,58 milhões.
+C|ter|A conurbação dissolve os limites político-administrativos entre os municípios envolvidos.|0|Os limites permanecem.
+C|ter|A RMF foi instituída em 1973 e atualmente reúne número de municípios maior que o original.|1|Ampliada ao longo do tempo.
+C|ter|O porto do Mucuripe e o do Pecém localizam-se ambos no território da capital.|0|Pecém fica na RMF.
+M|fis|R|A vegetação de dunas e praias em Fortaleza cumpre principalmente o papel de:|fixar sedimentos e reduzir o transporte de areia pelo vento|aumentar a impermeabilização e acelerar o escoamento das águas|elevar a salinidade dos aquíferos usados no abastecimento|intensificar a erosão costeira nos períodos de ventos fortes|produzir sombra densa comparável à das matas de altitude|Vegetação pioneira.
+M|fis|V|Sobre o manguezal do Cocó, assinale a alternativa correta:|é berçário de espécies e protege contra erosão e cheias|é formação de água doce típica de chapadas e planaltos|é vegetação exótica introduzida para drenar o estuário|ocorre apenas onde a água é inteiramente livre de sal|tem solo seco e rochoso, pobre em matéria orgânica|Ecossistema de transição.
+M|fis|G|A alternativa que indica um conjunto de lagoas da capital é:|Porangabussu, Opaia e Maraponga|Uruaú, Paraíso e Banabuiú|Castanhão, Orós e Araras|Encantada, Iguatu e Jericoacoara|Mundaú, Manguaba e Guaíba|Lagoas urbanas.
+M|ter|F|A densidade demográfica de um município aumenta quando:|a população cresce e a área permanece a mesma|a área cresce e a população permanece a mesma|a população cai e a área permanece a mesma|população e área crescem na mesma proporção|a renda per capita cresce sem mudar a população|Habitantes por km².
+M|ter|R|Sobre bairros, territórios e Regionais, assinale a correta:|bairros são agrupados em territórios segundo critérios de afinidade|territórios são subdivisões internas de um único bairro da cidade|Regionais são criadas por cada associação de moradores do bairro|cada Regional corresponde a um único território e a um só bairro|os territórios substituíram os bairros, que deixaram de existir|Lei de 2019.
+M|fis|V|Analise:<br>I. Caucaia fica a oeste.<br>II. Aquiraz, a leste e sudeste.<br>III. O Atlântico banha o sul do município.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|I, apenas|I, II e III|O mar fica ao norte e nordeste.
+M|fis|G|O uso de energia eólica no litoral cearense beneficia-se de:|ventos regulares, mais fortes na estação seca|ventos fortes apenas na quadra chuvosa do ano|calmarias prolongadas no segundo semestre|frentes frias semanais vindas do Sul do país|brisas noturnas de montanha no sertão central|Alísios.
+M|ter|F|O Estatuto da Cidade (Lei 10.257/2001) determina que o plano diretor seja revisto, pelo menos:|a cada dez anos|a cada quatro anos|a cada dois anos|a cada quinze anos|a cada vinte anos|Art. 40, § 3º.
+M|ter|R|São instrumentos ligados ao ordenamento urbano de Fortaleza as ZEIS, que são:|áreas destinadas prioritariamente à habitação de interesse social|áreas reservadas ao comércio atacadista e ao porto do Mucuripe|unidades de conservação integral das dunas e dos manguezais|zonas de exclusão de moradia no entorno do aeroporto|distritos industriais com incentivo fiscal estadual|Zonas Especiais de Interesse Social.
+M|fis|V|A salinidade e a maré influenciam principalmente o ambiente:|estuarino dos rios Cocó e Ceará|das lagoas de Parangaba e Maraponga|do alto curso do riacho Pajeú|dos tabuleiros do interior|das praças arborizadas do Centro|Estuários.
+M|fis|G|Sobre a erosão costeira em Fortaleza, é correto afirmar:|obras costeiras podem alterar o transporte de sedimentos e afetar praias vizinhas|é causada exclusivamente pelas chuvas que caem durante a quadra invernosa|não sofre interferência de molhes, espigões ou do porto do Mucuripe|ocorre apenas em rios e lagoas, nunca na orla marítima da capital|é impedida pela retirada das dunas que alimentam a faixa de praia|Deriva litorânea para oeste.
+M|fis|F|A deriva litorânea em Fortaleza transporta sedimentos predominantemente:|de leste para oeste|de oeste para leste|de sul para norte, rumo ao alto mar|do continente para o sertão|sem direção predominante alguma|Acompanha ventos e ondas de leste.
+M|ter|V|Assinale o bairro corretamente relacionado:|Benfica, equipamentos universitários da UFC|Messejana, sede atual do porto do Mucuripe|Meireles, periferia oeste de conjuntos habitacionais|Parangaba, faixa de praia vizinha a Iracema|Aldeota, área de manguezal da Sabiaguaba|Reitoria no Benfica.
+M|ter|G|Analise:<br>I. Fortaleza é a capital mais densa do país no Censo 2022.<br>II. É a mais populosa do Nordeste.<br>III. É o maior município do Ceará em área.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|I, apenas|I, II e III|III é falsa.
+M|fis|R|A principal causa da pouca variação térmica anual em relação a uma cidade do interior semiárido é:|a maritimidade, pois o oceano aquece e esfria lentamente|a altitude elevada dos tabuleiros em que a cidade se assenta|a presença de correntes frias permanentes junto ao litoral|a cobertura contínua de florestas densas na área urbana|a ausência de radiação solar intensa na baixa latitude|Calor específico da água.
+M|fis|F|A balneabilidade de praias urbanas é mais comprometida:|após chuvas, que carreiam esgoto e lixo pelas galerias|no auge da estação seca, pela ausência de escoamento|durante as marés baixas em dias de vento forte apenas|quando as lagoas e rios deixam de chegar ao litoral|nos meses de menor fluxo de turistas na orla central|Escoamento pluvial.
+M|ter|V|Sobre o Censo 2022 e a moradia em Fortaleza:|revelou parcela expressiva da população em favelas e comunidades urbanas|indicou o fim das favelas após os programas habitacionais da capital|não coletou informação sobre favelas e comunidades urbanas no Ceará|apontou renda igual entre favelas e bairros nobres da orla central|registrou que a maioria dos moradores vive em área rural|Desigualdade.
+M|ter|G|A criação, incorporação e desmembramento de municípios, pela Constituição:|faz-se por lei estadual, no período fixado por lei complementar federal|faz-se por decreto do prefeito, após audiência pública do bairro|faz-se por resolução da Câmara, sem consulta à população envolvida|faz-se por lei federal ordinária, por iniciativa do Presidente|faz-se por emenda à Lei Orgânica do município de origem apenas|Art. 18, § 4º, com plebiscito.
+M|fis|R|Sobre o Pajeú atualmente, é correto afirmar:|tem trechos canalizados e encobertos pela urbanização do Centro|é o maior rio da cidade e marca a divisa oeste com Caucaia|permanece inteiramente preservado, sem intervenções urbanas|deságua na Sabiaguaba, após atravessar o Parque do Cocó|é afluente do Maranguapinho na porção sudoeste da capital|Ligado à fundação.
+M|ter|F|A Lei Complementar estadual que institui região metropolitana visa:|integrar o planejamento de funções públicas de interesse comum|fundir os municípios em um só ente, com um único prefeito|retirar dos municípios a autonomia prevista na Constituição|criar um tributo metropolitano cobrado pela capital|transferir à União os serviços de transporte e saneamento|Art. 25, § 3º.
 `);
 
 ;
 DIFICIL(503,`
-M|per|G|O escritor de “Iracema” e “O Guarani” nasceu em 1829 em:|Messejana|Aquiraz|Sobral|Rio de Janeiro|Crato|Fez carreira no Rio, mas nasceu em Messejana.
-M|per|F|Entre as obras a seguir, a que NÃO é de José de Alencar é:|O Quinze|Iracema|O Guarani|Senhora|Ubirajara|O Quinze é de Rachel de Queiroz.
-M|per|R|“Ubirajara”, “Iracema” e “O Guarani” compõem o conjunto de romances de Alencar de temática:|indianista|regionalista da seca|urbana naturalista|memorialista|modernista|Trilogia indianista.
-M|per|V|Rachel de Queiroz foi, em 1977:|a primeira mulher eleita para a Academia Brasileira de Letras|a primeira prefeita de Fortaleza|a fundadora da Padaria Espiritual|a primeira presidente da UFC|autora de “A Fome”|Marco da ABL.
-M|per|G|Assinale a obra de Rachel de Queiroz:|Memorial de Maria Moura|Luzia-Homem|Dona Guidinha do Poço|A Normalista|Aves de Arribação|As demais são de outros autores.
-M|per|F|O romance naturalista “A Normalista”, ambientado em Fortaleza, é de:|Adolfo Caminha|Oliveira Paiva|Domingos Olímpio|Rodolfo Teófilo|Antônio Sales|1893.
-M|per|R|“Luzia-Homem”, de 1903, foi escrito por:|Domingos Olímpio|Adolfo Caminha|Oliveira Paiva|Franklin Távora|Juvenal Galeno|Ambientado na seca, em Sobral.
-M|per|V|O poeta considerado precursor da poesia de inspiração popular no Ceará, autor de “Lendas e Canções Populares”, é:|Juvenal Galeno|Patativa do Assaré|Antônio Sales|Gerardo Mello Mourão|Cego Aderaldo|A Casa de Juvenal Galeno fica em Fortaleza.
-M|per|G|Patativa do Assaré é conhecido principalmente por:|poesia popular ligada à vida do sertanejo|romances urbanos cariocas|pintura abstrata|regência orquestral|estudos jurídicos|Autor de “A Triste Partida”.
-M|per|F|O compositor fortalezense associado ao nacionalismo na música erudita brasileira é:|Alberto Nepomuceno|Carlos Gomes|Heitor Villa-Lobos|Humberto Teixeira|Lauro Maia|Deu nome a um conservatório na cidade.
-M|per|R|O historiador cearense autor de “Capítulos de História Colonial” é:|Capistrano de Abreu|Barão de Studart|Raimundo Girão|Gustavo Barroso|Clóvis Beviláqua|Nasceu em Maranguape.
-M|per|V|O fundador do Museu Histórico Nacional, nascido em Fortaleza, foi:|Gustavo Barroso|Capistrano de Abreu|Antônio Martins Filho|Farias Brito|Araripe Júnior|Primeiro diretor do museu, em 1922.
-M|per|G|O primeiro reitor da Universidade Federal do Ceará foi:|Antônio Martins Filho|Parsifal Barroso|Paulo Sarasate|Raimundo Girão|Farias Brito|Grande articulador da criação da UFC.
-M|per|F|O jurista responsável pelo anteprojeto do Código Civil de 1916 nasceu em:|Viçosa do Ceará|Fortaleza|Sobral|Aquiraz|Icó|Clóvis Beviláqua.
-M|per|R|O artista plástico fortalezense de projeção internacional, ligado à abstração e que viveu em Paris, é:|Antônio Bandeira|Raimundo Cela|Chico da Silva|Vicente Leite|Sérvulo Esmeraldo|Nome forte das artes modernas.
-M|per|V|O pintor conhecido por seus dragões, peixes e aves de cores vivas, que marcou a Praia Formosa e o Pirambu, é:|Chico da Silva|Antônio Bandeira|Aldemir Martins|Raimundo Cela|Zenon Barreto|Arte primitivista.
-M|per|G|Os desenhos de gatos e galos são marcas de:|Aldemir Martins|Chico da Silva|Antônio Bandeira|Estrigas|Mário Baratta|Nascido no Ceará, fez carreira nacional.
-M|per|F|O grupo musical-poético surgido em torno de Fortaleza no fim dos anos 1960 e começo dos 1970, com Belchior, Ednardo e Fagner, ficou conhecido como:|Pessoal do Ceará|Clube da Esquina|Tropicália|Manguebeat|Mangue Seco|Clube da Esquina é mineiro.
-M|per|R|A canção “Pavão Mysteriozo” projetou nacionalmente:|Ednardo|Fagner|Belchior|Fausto Nilo|Rodger Rogério|Sucesso em trilha de novela.
-M|per|V|Belchior nasceu na cidade cearense de:|Sobral|Orós|Fortaleza|Crato|Quixadá|Fagner tem ligação com Orós.
-M|per|G|Humberto Teixeira, parceiro de Luiz Gonzaga em “Asa Branca”, era natural de:|Iguatu|Exu|Sobral|Fortaleza|Juazeiro do Norte|Cearense; Gonzaga é de Exu (PE).
-M|per|F|Sobre Bárbara de Alencar, é correto afirmar que:|participou dos movimentos de 1817 e 1824 e é símbolo de resistência política|fundou a Padaria Espiritual|foi a autora de “O Quinze”|liderou a greve dos jangadeiros|presidiu a ABL|Avó de José de Alencar.
-M|per|R|A militar cearense que lutou na Guerra do Paraguai e é reverenciada como heroína é:|Jovita Feitosa|Bárbara de Alencar|Maria da Penha|Preta Tia Simoa|Ana Miranda|Alistou-se vestida de homem.
-M|cul|V|Fortaleza integra a Rede de Cidades Criativas da UNESCO, desde 2019, na área de:|design|literatura|gastronomia|música|cinema|Chancela em Design.
-M|cul|G|O primeiro bem tombado pelo IPHAN em Fortaleza, na década de 1960, foi:|o Passeio Público|a Ponte dos Ingleses|o Estoril|a Catedral Metropolitana|o Mercado dos Pinhões|Também chamado Praça dos Mártires.
-M|cul|F|O Theatro José de Alencar tem jardim com projeto paisagístico associado a:|Burle Marx|Oscar Niemeyer|Lúcio Costa|Adolfo Herbster|Sérgio Bernardes|Jardim anexo ao teatro.
-M|cul|R|O equipamento instalado na antiga cadeia pública, hoje polo de artesanato no Centro, é:|o Centro de Turismo (EMCETUR)|o Mercado São Sebastião|a Casa José de Alencar|o Dragão do Mar|o Cineteatro São Luiz|Celas viraram lojas.
-M|cul|V|A Catedral Metropolitana de Fortaleza tem estilo predominantemente:|neogótico|barroco colonial|modernista|art déco|neoclássico puro|Construída ao longo de décadas no século XX.
-M|cul|G|O equipamento cultural com museus, planetário e cinema na Praia de Iracema é o:|Centro Dragão do Mar de Arte e Cultura|Theatro José de Alencar|Centro de Eventos do Ceará|Museu do Ceará|Cineteatro São Luiz|Inaugurado no fim dos anos 1990.
-M|cul|F|O sítio onde se preserva a casa natal do autor de “Iracema” é a:|Casa de José de Alencar, em Messejana|Casa de Juvenal Galeno, no Centro|Casa do Barão de Camocim|Casa de Raquel, em Quixadá|Casa de Saberes, em Sobral|Vinculada à UFC.
-M|cul|R|No carnaval de rua de Fortaleza, uma manifestação tradicional de cortejo com rainha e loas é o:|maracatu cearense|frevo pernambucano|boi de Parintins|afoxé baiano|congado mineiro|Marcado por batida cadenciada e rosto pintado.
-M|cul|V|A padroeira de Fortaleza, celebrada em 15 de agosto, é:|Nossa Senhora da Assunção|São José|Nossa Senhora de Fátima|São Francisco|Santa Luzia|São José é padroeiro do Ceará, em 19 de março.
-M|cul|G|O artesanato tradicional de rendas feito com pequenas peças de madeira é a renda de:|bilro|filé|labirinto|richelieu|crochê|Muito ligada às rendeiras do litoral.
-M|cul|F|O mercado de Fortaleza com estrutura metálica vinda da Europa, hoje espaço cultural, é o:|Mercado dos Pinhões|Mercado São Sebastião|Mercado dos Peixes do Mucuripe|Mercado Joaquim Távora|Ceasa|Estrutura do antigo mercado de ferro.
-M|cul|R|A vaia coletiva ao sol, em 1942, é uma história popular ligada à:|Praça do Ferreira|Praça Portugal|Praça José de Alencar|Praia do Futuro|Praça dos Mártires|Símbolo do humor cearense.
-M|cul|V|A principal estrutura metálica avançada ao mar, ponto de contemplação do pôr do sol na Praia de Iracema, é a:|Ponte dos Ingleses|Ponte da Sabiaguaba|Ponte Estaiada|Ponte José Martins Rodrigues|Passarela do Cocó|Ligada a um projeto portuário inconcluso.
-M|cul|G|A estátua de Iracema que marca a orla e remete ao romance é um exemplo de:|apropriação da literatura na paisagem urbana|monumento à ocupação holandesa|homenagem à abolição|memorial da seca|marco de fundação da vila|Literatura como identidade.
-M|cul|F|Sobre tombamento, é correto afirmar:|é instrumento de proteção de bens de valor cultural, podendo ser federal, estadual ou municipal|transfere sempre a propriedade ao Estado|só pode incidir sobre igrejas|autoriza a demolição do bem|é exclusivo da UNESCO|A propriedade permanece, com restrições.
+M|per|G|Assinale a alternativa em que todas as obras são de José de Alencar:|Iracema, Senhora e Ubirajara|Iracema, O Quinze e Senhora|O Guarani, A Fome e Lucíola|Ubirajara, Luzia-Homem e Diva|Senhora, A Normalista e Til|Demais são de outros autores.
+M|per|F|Assinale a alternativa em que autor, obra e corrente estão corretamente associados:|Adolfo Caminha, A Normalista, naturalismo|Domingos Olímpio, Iracema, romantismo|Rachel de Queiroz, A Fome, modernismo|Oliveira Paiva, Luzia-Homem, indianismo|Rodolfo Teófilo, Senhora, romantismo|1893.
+M|per|R|Sobre Rachel de Queiroz, é correto afirmar:|estreou com O Quinze e foi a primeira mulher eleita para a ABL|estreou com Memorial de Maria Moura e fundou a Padaria Espiritual|foi a primeira mulher eleita para a ABL por causa de A Normalista|integrou o Pessoal do Ceará e compôs a canção Pavão Mysteriozo|escreveu Iracema e exerceu o cargo de ministra da Justiça|O Quinze (1930); ABL em 1977.
+M|per|V|Capistrano de Abreu, Gustavo Barroso e Clóvis Beviláqua destacaram-se, respectivamente:|na historiografia, na museologia e no direito civil|no direito civil, na historiografia e na museologia|na museologia, no direito civil e na historiografia|na poesia popular, na pintura e na música erudita|no romance naturalista, no humor e no jornalismo|Museu Histórico Nacional; Código de 1916.
+M|per|G|Associe corretamente os artistas plásticos cearenses:|Antônio Bandeira, abstração; Chico da Silva, primitivismo|Antônio Bandeira, primitivismo; Chico da Silva, abstração|Aldemir Martins, abstração; Raimundo Cela, primitivismo|Raimundo Cela, arte naïf; Aldemir Martins, abstração lírica|Chico da Silva, gravura acadêmica; Cela, arte concreta|Bandeira viveu em Paris.
+M|per|F|No Pessoal do Ceará, assinale a associação correta:|Belchior, natural de Sobral; Ednardo, Pavão Mysteriozo|Belchior, natural de Orós; Fagner, Pavão Mysteriozo|Ednardo, natural de Sobral; Belchior, Pavão Mysteriozo|Fagner, natural de Iguatu; Humberto Teixeira, Mucuripe|Fausto Nilo, natural de Exu; Ednardo, Asa Branca|Mucuripe é de Fagner e Belchior.
+M|per|R|Sobre Patativa do Assaré e Juvenal Galeno, é correto afirmar:|ambos se ligam à poesia de inspiração popular, em épocas distintas|ambos integraram o romance naturalista ambientado na capital|ambos foram compositores eruditos do nacionalismo musical|ambos fundaram a Academia Brasileira de Letras como juristas|ambos pertenceram ao grupo musical cearense dos anos 1970|Galeno no século XIX; Patativa no XX.
+M|cul|V|Assinale a alternativa que contém apenas exemplo de patrimônio imaterial:|o maracatu cearense e o saber das rendeiras|o Theatro José de Alencar e o Passeio Público|o Cineteatro São Luiz e a Estação João Felipe|a Catedral Metropolitana e o Mercado dos Pinhões|a Ponte dos Ingleses e o Palacete Senador Alencar|Manifestações e saberes.
+M|cul|G|Sobre os efeitos do tombamento, é correto afirmar:|o bem pode continuar privado, sujeito a restrições para sua preservação|o bem passa automaticamente ao domínio do ente que realizou o tombamento|o bem torna-se inalienável, vedada qualquer venda pelo proprietário|o bem só pode ser protegido se tiver mais de cem anos de existência|o bem deixa de admitir qualquer obra, mesmo de restauração autorizada|Limitação ao uso, não desapropriação.
+M|cul|F|O Theatro José de Alencar combina:|estrutura metálica escocesa, elementos art nouveau e jardim de Burle Marx|alvenaria colonial portuguesa, barroco e jardim de Adolfo Herbster|concreto modernista, painéis abstratos e projeto de Oscar Niemeyer|taipa holandesa, traço neogótico e paisagismo de Lúcio Costa|madeira francesa, art déco e praça desenhada por Sérgio Bernardes|Jardim acrescentado depois.
+M|cul|R|Assinale a correspondência correta entre equipamento e uso anterior:|Centro de Turismo, antiga cadeia pública|Museu do Ceará, antiga alfândega do porto|Estoril, antiga estação ferroviária central|Dragão do Mar, antigo quartel holandês|Cineteatro São Luiz, antiga Assembleia Provincial|A Assembleia funcionou no Palacete Senador Alencar.
+M|cul|V|A chancela da UNESCO recebida por Fortaleza em 2019:|insere a cidade na Rede de Cidades Criativas, no campo do design|declara o Centro Histórico Patrimônio Mundial da Humanidade|reconhece o maracatu como patrimônio imaterial da humanidade|torna Fortaleza Capital Mundial do Livro por um ano inteiro|insere a cidade na Rede de Cidades Criativas, no campo da música|Design.
+M|cul|G|Quanto às padroeiras e padroeiros, é correto:|Assunção é padroeira da capital; São José, do Ceará|São José é padroeiro da capital; Assunção, do Ceará|Fátima é padroeira da capital; São Francisco, do Ceará|Iemanjá é a padroeira oficial; Assunção, a do estado|São José é padroeiro de ambos, em 15 de agosto|15 de agosto e 19 de março.
+M|cul|F|A proteção do patrimônio histórico, na Constituição, é:|competência comum da União, dos Estados, do DF e dos Municípios|competência privativa da União, exercida somente pelo IPHAN|atribuição exclusiva dos Estados, ouvidas as Assembleias|encargo apenas dos Municípios onde se situa o bem protegido|matéria reservada ao Poder Judiciário mediante ação civil|Art. 23, III.
+M|per|R|Analise:<br>I. Alberto Nepomuceno é nome do nacionalismo musical.<br>II. Humberto Teixeira é coautor de Asa Branca.<br>III. Raimundo Cela retratou jangadeiros.<br>Está correto o que se afirma em:|I, II e III|I e II, apenas|I e III, apenas|II e III, apenas|III, apenas|Todas corretas.
+M|cul|V|Analise:<br>I. A Ponte dos Ingleses é obra do século XVII.<br>II. A Catedral tem feição neogótica.<br>III. A renda de bilro é artesanal.<br>Está correto o que se afirma em:|II e III, apenas|I e II, apenas|I e III, apenas|II, apenas|I, II e III|I é falsa.
+M|per|G|Bárbara de Alencar e Jovita Feitosa são lembradas, respectivamente, por:|atuação nos movimentos de 1817 e 1824 e na Guerra do Paraguai|atuação na Guerra do Paraguai e nos movimentos de 1817 e 1824|liderança abolicionista em 1881 e fundação da Padaria Espiritual|presença na ABL e atuação militar na Segunda Guerra Mundial|participação na Sedição de Juazeiro e na greve dos jangadeiros|Heroínas cearenses.
+M|per|F|O Antônio Martins Filho e o Gustavo Barroso associam-se, respectivamente:|à criação da UFC e à criação do Museu Histórico Nacional|à criação do Museu Histórico Nacional e à criação da UFC|à fundação da Padaria Espiritual e à reitoria da UFC|ao Código Civil de 1916 e à Academia Cearense de Letras|ao Theatro José de Alencar e ao Museu do Ceará|Primeiro reitor; primeiro diretor.
+M|cul|R|O equipamento e a homenagem estão corretamente relacionados em:|Centro Dragão do Mar, jangadeiro Francisco José do Nascimento|Cineteatro São Luiz, líder abolicionista João Cordeiro|Casa de Juvenal Galeno, romancista indianista de Messejana|Praça do Ferreira, presidente da província de sobrenome Ferreira|Passeio Público, soldados norte-americanos da Segunda Guerra|Símbolo abolicionista.
 C|per|José de Alencar também atuou na política, chegando a ministro da Justiça no Império.|1|Entre 1868 e 1870.
 C|per|Rachel de Queiroz escreveu “O Quinze” quando já tinha mais de sessenta anos.|0|Publicou com cerca de 19 anos.
-C|per|“O Quinze” é ambientado na seca de 1915.|1|Daí o título.
 C|per|Antônio Sales foi figura central da Padaria Espiritual.|1|Autor do programa de instalação.
 C|per|A Padaria Espiritual caracterizava-se pelo formalismo sisudo e pela ausência de humor.|0|Era irreverente.
 C|per|Patativa do Assaré nasceu em Fortaleza e sempre viveu na orla.|0|Era de Assaré, no Cariri.
-C|per|Raimundo Cela retratou jangadeiros e cenas do litoral cearense.|1|Pintor e gravador.
-C|per|Chico Anysio nasceu em Maranguape.|1|Humorista.
-C|per|Renato Aragão, o Didi, é natural de Sobral.|1|Cearense de Sobral.
-C|per|Maria da Penha é uma farmacêutica nascida em Fortaleza.|1|Dá nome à Lei 11.340/2006.
 C|per|A Lei Maria da Penha trata da proteção ao consumidor.|0|Violência doméstica contra a mulher.
-C|per|Farias Brito é conhecido por sua obra filosófica.|1|Nascido em São Benedito.
 C|per|Alberto Nepomuceno defendia o canto em língua portuguesa na música erudita.|1|Traço nacionalista.
 C|per|Fagner e Belchior nunca compuseram juntos.|0|Há parcerias, como “Mucuripe”.
-C|per|A canção “Mucuripe” remete a um bairro litorâneo de Fortaleza.|1|Fagner e Belchior.
 C|per|Domingos Olímpio é o autor de “O Guarani”.|0|É de Alencar.
 C|per|Chico da Silva teve formação acadêmica em Paris.|0|Era autodidata.
-C|per|Oliveira Paiva escreveu “Dona Guidinha do Poço”.|1|Publicado postumamente.
-C|cul|O Theatro José de Alencar foi inaugurado em 1910.|1|Primeira República.
 C|cul|A estrutura metálica do Theatro José de Alencar foi fabricada na Escócia.|1|Ferro importado.
 C|cul|O Theatro José de Alencar localiza-se na Praia do Futuro.|0|No Centro.
 C|cul|O Museu do Ceará funciona no Palacete Senador Alencar, antiga sede da Assembleia.|1|No Centro.
-C|cul|O Cineteatro São Luiz fica na Praça do Ferreira.|1|Cinema histórico restaurado.
 C|cul|A Estação João Felipe é marco ligado à história ferroviária de Fortaleza.|1|Antiga estação central.
-C|cul|O Forte de Nossa Senhora da Assunção é bem tombado no Centro.|1|Sede militar.
 C|cul|O tombamento federal no Brasil é atribuição do IBGE.|0|Do IPHAN.
 C|cul|O Passeio Público é também conhecido como Praça dos Mártires.|1|Mártires da Confederação do Equador.
 C|cul|A renda de bilro é técnica mecanizada de produção industrial.|0|É artesanal.
@@ -11332,19 +11300,10 @@ C|cul|A festa de Iemanjá, em 15 de agosto, reúne fiéis na Praia do Futuro.|1|
 C|cul|São José é o padroeiro de Fortaleza, e Nossa Senhora da Assunção, a do Ceará.|0|É o inverso.
 C|cul|A UNESCO reconheceu Fortaleza como Patrimônio Mundial da Humanidade.|0|É Cidade Criativa do Design.
 C|cul|O Centro Dragão do Mar homenageia o líder jangadeiro abolicionista.|1|Francisco José do Nascimento.
-C|cul|A Casa de Juvenal Galeno é um espaço cultural no Centro.|1|Sede de grupos literários.
-C|cul|O humor é apontado como traço marcante da cultura cearense.|1|Muitos humoristas.
-C|cul|O Mercado Central de Fortaleza é conhecido pela venda de artesanato.|1|Ponto turístico.
 C|cul|O Estoril foi usado como clube por militares norte-americanos na Segunda Guerra.|1|Na Praia de Iracema.
-M|per|R|Assinale a associação correta entre autor e obra:|Adolfo Caminha, A Normalista|Rachel de Queiroz, A Fome|Rodolfo Teófilo, O Quinze|José de Alencar, Luzia-Homem|Domingos Olímpio, Senhora|A banca troca os pares.
-M|per|V|Assinale a associação correta entre artista e área:|Alberto Nepomuceno, música|Antônio Bandeira, teologia|Capistrano de Abreu, escultura|Patativa do Assaré, engenharia|Raimundo Cela, medicina|Nepomuceno foi compositor e maestro.
-M|per|G|O humorista nascido em Maranguape, criador de dezenas de personagens, entre eles o Professor Raimundo, foi:|Chico Anysio|Renato Aragão|Tom Cavalcante|Falcão|Ari Toledo|Escolinha do Professor Raimundo.
-M|cul|F|Assinale o equipamento corretamente associado à sua localização:|Cineteatro São Luiz, Praça do Ferreira|Theatro José de Alencar, Mucuripe|Centro Dragão do Mar, Messejana|Casa de José de Alencar, Pirambu|Ponte dos Ingleses, Parangaba|Localizações são cobradas.
-M|cul|R|Entre os itens a seguir, o que é patrimônio imaterial é:|o modo de fazer a renda de bilro|o prédio do Theatro|o Forte da Assunção|o Palacete Senador Alencar|a Estação João Felipe|Saberes e fazeres são imateriais.
 C|per|José de Alencar escreveu “Iracema” no século XX.|0|Publicado em 1865.
 C|per|“Iracema” é frequentemente lido como alegoria do encontro entre indígenas e colonizadores.|1|Moacir é o fruto desse encontro.
 C|per|Moacir, no romance “Iracema”, é filho de Iracema e Martim.|1|Nome significa filho da dor.
-C|per|Rachel de Queiroz também se destacou como cronista e tradutora.|1|Produção variada.
 C|per|Capistrano de Abreu destacou-se como humorista de televisão.|0|Foi historiador.
 C|per|Clóvis Beviláqua integrou a fundação da Academia Brasileira de Letras como jurista e escritor.|1|Ocupante fundador de cadeira.
 C|per|Bárbara de Alencar participou da greve dos jangadeiros de 1881.|0|Morreu décadas antes.
@@ -11361,101 +11320,104 @@ C|cul|A Ponte dos Ingleses foi construída pelos holandeses no século XVII.|0|�
 C|cul|O Museu da Imagem e do Som do Ceará é um equipamento cultural situado em Fortaleza.|1|Reaberto e ampliado recentemente.
 C|cul|A chancela de Cidade Criativa em Design foi concedida pelo IPHAN.|0|Pela UNESCO.
 C|cul|O Centro de Turismo ocupa o prédio de um antigo convento franciscano do século XVI.|0|Era a cadeia pública.
-C|cul|A Praça José de Alencar abriga o teatro que leva o mesmo nome.|1|No Centro.
 C|per|Maria da Penha ficou paraplégica em razão de violência sofrida do então marido.|1|Caso levado à Comissão Interamericana.
+C|per|Senhora e Lucíola integram a vertente urbana da obra de José de Alencar.|1|Perfis de mulher.
+C|per|O Sertanejo e Ubirajara são romances indianistas de Alencar.|0|O Sertanejo é regionalista.
+C|per|A Normalista, de Adolfo Caminha, tem a Fortaleza do fim do século XIX como cenário.|1|Naturalismo.
+C|per|Luzia-Homem, de Domingos Olímpio, tem como pano de fundo a seca em Sobral.|1|1903.
+C|per|Capistrano de Abreu nasceu em Fortaleza, no bairro de Messejana.|0|Em Maranguape.
+C|per|Clóvis Beviláqua, autor do anteprojeto do Código Civil de 1916, nasceu em Viçosa do Ceará.|1|Jurista.
+C|per|Antônio Bandeira é o pintor primitivista dos dragões e peixes coloridos.|0|É Chico da Silva.
+C|per|Fagner nasceu em Sobral, e Belchior teve sua trajetória ligada a Orós.|0|É o inverso.
+C|cul|O tombamento transfere a propriedade do bem para o poder público.|0|Não transfere.
+C|cul|A proteção do patrimônio pode ocorrer também por registro, no caso de bens imateriais.|1|Art. 216, § 1º.
+C|cul|O Museu do Ceará está instalado no antigo prédio da cadeia pública.|0|No Palacete Senador Alencar.
+C|cul|O Theatro José de Alencar é bem protegido pelo IPHAN.|1|Tombamento federal.
+C|cul|A UNESCO reconheceu Fortaleza como Cidade Criativa na área de gastronomia.|0|Design.
+C|cul|O maracatu cearense costuma apresentar cortejo com rainha e rostos pintados de negro.|1|Traço característico.
+C|per|Alberto Nepomuceno compôs a música de Asa Branca.|0|Gonzaga e Teixeira.
+C|cul|A Casa de José de Alencar, em Messejana, é vinculada à UFC.|1|Equipamento cultural.
+M|per|G|Sobre a Padaria Espiritual e seus membros, é correto afirmar:|Antônio Sales teve papel central na agremiação e no seu programa|José de Alencar presidiu o grupo e redigiu seus estatutos em 1892|Patativa do Assaré publicou nela seus primeiros versos populares|Rachel de Queiroz foi a primeira presidente eleita da agremiação|Capistrano de Abreu dirigiu o jornal O Libertador em nome dela|1892.
+M|per|F|Maria da Penha, farmacêutica de Fortaleza, é referência porque seu caso:|levou o Brasil a ser responsabilizado e inspirou a Lei 11.340/2006|levou à criação do Código de Defesa do Consumidor em 1990|motivou a Lei do Feminicídio aprovada ainda no ano de 1988|resultou na criação da primeira delegacia do país em 1934|inspirou a lei que criou o Sistema Único de Saúde em 1990|Comissão Interamericana.
+M|per|V|Os humoristas estão corretamente associados à cidade natal em:|Chico Anysio, Maranguape; Renato Aragão, Sobral|Chico Anysio, Sobral; Renato Aragão, Maranguape|Chico Anysio, Fortaleza; Renato Aragão, Iguatu|Chico Anysio, Crato; Renato Aragão, Messejana|Chico Anysio, Orós; Renato Aragão, Assaré|Cearenses.
+M|cul|R|A Praia de Iracema reúne, entre outros marcos:|o Dragão do Mar, o Estoril e a Ponte dos Ingleses|o Museu do Ceará, o Theatro e a Praça do Ferreira|a Casa de José de Alencar e a lagoa de Messejana|o Mercado São Sebastião e a Estação João Felipe|o Parque das Dunas e o manguezal da Sabiaguaba|Orla central.
+M|cul|G|Sobre patrimônio material e imaterial, assinale a correta:|bens materiais são tombados; saberes e celebrações são registrados|bens materiais são registrados; saberes e celebrações são tombados|ambos só podem ser protegidos por decreto da presidência da República|bens imateriais passam ao domínio público quando são registrados|apenas os bens materiais têm proteção prevista na Constituição|Art. 216.
+M|cul|F|O Cineteatro São Luiz é:|cinema histórico restaurado na Praça do Ferreira|teatro de ferro escocês na praça homônima|antiga cadeia transformada em polo de artesanato|mercado metálico convertido em espaço cultural|casa natal de escritor vinculada à universidade|Centro.
+M|per|R|A obra poética A Triste Partida, gravada por Luiz Gonzaga, é de:|Patativa do Assaré|Juvenal Galeno|Antônio Sales|Humberto Teixeira|Cego Aderaldo|Retrata a migração nordestina.
+M|per|V|Sobre Humberto Teixeira, é correto:|cearense de Iguatu, parceiro de Luiz Gonzaga no baião|pernambucano de Exu, autor de Pavão Mysteriozo|fortalezense, compositor erudito do nacionalismo|cearense de Sobral, líder do Pessoal do Ceará|paraibano, criador do maracatu de Fortaleza|O Doutor do Baião.
+M|cul|G|Analise:<br>I. O 15 de agosto é data de Nossa Senhora da Assunção.<br>II. São José é celebrado em 19 de março.<br>III. São José é o padroeiro da capital.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|São José é do estado.
+M|cul|R|O artesanato de rendas do Ceará inclui técnicas distintas. A feita em almofada, com bilros, é a:|renda de bilro|renda de filé|labirinto|richelieu|ponto de cruz|Tradição litorânea.
+M|per|F|Domingos Olímpio e Oliveira Paiva escreveram, respectivamente:|Luzia-Homem e Dona Guidinha do Poço|Dona Guidinha do Poço e Luzia-Homem|A Normalista e A Fome|O Quinze e Memorial de Maria Moura|Senhora e Lucíola|Regionalismo e naturalismo.
+M|cul|V|Sobre o Passeio Público, é correto afirmar:|é praça do século XIX, tombada pelo IPHAN, ligada aos mártires de 1824|é parque criado nos anos 1990 sobre um aterro da Praia do Futuro|é o antigo mercado de ferro transformado em espaço de eventos|é jardim de Burle Marx anexo ao Theatro José de Alencar|é a praça onde se situam a Coluna da Hora e o Cine São Luiz|Primeiro tombamento na cidade.
+M|per|G|Assinale o nome ligado à música erudita:|Alberto Nepomuceno|Ednardo|Humberto Teixeira|Patativa do Assaré|Fausto Nilo|Compositor e regente.
+M|per|R|Fausto Nilo destacou-se como:|letrista, poeta e arquiteto ligado à música cearense|romancista naturalista da Fortaleza oitocentista|pintor primitivista da praia do Pirambu|jurista autor do anteprojeto do Código Civil|primeiro reitor da universidade federal|Geração do Pessoal do Ceará.
+M|cul|F|O maracatu cearense distingue-se por:|cadência mais lenta, rainha e rostos tingidos de preto|passos acrobáticos com sombrinhas coloridas e fanfarra|disputa entre dois bois em arena com alegorias gigantes|dança de fitas em torno de um mastro no período junino|cavalhada encenando combate entre mouros e cristãos|Tradição do carnaval.
+M|cul|G|O Mercado dos Pinhões guarda relação com:|estrutura metálica do antigo mercado de ferro da cidade|a sede do antigo forte holandês junto ao riacho Pajeú|a primeira cadeia pública, hoje polo de artesanato|o prédio da antiga Assembleia Provincial do Ceará|a estação central da ferrovia de Baturité|Foi desmembrado e remontado.
+M|per|V|Sobre José de Alencar, assinale a correta:|nasceu em Messejana e foi também político no Império|nasceu em Sobral e integrou a Padaria Espiritual|nasceu no Rio de Janeiro e nunca escreveu sobre o Ceará|nasceu em Fortaleza e fundou a Academia Cearense de Letras|nasceu em Crato e participou da Confederação do Equador em 1824|1829-1877.
+M|cul|R|O equipamento voltado à memória audiovisual do estado é o:|Museu da Imagem e do Som|Museu Histórico Nacional|Centro de Eventos do Ceará|Casa de Juvenal Galeno|Theatro José de Alencar|Em Fortaleza.
+M|per|G|Analise:<br>I. Rachel de Queiroz escreveu crônicas e fez traduções.<br>II. Capistrano de Abreu foi historiador.<br>III. Gustavo Barroso nasceu em Recife.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|Barroso é de Fortaleza.
+M|cul|F|Sobre a Estação João Felipe, assinale a correta:|marco ferroviário do Centro, da antiga linha ao interior|antigo porto de jangadeiros na Praia de Iracema|primeiro cinema da cidade, na Praça do Ferreira|sede original da Câmara Municipal em 1726|quartel erguido sobre o forte de São Tiago|Hoje integra complexo cultural.
+M|cul|V|A Coluna da Hora é um marco urbano situado:|na Praça do Ferreira|no Passeio Público|na Ponte dos Ingleses|na Praça José de Alencar|no Mercado dos Pinhões|Centro da cidade.
 `);
 
 ;
 DIFICIL(504,`
-M|eco|G|Na composição da economia de Fortaleza, o maior peso é do setor de:|serviços, incluindo o comércio|agropecuária|mineração|indústria extrativa|pesca industrial|Economia terciária.
-M|eco|F|Segundo o IBGE (dados de 2023), o PIB de Fortaleza foi de cerca de:|R$ 87 bilhões|R$ 8 bilhões|R$ 232 bilhões|R$ 870 bilhões|R$ 36 mil|232 bilhões é o PIB do Ceará.
-M|eco|R|No PIB dos Municípios de 2023, Fortaleza apareceu, entre as cidades do Nordeste, em:|1º lugar|2º lugar, atrás de Salvador|3º lugar, atrás de Recife|5º lugar|12º lugar|12º é a posição nacional.
-M|eco|V|A participação de Fortaleza no PIB do Ceará, em 2023, foi próxima de:|37%|5%|18%|62%|90%|Cerca de 37,4%.
-M|eco|G|A queda da participação da capital no PIB estadual, nas últimas décadas, indica:|desconcentração relativa da atividade econômica|encolhimento absoluto da capital a zero|fim do setor de serviços|desaparecimento da região metropolitana|erro obrigatório do IBGE|Outros municípios ganharam peso.
-M|eco|F|O PIB per capita é obtido pela:|divisão do PIB pela população|soma do PIB com a população|divisão da arrecadação pela área|multiplicação do PIB pela inflação|diferença entre exportações e importações|É uma média, não mede distribuição.
-M|eco|R|Fortaleza é conhecida como ponto estratégico de telecomunicações porque:|recebe cabos submarinos que ligam o Brasil a outros continentes|sedia a Anatel|concentra os satélites do país|é a única com fibra óptica|fabrica todos os cabos do mundo|Praia do Futuro como ponto de ancoragem.
-M|eco|V|A concentração de cabos submarinos favorece a instalação de:|centros de dados e serviços digitais|minas de carvão|usinas nucleares|lavouras de trigo|estaleiros de submarinos|Atrai data centers.
-M|eco|G|Assinale o segmento industrial de tradição na região de Fortaleza:|têxtil e de confecções|siderurgia de minério local na Aldeota|extração de ouro|automobilística como base principal|celulose de araucária|Também calçados e alimentos.
-M|eco|F|O turismo de eventos em Fortaleza é impulsionado por um grande equipamento estadual, o:|Centro de Eventos do Ceará|Centro de Turismo da antiga cadeia|Mercado dos Pinhões|Paço Municipal|Estoril|Na avenida Washington Soares.
-M|adm|R|A lei fundamental do Município, votada em dois turnos pela Câmara, é a:|Lei Orgânica do Município|Constituição Municipal outorgada pelo prefeito|Lei Delegada|Resolução do Tribunal de Contas|Lei Orçamentária|Art. 29 da Constituição.
-M|adm|V|Conforme o art. 29 da Constituição Federal, a Lei Orgânica é aprovada por:|dois terços dos membros da Câmara, em dois turnos com intervalo mínimo de dez dias|maioria simples em turno único|três quintos do Senado|decreto do prefeito|plebiscito obrigatório|2/3, 2 turnos, 10 dias.
-M|adm|G|A Lei Orgânica é promulgada:|pela própria Câmara Municipal|pelo governador|pelo prefeito, após sanção|pela Assembleia Legislativa|pelo Tribunal de Justiça|Não há sanção do prefeito.
-M|adm|F|A Câmara Municipal de Fortaleza é composta por:|43 vereadores|21 vereadores|55 vereadores|46 vereadores|39 vereadores|39 é o número de territórios.
-M|adm|R|O prefeito de Fortaleza empossado em 2025 é:|Evandro Leitão|José Sarto|Roberto Cláudio|Elmano de Freitas|Leo Couto|Mandato 2025 a 2028.
-M|adm|V|Na falta do prefeito e do vice-prefeito, assume interinamente:|o presidente da Câmara Municipal|o governador|o juiz mais antigo|o secretário de Segurança|o vereador mais votado automaticamente|Linha de sucessão local.
-M|adm|G|A Guarda Municipal de Fortaleza é subordinada à:|Secretaria Municipal da Segurança Cidadã (SESEC)|Secretaria de Segurança Pública do Estado|Polícia Militar|Câmara Municipal|Autarquia Municipal de Trânsito|SESEC.
-M|adm|F|Segundo o art. 144, § 8º, da Constituição, os municípios podem constituir guardas municipais destinadas à proteção de:|seus bens, serviços e instalações|fronteiras e rodovias federais|presídios federais|portos e aeroportos, privativamente|apuração de infrações penais|Texto clássico, muito cobrado.
-M|adm|R|A Emenda Constitucional 142, promulgada em dezembro de 2026, quanto à segurança municipal:|autoriza os municípios a criar polícias voltadas ao policiamento ostensivo e comunitário|extingue as guardas municipais|torna a Guarda polícia judiciária|transfere as guardas ao Estado|obriga todo município a ter Polícia Civil|É autorização, não obrigação.
-M|adm|V|Outro ponto incluído na Constituição pela EC 142/2026 foi:|o Sistema Único de Segurança Pública (SUSP)|o Sistema Único de Saúde|o voto distrital|a redução da maioridade penal|a pena de morte|A maioridade penal não mudou.
-M|adm|G|Assinale o órgão municipal responsável por fiscalizar o trânsito na capital:|AMC|AGEFIS|IPM|ETUFOR|IJF|Autarquia Municipal de Trânsito e Cidadania.
-M|adm|F|A fiscalização urbana de posturas e atividades em Fortaleza cabe principalmente à:|AGEFIS|AMC|GMF|SEFIN|IPM|Agência de Fiscalização de Fortaleza.
-M|adm|R|O órgão que cuida da previdência dos servidores municipais é o:|IPM|INSS|IJF|SUPSEC|IPECE|Instituto de Previdência do Município.
-M|adm|V|O IJF, referência em urgência e trauma, é:|uma autarquia municipal hospitalar|um hospital federal|uma empresa privada|um órgão da Câmara|um consórcio estadual|Instituto Dr. José Frota.
-M|adm|G|Assinale a alternativa que contém apenas impostos municipais:|IPTU, ISS e ITBI|IPTU, ICMS e ISS|IPVA, ITBI e IPTU|IR, ISS e IPTU|ITCMD, IPTU e ISS|ICMS, IPVA e ITCMD são estaduais.
-M|adm|F|O instrumento que estabelece diretrizes, objetivos e metas da administração para quatro anos é o:|Plano Plurianual|Lei de Diretrizes Orçamentárias|Lei Orçamentária Anual|Plano Diretor|Código Tributário|PPA.
-M|adm|R|A lei que orienta a elaboração do orçamento anual e fixa metas e prioridades é a:|LDO|LOA|PPA|LRF|Lei Orgânica|Diretrizes antes do orçamento.
-M|adm|V|O instrumento básico da política de desenvolvimento e expansão urbana é o:|Plano Diretor|Plano Plurianual|Código de Obras|Regimento da Câmara|Estatuto do Servidor|Art. 182, § 1º.
-M|adm|G|Sobre o controle externo do Município de Fortaleza, é correto afirmar:|é exercido pela Câmara, com auxílio do Tribunal de Contas do Estado|cabe exclusivamente ao prefeito|é feito pelo TCM do Ceará, ainda ativo|compete ao Senado|é dispensado em capitais|O TCM-CE foi extinto em 2017.
-M|adm|F|Administração indireta é composta por:|autarquias, fundações, empresas públicas e sociedades de economia mista|apenas secretarias|apenas Regionais|gabinete do prefeito e Câmara|conselhos tutelares e vereadores|Secretarias são administração direta.
+M|eco|G|Sobre o PIB de Fortaleza em 2023, é correto afirmar:|foi o maior do Nordeste e cerca de 37% do PIB do Ceará|foi o segundo do Nordeste e cerca de 37% do PIB do Ceará|foi o maior do Nordeste e mais de 60% do PIB do Ceará|foi o maior do país entre capitais e 18% do PIB do Ceará|foi o terceiro do Nordeste e cerca de 87% do PIB do Ceará|Cerca de R$ 87 bilhões.
+M|eco|F|A redução, ao longo do tempo, da participação da capital no PIB estadual significa necessariamente que:|outras áreas do estado cresceram em ritmo relativamente maior|o PIB de Fortaleza diminuiu em valores absolutos a cada ano|o setor de serviços deixou de ser o principal da capital|a população da capital passou a ser menor que a de Caucaia|a renda per capita municipal caiu abaixo da média estadual|Participação é medida relativa.
+M|eco|V|Dois municípios têm o mesmo PIB, mas populações diferentes. É correto concluir que:|o menos populoso tem PIB per capita maior|o mais populoso tem PIB per capita maior|ambos têm necessariamente a mesma renda por habitante|o menos populoso tem distribuição de renda mais justa|o mais populoso tem economia baseada na agropecuária|Per capita = PIB/população; não mede distribuição.
+M|adm|R|Sobre a Lei Orgânica, assinale a alternativa correta:|é aprovada em dois turnos por dois terços e promulgada pela Câmara|é aprovada em turno único por maioria absoluta e sancionada pelo prefeito|é aprovada em dois turnos por três quintos e promulgada pelo prefeito|é aprovada em dois turnos por dois terços e sancionada pelo governador|é outorgada pelo prefeito e referendada depois pela Assembleia|Art. 29, caput.
+M|adm|V|Sobre a EC 142/2026 e as guardas municipais, é correto afirmar:|a criação de polícia municipal é facultativa e a transformação não é automática|todas as guardas passaram a ser polícias municipais na data da promulgação|a polícia municipal terá natureza militar e ficará subordinada ao governador|o município pode manter guarda e polícia com atribuições sobrepostas|os guardas serão investidos como policiais sem cumprir novos requisitos|Depende de requisitos e de decisão local.
+M|adm|G|Pela EC 142/2026, o controle externo da atividade das polícias municipais cabe:|ao Ministério Público|à Defensoria Pública|ao Tribunal de Contas do Estado|à Polícia Militar estadual|à Secretaria Nacional de Segurança|Também alcança as guardas.
+M|adm|F|O controle externo das contas do prefeito de Fortaleza funciona assim:|o Tribunal de Contas do Estado emite parecer, e a Câmara julga|a Câmara emite parecer, e o Tribunal de Contas do Estado julga|o Tribunal de Contas do Município emite parecer, e a Câmara julga|a Assembleia Legislativa julga, após parecer do Ministério Público|o Tribunal de Justiça julga, com auxílio da Controladoria interna|TCM extinto em 2017.
+M|adm|R|O parecer prévio sobre as contas do prefeito deixa de prevalecer por decisão de:|dois terços dos membros da Câmara|maioria simples dos vereadores presentes|maioria absoluta dos membros da Câmara|três quintos dos membros, em dois turnos|unanimidade da comissão de orçamento|Art. 31, § 2º.
+M|adm|V|Assinale o conjunto formado apenas por entidades da administração indireta ou autarquias municipais:|AMC, IPM e IJF|AMC, SESEC e SEFIN|IPM, Câmara e AGEFIS|IJF, Regionais e Gabinete|ETUFOR, Guarda e Procuradoria|Secretarias são órgãos.
+M|adm|G|O IPTU, o ITBI e o ISS incidem, respectivamente, sobre:|propriedade urbana, transmissão onerosa de imóveis e serviços|transmissão de imóveis, propriedade urbana e circulação de bens|propriedade rural, herança e doação de imóveis e serviços|propriedade urbana, herança de imóveis e comunicação|veículos, transmissão onerosa de imóveis e serviços|Art. 156.
+M|adm|F|A ordem lógica das leis orçamentárias é corretamente descrita por:|o PPA planeja quatro anos, a LDO orienta e a LOA estima e fixa|a LDO planeja quatro anos, o PPA orienta e a LOA estima e fixa|a LOA planeja quatro anos, a LDO estima e o PPA orienta o ano|o PPA estima a receita, a LOA orienta e a LDO fixa a despesa|o Plano Diretor planeja o ano, o PPA orienta e a LDO executa|Art. 165.
+M|adm|R|Sobre a competência legislativa do Município:|legisla sobre interesse local e suplementa normas federais e estaduais|legisla privativamente sobre trânsito e transporte em todo o território|legisla concorrentemente sobre direito penal e processual no seu âmbito|só pode legislar mediante delegação da Assembleia por lei complementar|legisla sobre qualquer tema que não tenha sido vedado pelo prefeito|Art. 30, I e II.
+M|adm|V|Sobre a imunidade dos vereadores, é correto:|são invioláveis por opiniões e votos no mandato e na circunscrição|têm a mesma imunidade formal dos deputados federais contra prisão|são invioláveis em todo o país, ainda que sem relação com o mandato|não possuem qualquer inviolabilidade prevista na Constituição|são invioláveis apenas dentro do plenário da Câmara Municipal|Art. 29, VIII.
+M|adm|G|O subsídio dos vereadores é fixado:|pela Câmara em cada legislatura para a subsequente|pela Câmara a cada ano para vigorar no ano seguinte|pelo prefeito, por decreto, no início do mandato|pela Assembleia, com percentual igual para todos|pelo Tribunal de Contas, a cada quatro anos|Art. 29, VI.
+M|eco|F|Sobre a reforma tributária (EC 132/2023) e Fortaleza:|o ISS será substituído gradualmente pelo IBS, com transição até 2033|o ISS foi extinto em 2024 e substituído pela CBS, federal e única|o IPTU será incorporado ao IBS, deixando de ser cobrado pelo Município|o ICMS passará a ser municipal e o ISS passará a ser estadual em 2030|o ITBI será substituído pelo imposto seletivo a partir de 2027|IBS substitui ICMS e ISS.
+M|eco|R|Quanto às transferências constitucionais, o Município recebe:|25% do ICMS e 50% do IPVA dos veículos nele licenciados|50% do ICMS e 25% do IPVA dos veículos nele licenciados|25% do ICMS e 100% do IPVA dos veículos nele licenciados|50% do ICMS e 50% do ITCMD arrecadado em seu território|22,5% do ICMS por meio do Fundo de Participação dos Municípios|Art. 158. O FPM vem de IR e IPI.
+M|eco|V|O conjunto que melhor representa a base de serviços especializados da capital é:|saúde, ensino superior, turismo, finanças e tecnologia|siderurgia, refino, mineração e construção naval|cana, açúcar, pecuária leiteira e fruticultura|celulose, automóveis, carvão e petroquímica|soja, algodão, madeira e frigoríficos de porte|Polo regional.
+M|adm|G|Segundo o art. 29-A, a despesa do Legislativo municipal:|obedece a percentuais máximos que variam conforme a população|é fixada livremente pela própria Câmara em cada exercício|corresponde a percentual único e igual para todos os municípios|é definida pelo prefeito sem qualquer limite constitucional|depende de aprovação anual da Assembleia Legislativa|Faixas populacionais.
+M|adm|F|Analise sobre a EC 142/2026:<br>I. Constitucionalizou o Susp.<br>II. Permite polícias municipais de natureza civil.<br>III. Extinguiu as polícias militares.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|I, apenas|I, II e III|III é falsa.
 C|eco|A agropecuária é o setor de maior participação no PIB de Fortaleza.|0|Predominam os serviços.
-C|eco|O turismo movimenta cadeias como hotelaria, alimentação e artesanato.|1|Efeito multiplicador.
 C|eco|O Complexo Industrial e Portuário do Pecém está dentro dos limites de Fortaleza.|0|Fica na RMF, a oeste.
 C|eco|O porto do Mucuripe está ligado, entre outras cargas, a granéis como trigo e combustíveis.|1|Há moinhos no entorno.
 C|eco|O hub aéreo de Fortaleza aproveita a proximidade relativa com Europa e América do Norte.|1|Posição geográfica.
 C|eco|O PIB per capita mostra com precisão como a renda é distribuída entre os moradores.|0|É apenas média.
-C|eco|Fortaleza tem o maior PIB municipal do Ceará.|1|Ampla liderança.
 C|eco|Ter o maior PIB significa, necessariamente, ter o maior PIB per capita do estado.|0|São medidas diferentes.
 C|eco|O comércio de confecções em áreas do Centro e do entorno atrai compradores de outros estados.|1|Polo conhecido.
 C|eco|A informalidade é inexistente na economia fortalezense.|0|É expressiva.
-C|eco|A Beira-Mar concentra hotéis e a tradicional feira de artesanato.|1|Eixo turístico.
 C|eco|O setor de saúde privada e a educação superior fazem de Fortaleza um polo regional de serviços.|1|Atendem o interior e outros estados.
 C|eco|A alta estação turística coincide, em parte, com julho e com o período de dezembro a janeiro.|1|Férias escolares.
 C|eco|A economia da capital independe dos municípios da Região Metropolitana.|0|Há forte integração.
-C|eco|O Passaré abriga a sede do Banco do Nordeste.|1|Centro administrativo do BNB.
 C|eco|O Banco do Nordeste é uma instituição municipal de Fortaleza.|0|É um banco federal.
 C|adm|O Poder Executivo municipal é exercido pelo prefeito, auxiliado pelos secretários.|1|Estrutura básica.
 C|adm|O Município possui Poder Judiciário próprio.|0|Só Executivo e Legislativo.
-C|adm|A Câmara Municipal exerce funções de legislar e fiscalizar.|1|Funções típicas.
 C|adm|O mandato de vereador é de oito anos.|0|Quatro anos.
-C|adm|O prefeito pode ser reeleito para um único período subsequente.|1|Regra constitucional.
 C|adm|Municípios com mais de duzentos mil eleitores podem ter segundo turno para prefeito.|1|Caso de Fortaleza.
 C|adm|O vereador é inviolável por opiniões, palavras e votos em qualquer lugar do país, sem limites.|0|Só no exercício e na circunscrição do Município.
-C|adm|Compete ao Município legislar sobre assuntos de interesse local.|1|Art. 30, I.
 C|adm|Ao Município compete suplementar a legislação federal e estadual no que couber.|1|Art. 30, II.
 C|adm|O transporte coletivo local tem caráter essencial e é de competência municipal.|1|Art. 30, V.
 C|adm|Cabe ao Município legislar privativamente sobre direito penal.|0|Competência da União.
 C|adm|Fortaleza pode criar novo Tribunal de Contas municipal.|0|A Constituição veda.
 C|adm|As Secretarias Regionais integram a descentralização administrativa do Executivo.|1|Desconcentração territorial.
 C|adm|Secretarias municipais têm personalidade jurídica própria.|0|São órgãos, sem personalidade.
-C|adm|Autarquia possui personalidade jurídica de direito público.|1|Como AMC e IPM.
 C|adm|Desconcentração é a distribuição de competências dentro da mesma pessoa jurídica.|1|Criação de órgãos.
 C|adm|Descentralização por outorga ocorre quando o Município cria uma autarquia para exercer um serviço.|1|Por lei.
 C|adm|A Lei Orgânica de Fortaleza determina que a organização administrativa do Município será descentralizada.|1|Consta no início da lei.
 C|adm|A EC 142/2026 transformou automaticamente a Guarda de Fortaleza em Polícia Municipal.|0|A mudança depende de providências locais.
 C|adm|A criação de polícia municipal passou a ter previsão expressa na Constituição em 2026.|1|EC 142/2026.
 C|adm|A Guarda Municipal integra a administração do Município, e não a Polícia Militar.|1|Órgão municipal.
-C|adm|A iniciativa do projeto de lei orçamentária é do Poder Executivo.|1|Iniciativa reservada.
 C|adm|A Câmara pode criar cargos na administração do Executivo por iniciativa de qualquer vereador.|0|Iniciativa do chefe do Executivo.
-C|adm|O veto do prefeito pode ser derrubado pela Câmara.|1|Pelo quórum legal.
 C|adm|A participação de associações no planejamento municipal é vedada.|0|A Constituição prevê cooperação.
 C|adm|O número de vereadores é fixado observando limites constitucionais relacionados à população.|1|Art. 29, IV.
 C|adm|O subsídio dos vereadores é fixado pela Câmara para vigorar na própria legislatura.|0|Para a subsequente.
-C|adm|A despesa do Legislativo municipal está sujeita a limites constitucionais.|1|Art. 29-A.
 C|adm|Leo Couto, presidente da Câmara, foi reeleito para comandar a Casa no biênio 2027-2028.|1|Eleição de 2026.
 C|adm|A Guarda Municipal está vinculada diretamente à Câmara de Vereadores.|0|Ao Executivo, via SESEC.
-M|eco|R|O principal tributo municipal incidente sobre as atividades de hotéis, escolas e clínicas é o:|ISS|ICMS|IPI|IOF|IPVA|Serviços: imposto municipal.
-M|eco|V|A compra de um imóvel entre particulares, por ato oneroso, em Fortaleza gera:|ITBI, imposto municipal|ITCMD, imposto municipal|IPVA, imposto estadual|ICMS, imposto municipal|IOF, imposto estadual|ITCMD é estadual, para herança e doação.
-M|eco|G|A transferência constitucional que leva aos municípios parte do ICMS e do IPVA representa:|receita municipal vinda de tributos estaduais|tributo criado pela Câmara|empréstimo obrigatório|receita exclusiva da União|multa aplicada ao estado|25% do ICMS e 50% do IPVA.
-M|eco|F|O FPM, importante fonte de receita das capitais, é composto a partir de:|impostos federais (IR e IPI)|impostos municipais|ICMS e IPVA|taxas de lixo|multas de trânsito|Fundo de Participação dos Municípios.
-M|eco|R|O efeito multiplicador do turismo consiste em:|o gasto do visitante circular por vários setores e gerar novas rendas|a duplicação automática do PIB|o aumento apenas das passagens|a isenção de impostos aos hotéis|a proibição de comércio informal|Encadeamento econômico.
-M|eco|V|A sazonalidade é um desafio para o turismo de Fortaleza porque:|a demanda varia ao longo do ano, afetando ocupação e empregos|o mar congela|não há hotéis|o clima é frio em julho|o aeroporto fecha no inverno|Alta e baixa estação.
-M|eco|G|Para reduzir a dependência da alta temporada, uma estratégia coerente é:|captar eventos e congressos fora das férias|fechar o Centro de Eventos|proibir voos|encerrar feiras de artesanato|cobrar pedágio nas praias|Turismo de negócios.
-C|eco|O ISS é um imposto de competência municipal.|1|Art. 156, III.
 C|eco|O ICMS é arrecadado e instituído pelo Município de Fortaleza.|0|É estadual.
-C|eco|O IPTU é imposto municipal sobre a propriedade predial e territorial urbana.|1|Art. 156, I.
-C|eco|A reforma tributária prevê a substituição gradual do ISS e do ICMS pelo IBS.|1|EC 132/2023.
 C|eco|O IBS passou a substituir integralmente o ISS já em 2024.|0|A transição vai até 2033.
-C|eco|A ampliação de voos internacionais tende a favorecer o turismo local.|1|Mais visitantes.
 C|eco|O Mercado São Sebastião é um tradicional centro de abastecimento e comércio popular.|1|Alimentos e comida regional.
 C|eco|A economia criativa inclui atividades como design, moda e artesanato.|1|Ligada à chancela da UNESCO.
 C|eco|O litoral de Fortaleza não tem relevância para a atividade econômica.|0|Turismo, porto, pesca e cabos.
@@ -11464,12 +11426,42 @@ C|eco|Os trabalhadores informais contribuem para a circulação de renda, embora
 C|eco|O PIB municipal é calculado pelo IBGE em parceria com órgãos estaduais de estatística.|1|No Ceará, o IPECE.
 C|adm|O Município de Fortaleza é pessoa jurídica de direito público interno.|1|Lei Orgânica, art. 1º.
 C|adm|O Município é dividido em estados autônomos.|0|Não existe.
-C|adm|A Lei Orçamentária Anual estima a receita e fixa a despesa.|1|Definição clássica.
 C|adm|Um decreto do prefeito pode, livremente, criar imposto novo.|0|Exige lei.
 C|adm|As contas do prefeito recebem parecer prévio do tribunal de contas, que só deixa de prevalecer por dois terços da Câmara.|1|Art. 31, § 2º.
 C|adm|A Vice-Prefeitura tem, em seu titular, o substituto natural do prefeito.|1|Ordem de sucessão.
 C|adm|Gabriella Aguiar, vice-prefeita eleita em 2024, foi eleita vice-governadora do Ceará em 2026.|1|Muda a linha de sucessão.
 C|adm|A participação popular pode ocorrer por audiências públicas sobre o orçamento.|1|Gestão democrática.
+C|eco|A perda de participação da capital no PIB estadual pode ocorrer mesmo com crescimento do seu PIB.|1|Medida relativa.
+C|eco|O PIB de Fortaleza em 2023 correspondeu a mais da metade do PIB cearense.|0|Cerca de 37%.
+C|eco|Os cabos submarinos ancorados na capital favorecem a instalação de centros de dados.|1|Conectividade.
+C|eco|O FPM é formado por parcelas do ICMS e do IPVA arrecadados pelo estado.|0|IR e IPI.
+C|eco|O ITCMD sobre herança de imóvel situado em Fortaleza pertence ao Município.|0|É estadual.
+C|adm|A Lei Orgânica depende de sanção do prefeito para entrar em vigor.|0|Promulgada pela Câmara.
+C|adm|As polícias municipais previstas pela EC 142/2026 têm natureza civil.|1|Texto da emenda.
+C|adm|A EC 142/2026 obriga Fortaleza a criar sua polícia municipal dentro do mandato atual.|0|É faculdade.
+C|adm|O quadro da polícia municipal pode ser formado por concurso e pela transformação de cargos de guardas que atendam às exigências.|1|Art. 2º da emenda.
+C|adm|O Tribunal de Contas dos Municípios do Ceará continua auxiliando a Câmara de Fortaleza.|0|Extinto em 2017.
+C|adm|A criação de secretaria por lei é exemplo de descentralização administrativa por outorga.|0|É desconcentração.
+C|adm|A iniciativa de lei que crie cargos na administração direta do Executivo é do prefeito.|1|Simetria do art. 61.
+C|adm|O veto do prefeito é rejeitado pelo voto da maioria absoluta dos vereadores.|1|Simetria do art. 66, § 4º.
+C|adm|A AMC é órgão sem personalidade jurídica, integrante da administração direta.|0|É autarquia.
+C|eco|O IPECE participa, no Ceará, do cálculo do PIB municipal em parceria com o IBGE.|1|Órgão estadual.
+C|eco|PIB per capita elevado garante baixa desigualdade entre os bairros.|0|É só média.
+M|adm|V|São órgãos ou entidades e suas funções corretamente associados:|AGEFIS, fiscalização urbana; AMC, trânsito|AGEFIS, trânsito; AMC, fiscalização urbana|IPM, hospital de trauma; IJF, previdência|ETUFOR, previdência; IPM, transporte coletivo|SESEC, finanças; SEFIN, segurança cidadã|Siglas municipais.
+M|adm|R|Em caso de vacância dos cargos de prefeito e vice, a chamada imediata é do:|presidente da Câmara Municipal|governador do Estado|secretário de Governo|juiz diretor do fórum|presidente da Assembleia|Linha local.
+M|eco|G|O turismo de negócios e eventos contribui para a economia local principalmente porque:|distribui a demanda fora da alta temporada de férias|concentra todos os visitantes nos meses de julho|dispensa o uso de hotéis e de restaurantes locais|elimina a informalidade no comércio da orla|substitui o setor de serviços pelo industrial|Reduz sazonalidade.
+M|adm|F|Sobre o número de vereadores, é correto:|a Constituição fixa limites máximos conforme a população|a Constituição fixa número único para todas as capitais|o prefeito define o número por decreto a cada mandato|o Tribunal Regional Eleitoral escolhe sem limite legal|o número é igual ao de territórios administrativos|Art. 29, IV.
+M|eco|V|A arrecadação própria do Município inclui:|ISS, IPTU, ITBI e taxas|ICMS, IPVA e ITCMD|IR, IPI e IOF|FPM e cota do ICMS|ITR, IPVA e ICMS|Transferências não são arrecadação própria.
+M|adm|G|A eleição do prefeito de Fortaleza admite segundo turno porque o município:|tem mais de duzentos mil eleitores|tem mais de cinquenta mil habitantes|é sede de região metropolitana|é capital, qualquer que seja o eleitorado|tem mais de quarenta vereadores|Art. 29, II, c/c art. 77.
+M|eco|F|O setor informal caracteriza-se por:|atividades sem registro, com menor proteção social|vínculos celetistas com contribuição previdenciária|cargos públicos efetivos com estabilidade|empresas de grande porte com ações em bolsa|contratos públicos precedidos de licitação|Comércio ambulante, por exemplo.
+M|adm|R|A gestão democrática do orçamento municipal, pelo Estatuto da Cidade, envolve:|debates e audiências como condição para aprovação pela Câmara|plebiscito obrigatório sobre cada despesa prevista na lei|decisão exclusiva do prefeito, sem consulta à população|aprovação prévia do Tribunal de Contas do Estado|sorteio das prioridades entre as Secretarias Regionais|Art. 44.
+M|eco|V|O porto do Mucuripe relaciona-se economicamente sobretudo a:|granéis, como trigo e combustíveis, além de cruzeiros|minério de ferro em larga escala para a siderurgia local|soja em grãos como principal carga de todo o Nordeste|pesca de baleias e exportação de óleo para a Europa|transporte fluvial de gado vindo do Cariri cearense|Moinhos no entorno.
+M|adm|F|Analise:<br>I. O Município tem Executivo e Legislativo.<br>II. Possui Judiciário próprio.<br>III. Pode criar Tribunal de Contas municipal.<br>Está correto o que se afirma em:|I, apenas|I e II, apenas|I e III, apenas|II e III, apenas|I, II e III|Art. 31, § 4º veda.
+M|eco|G|O Banco do Nordeste, sediado em Fortaleza, é instituição:|federal, voltada ao desenvolvimento regional|municipal, responsável pelo orçamento da capital|estadual, que arrecada o ICMS do Ceará|privada, controlada por empresas do turismo|autárquica da Câmara Municipal de Fortaleza|BNB.
+M|adm|R|Sobre a descentralização administrativa prevista na Lei Orgânica:|a organização do Município busca aproximar a gestão das comunidades|o Município deve criar um prefeito para cada Regional da cidade|as Regionais têm poder de editar leis de interesse do território|os territórios passam a arrecadar seus próprios impostos locais|a Câmara é substituída por conselhos regionais deliberativos|Lei Orgânica.
+M|adm|V|O crédito para despesa não prevista na LOA depende, como regra, de:|crédito especial autorizado por lei|simples ofício do secretário da área|decisão interna da Regional interessada|parecer favorável da Controladoria municipal|portaria do ordenador de despesa|Arts. 41 e 42 da Lei 4.320.
+M|eco|F|Uma prova afirma que Fortaleza tem o maior PIB do Nordeste e, por isso, o maior PIB per capita da região. A análise correta é:|a primeira parte procede, mas a conclusão não decorre dela|as duas partes procedem, pois as medidas são equivalentes|a primeira é falsa, e a conclusão sobre per capita é certa|as duas são falsas, pois o PIB é apenas o sexto do país|a conclusão é certa sempre que a população for muito grande|PIB total x per capita.
+M|adm|G|A Procuradoria-Geral do Município tem como função típica:|representar judicialmente e assessorar juridicamente o Município|julgar as contas anuais do prefeito e dos secretários|fiscalizar o trânsito e aplicar multas nas vias urbanas|legislar sobre assuntos de interesse local da capital|promover a ação penal contra agentes públicos municipais|Advocacia pública.
 `);
 
 ;

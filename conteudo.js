@@ -5482,6 +5482,82 @@ O critério legal de renda do BPC é de até um quarto do salário mínimo por p
 65+ ou pessoa com deficiência, renda até 1/4 do mínimo por pessoa, sem 13º e sem pensão.`,'👴','APOSENTAR','62 e 65; BPC não é aposentadoria.','👩|Mulher|62 + 15','👨|Homem|65 + 20','🌾|Rural|55 e 60','🧮|Cálculo|60% + 2%','🕊️|Pensão|50% + 10%','🤲|BPC|1 salário');
 
 ;
+/* Agente de Combate às Endemias */
+DD('Agente de Endemias (ACE)',1101,['Legislação do ACE']);
+T(1101,'lei=Lei 11.350=Regime, vínculo e jornada.;;atr=Atribuições=O que o ACE faz.;;req=Ingresso=Requisitos e desligamento.;;con=Constituição=Art. 198 e emendas.',[['Aulão: Lei 11.350/06 para ACS e ACE','cQCjUsDJu-k'],['Lei 11.350 completa para ACS e ACE','ExYpujX1JOI']],`
+A Lei 11.350/2006 regula as atividades de ACS e de ACE.|A Lei 8.112 regula as atividades de ACE nos municípios.|lei
+O ACE atua exclusivamente no âmbito do SUS.|O ACE pode atuar para empresa privada em nome do SUS.|lei
+O ACE faz vigilância, prevenção e controle de doenças.|O ACE prescreve medicamentos.|atr
+O ACE cadastra e atualiza a base de imóveis.|O ACE faz o registro de imóveis em cartório.|atr
+O ACE precisa de ensino médio e curso inicial.|O ACE precisa de diploma superior.|req
+O ingresso é por processo seletivo público.|O ingresso é por livre nomeação.|req
+O piso é de dois salários mínimos.|O piso é de um salário mínimo.|con
+A EC 51 previu o processo seletivo público.|A EC 51 extinguiu o cargo de ACE.|con`,
+`## Onde está a regra
+| Norma | O que faz |
+| EC 51/2006 | permite admitir ACS e ACE por processo seletivo público |
+| Lei 11.350/2006 | regulamenta as duas atividades (Lei Ruth Brilhante) |
+| EC 63/2010 | prevê piso, plano de carreira e apoio financeiro da União |
+| Lei 12.994/2014 | institui o piso e a jornada de 40 horas |
+| Lei 13.595/2018 | amplia atribuições e passa a exigir ensino médio |
+| Lei 13.708/2018 | ajusta jornada e condições de trabalho |
+| EC 120/2022 | piso de dois salários mínimos, pago com recursos da União |
+| Lei 14.536/2023 | reconhece ACS e ACE como profissionais de saúde |
+| EC 140/2026 | atividade essencial ao SUS e exclusiva de Estado |
+## Lei 11.350: a base
+- Atuação **exclusiva no SUS**, com **vínculo direto** entre o agente e o órgão público.
+- O ACE é presença **essencial e obrigatória** na vigilância epidemiológica e ambiental; o ACS, na atenção básica.
+- O ACE trabalha com vigilância, prevenção e controle de doenças e promoção da saúde, **sob supervisão do gestor** de cada ente.
+## Atividades típicas do ACE (art. 4º, § 1º)
+| Grupo | Exemplos |
+| educar e mobilizar | ações educativas; divulgar sinais, sintomas, riscos e transmissores |
+| identificar | casos suspeitos, com encaminhamento à unidade e comunicação à autoridade sanitária |
+| campo | pesquisa entomológica e malacológica; coleta de reservatórios |
+| controlar | medidas químicas e biológicas, manejo ambiental e manejo integrado de vetores |
+| registrar | cadastro de imóveis e informações das atividades |
+| avaliar | ações de campo em projetos de novas metodologias |
+Entomologia estuda **insetos**; malacologia, **moluscos** (como o caramujo da esquistossomose).
+## Atividades assistidas (art. 4º, § 2º)
+Dependem de **profissional de nível superior** e da estrutura de vigilância e de atenção básica:
+- vacinação **animal** contra zoonoses e investigação de eventos adversos
+- coleta de animais e transporte de amostras biológicas
+- necropsia de animais suspeitos
+- investigação laboratorial de zoonoses
+- controle da população de animais
+## Atuação integrada com o ACS (art. 4º-A)
+Mobilização pela **Educação Popular em Saúde**: orientar sobre manejo ambiental simples, planejar a vigilância com a Saúde da Família, identificar fatores ambientais e fazer campanhas e mutirões.
+## Requisitos
+| Requisito | ACE | ACS |
+| curso de formação inicial de no mínimo 40 horas | sim | sim |
+| ensino médio | sim | sim |
+| morar na área desde a publicação do edital | **não** | sim |
+Sem candidato com ensino médio, admite-se quem tem o **fundamental**, com prazo de até **3 anos** para concluir o médio. Há cursos de aperfeiçoamento **a cada 2 anos**.
+## Vínculo e ingresso
+- Regime da **CLT**, salvo se a lei local dispuser de outra forma.
+- Processo seletivo público de **provas** ou de **provas e títulos**.
+- **Vedada** a contratação temporária ou terceirizada, salvo a exceção legal (a lei fala em combate a surtos; a EC 140/2026, em emergência em saúde pública).
+## Rescisão unilateral (art. 10)
+A Administração só pode rescindir por:
+1. falta grave (art. 482 da CLT)
+2. acumulação ilegal de cargos, empregos ou funções
+3. necessidade de reduzir pessoal por excesso de despesa
+4. insuficiência de desempenho, com pelo menos um recurso com efeito suspensivo
+Para o **ACS**, também se deixar de morar na área ou tiver declarado endereço falso.
+## Piso, jornada e direitos
+- Piso: **2 salários mínimos** (R$ 3.242,00 em 2026), para **40 horas** semanais.
+- A jornada é dedicada a promoção da saúde, vigilância e combate a endemias, **no território**.
+- A União responde pelo vencimento; estados, DF e municípios podem somar vantagens.
+- **Aposentadoria especial** e **adicional de insalubridade**, pelos riscos da função.
+- O repasse da União para o piso **não entra** no limite de despesa com pessoal.
+- Cabe ao ente fornecer ou custear a locomoção necessária ao trabalho.
+## Como a banca cobra
+- Exige do ACE morar na área (é exigência do **ACS**).
+- Troca atividade típica por atividade assistida.
+- Diz que o regime é sempre estatutário.
+- Calcula o piso com um salário mínimo.
+= ACE: ensino médio, curso de 40 horas, seleção pública, CLT em regra.`,'🦟','LEI DO ACE','Médio + 40 horas + seleção pública.','📜|Lei 11.350|só no SUS','🔎|Atribuições|vigiar e controlar','🎓|Requisitos|médio e curso','💼|Regime|CLT em regra','💰|Piso|2 mínimos','🏛️|EC 140|exclusiva de Estado');
+
+;
 const AP=(n,x)=>{const a=TOPICOS[n].teoria;LIVRO(n,x);TOPICOS[n].teoria=a+TOPICOS[n].teoria};
 AP(401,`## Entendendo com calma
 Pense em três momentos. No primeiro (até os anos 1980), saúde pública cuidava de campanhas e vacinação, e o atendimento médico era um direito de quem tinha carteira assinada, pelo INAMPS. No segundo, a redemocratização abriu espaço para a Reforma Sanitária: a 8ª Conferência juntou usuários, profissionais e governo e propôs um sistema único, público e para todos. No terceiro, a Constituição transformou a proposta em norma, e as leis de 1990 explicaram como fazer funcionar.
@@ -14488,4 +14564,108 @@ C|bpc|O BPC pode ser concedido a mais de um membro da mesma família, preenchido
 C|apo|A EC 143 aumentou o tempo mínimo de contribuição.|0|Não mudou.
 C|apo|Pela EC 143, o início do pagamento observa a data do requerimento administrativo.|1|Art. 195, § 21.
 C|apo|O descumprimento de prazo pelo INSS concede automaticamente qualquer aposentadoria.|0|A concessão automática é do salário-maternidade.
+`);
+
+;
+DIFICIL(1101,`
+M|lei|C|Nos termos da Lei 11.350/2006, o exercício das atividades de ACE dar-se-á:|exclusivamente no âmbito do SUS, mediante vínculo direto entre o agente e órgão ou entidade da administração direta, autárquica ou fundacional|em qualquer serviço de saúde, público ou privado|no SUS, por meio de cooperativa de trabalho|exclusivamente em organizações sociais conveniadas|no SUS, como atividade voluntária remunerada por bolsa|Art. 2º: atuação exclusiva no SUS e com vínculo direto.
+M|lei|G|A presença do ACE é considerada essencial e obrigatória na estrutura de:|vigilância epidemiológica e ambiental|vigilância sanitária de medicamentos apenas|atenção hospitalar de alta complexidade|assistência farmacêutica|atenção psicossocial|A lei reserva ao ACS a atenção básica e ao ACE a vigilância epidemiológica e ambiental.
+M|lei|F|As atividades do ACE são desenvolvidas conforme as diretrizes do SUS e sob supervisão:|do gestor de cada ente federado|do Ministério Público|do Conselho de Saúde, com exclusividade|do agente comunitário mais antigo|do Tribunal de Contas|Art. 4º, caput.
+C|lei|A Lei 11.350/2006 é denominada Lei Ruth Brilhante.|1|A denominação foi acrescentada ao texto da lei.
+C|lei|Os ACS e os ACE são considerados profissionais de saúde, com profissões regulamentadas, para fins de acumulação constitucional de cargos.|1|Lei 14.536/2023, art. 2º-A.
+C|lei|A Lei 11.350 permite que o ACE seja vinculado ao SUS por meio de empresa terceirizada, desde que haja licitação.|0|A lei exige vínculo direto e veda a terceirização, salvo a exceção legal.
+M|lei|V|Sobre o regime jurídico dos ACE, é correto afirmar que se submetem:|ao regime da CLT, salvo se lei local dispuser de forma diversa|obrigatoriamente ao estatuto da Lei 8.112|sempre ao regime estatutário municipal|a contrato de prestação de serviços regido pelo Código Civil|a regime de estágio nos três primeiros anos|Art. 8º.
+C|lei|O ACE admitido por município rege-se necessariamente pela CLT, sendo vedado à lei local adotar outro regime.|0|A CLT vale salvo se a lei local dispuser de forma diversa.
+M|lei|C|A jornada exigida para garantia do piso salarial do ACE é de:|40 horas semanais, integralmente dedicadas às ações e aos serviços próprios da função nos territórios de atuação|30 horas semanais, apenas em campo|44 horas semanais, como na iniciativa privada|20 horas semanais, com dois turnos de visita|40 horas semanais, podendo metade ser cumprida em outras funções administrativas|Art. 9º-A, § 2º.
+C|lei|As 40 horas semanais do ACE podem ser destinadas em parte a tarefas alheias à sua função, desde que autorizadas pela chefia.|0|A jornada deve ser integralmente dedicada às ações da função.
+M|lei|F|O adicional de insalubridade do ACE é devido quando o trabalho é exercido:|de forma habitual e permanente, em condições insalubres, acima dos limites de tolerância|em qualquer situação, pela simples denominação do cargo|apenas durante epidemias declaradas|somente por quem aplica larvicida, ainda que eventualmente|após três anos de efetivo exercício|Art. 9º-A e § 3º do art. 9º-A: habitualidade, permanência e limites de tolerância.
+C|lei|O adicional de insalubridade do ACE é calculado sobre o seu vencimento ou salário-base.|1|A lei fixa o vencimento ou salário-base como base de cálculo.
+M|lei|G|Quanto à locomoção necessária ao exercício das atividades, a lei determina que:|compete ao ente a que o agente está vinculado fornecê-la ou custeá-la, conforme regulamento|o agente deve arcar com ela, sem ressarcimento|a União fornece veículo próprio a cada agente|somente há custeio para deslocamentos entre municípios|o custeio depende de acordo sindical em cada caso|Art. 9º-H.
+C|lei|É vedada a contratação temporária ou terceirizada de ACE, ressalvada a hipótese excepcional prevista na legislação.|1|Regra do art. 16, reforçada pela EC 140/2026.
+M|lei|R|Os cursos de aperfeiçoamento dos ACS e ACE devem ser frequentados:|a cada dois anos|anualmente|a cada cinco anos|somente no ingresso|a cada quatro anos, com as conferências de saúde|Art. 5º, § 2º.
+M|atr|C|É atividade típica do ACE, segundo a Lei 11.350:|realizar ações de campo para pesquisa entomológica, malacológica e coleta de reservatórios de doenças|prescrever antibiótico a casos suspeitos de leptospirose|interditar definitivamente estabelecimentos comerciais|emitir atestado de óbito em casos de dengue|aplicar soro antirrábico em pessoas agredidas|Art. 4º, § 1º.
+M|atr|G|A pesquisa malacológica, atribuição do ACE, refere-se ao estudo de:|moluscos, como os caramujos hospedeiros da esquistossomose|mosquitos vetores de arboviroses|morcegos transmissores de raiva|carrapatos transmissores de febre maculosa|roedores reservatórios de leptospirose|Malacologia estuda moluscos.
+C|atr|A pesquisa entomológica diz respeito ao levantamento de insetos de importância para a saúde.|1|Entomologia estuda insetos, como o Aedes aegypti.
+M|atr|F|Ao identificar um caso suspeito de doença, o ACE deve:|encaminhar, quando indicado, à unidade de saúde de referência e comunicar o fato à autoridade sanitária responsável|confirmar o diagnóstico e iniciar o tratamento|aguardar o resultado laboratorial antes de qualquer comunicação|registrar apenas no caderno pessoal de campo|informar somente os vizinhos para que se previnam|Art. 4º, § 1º, III.
+C|atr|Compete ao ACE confirmar o diagnóstico clínico dos casos suspeitos antes de encaminhá-los.|0|O agente identifica a suspeita e encaminha; não diagnostica.
+M|atr|V|O cadastramento e a atualização da base de imóveis, a cargo do ACE, têm por finalidade:|o planejamento e a definição de estratégias de prevenção e controle de doenças|o lançamento do IPTU|a regularização fundiária|a fiscalização de obras sem alvará|o recenseamento eleitoral|Art. 4º, § 1º, VI.
+M|atr|C|Nas ações de controle de doenças, a lei autoriza o ACE a utilizar:|medidas de controle químico e biológico, manejo ambiental e outras ações de manejo integrado de vetores|somente controle químico com inseticidas|apenas orientação verbal, sem intervenção no ambiente|exclusivamente controle biológico com peixes|demolição de imóveis com focos reincidentes|Art. 4º, § 1º, VII.
+C|atr|O controle de vetores pelo ACE restringe-se ao uso de inseticidas e larvicidas químicos.|0|Há também controle biológico, manejo ambiental e manejo integrado.
+C|atr|O ACE pode executar ações de campo em projetos destinados a avaliar novas metodologias de intervenção para prevenir e controlar doenças.|1|Atividade típica prevista no art. 4º, § 1º.
+M|atr|G|É atividade do ACE que depende da assistência de profissional de nível superior:|participar da necropsia de animais com diagnóstico suspeito de zoonose relevante|divulgar à comunidade os sinais e sintomas de doenças|cadastrar e atualizar a base de imóveis|registrar as informações das atividades executadas|mobilizar a comunidade para medidas simples de manejo ambiental|Art. 4º, § 2º. As demais são atividades típicas.
+M|atr|F|Assinale a alternativa que contém apenas atividades classificadas como assistidas por profissional de nível superior:|vacinação animal contra zoonoses e investigação diagnóstica laboratorial de zoonoses|ações educativas e cadastramento de imóveis|registro de informações e pesquisa entomológica|identificação de casos suspeitos e divulgação de sintomas|manejo ambiental e mobilização comunitária|Art. 4º, § 2º.
+C|atr|A vacinação contra zoonoses de que o ACE participa, nos termos da lei, é a vacinação animal.|1|O art. 4º, § 2º, trata de ações de vacinação animal.
+C|atr|A coleta de animais e o transporte de amostras biológicas para laboratório são atividades que o ACE realiza sem necessidade de qualquer assistência de nível superior.|0|São atividades assistidas.
+M|atr|R|O ACE participa do planejamento e da execução de ações de controle da população de animais com o objetivo de:|combater a propagação de zoonoses de relevância para a saúde pública|proteger lavouras contra pragas|cumprir normas de trânsito urbano|abastecer centros de pesquisa|regulamentar o comércio de animais|Art. 4º, § 2º.
+M|atr|C|As mobilizações sociais realizadas de forma integrada por ACS e ACE têm como referência:|a Educação Popular em Saúde|o modelo campanhista militar|a medicina hospitalocêntrica|o poder de polícia sanitária|a educação corporativa|Art. 4º-A.
+C|atr|A realização de campanhas e mutirões contra a transmissão de doenças infecciosas é atividade desenvolvida de forma integrada por ACS e ACE.|1|Art. 4º-A.
+C|atr|ACS e ACE têm atuação estritamente separada, sendo vedada a ação conjunta no mesmo território.|0|A lei determina atuação integrada.
+M|atr|G|Um morador acumula pneus no quintal. A conduta mais compatível com as atribuições do ACE é:|orientar e executar o manejo adequado, registrar a situação e mobilizar o morador para medidas preventivas|aplicar multa e apreender os pneus por conta própria|apenas fotografar e publicar nas redes sociais|ignorar, pois a limpeza é tarefa exclusiva do dono|entrar à força no imóvel e retirar o material sem registro|Educação, manejo ambiental e registro; o agente não aplica multa por conta própria.
+M|atr|V|O ACE identifica, em sua área, um terreno com esgoto a céu aberto e muitos roedores. Sua atribuição é:|identificar e cadastrar a situação de importância epidemiológica ligada a fatores ambientais|realizar ele próprio a obra de saneamento|interditar o bairro|prescrever profilaxia a todos os moradores|desapropriar o terreno|Art. 4º, § 1º, X.
+M|req|C|São requisitos legais para o exercício da atividade de ACE:|curso de formação inicial com no mínimo 40 horas e ensino médio concluído|residência na área e ensino fundamental|curso técnico em enfermagem e habilitação de motociclista|ensino superior na área de saúde|curso de 80 horas e três anos de experiência|Art. 7º.
+M|req|F|João mora em um bairro e quer atuar como ACE em outro. Segundo a Lei 11.350:|não há exigência legal de que o ACE resida na área em que atuará|ele deve residir na área desde a publicação do edital|ele deve residir na área há pelo menos dois anos|ele só pode se mudar depois da posse|ele está impedido de participar da seleção|A residência na área é requisito do ACS, não do ACE.
+C|req|O ACS deve residir na área da comunidade em que atuar desde a data da publicação do edital do processo seletivo.|1|Art. 6º, I.
+C|req|O ACE deve residir na comunidade em que atua desde a publicação do edital.|0|Essa exigência é do ACS.
+M|req|G|Não havendo candidato inscrito com ensino médio, a lei admite a contratação de quem tenha:|ensino fundamental, com obrigação de concluir o médio em até três anos|ensino fundamental, sem obrigação posterior|apenas alfabetização, com curso em um ano|ensino médio incompleto, com prazo de cinco anos|ensino fundamental, com prazo de um ano|Art. 7º, § 1º.
+C|req|O curso de formação inicial do ACE deve ser concluído com aproveitamento e ter carga mínima de 40 horas.|1|Art. 7º, I.
+M|req|R|A contratação de ACE deve ser precedida de:|processo seletivo público de provas ou de provas e títulos, conforme a natureza e a complexidade das atribuições|livre escolha do secretário de saúde|sorteio entre os inscritos|processo exclusivamente de entrevista|indicação do conselho de saúde|Art. 9º.
+C|req|O processo seletivo para ACE deve observar os princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência.|1|Art. 9º.
+M|req|C|Entre as hipóteses de rescisão unilateral do contrato do ACE previstas em lei está:|a acumulação ilegal de cargos, empregos ou funções públicas|a mudança de residência para outro bairro|a filiação a sindicato|a participação em movimento grevista lícito|o término do mandato do prefeito|Art. 10, II.
+M|req|G|A rescisão por insuficiência de desempenho exige procedimento no qual se assegure:|pelo menos um recurso hierárquico dotado de efeito suspensivo|apenas a comunicação verbal ao agente|sentença judicial transitada em julgado|voto da maioria da comunidade atendida|três advertências no mesmo mês|Art. 10, IV.
+C|req|Na rescisão por insuficiência de desempenho, o agente deve conhecer previamente os padrões mínimos exigidos para a continuidade da relação de emprego.|1|Art. 10, IV.
+C|req|A falta grave prevista no art. 482 da CLT autoriza a rescisão unilateral do contrato do ACE.|1|Art. 10, I.
+M|req|F|A perda do vínculo por deixar de residir na área ou por declaração falsa de residência aplica-se:|ao ACS|ao ACE, apenas|a ambos, em qualquer caso|a todos os servidores da saúde|somente aos contratados temporários|Art. 10, parágrafo único.
+C|req|A Administração pode rescindir o contrato do ACE sem motivo, bastando aviso prévio.|0|A rescisão unilateral só cabe nas hipóteses legais.
+M|req|V|A redução do quadro de pessoal que autoriza a rescisão unilateral é a motivada por:|excesso de despesa, nos termos da legislação aplicável|troca de gestão municipal|redução do número de casos de dengue|terceirização do serviço|preferência por agentes mais jovens|Art. 10, III.
+M|con|C|A Emenda Constitucional que previu a admissão de ACS e ACE por processo seletivo público foi a:|EC 51/2006|EC 29/2000|EC 41/2003|EC 95/2016|EC 103/2019|A EC 51 acrescentou os §§ 4º a 6º ao art. 198.
+M|con|G|Segundo a EC 120/2022, o vencimento dos ACS e ACE:|não será inferior a dois salários mínimos, repassados pela União aos municípios, estados e Distrito Federal|será de um salário mínimo, pago pelo município|será fixado livremente por cada ente, sem piso|não será inferior a três salários mínimos|será pago exclusivamente pelos estados|Art. 198, § 9º.
+M|con|F|Com salário mínimo de R$ 1.621,00, o piso constitucional do ACE em 2026 é de:|R$ 3.242,00|R$ 1.621,00|R$ 2.431,50|R$ 4.863,00|R$ 2.824,00|Dois salários mínimos.
+M|con|R|A respeito das verbas transferidas pela União para o vencimento dos agentes, é correto afirmar que:|não são incluídas no cálculo para o limite de despesa com pessoal|integram integralmente o limite de despesa com pessoal|são descontadas do mínimo municipal em saúde sem registro|podem ser usadas em obras|dependem de convênio anual com cada agente|Art. 198, § 11.
+C|con|Os recursos para o pagamento do vencimento dos ACS e ACE constam do orçamento da União com dotação própria e exclusiva.|1|Art. 198, § 8º.
+C|con|A Constituição assegura aos ACS e ACE aposentadoria especial e adicional de insalubridade, em razão dos riscos inerentes às funções.|1|Art. 198, § 10.
+C|con|A EC 120/2022 proibiu estados e municípios de criar vantagens, incentivos ou gratificações para os agentes.|0|Os entes podem estabelecer outros consectários e vantagens.
+M|con|C|A EC 140/2026 qualificou a atividade dos ACS e ACE como:|essencial ao SUS e exclusiva de Estado|complementar e delegável a entidades privadas|temporária e vinculada a surtos|facultativa nos municípios pequenos|privativa de profissionais de nível superior|Texto incluído no art. 198.
+C|con|Após a EC 140/2026, a atuação obrigatória e permanente dos agentes passou a figurar entre as diretrizes do art. 198.|1|É a nova diretriz ao lado de descentralização, atendimento integral e participação.
+C|con|A EC 140/2026 liberou a terceirização permanente dos ACE.|0|Ela vedou a contratação temporária ou terceirizada, salvo a exceção prevista.
+M|con|G|Além das hipóteses constitucionais aplicáveis ao servidor estável, o agente pode perder o cargo:|se descumprir os requisitos específicos fixados em lei para o seu exercício|se mudar de religião|se recusar filiação partidária|se completar dez anos na função|se o município trocar de secretário|Art. 198, § 6º.
+M|con|V|A responsabilidade pelo vencimento dos agentes, segundo o art. 198, § 7º, é:|da União, cabendo a estados, DF e municípios estabelecer outros consectários e vantagens|exclusiva do município|dos estados, com reembolso municipal|do INSS|dividida em partes iguais pelos três entes|Texto da EC 120.
+M|lei|C|Sobre a definição do número de imóveis a fiscalizar pelo ACE, o ente federativo deve considerar, entre outros fatores:|as condições adequadas de trabalho e as peculiaridades geográficas e demográficas|apenas a arrecadação de IPTU do bairro|a preferência pessoal do agente|o número de eleitores da região|somente o total de agentes comunitários|Art. 7º, § 2º.
+C|lei|Os cursos de formação dos agentes podem ser oferecidos em cursos técnicos nas modalidades presencial e semipresencial.|1|Art. 5º, § 3º.
+C|lei|O Ministério da Saúde não tem qualquer papel na disciplina das atividades dos agentes, matéria exclusiva dos municípios.|0|A lei atribui ao Ministério da Saúde disciplinar as atividades e os cursos.
+M|atr|F|NÃO é atividade do ACE:|realizar parto domiciliar em situação programada|divulgar informações sobre agentes transmissores|registrar as atividades conforme normas do SUS|mobilizar a comunidade para o manejo ambiental|identificar casos suspeitos de doenças|O parto é ato de profissionais habilitados.
+M|atr|G|Durante uma visita, o ACE encontra um cão com sinais compatíveis com leishmaniose visceral. Sua atuação deve:|seguir o fluxo de vigilância, comunicando e registrando o caso, com participação assistida nas ações de controle animal|prescrever tratamento veterinário|sacrificar o animal no próprio imóvel|ignorar, pois zoonoses não são atribuição do ACE|encaminhar o cão a uma unidade básica para consulta médica|Zoonoses integram a vigilância; procedimentos com animais são assistidos.
+C|atr|A divulgação de informações sobre medidas de prevenção individuais e coletivas é atividade típica do ACE.|1|Art. 4º, § 1º, IV.
+C|atr|O registro das informações das atividades executadas é facultativo ao ACE.|0|É atividade típica, feita conforme as normas do SUS.
+M|atr|C|A atuação do ACE na prevenção e no controle de doenças deve ocorrer em interação com:|o ACS e a equipe de atenção básica|a guarda municipal e o departamento de trânsito|apenas laboratórios privados|a Câmara Municipal|somente a vigilância sanitária estadual|Art. 4º, § 1º, II.
+C|atr|O ACE, mediante treinamento adequado, pode participar da execução, coordenação ou supervisão de ações de vigilância epidemiológica e ambiental.|1|Art. 4º, § 3º.
+M|lei|F|Lei municipal cria para os ACE jornada de 40 horas com vencimento inicial de um salário mínimo e meio. A norma é:|incompatível com o piso constitucional de dois salários mínimos|válida, pela autonomia municipal|válida se houver insalubridade|válida para contratados há menos de três anos|válida se o município for pequeno|O piso constitucional é obrigatório.
+C|lei|O piso salarial é o valor abaixo do qual os entes não podem fixar o vencimento inicial das carreiras de ACS e ACE.|1|Art. 9º-A, caput.
+M|req|C|Maria, aprovada em processo seletivo para ACE, tem ensino médio, mas ainda não fez o curso de formação inicial. Nessa situação:|precisa concluir o curso com aproveitamento para exercer a atividade|está dispensada por ter ensino médio|pode exercer por três anos antes do curso|substitui o curso por experiência anterior|precisa apenas do curso de aperfeiçoamento bienal|O curso inicial é requisito de exercício.
+M|con|F|Os §§ 4º a 6º do art. 198, sobre a admissão dos agentes, referem-se a admissão por:|gestores locais do SUS, mediante processo seletivo público conforme a natureza e complexidade das atribuições|conselhos de saúde, por aclamação|empresas contratadas por licitação|governador, por livre nomeação|Ministério da Saúde, de forma centralizada|Art. 198, § 4º.
+C|lei|A Lei 11.350 trata apenas dos ACE, pois os agentes comunitários têm lei própria separada.|0|A mesma lei trata de ACS e ACE.
+M|atr|V|A orientação da comunidade sobre medidas simples de manejo ambiental para controle de vetores é:|atividade integrada de ACS e ACE|exclusiva de engenheiros sanitaristas|privativa do médico da equipe|vedada ao ACE por ser educativa|atribuição apenas do conselho de saúde|Art. 4º-A, I.
+C|atr|A identificação e o encaminhamento de situações ambientais que interfiram no curso de doenças é atividade que ACS e ACE desenvolvem de forma integrada.|1|Art. 4º-A.
+C|con|O plano de carreira e o piso dos agentes são matéria que a Constituição remete à lei federal.|1|Art. 198, § 5º.
+C|con|A EC 63/2010 tratou de piso salarial e de diretrizes para os planos de carreira dos agentes, com assistência financeira da União aos demais entes.|1|Ela deu nova redação ao art. 198, § 5º.
+M|lei|G|Lei 13.595/2018 teve como um de seus efeitos:|ampliar as atribuições dos agentes e passar a exigir o ensino médio como requisito|extinguir o cargo de ACE|reduzir o curso inicial para 20 horas|permitir a terceirização ampla|transferir os agentes para o quadro federal|Alterou a Lei 11.350.
+M|req|R|Sobre o ACE contratado sem ensino médio, por falta de candidatos habilitados:|deve comprovar a conclusão no prazo máximo de três anos|adquire estabilidade sem estudar|deve concluir em seis meses|é exonerado após um ano em qualquer caso|fica dispensado do curso inicial|Art. 7º, § 1º.
+C|req|A exigência do ensino médio pode ser simplesmente dispensada de forma definitiva se não houver candidatos habilitados.|0|A admissão é excepcional, com prazo para concluir o médio.
+C|lei|Incumbe aos ACS e ACE desempenhar com zelo e presteza as atividades previstas na lei.|1|Dever previsto expressamente.
+M|atr|C|O objetivo central das atividades do ACE, conforme o art. 4º, é a vigilância, a prevenção e o controle de doenças e a:|promoção da saúde|assistência hospitalar|concessão de benefícios sociais|fiscalização tributária|reabilitação física|Art. 4º, caput.
+C|atr|A participação em ações de vacinação animal inclui a notificação e a investigação de eventos adversos temporalmente associados.|1|Art. 4º, § 2º, I.
+M|con|G|Assinale a correta sobre a aposentadoria dos ACE à luz do art. 198, § 10:|há previsão de aposentadoria especial em razão dos riscos inerentes às funções|segue exclusivamente a regra geral, sem distinção|é concedida com 15 anos de idade mínima|é paga pelo município sem contribuição|foi proibida pela EC 140|A EC 120 previu aposentadoria especial.
+M|lei|F|O transporte fornecido ou custeado para o trabalho do agente decorre da necessidade de:|locomoção para o exercício das atividades no território|deslocamento de férias|transporte de familiares|participação em campanhas eleitorais|viagens particulares|Art. 9º-H.
+C|atr|Entre as atividades típicas do ACE está mobilizar a comunidade para desenvolver medidas simples de manejo ambiental.|1|Art. 4º, § 1º, XI.
+M|atr|G|São exemplos de manejo ambiental no controle do Aedes aegypti:|eliminar recipientes que acumulam água e vedar reservatórios|soltar predadores em vias públicas|distribuir antibióticos preventivos|vacinar os mosquitos|isolar os doentes em abrigos|Manejo ambiental atua sobre os criadouros.
+C|con|O exercício das atividades dos agentes é exclusivo de Estado, o que é compatível com a transferência permanente delas a organizações sociais.|0|Atividade exclusiva de Estado não se delega dessa forma.
+M|req|V|A área geográfica de atuação do ACS é definida:|pelo ente federativo responsável pela execução dos programas|pelo próprio agente|pela União, para todo o país|pelo Tribunal de Contas|pela associação de moradores|Art. 6º, § 2º.
+M|con|C|Pedro, ACE, é servidor estável e descumpriu requisito específico fixado em lei para o exercício do cargo. À luz do art. 198, § 6º:|ele poderá perder o cargo, além das hipóteses gerais aplicáveis ao servidor estável|ele só perde o cargo por sentença judicial|a estabilidade impede qualquer perda do cargo|ele será readaptado obrigatoriamente|ele passa a receber metade do vencimento|Há hipótese adicional de perda do cargo.
+M|req|G|Ana foi aprovada em seleção para ACE e o município quer contratá-la por seis meses, apenas para cobrir férias de outro agente. Essa contratação:|é vedada, pois não se enquadra na exceção que permite contratação temporária|é válida, por ser de curta duração|é válida se houver concordância da agente|é obrigatória em caso de férias|depende apenas de decreto municipal|Férias não são surto nem emergência em saúde pública.
+M|atr|F|Numa comunidade surgem casos suspeitos de esquistossomose. Entre as ações de campo do ACE está:|a pesquisa malacológica nas coleções de água da área|a cirurgia dos pacientes graves|a emissão de laudo de potabilidade para venda de água|a aplicação de soro antiofídico|a interdição judicial do rio|O caramujo é o hospedeiro intermediário.
+M|lei|V|Acerca da formação dos agentes, assinale a correta.|O curso inicial é requisito de exercício e há aperfeiçoamento a cada dois anos|O curso inicial substitui o ensino médio|O aperfeiçoamento é opcional e sem periodicidade|O curso inicial só é exigido do ACS|O curso inicial tem no máximo 40 horas|A carga de 40 horas é mínima, não máxima.
+C|con|O piso de dois salários mínimos dos ACE decorre apenas de lei ordinária, sem previsão no texto constitucional.|0|Está no art. 198, § 9º.
+C|req|A rescisão unilateral por excesso de despesa é uma das hipóteses previstas na Lei 11.350/2006.|1|Art. 10, III.
+C|lei|A Lei 14.536/2023 retirou dos ACE a condição de profissionais de saúde.|0|Ela reconheceu essa condição.
+C|atr|As atividades assistidas do ACE pressupõem a estrutura de vigilância epidemiológica e ambiental e de atenção básica.|1|Art. 4º, § 2º.
+C|con|Estados e municípios podem pagar aos agentes incentivos e auxílios além do vencimento repassado pela União.|1|Art. 198, § 7º.
 `);

@@ -1,6 +1,6 @@
 /* telas do app: início, matérias, caderno de erros e desempenho */
 const ICO=['📝','🧩','➗','💻','🏥','🌅','⚖️','🏛️','📘','🤝','👴','🦟','🦴'];
-const COR=['#2f6fd6','#7c4dce','#d9730d','#0e8fa8','#d1435b','#c98a00','#3a7d44','#8a5a44','#4553c4','#0f8f7a','#a2478f','#b5533c'];
+const COR=['#2f6fd6','#7c4dce','#d9730d','#0e8fa8','#d1435b','#c98a00','#3a7d44','#8a5a44','#4553c4','#0f8f7a','#a2478f','#b5533c','#2e8b8b'];
 const pega=(k,p)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??p}catch(e){return p}};
 const guarda=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const chaveDia=(d=new Date())=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');

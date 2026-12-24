@@ -7439,6 +7439,376 @@ Exige inscrição no **CadÚnico**, é revisto a cada 2 anos e não exige contri
 = Aposentado que volta a trabalhar contribui, mas não se "reaposenta".`);
 
 ;
+/* Lei 8.112: teoria completa, conferida no texto do Planalto */
+LIVRO(801,`
+## Para quem vale
+A Lei 8.112/1990 é o estatuto dos servidores públicos civis da **União, autarquias e fundações públicas federais**. Cai em prova o texto, as exceções e os prazos.
+## Requisitos para investidura (art. 5º)
+- nacionalidade brasileira;
+- gozo dos direitos políticos;
+- quitação com as obrigações militares e eleitorais;
+- escolaridade exigida para o cargo;
+- idade mínima de **18 anos**;
+- aptidão física e mental.
+As atribuições do cargo podem justificar outros requisitos estabelecidos em lei. Às pessoas com deficiência se reservam **até 20%** das vagas, em cargos compatíveis. Universidades e institutos federais podem ter professores, técnicos e cientistas **estrangeiros**.
+> O provimento é ato da autoridade competente de cada Poder (art. 6º). A **investidura ocorre com a posse** (art. 7º), e não com a nomeação.
+## Formas de provimento (art. 8º)
+| Forma | O que é | Artigos |
+| Nomeação | entrada em cargo efetivo ou em comissão | 9º e 10 |
+| Promoção | evolução na carreira | 10 e 17 |
+| Readaptação | cargo compatível com limitação física ou mental | 24 |
+| Reversão | volta do aposentado | 25 a 27 |
+| Reintegração | volta do estável com demissão invalidada | 28 |
+| Recondução | volta do estável ao cargo anterior | 29 |
+| Aproveitamento | volta de quem está em disponibilidade | 30 a 32 |
+> Transferência e ascensão foram **revogadas**. Remoção e redistribuição **não** são provimento.
+## Nomeação e concurso (arts. 9º a 12)
+A nomeação é em **caráter efetivo** (cargo isolado ou de carreira) ou **em comissão** (cargos de confiança vagos, inclusive como interino). O nomeado interinamente para outro cargo de confiança opta pela remuneração de um deles.
+O cargo efetivo exige concurso de provas ou de provas e títulos, em até **duas etapas**, respeitadas a ordem de classificação e a validade. Pode haver taxa de inscrição prevista no edital, com as isenções nele indicadas.
+- validade de **até 2 anos**, prorrogável **uma única vez** por igual período;
+- edital publicado no Diário Oficial da União e em jornal de grande circulação;
+- **não se abre novo concurso** enquanto houver aprovado em concurso anterior com prazo não expirado.
+## Posse (arts. 13 e 14)
+Assinatura do termo com atribuições, deveres, responsabilidades e direitos, que não podem ser alterados unilateralmente, salvo atos de ofício previstos em lei.
+- prazo de **30 dias** da publicação do provimento;
+- quem está em licença ou afastamento conta o prazo do **fim do impedimento**;
+- admite **procuração específica**;
+- só há posse em provimento por **nomeação**;
+- exige declaração de bens e declaração sobre outro cargo ou função;
+- depende de **inspeção médica oficial**;
+- sem posse no prazo, o ato de provimento fica **sem efeito**.
+## Exercício (arts. 15 a 18)
+É o efetivo desempenho das atribuições. O prazo é de **15 dias** contados da posse. Quem não entra em exercício é **exonerado**; na função de confiança, o ato de designação fica sem efeito.
+Na função de confiança, o exercício coincide com a publicação da designação; se houver licença ou afastamento, começa no primeiro dia útil após o impedimento, sem passar de 30 dias da publicação.
+A promoção **não interrompe** o exercício. Quem é removido, redistribuído, requisitado, cedido ou posto em exercício provisório **em outro município** tem **de 10 a 30 dias** para retomar as atribuições, já incluído o deslocamento. Pode abrir mão do prazo.
+## Jornada (art. 19)
+Máximo de **40 horas semanais**, entre **6 e 8 horas diárias**. Cargo em comissão e função de confiança têm dedicação integral, com convocação quando a Administração precisar. Leis especiais podem fixar outra duração.
+## Estágio probatório (art. 20)
+Fatores avaliados: **assiduidade, disciplina, capacidade de iniciativa, produtividade e responsabilidade**. A avaliação é homologada quatro meses antes do fim do período. Reprovado, é **exonerado** ou, se estável em outro cargo, **reconduzido**.
+Durante o estágio pode exercer cargo em comissão ou chefia no próprio órgão; a cessão só é aceita para cargos de alto nível previstos na lei.
+> **Pegadinha de prazo:** o texto da lei ainda diz 24 meses, mas a Constituição exige **3 anos** para a estabilidade, e o estágio segue os 36 meses.
+## Estabilidade (arts. 21 e 22)
+O art. 21 fala em 2 anos; prevalecem os **3 anos** da Emenda Constitucional 19, com **avaliação especial de desempenho obrigatória** (CF, art. 41, § 4º). Pela lei, o estável perde o cargo por sentença transitada em julgado ou processo disciplinar com ampla defesa. A Constituição acrescenta a avaliação periódica de desempenho (art. 41) e o excesso de despesa com pessoal (art. 169).
+## Readaptação (art. 24)
+Cargo compatível com a limitação verificada em inspeção médica. Julgado **incapaz para o serviço público**, o servidor é **aposentado**. Ocorre em cargo afim, respeitadas habilitação, escolaridade e equivalência de vencimentos; **sem vaga, fica como excedente**.
+## Reversão (arts. 25 a 27)
+| Hipótese | Condições |
+| Invalidez | junta médica declara que acabaram os motivos |
+| Interesse da Administração | a pedido; aposentadoria voluntária; era estável; aposentado há até 5 anos; há cargo vago |
+- volta ao mesmo cargo ou ao que resultou da transformação;
+- na invalidez, com o cargo ocupado, fica como excedente;
+- no interesse da Administração, recebe **remuneração** em lugar dos proventos;
+- as novas regras de cálculo dos proventos exigem **5 anos** no cargo;
+- **não reverte** quem completou **70 anos**.
+## Reintegração, recondução e aproveitamento (arts. 28 a 32)
+**Reintegração:** demissão invalidada por decisão administrativa ou judicial, com **ressarcimento de todas as vantagens**. Cargo extinto: disponibilidade. Cargo ocupado: o ocupante é reconduzido, aproveitado ou posto em disponibilidade.
+**Recondução:** estável volta por inabilitação em estágio de outro cargo ou por reintegração do antigo ocupante. A jurisprudência do STF também a admite quando o servidor **desiste** do estágio.
+**Aproveitamento:** retorno obrigatório de quem está em disponibilidade, em cargo de atribuições e vencimentos compatíveis. Sem entrar em exercício no prazo, o aproveitamento fica sem efeito e a **disponibilidade é cassada**, salvo doença comprovada por junta médica.
+= Reverte o aposentado. Reintegra o demitido. Reconduz o estável. Aproveita o disponível.
+`);
+LIVRO(802,`
+## Vacância (art. 33)
+- exoneração;
+- demissão;
+- promoção;
+- readaptação;
+- aposentadoria;
+- posse em outro cargo inacumulável;
+- falecimento.
+> Remoção, redistribuição e substituição **não** geram vacância.
+## Exoneração (arts. 34 e 35)
+Não é penalidade. No cargo efetivo, pode ser **a pedido** ou **de ofício**. A de ofício ocorre em dois casos: não cumprir as condições do estágio probatório; ou tomar posse e não entrar em exercício no prazo.
+No cargo em comissão e na função de confiança, ocorre **a juízo da autoridade** ou a pedido.
+| Exoneração | Demissão |
+| sem caráter punitivo | penalidade |
+| a pedido ou de ofício | depende de processo disciplinar |
+## Remoção (art. 36)
+Deslocamento **do servidor**, no mesmo quadro, **com ou sem** mudança de sede.
+| Modalidade | Quando |
+| De ofício | interesse da Administração |
+| A pedido | a critério da Administração |
+| A pedido, independentemente do interesse | três casos abaixo |
+1. para acompanhar cônjuge ou companheiro, também servidor, **deslocado no interesse da Administração**;
+2. por motivo de **saúde** do servidor, cônjuge, companheiro ou dependente, com **junta médica oficial**;
+3. em **processo seletivo**, quando há mais interessados que vagas.
+> Segundo o STJ, não há direito à remoção para acompanhar cônjuge que se mudou **a pedido** ou por **posse em concurso**.
+## Redistribuição (art. 37)
+Deslocamento **do cargo efetivo**, ocupado ou vago, para outro órgão ou entidade do **mesmo Poder**, com apreciação prévia do órgão central do pessoal civil. É feita **de ofício**.
+Seis condições:
+- interesse da Administração;
+- equivalência de vencimentos;
+- manutenção da essência das atribuições;
+- vinculação entre graus de responsabilidade e complexidade;
+- mesmo nível de escolaridade, especialidade ou habilitação;
+- compatibilidade com as finalidades do órgão.
+Serve para ajustar a lotação, inclusive em reorganização, extinção ou criação de órgão. O estável não redistribuído fica em **disponibilidade** ou sob responsabilidade do órgão central, com exercício provisório até o aproveitamento.
+## Substituição (arts. 38 e 39)
+Cargos e funções de **direção ou chefia** e cargos de **Natureza Especial** têm substitutos indicados no regimento interno; na omissão, designados pelo dirigente máximo. A regra alcança unidades organizadas em nível de **assessoria**.
+- o substituto assume **automática e cumulativamente**, nos afastamentos, impedimentos e na vacância;
+- deve **optar** por uma das remunerações;
+- recebe retribuição, nos afastamentos **superiores a 30 dias consecutivos**, apenas pelos dias que **excederem** os 30.
+= Titular fora por 45 dias: o substituto recebe retribuição por 15.
+## Disponibilidade na Constituição
+Extinto o cargo ou declarada sua desnecessidade, o estável fica em disponibilidade com remuneração **proporcional ao tempo de serviço** (CF, art. 41, § 3º).
+## Excesso de despesa com pessoal (CF, art. 169)
+1. reduzir pelo menos **20%** das despesas com cargos em comissão e funções de confiança;
+2. exonerar os **não estáveis**;
+3. se não bastar, o **estável** pode perder o cargo.
+O estável exonerado assim recebe **um mês de remuneração por ano de serviço**. O cargo é extinto, e não se cria outro igual ou assemelhado por **4 anos**.
+`);
+LIVRO(803,`
+## Vencimento e remuneração (arts. 41 a 48)
+**Vencimento:** retribuição pelo exercício do cargo, com valor fixado em lei. **Remuneração:** vencimento do cargo efetivo mais as vantagens permanentes.
+- vencimento com vantagens permanentes é **irredutível**;
+- há isonomia para cargos de atribuições iguais ou assemelhadas do mesmo Poder, ressalvadas vantagens individuais ou ligadas à natureza ou ao local do trabalho;
+- ninguém recebe menos que o **salário mínimo**;
+- há teto remuneratório, do qual a lei exclui certas vantagens do art. 61.
+## Descontos e reposições
+| Situação | Regra |
+| Falta sem motivo | perde a remuneração do dia |
+| Atraso ou saída antecipada | perde a parcela, salvo compensação |
+| Caso fortuito ou força maior | pode compensar, a critério da chefia |
+| Descontos (art. 45) | só por lei ou ordem judicial |
+| Reposição ao erário | aviso prévio; 30 dias para pagar; pode parcelar |
+| Parcela mínima | 10% da remuneração, provento ou pensão |
+| Pagamento indevido no mês anterior | reposição de uma só vez |
+| Demitido, exonerado ou cassado em débito | 60 dias para quitar; depois, dívida ativa |
+> A consignação em folha **saiu do art. 45**: os §§ 1º e 2º foram revogados pela **Lei 14.509/2022**, que passou a tratar do tema.
+Vencimento, remuneração e provento **não podem ser penhorados**, salvo para pensão alimentícia por decisão judicial.
+## Vantagens (arts. 49 a 51)
+São **indenizações, gratificações e adicionais**. Indenizações **nunca** se incorporam. Gratificações e adicionais só se incorporam nos casos previstos em lei.
+= Indenizações: ajuda de custo, diárias, transporte e auxílio-moradia.
+## Ajuda de custo (arts. 53 a 57)
+Despesas de instalação de quem, no interesse do serviço, muda de sede **em caráter permanente**.
+- calculada sobre a remuneração, no máximo **3 meses**;
+- não se paga em dobro ao casal de servidores que vai para a mesma sede;
+- a Administração custeia o transporte do servidor e da família;
+- **não cabe** na remoção a pedido (modalidades II e III do art. 36);
+- não cabe para quem se afasta ou reassume por mandato eletivo;
+- quem não é servidor e é nomeado em comissão com mudança de domicílio tem direito;
+- devolve quem não se apresentar em **30 dias** sem justificativa;
+- morrendo o servidor na nova sede, a família tem um ano para pedir ajuda e transporte de volta.
+## Diárias e transporte (arts. 58 a 60)
+Afastamento **eventual ou transitório**: passagens e diárias.
+- diária por dia de afastamento; **metade** sem pernoite fora da sede ou quando a União custear as despesas;
+- não há diária se o deslocamento é **exigência permanente** do cargo;
+- na mesma região metropolitana, só com pernoite fora;
+- não viajou ou voltou antes: devolve em **5 dias**.
+A indenização de transporte é de quem usa **meio próprio** em serviços externos.
+## Auxílio-moradia (arts. 60-A a 60-E)
+Ressarcimento de aluguel ou hotel, pago em **um mês** após a comprovação. Exige, entre outros requisitos: não haver imóvel funcional; o cônjuge não ocupar um; não ter sido proprietário no município nos 12 meses anteriores; ninguém da casa receber o mesmo auxílio; ocupar DAS 4 a 6, cargo de Natureza Especial ou de Ministro.
+Limite de **25%** do cargo ou função, sem passar de 25% da remuneração de Ministro. Na exoneração, falecimento ou imóvel à disposição, continua por **um mês**.
+## Gratificações e adicionais (arts. 61 a 76-A)
+| Verba | Regra |
+| Direção, chefia e assessoramento | retribuição pelo exercício |
+| Gratificação natalina | 1/12 por mês; 15 dias contam como mês; até 20 de dezembro |
+| Insalubridade, periculosidade, penosidade | opção por um; acaba com o risco |
+| Serviço extraordinário | mais 50%; até 2 horas por jornada; situação excepcional |
+| Noturno | 22h às 5h; mais 25%; hora de 52min30s |
+| Férias | 1/3 |
+| Encargo de curso ou concurso | atividade eventual; até 120 horas anuais, ampliáveis em caso excepcional; não incorpora |
+Gestante e lactante ficam afastadas de operações e locais insalubres ou perigosos. Quem opera Raios X faz exame a cada **6 meses**. O adicional por tempo de serviço foi **revogado**.
+## Férias (arts. 77 a 80)
+- **30 dias**, acumuláveis até **2 períodos** por necessidade do serviço;
+- primeiro período exige **12 meses** de exercício;
+- não se descontam faltas;
+- até **3 etapas**, a pedido e no interesse da Administração;
+- pagamento até **2 dias antes**;
+- na exoneração, há indenização proporcional;
+- Raios X e substâncias radioativas: **20 dias consecutivos por semestre**;
+- interrupção só por calamidade, comoção interna, júri, serviço militar ou eleitoral, ou necessidade do serviço declarada.
+`);
+LIVRO(804,`
+## Licenças (art. 81)
+| Licença | Remuneração | Prazo |
+| Doença em pessoa da família | até 60 dias com; depois até 90 sem | em 12 meses |
+| Afastamento do cônjuge | sem | indeterminado |
+| Serviço militar | conforme a lei | 30 dias sem remuneração para reassumir |
+| Atividade política | depende da fase | ver abaixo |
+| Capacitação | com | até 3 meses a cada 5 anos |
+| Interesses particulares | sem | até 3 anos |
+| Mandato classista | sem | enquanto durar o mandato |
+Licença concedida dentro de **60 dias** do fim de outra da mesma espécie conta como **prorrogação** (art. 82).
+### Detalhes que caem
+- doença na família exige **perícia médica oficial**;
+- atividade política: **sem** remuneração da escolha em convenção até a véspera do registro; do registro até o **10º dia** após a eleição, **com** vencimentos, por no máximo **3 meses**;
+- capacitação: os períodos **não se acumulam**;
+- interesses particulares: fora do **estágio probatório**, a critério da Administração, e pode ser interrompida a qualquer tempo;
+- mandato classista: 2, 4 ou 8 servidores, conforme o número de associados.
+## Saúde do servidor (arts. 202 a 206)
+Licença a pedido ou de ofício, com perícia médica. Quando passa de **120 dias em 12 meses**, exige **junta médica oficial**. Licenças curtas, inferiores a 15 dias, podem dispensar a perícia.
+## Gestante, adotante e paternidade (arts. 207 a 210)
+- gestante: **120 dias**, com prorrogação de **60**;
+- aborto atestado: **30 dias** de repouso;
+- amamentação: **1 hora** de descanso na jornada até os **6 meses** do filho;
+- paternidade: **5 dias** consecutivos, com prorrogação;
+- o art. 210 previa 90 dias na adoção de criança de até 1 ano e 30 dias acima disso.
+> O STF (RE 778.889) decidiu que o prazo da **adotante não pode ser menor** que o da gestante, inclusive as prorrogações e qualquer que seja a idade da criança. Banca adora cobrar o texto contra a decisão.
+## Acidente em serviço (arts. 211 a 214)
+Há licença **com remuneração integral**. A prova do acidente é feita em **10 dias**, prazo que pode ser prorrogado. O tratamento em instituição privada é medida de exceção.
+## Afastamentos (arts. 93 a 96-A)
+- **Cessão** (art. 93): para cargo em comissão, função de confiança ou casos de leis específicas, com publicação no Diário Oficial.
+- **Mandato eletivo** (art. 94): federal, estadual ou distrital, afasta-se do cargo; prefeito, afasta-se e opta pela remuneração; vereador, acumula se houver compatibilidade de horário, senão afasta-se e opta.
+- **Estudo ou missão no exterior** (art. 95): depende de autorização, até **4 anos**, e depois exige permanência por período igual.
+- **Organismo internacional** (art. 96): com perda total da remuneração.
+- **Pós-graduação no país** (art. 96-A): quando incompatível com o exercício; **3 anos** de efetivo exercício para mestrado e **4** para doutorado ou pós-doutorado; permanência igual ao afastamento, sob pena de ressarcimento.
+## Concessões (arts. 97 a 99)
+| Motivo | Ausência |
+| Doação de sangue | 1 dia |
+| Alistamento ou recadastramento eleitoral | até 2 dias |
+| Casamento | 8 dias consecutivos |
+| Falecimento de parentes previstos na lei | 8 dias consecutivos |
+Horário especial: para o estudante, **com compensação**; para o servidor com deficiência ou com dependente com deficiência, sem exigência de compensar. O estudante removido no interesse da Administração tem matrícula assegurada.
+## Tempo de serviço (arts. 100 a 103)
+Conta para todos os efeitos o serviço público federal, inclusive Forças Armadas. O ano tem **365 dias**. São efetivo exercício, entre outros: férias, cargo em comissão, júri, mandato eletivo e licença à gestante. Serviço estadual, municipal e atividade privada contam para **aposentadoria e disponibilidade**. É proibida a contagem em dobro de cargos simultâneos.
+## Direito de petição (arts. 104 a 115)
+| Ato | Prazo |
+| Despacho do requerimento | 5 dias |
+| Decisão | 30 dias |
+| Recorrer ou pedir reconsideração | 30 dias |
+| Prescrição: demissão, cassação e interesse patrimonial | 5 anos |
+| Prescrição: demais casos | 120 dias |
+A reconsideração **não se renova**. O recurso vai à autoridade imediatamente superior. Os prazos são fatais, salvo força maior. A Administração **revê atos ilegais a qualquer tempo**.
+`);
+LIVRO(805,`
+## Deveres (art. 116)
+1. exercer o cargo com zelo e dedicação;
+2. ser leal às instituições;
+3. observar normas legais e regulamentares;
+4. cumprir ordens superiores, **salvo manifestamente ilegais**;
+5. atender com presteza o público, certidões e a Fazenda Pública;
+6. levar irregularidades à autoridade superior ou, se ela for suspeita, a outra competente;
+7. zelar pela economia do material e conservação do patrimônio;
+8. guardar sigilo sobre assunto da repartição;
+9. manter conduta compatível com a moralidade;
+10. ser assíduo e pontual;
+11. tratar as pessoas com urbanidade;
+12. representar contra ilegalidade, omissão ou abuso de poder, pela via hierárquica.
+## Proibições (art. 117) por penalidade
+### Advertência (incisos I a VIII e XIX)
+- ausentar-se no expediente sem autorização;
+- retirar documento ou objeto sem anuência;
+- recusar fé a documentos públicos;
+- opor resistência injustificada ao andamento de processos;
+- fazer manifestação de apreço ou desapreço no recinto;
+- passar a estranho atribuição sua ou de subordinado;
+- coagir subordinado a filiar-se a sindicato, associação ou partido;
+- manter sob sua chefia imediata, em cargo de confiança, cônjuge ou parente até o 2º grau;
+- recusar-se a atualizar os dados cadastrais.
+### Demissão (incisos IX a XVI)
+- valer-se do cargo para proveito pessoal ou de outrem;
+- gerir ou administrar sociedade privada (pode ser acionista, cotista ou comanditário);
+- ser procurador ou intermediário junto a repartições (salvo benefícios de parentes até o 2º grau e cônjuge);
+- receber propina, comissão ou presente;
+- aceitar comissão, emprego ou pensão de Estado estrangeiro;
+- praticar usura;
+- proceder de forma desidiosa;
+- usar pessoal ou recursos da repartição em atividades particulares.
+### Suspensão (incisos XVII e XVIII)
+- cometer a outro servidor atribuições estranhas ao cargo;
+- exercer atividade incompatível com o cargo ou com o horário.
+A proibição de gerir empresa não vale para conselhos de empresas com participação da União nem durante a licença para interesses particulares, observadas as regras de conflito de interesses.
+## Acumulação (arts. 118 a 120)
+Vedada, salvo os casos da Constituição, sempre com **compatibilidade de horários**. Alcança proventos de inatividade somados a cargo efetivo, fora as exceções. Não se exerce mais de um cargo em comissão. Quem acumula dois efetivos e assume comissão **afasta-se de ambos**, salvo compatibilidade declarada pelas autoridades.
+## Responsabilidades (arts. 121 a 126-A)
+- civil, penal e administrativa, que **podem se somar** e são independentes;
+- a civil decorre de ato doloso ou culposo; contra terceiro, há ação regressiva;
+- a obrigação de reparar passa aos sucessores **até o limite da herança**;
+- a absolvição criminal que **nega o fato ou a autoria** afasta a responsabilidade administrativa;
+- quem comunica crime ou improbidade à autoridade não pode ser punido por isso.
+## Penalidades (arts. 127 a 131)
+Advertência, suspensão, demissão, cassação de aposentadoria ou disponibilidade, destituição de cargo em comissão e de função comissionada. Consideram-se natureza, gravidade, danos, agravantes, atenuantes e antecedentes.
+- advertência: **por escrito**;
+- suspensão: reincidência em falta de advertência ou infração que não leve à demissão; até **90 dias**;
+- recusa injustificada de inspeção médica: suspensão de até **15 dias**;
+- suspensão pode virar **multa de 50%** por dia, por conveniência do serviço, permanecendo em serviço;
+- registro cancelado: advertência após **3 anos**, suspensão após **5**, sem efeito retroativo.
+## Demissão (art. 132)
+Crime contra a administração; abandono de cargo; inassiduidade habitual; improbidade; incontinência pública e conduta escandalosa; insubordinação grave; ofensa física em serviço; aplicação irregular de dinheiro público; revelação de segredo do cargo; lesão aos cofres e dilapidação do patrimônio; corrupção; acumulação ilegal; incisos IX a XVI do art. 117.
+- **Abandono:** ausência intencional por **mais de 30 dias consecutivos**.
+- **Inassiduidade:** **60 dias** de falta sem causa, interpolados, em **12 meses**.
+> Súmula 650 do STJ: caracterizada hipótese do art. 132, a autoridade **não pode** escolher pena diversa da demissão. Súmula 651: ela pode demitir por improbidade **sem** condenação judicial prévia.
+## Efeitos (arts. 134 a 137)
+- cassa-se a aposentadoria de quem praticou na atividade falta punível com demissão;
+- improbidade, aplicação irregular, lesão e corrupção geram indisponibilidade de bens e ressarcimento;
+- demissão pelo art. 117, IX ou XI: incompatibilidade para novo cargo federal por **5 anos**;
+- o parágrafo único do art. 137 (proibição de retorno) foi declarado **inconstitucional** (ADI 2975).
+## Quem aplica (art. 141)
+| Pena | Autoridade |
+| Demissão e cassação | chefe do Poder ou autoridade máxima do órgão |
+| Suspensão acima de 30 dias | imediatamente inferior |
+| Advertência e suspensão até 30 dias | chefe da repartição |
+| Destituição de comissão | quem nomeou |
+## Prescrição (art. 142)
+| Pena | Prazo |
+| Demissão, cassação, destituição | 5 anos |
+| Suspensão | 2 anos |
+| Advertência | 180 dias |
+Conta-se de quando o fato se torna **conhecido**. Sindicância ou processo **interrompe** até a decisão final. Infração que também é crime segue o prazo **penal**.
+> Súmula 635 do STJ: interrompido o prazo, ele volta a correr por inteiro depois de **140 dias**.
+`);
+LIVRO(806,`
+## Apuração (arts. 143 a 146)
+Quem sabe de irregularidade é obrigado a promover a **apuração imediata**. A denúncia precisa ser escrita e identificar o denunciante, senão é arquivada; o STJ, porém, admite abrir processo a partir de denúncia anônima, desde que motivado e amparado em investigação ou sindicância (Súmula 611).
+| Resultado possível da sindicância |
+| Arquivamento |
+| Advertência ou suspensão de até 30 dias |
+| Instauração de processo disciplinar |
+Prazo da sindicância: **30 dias**, prorrogável por igual período. O processo disciplinar é **obrigatório** para suspensão acima de 30 dias, demissão, cassação ou destituição.
+## Afastamento preventivo (art. 147)
+Para o servidor não influir na apuração: até **60 dias**, prorrogável por igual período, **sem prejuízo da remuneração**. Não é penalidade.
+## Comissão (arts. 148 a 152)
+- **três servidores estáveis**;
+- presidente com cargo ou escolaridade de nível igual ou superior ao do indiciado;
+- não participa cônjuge, companheiro ou parente do acusado até o **3º grau**;
+- atua com independência, imparcialidade e sigilo;
+- prazo de **60 dias**, prorrogável por igual período.
+= Fases: instauração, inquérito (instrução, defesa e relatório) e julgamento.
+> Súmula 641 do STJ: a portaria de instauração **não precisa detalhar** os fatos.
+## Inquérito (arts. 153 a 166)
+Contraditório e ampla defesa, com depoimentos, acareações, diligências e perícias. O acusado acompanha, arrola testemunhas e formula quesitos. Dúvida sobre sanidade mental leva a **junta médica com psiquiatra**. Admite prova emprestada autorizada pelo juiz, com contraditório (Súmula 591).
+| Situação | Prazo de defesa |
+| Um indiciado | 10 dias |
+| Dois ou mais | 20 dias, comum |
+| Lugar incerto | edital, 15 dias |
+| Revel | defensor dativo |
+O relatório é **conclusivo** sobre inocência ou responsabilidade.
+> Súmula Vinculante 5: a falta de defesa técnica por advogado **não ofende** a Constituição.
+## Julgamento (arts. 167 a 173)
+- prazo de **20 dias**;
+- pena acima da alçada: o processo sobe;
+- vários indiciados: julga a autoridade competente para a pena mais grave;
+- o relatório é acatado, **salvo contrário às provas**, caso em que se pode agravar, abrandar ou isentar;
+- vício insanável: nulidade e nova comissão;
+- julgar fora do prazo **não anula**;
+- infração que é crime: remessa ao Ministério Público;
+- quem responde a processo só é exonerado a pedido ou aposentado voluntariamente **depois** da conclusão e do cumprimento da pena.
+> O art. 170 manda registrar o fato prescrito nos assentamentos, mas o STF o declarou **inconstitucional** (MS 23.262).
+> Súmulas do STJ: excesso de prazo só anula com prejuízo à defesa (592); mudar a capitulação legal, por si só, não anula (672); o Judiciário controla legalidade e regularidade, sem entrar no mérito, salvo flagrante ilegalidade ou desproporção (665).
+## Rito sumário (arts. 133 e 140)
+Vale para **acumulação ilegal, abandono de cargo e inassiduidade habitual**.
+- na acumulação, o servidor tem **10 dias** para optar;
+- comissão de **2 servidores estáveis**;
+- defesa em **5 dias**;
+- prazo total de **30 dias**, prorrogável por **15**;
+- opção até o fim do prazo de defesa indica **boa-fé**;
+- má-fé: demissão.
+## Revisão (arts. 174 a 182)
+- a **qualquer tempo**, a pedido ou de ofício;
+- exige **fatos novos** ou circunstâncias que mostrem inocência ou pena inadequada;
+- família pede em caso de falecimento, ausência ou desaparecimento; curador, na incapacidade mental;
+- **ônus da prova do requerente**; alegar injustiça não basta;
+- pedido ao Ministro de Estado ou autoridade equivalente; corre em apenso;
+- comissão tem **60 dias**; julgamento em **20**, pela autoridade que aplicou a pena;
+- procedente: restabelece os direitos (na destituição de comissão, converte em exoneração);
+- **não pode agravar** a pena.
+| | Sindicância | Sumário | Processo disciplinar |
+| Comissão | | 2 estáveis | 3 estáveis |
+| Prazo | 30 + 30 | 30 + 15 | 60 + 60 |
+| Defesa | | 5 dias | 10 ou 20 dias |
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});

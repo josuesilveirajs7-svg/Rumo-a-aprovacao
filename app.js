@@ -73,14 +73,80 @@ const RX_TOP={1:/ortografi/,2:/acentuacao/,3:/substantivo|adjetivo|adverbio|clas
 901:/etica e moral|etica, moral|principios e valores|cidadania/,902:/1\.?171|codigo de etica profissional do servidor/,903:/1\.?171|comiss(ao|oes) de etica/,904:/conflito de interesses|acesso a informacao|12\.?527|12\.?813/,
 1001:/seguridade social/,1002:/segurados|dependentes/,1003:/filiacao|carencia|qualidade de segurado|inscricao do segurado/,1004:/custeio|salario.de.contribuicao|8\.?212/,1005:/auxilio|incapacidade|salario.(familia|maternidade)/,1102:/arbovirose|dengue|chikungunya|\bzika\b|aedes/,1103:/zoonose|\braiva\b|leishman|leptospir|doenca de chagas|peconhent|roedor|escorpi/,1104:/trabalho de campo|visita domiciliar|reconhecimento geografico|liraa|larvicid|ovitramp/,1105:/vigilancia em saude|vigilancia epidemiologica|epidemiolog|notificacao compulsoria|indicadores de saude/,1106:/saneamento|residuos solidos|educacao em saude|educacao ambiental|meio ambiente|potabilidade/,1107:/imunizacao|vacinacao|biosseguranca|rede de frio|\bepi\b/,1201:/ortopedi|traumat/,1202:/neurolog|neurofuncional/,1203:/cardio|respirat|pneumo/,1204:/fisioterapia.*(sus|saude publica|coletiva)|emulti|domiciliar/,1205:/deontolog|coffito|etica.*fisioterap|legislacao profissional/,1101:/\b11\.?350\b|atribuicoes do (agente|ace)|agente de combate (a|as) endemias/,1006:/aposentadoria|pensao por morte|prestacao continuada|\bbpc\b|8\.?213/};
 const FORA=[['Atualidades',/\batualidades\b/],['Matemática Financeira',/matematica financeira/],['Administração Pública',/nocoes de administracao(?! publica na)|administracao (publica|geral)\s*:/],['Arquivologia',/arquivologia|arquivistica/],['Conhecimentos Bancários',/conhecimentos bancarios/],['Vendas e Negociação',/vendas e negociacao/],['Redação',/\bredacao\b|prova discursiva/],['Contabilidade',/contabilidade/],['Administração Financeira e Orçamentária',/orcamento publico|administracao financeira e orcamentaria|\bafo\b/],['Direito Penal',/direito penal/],['Direito Civil',/direito civil/],['Direito Tributário',/direito tributario|legislacao tributaria/],['Legislação de Trânsito',/legislacao de transito|codigo de transito/],['Estatuto dos Servidores (estadual ou municipal)',/estatuto dos (servidores|funcionarios)/],['Lei Orgânica do Município',/lei organica/],['Conhecimentos Específicos do cargo',/conhecimentos especificos/]];
-function lerEdital(txt){const s=semAc(txt).replace(/-\n/g,'').replace(/\s+/g,' '),achou={},tops={},fora=FORA.filter(f=>f[1].test(s)).map(f=>f[0]);
-DISC.forEach((d,i)=>{const cab=RX_DISC[i]&&RX_DISC[i].test(s),hits=d.ids.filter(id=>TOPICOS[id]&&RX_TOP[id]&&RX_TOP[id].test(s));
-if(!cab&&hits.length<2)return;if(!cab&&[5,8].includes(i))return;achou[i]=true;(hits.length?hits:d.ids).forEach(id=>tops[id]=true);if(!hits.length)tops['todos'+i]=true});
-let prova='';const M=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+/* limpa marcações de arquivo .md, mantendo os títulos (#) para separar as seções */
+const limpaMd=t=>String(t).replace(/\r/g,'').replace(/<[^>\n]+>/g,' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/[*`~]|__/g,'')
+.replace(/^[ \t]*\|?[ \t:|-]{3,}\|?[ \t]*$/gm,'').replace(/^[ \t]*(?:[-+>]|\d+\))[ \t]+/gm,'').replace(/[ \t]*\|[ \t]*/g,'; ').replace(/^[; ]+|[; ]+$/gm,'');
+const semMarca=t=>t.replace(/^[ \t]*#{1,6}[ \t]*/gm,'');
+/* título: nível pelo número de # ; em texto comum, linhas "Cargo ..." */
+function titulos(l){return l.map((x,i)=>{const m=x.match(/^\s*(#{1,6})\s+(.*)/);if(m)return{i,n:m[1].length,t:semAc(m[2])};
+const s=semAc(x).trim();return/^(cargo|emprego|funcao)\b/.test(s)&&s.length<90?{i,n:7,t:s}:null}).filter(Boolean)}
+const COMUM=/conhecimentos (basicos|comuns|gerais)|comu(m|ns) a todos/;
+function trecho(l,hs,alvo){const faixa=h=>{const p=hs.find(x=>x.i>h.i&&x.n<=h.n);return[h.i,p?p.i:l.length]};
+const achei=hs.filter(h=>h.t.includes(alvo));if(!achei.length)return'';
+const comuns=hs.filter(h=>COMUM.test(h.t)&&!achei.includes(h));
+const marca=new Set();achei.concat(comuns).forEach(h=>{const[a,b]=faixa(h);for(let i=a;i<b;i++)marca.add(i)});
+return l.filter((x,i)=>marca.has(i)).join('\n')}
+const INFO=[[/data.*prova|prova.*data|^quando/,/(data|realizacao|aplicacao).{0,40}provas?|provas?.{0,60}(\d{1,2}[\/.]\d{1,2}|\d{1,2} de [a-z]+)/g],
+[/inscric/,/inscric[a-z]*/g],[/taxa|valor/,/taxa de inscricao|valor da (taxa|inscricao)/g],[/isenc/,/isenc[a-z]*/g],
+[/salario|vencimento|remunerac/,/salario|vencimento|remuneracao|r\$ ?\d/g],[/vaga/,/vagas?\b/g],[/requisito|escolaridade/,/requisito|escolaridade|nivel (medio|superior|fundamental|tecnico)/g],
+[/banca|organizadora/,/banca|organizadora|sob a responsabilidade/g],[/etapa|fase/,/etapas?|fases? do concurso/g],[/jornada|carga horaria/,/jornada|carga horaria|horas semanais/g]];
+function trechos(txt,re){const plano=semMarca(txt).replace(/\s+/g,' '),s=semAc(plano),out=[];let m,ult=-999;re.lastIndex=0;
+/* mesmas posições com e sem acento: o texto é comparado caractere a caractere */
+const base=[...plano.normalize('NFC')].map(c=>semAc(c)[0]||' ').join('');
+while((m=re.exec(base))&&out.length<4){if(m.index-ult<220)continue;ult=m.index;out.push('…'+plano.normalize('NFC').slice(Math.max(0,m.index-60),m.index+180).trim()+'…')}
+return out}
+const RX_NAO=/cargo|anexo|conteudo|programa|edital|requisito|inscric|\bprovas?\b|\bvagas?\b|disposic|atribuic|\bnivel\b|observac|total|quadro|cronograma|resultado|recurso|remunera|salario|vencimento|taxa|etapa|isencao|\bdata\b|capitulo|secao|local|horario|questoes|pontos|peso|conhecimentos? (basicos|gerais|especificos|comuns)$|^disciplinas?$/;
+const conhecida=n=>RX_DISC.some(r=>r.test(n))||Object.values(RX_TOP).some(r=>r.test(n))||DISC.some(d=>semAc(d.nome)===n);
+/* acha os títulos de matéria dentro do edital e diz o que o guia não tem */
+function faltantes(txt){const i=semAc(txt).search(/conteudos? programaticos?|objetos de avaliacao/);
+const linhas=txt.split('\n'),heads=[];let atual=null;
+let pos=0;const ini=i<0?0:semAc(txt).slice(0,i).split('\n').length-1;
+for(const bruta of linhas.slice(ini)){
+const md=bruta.match(/^\s*#{1,6}\s+(.*)/);
+const partes=md?[md[1]+':']:bruta.split(/(?<=[.;])\s+(?=[A-ZÀ-Ú][A-ZÀ-Ú \/-]{4,60}:)/);
+for(const p of partes){const m=p.match(/^\s*([A-ZÀ-Ú][^:.;]{3,70}):\s*(.*)$/);
+const caixa=!m&&/^\s*[A-ZÀ-Ú][A-ZÀ-Ú \/-]{5,60}\s*$/.test(p);
+const solta=!m&&!caixa&&/^\s*(Noções de|Conhecimentos de|Legislação|Direito )[^.;,]{0,60}$/.test(p);
+if(m||caixa||solta){const nome=(m?m[1]:p).trim().replace(/^[\d.\- ]+/,''),n=semAc(nome);
+if(RX_NAO.test(n)||nome.split(' ').length>9){atual=null;continue}
+atual={nome,n,corpo:m?m[2]:''};heads.push(atual)}else if(atual)atual.corpo+='\n'+p}}
+const materias=[],assuntos=[],vistos=new Set();
+heads.forEach(h=>{const temDisc=RX_DISC.some(r=>r.test(h.n))||DISC.some(d=>semAc(d.nome)===h.n);
+if(!conhecida(h.n)){if(!vistos.has(h.n)&&h.corpo.trim().length>3){vistos.add(h.n);materias.push(h.nome)}return}
+if(temDisc)h.corpo.split(/;|\.(?=\s|$)|\n/).forEach(a=>{const t=a.trim().replace(/^[\d.\- )]+/,''),n=semAc(t);
+if(t.length>4&&t.length<90&&!conhecida(n)&&!RX_NAO.test(n)&&!vistos.has(n)){vistos.add(n);assuntos.push(`${h.nome}: ${t}`)}})});
+return{materias:materias.slice(0,30),assuntos:assuntos.slice(0,30)}}
+function lerEdital(txt,pedido){txt=limpaMd(txt);
+const termos=String(pedido||'').split(/[,;\n]+/).map(x=>x.trim()).filter(Boolean),infos=[],filtroD=new Set(),filtroT=new Set(),filtroF=[],cargos=[],avisos=[];
+for(const orig of termos){const t=semAc(orig).replace(/^(so |somente |apenas )?((o |a )?(cargo|materia|disciplina)( de)?:? )?/,'').trim();if(!t)continue;
+const inf=INFO.find(x=>x[0].test(t));if(inf){infos.push({nome:orig,achados:trechos(txt,inf[1])});continue}
+const ds=DISC.map((d,i)=>i).filter(i=>semAc(DISC[i].nome).includes(t)||(RX_DISC[i]&&RX_DISC[i].test(t)));
+if(ds.length){ds.forEach(i=>filtroD.add(i));continue}
+const ts=Object.keys(RX_TOP).filter(id=>RX_TOP[id].test(t));if(ts.length&&!/^cargo|agente|analista|tecnico|assistente/.test(semAc(orig))){ts.forEach(id=>filtroT.add(+id));continue}
+const f=FORA.find(x=>x[1].test(t)||semAc(x[0])===t);if(f){filtroF.push(f);continue}
+cargos.push({orig,t})}
+let alvo=txt;const l=txt.split('\n'),hs=titulos(l);
+for(const c of cargos){const tr=trecho(l,hs,c.t);if(tr){alvo=alvo===txt?tr:alvo+'\n'+tr;avisos.push(`Li só a parte de “${c.orig}” (mais os conhecimentos comuns, se houver).`)}
+else{const a=trechos(txt,new RegExp(c.t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'));infos.push({nome:c.orig,achados:a});
+if(a.length)avisos.push(`Não consegui separar a seção de “${c.orig}”, então li o edital inteiro. Em .md, coloque o nome como título (## ${c.orig}).`)}}
+const s=semAc(semMarca(alvo)).replace(/-\n/g,'').replace(/\s+/g,' '),achou={},tops={};
+const filtrando=filtroD.size||filtroT.size||filtroF.length;
+let fora=FORA.filter(f=>f[1].test(s)).map(f=>f[0]);
+DISC.forEach((d,i)=>{const porTema=d.ids.some(id=>filtroT.has(id));if(filtrando&&!filtroD.has(i)&&!porTema)return;
+const cab=RX_DISC[i]&&RX_DISC[i].test(s),hits=d.ids.filter(id=>TOPICOS[id]&&RX_TOP[id]&&RX_TOP[id].test(s)&&(!porTema||filtroD.has(i)||filtroT.has(id)));
+if(!filtrando){if(!cab&&hits.length<2)return;if(!cab&&[5,8].includes(i))return}else if(!cab&&!hits.length){avisos.push(`Não achei “${d.nome}” no edital.`);return}
+achou[i]=true;(hits.length?hits:d.ids).forEach(id=>tops[id]=true);if(!hits.length)tops['todos'+i]=true});
+let falta=faltantes(alvo);
+if(filtrando){fora=filtroF.filter(f=>f[1].test(s)).map(f=>f[0]);filtroF.filter(f=>!f[1].test(s)).forEach(f=>avisos.push(`Não achei “${f[0]}” no edital.`));
+const nomes=[...filtroD].map(i=>RX_DISC[i]);falta={materias:[],assuntos:falta.assuntos.filter(a=>nomes.some(r=>r&&r.test(semAc(a.split(':')[0]))))}}
+fora=[...new Set(fora.concat(falta.materias.filter(m=>!fora.some(f=>semAc(m).includes(semAc(f))))))];
+let prova='';const M=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],todo=semAc(semMarca(txt)).replace(/\s+/g,' ');
 const re=/provas?( escritas?| objetivas?)?[^.;]{0,90}?(\d{1,2})(?:[\/.](\d{1,2})[\/.](20\d\d)| de (janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de (20\d\d))/g;let m;
-while((m=re.exec(s))){const dt=`${m[4]||m[6]}-${String(m[3]||M.indexOf(m[5])+1).padStart(2,'0')}-${m[2].padStart(2,'0')}`;if(dt>chaveDia()&&!isNaN(new Date(dt+'T12:00'))){prova=dt;break}}
-return{achou,tops,fora,prova}}
-async function textoPdf(arq){pdfjsLib.GlobalWorkerOptions.workerSrc='pdf.worker.min.js';
+while((m=re.exec(todo))){const dt=`${m[4]||m[6]}-${String(m[3]||M.indexOf(m[5])+1).padStart(2,'0')}-${m[2].padStart(2,'0')}`;if(dt>chaveDia()&&!isNaN(new Date(dt+'T12:00'))){prova=dt;break}}
+const soInfo=termos.length>0&&infos.length>0&&!filtrando&&alvo===txt&&cargos.every(c=>infos.some(x=>x.nome===c.orig));
+return{achou,tops,fora,assuntos:falta.assuntos,prova,infos,avisos,soInfo}}
+async function textoPdf(arq){if(!window.pdfjsLib)await new Promise((ok,erro)=>{const e=document.createElement('script');e.src='pdf.min.js';e.onload=ok;e.onerror=erro;document.head.appendChild(e)});
+pdfjsLib.GlobalWorkerOptions.workerSrc='pdf.worker.min.js';
 const doc=await pdfjsLib.getDocument({data:new Uint8Array(await arq.arrayBuffer()),isEvalSupported:false}).promise;let t='';
 for(let i=1;i<=doc.numPages;i++){const c=await(await doc.getPage(i)).getTextContent();t+=c.items.map(x=>x.str+(x.hasEOL?'\n':'')).join('')+'\n'}return t}
 
@@ -134,26 +200,34 @@ if($('#reorg'))$('#reorg').onclick=()=>{const fila=p.itens.filter(x=>!x.rev&&!x.
 const novo=distribui(fila,p.horas,p.prova>hj?p.prova:'');p.itens=p.itens.filter(x=>x.feito).concat(novo.itens).sort((a,b)=>a.data<b.data?-1:a.data>b.data?1:0);p.sobra=novo.sobra;guarda('plano_v1',p);verPlano()};
 $('#apaga').onclick=()=>{if($('#apaga').dataset.c){try{localStorage.removeItem('plano_v1')}catch(e){}verPlano()}else{$('#apaga').dataset.c=1;$('#apaga').textContent='Toque de novo para apagar o cronograma'}}}
 function verEnvio(){tela('plano','Meu edital','Cronograma automático','<span class="pl">Envie o edital e eu monto os dias</span>');
-$('#home').innerHTML=`<label class="solta"><span>📄</span><b>Escolher o PDF do edital</b><small>O arquivo é lido no seu aparelho</small><input type="file" id="arq" accept=".pdf,.txt,application/pdf,text/plain" hidden></label>
+$('#home').innerHTML=`<div class="card"><b>O que você quer que eu busque?</b><p class="mu">Separe por vírgula: cargo, matérias, data da prova, salário, vagas, inscrição. Vazio = o edital todo.</p><input type="text" id="busca" placeholder="Ex.: Agente Administrativo, informática, data da prova"></div>
+<label class="solta"><span>📄</span><b>Escolher o arquivo do edital</b><small>.md, .pdf ou .txt, lido no seu aparelho</small><input type="file" id="arq" accept=".md,.markdown,.txt,.pdf,text/markdown,text/plain,application/pdf" hidden></label>
 <p class="mu" id="aviso"></p><h2>Ou cole o texto</h2><div class="card"><p class="mu">O melhor resultado é colar só o <b>conteúdo programático do seu cargo</b>. Edital com vários cargos mistura as matérias.</p><textarea id="txt" rows="7" placeholder="Língua Portuguesa: interpretação de textos, ortografia..."></textarea><button class="opt on" id="ler">Ler o conteúdo</button></div>`;
 const usa=(t,nome)=>{if(t.replace(/\s/g,'').length<40){$('#aviso').textContent='Não achei texto suficiente. Se o PDF for foto ou escaneado, cole o texto abaixo.';return}
-const r=lerEdital(t);if(!Object.keys(r.achou).length&&!r.fora.length){$('#aviso').textContent='Não reconheci nenhuma matéria. Confira se o trecho tem o conteúdo programático.';return}rascunho={...r,nome};verConfere()};
+const r=lerEdital(t,$('#busca').value);if(!Object.keys(r.achou).length&&!r.fora.length&&!r.infos.some(x=>x.achados.length)){$('#aviso').textContent='Não reconheci nenhuma matéria. Confira se o trecho tem o conteúdo programático.';return}rascunho={...r,nome};verConfere()};
 $('#ler').onclick=()=>usa($('#txt').value,'Edital colado');
 $('#arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;const av=$('#aviso');av.textContent='Lendo o edital...';
-try{usa(/\.txt$/i.test(f.name)?await f.text():await textoPdf(f),f.name.replace(/\.(pdf|txt)$/i,''))}catch(x){av.textContent='Não consegui ler esse arquivo. Cole o texto abaixo.'}}}
-function verConfere(){const r=rascunho;tela('plano','Confira o que li','Antes de montar',`<span class="pl">${Object.keys(r.achou).length} matérias no guia</span>`);
+try{usa(/\.pdf$/i.test(f.name)||f.type==='application/pdf'?await textoPdf(f):await f.text(),f.name.replace(/\.(pdf|txt|md|markdown)$/i,''))}catch(x){av.textContent='Não consegui ler esse arquivo. Cole o texto abaixo.'}}}
+function verConfere(){const r=rascunho;if(r.soInfo){tela('plano','O que achei',r.nome,'');
+$('#home').innerHTML=r.infos.map(x=>`<div class="card"><b>${escH(x.nome)}</b>${x.achados.length?x.achados.map(a=>`<p class="mu">${escH(a)}</p>`).join(''):'<p class="mu">Não achei no arquivo.</p>'}</div>`).join('')+'<button class="opt on" id="volta">Fazer outra busca</button>';
+$('#volta').onclick=()=>{rascunho=null;verPlano()};return}tela('plano','Confira o que li','Antes de montar',`<span class="pl">${Object.keys(r.achou).length} matérias no guia</span>`);
 const hz=[120,60,60,60,60,60,120],forte=[0,4,10];
-$('#home').innerHTML=`<p class="mu">Marque só o que está no conteúdo do seu cargo. A leitura é por palavras-chave e pode errar.</p>
+$('#home').innerHTML=`${r.avisos.map(a=>`<div class="card warn">${escH(a)}</div>`).join('')}
+${r.infos.length?`<h2>O que você pediu</h2>${r.infos.map(x=>`<div class="card"><b>${escH(x.nome)}</b>${x.achados.length?x.achados.map(a=>`<p class="mu">${escH(a)}</p>`).join(''):'<p class="mu">Não achei no arquivo.</p>'}</div>`).join('')}`:''}
+${r.fora.length||r.assuntos.length?`<div class="card warn"><b>⚠️ Não está no app</b>${r.fora.length?`<p>Matérias: ${r.fora.map(escH).join(', ')}</p>`:''}${r.assuntos.length?`<details><summary>${r.assuntos.length} assunto(s) que não reconheci (confira)</summary><p class="mu">${r.assuntos.map(escH).join('<br>')}</p></details>`:''}<button class="opt on" id="pede">Copiar pedido de inclusão</button><textarea id="pedido" rows="6" hidden readonly></textarea></div>`:''}
+<p class="mu">Marque só o que está no conteúdo do seu cargo. A leitura é por palavras-chave e pode errar.</p>
 ${DISC.map((d,i)=>{const on=r.achou[i];return`<details class="card mat"${on?'':' data-fora'}><summary>${ICO[i]} ${d.nome} <small class="mu" id="q${i}"></small></summary>
 ${r.tops['todos'+i]?'<p class="mu">O edital cita a matéria sem detalhar os assuntos, então marquei todos.</p>':''}
 <p><label>Peso na prova <select data-p="${i}"><option value="1">baixo</option><option value="2"${forte.includes(i)?'':' selected'}>médio</option><option value="3"${forte.includes(i)?' selected':''}>alto</option></select></label></p>
 ${d.ids.map((id,j)=>`<label class="chk"><input type="checkbox" data-t="${id}" data-d="${i}" ${r.tops[id]?'checked':''}> ${d.nomes[j]}</label>`).join('')}</details>`}).join('')}
-<h2>Matérias que o guia não tem</h2><div class="card">${r.fora.map(f=>`<label class="chk"><input type="checkbox" data-f="${escH(f)}" ${/Específicos/.test(f)?'':'checked'}> ${f}</label>`).join('')}<p class="mu">Outra? Escreva (separe por vírgula):</p><input type="text" id="outra"></div>
+<h2>Incluir no cronograma com material seu</h2><div class="card">${r.fora.map(f=>`<label class="chk"><input type="checkbox" data-f="${escH(f)}" ${/Específicos/.test(f)?'':'checked'}> ${f}</label>`).join('')}<p class="mu">Outra? Escreva (separe por vírgula):</p><input type="text" id="outra"></div>
 <h2>Seu tempo</h2><div class="card"><label class="chk">Data da prova <input type="date" id="prova" value="${r.prova}" min="${chaveDia()}"></label><p class="mu">Sem data, o cronograma vai até acabar o conteúdo. Minutos de estudo por dia:</p>
 <div class="semana">${[1,2,3,4,5,6,0].map(n=>`<label>${DIAS_S[n].slice(0,3)}<input type="number" inputmode="numeric" min="0" step="30" data-h2="${n}" value="${hz[n]}"></label>`).join('')}</div></div>
 <p class="mu" id="aviso"></p><button class="opt on" id="monta">Montar meu cronograma</button><button class="opt" id="cancela">Cancelar</button>`;
 const conta=()=>DISC.forEach((d,i)=>$('#q'+i).textContent=`· ${document.querySelectorAll(`[data-d="${i}"][data-t]:checked`).length} de ${d.ids.length}`);conta();
 $('#home').querySelectorAll('[data-t]').forEach(c=>c.onchange=conta);
+if($('#pede'))$('#pede').onclick=async()=>{const txt=`Claude, inclua no app Rumo à Aprovação (edital: ${r.nome}).\n${r.fora.length?'Matérias que faltam: '+r.fora.join('; ')+'\n':''}${r.assuntos.length?'Assuntos para conferir: '+r.assuntos.join('; '):''}`;
+try{await navigator.clipboard.writeText(txt);$('#pede').textContent='Copiado. Agora cole na conversa com o Claude'}catch(e){const a=$('#pedido');a.hidden=false;a.value=txt;a.select();$('#pede').textContent='Copie o texto abaixo'}};
 $('#cancela').onclick=()=>{rascunho=null;verPlano()};
 $('#monta').onclick=()=>{const q=s=>[...$('#home').querySelectorAll(s)];
 const sel=q('[data-t]:checked').map(c=>+c.dataset.t),pesos={},horas={};q('[data-p]').forEach(s=>pesos[s.dataset.p]=+s.value);q('[data-h2]').forEach(e=>horas[e.dataset.h2]=+e.value||0);

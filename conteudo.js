@@ -8338,6 +8338,273 @@ Indisponibilidade pode atingir contas no exterior; em regra não alcança até 4
 `);
 
 ;
+LIVRO(1001,`
+## Seguridade social
+A seguridade reúne três áreas: **saúde, previdência e assistência social**. A banca cobra a diferença de acesso entre elas.
+
+| Área | Precisa contribuir? | Quem atende |
+| Saúde | Não | Todos (SUS, art. 196) |
+| Previdência | Sim, filiação obrigatória | Segurados e dependentes (art. 201) |
+| Assistência | Não | Quem dela necessitar (art. 203) |
+
+O SUS segue descentralização, atendimento integral e participação da comunidade (art. 198).
+
+## Objetivos da seguridade (art. 194, parágrafo único)
+- universalidade da cobertura e do atendimento
+- uniformidade e equivalência dos benefícios e serviços às populações urbanas e rurais
+- seletividade e distributividade na prestação
+- irredutibilidade do valor dos benefícios
+- equidade na forma de participação no custeio
+- diversidade da base de financiamento
+- caráter democrático e descentralizado da administração, com gestão **quadripartite**: trabalhadores, empregadores, aposentados e Governo
+
+> Pegadinha clássica: trocar "seletividade" por "universalidade", ou "quadripartite" por "tripartite".
+
+## Previdência no art. 201
+- Regime Geral, caráter contributivo, filiação obrigatória e equilíbrio financeiro e atuarial
+- cobre incapacidade, idade avançada, maternidade, desemprego involuntário, pensão por morte e benefícios a dependentes de baixa renda
+- benefício que substitui o salário não fica abaixo do salário mínimo
+- reajuste que preserve o valor real (na lei, anual, pelo INPC, na data do reajuste do mínimo)
+- § 12: sistema especial de inclusão para trabalhadores de baixa renda
+
+## Custeio e travas do art. 195
+- contribuições do empregador, do trabalhador e demais segurados, sobre concursos de prognósticos e do importador; a EC 132/2023 somou a contribuição sobre bens e serviços
+- **§ 5º**: nenhum benefício ou serviço é criado, ampliado ou estendido sem fonte de custeio total
+- **§ 6º**: cobrança só 90 dias depois da lei que instituiu ou modificou (não se aplica a anterioridade anual)
+- **§ 7º**: isenção para entidades beneficentes de assistência social que cumpram a lei
+
+## EC 143/2026 (em vigor desde 13/12/2026)
+| Ponto | O que diz | Depende de lei? |
+| Renda do BPC | deduções só na forma da lei (§ 20) | Sim |
+| Início do pagamento | observa a data do requerimento administrativo (§ 21) | Não remete a lei |
+| Perícia judicial | mesmos critérios da administrativa (§ 22) | Sim |
+| Laudo do INSS | juiz que afastar fundamenta de forma específica (§ 23) | Não |
+| Prova nova | processo suspenso até 60 dias para o INSS reanalisar (§ 24) | Não |
+
+A emenda também criou um programa permanente de revisão de benefícios e combate a fraudes (art. 164-C). A OAB questiona pontos dela no STF, e ainda há dúvida sobre os casos em que a lei paga desde antes do pedido.
+`);
+LIVRO(1002,`
+## Segurados obrigatórios (art. 11 da Lei 8.213)
+- **Empregado** e **empregado doméstico**
+- **Contribuinte individual**: conta própria, serviço eventual sem vínculo, ministro de confissão religiosa, sócio, diretor não empregado, síndico e dirigente remunerados, garimpeiro, produtor acima de 4 módulos fiscais
+- **Trabalhador avulso**: serve a várias empresas, sem vínculo, nos termos do regulamento
+- **Segurado especial**: produtor rural em área de até 4 módulos fiscais, extrativista, pescador artesanal, e o cônjuge, companheiro ou filho **maior de 16 anos** que trabalhe com o grupo, em regime de economia familiar
+
+## Segurado facultativo (art. 13)
+Maior de **14 anos** que se filia contribuindo, desde que não se enquadre no art. 11.
+
+> A filiação do obrigatório decorre do trabalho; a do facultativo é ato de vontade.
+
+## Dependentes (art. 16)
+| Classe | Quem | Dependência econômica |
+| 1ª | cônjuge, companheiro e filho não emancipado menor de 21, inválido ou com deficiência intelectual, mental ou grave | presumida |
+| 2ª | pais | precisa provar |
+| 3ª | irmão nas mesmas condições do filho | precisa provar |
+
+- A existência de dependente de uma classe **exclui** as seguintes.
+- Dentro da mesma classe, a pensão é rateada em partes iguais.
+- **Enteado, menor sob tutela e menor sob guarda judicial** equiparam-se a filho, com declaração do segurado e sem condições próprias de sustento e educação. A guarda voltou ao texto com a **Lei 15.108/2025**.
+- União estável e dependência exigem **início de prova material** contemporânea, em regra dos 24 meses anteriores ao óbito ou à prisão; testemunha sozinha não basta.
+- Perde a condição quem for condenado, com trânsito em julgado, por homicídio doloso (ou tentativa) contra o segurado, ressalvados os incapazes e inimputáveis.
+
+## Detalhes que derrubam candidato no segurado especial
+- O filho ou cônjuge só entra no grupo se trabalhar de fato; idade mínima de 16 anos.
+- Pode contratar empregados temporários dentro do limite de **120 pessoas/dia** no ano.
+- Atividade remunerada fora do campo é tolerada até **120 dias** no ano civil.
+- Pode ceder até **50%** do imóvel e explorar hospedagem turística por até 120 dias no ano sem perder a condição.
+- Benefícios garantidos: aposentadoria por idade ou incapacidade, auxílio por incapacidade, auxílio-reclusão, pensão e auxílio-acidente, de **um salário mínimo**, com prova da atividade. Para mais que isso, contribui como facultativo.
+
+## Aposentado que volta a trabalhar (art. 18, § 2º)
+Volta a ser segurado obrigatório e contribui, mas, na letra da lei, só tem direito a **salário-família e reabilitação**, se empregado.
+
+## Como a prova cobra
+- Pai não recebe se houver cônjuge ou filho.
+- Menor sob guarda é **1ª classe**, não 3ª.
+- Menor sob guarda **não** tem dependência presumida no mesmo sentido do filho: a lei exige declaração e falta de recursos.
+`);
+LIVRO(1003,`
+## Três ideias que a banca mistura
+- **Filiação**: vínculo que gera direitos e obrigações.
+- **Carência**: número mínimo de contribuições mensais para ter o benefício.
+- **Qualidade de segurado**: estar protegido; continua por um tempo mesmo sem contribuir (período de graça).
+
+## Carência (arts. 25 e 26)
+| Benefício | Carência |
+| Incapacidade temporária e permanente | 12 |
+| Aposentadorias por idade, tempo e especial | 180 |
+| Auxílio-reclusão | 24 |
+
+**Salário-maternidade:** a lei fala em 10 contribuições, mas o STF, nas ADIs 2.110 e 2.111, derrubou a carência da contribuinte individual, da especial e da facultativa. Empregada, avulsa e doméstica já não tinham carência. Se **uma única** contribuição basta é o que o STF ainda vai decidir (Tema 1.502, repercussão geral reconhecida em 1º/12/2026).
+
+**Sem carência:** pensão por morte, salário-família, auxílio-acidente, serviço social, reabilitação, benefícios por incapacidade decorrentes de acidente de qualquer natureza, doença profissional ou do trabalho e doenças da lista oficial, e os benefícios de um salário mínimo do segurado especial (que precisa provar atividade rural).
+
+## Período de graça (art. 15)
+| Situação | Prazo |
+| Em gozo de benefício (exceto auxílio-acidente) | sem limite |
+| Deixou de trabalhar ou está em licença sem remuneração | até 12 meses |
+| Após segregação compulsória | até 12 meses |
+| Preso, após o livramento | até 12 meses |
+| Forças Armadas, após licenciamento | até 3 meses |
+| Facultativo | até 6 meses |
+
+- Os 12 meses viram **24** com mais de 120 contribuições sem perda da qualidade.
+- Somam-se **mais 12** ao desempregado que comprove a situação.
+- Durante o período, mantêm-se todos os direitos.
+- A perda ocorre no dia seguinte ao fim do prazo para recolher a contribuição do mês seguinte.
+
+## Depois de perder a qualidade (art. 27-A)
+Para incapacidade, salário-maternidade e auxílio-reclusão, cumpre-se **metade** da carência na nova filiação.
+
+> Direito adquirido não se perde: quem já tinha cumprido os requisitos mantém a aposentadoria.
+
+## Tempo rural e contagem recíproca
+A Lei 15.363/2026 afastou a **multa** da indenização para levar a outro regime o tempo anterior à filiação obrigatória. A indenização e os juros continuam.
+`);
+LIVRO(1004,`
+## Salário de contribuição (art. 28 da Lei 8.212)
+| Segurado | Base |
+| Empregado e avulso | remuneração do mês, com gorjetas e utilidades habituais |
+| Doméstico | remuneração registrada em carteira |
+| Contribuinte individual | remuneração ou renda da atividade, até o teto |
+| Facultativo | valor declarado, até o teto |
+
+- Piso: piso da categoria ou salário mínimo, proporcional aos dias quando houver admissão, saída ou afastamento no mês.
+- 13º integra a base, mas não entra no cálculo do benefício.
+- Valores de 2026: mínimo **R$ 1.621,00** e teto **R$ 8.475,55** (Portaria MPS/MF 13/2026).
+
+## Alíquotas progressivas do empregado, doméstico e avulso (2026)
+| Faixa | Alíquota |
+| até R$ 1.621,00 | 7,5% |
+| de 1.621,01 a 2.902,84 | 9% |
+| de 2.902,85 a 4.354,27 | 12% |
+| de 4.354,28 a 8.475,55 | 14% |
+
+Cada alíquota incide **só sobre a fatia** daquela faixa.
+
+## Contribuinte individual e facultativo (art. 21)
+- Regra: **20%**.
+- **11%** sobre o mínimo, abrindo mão da aposentadoria por tempo de contribuição.
+- **5%** para o MEI e o facultativo de baixa renda sem renda própria dedicado ao trabalho doméstico (família no CadÚnico, até 2 salários mínimos).
+- Quem quiser contar o tempo complementa a diferença, com juros.
+
+## Empresa e outros
+- **20%** sobre empregados, avulsos e contribuintes individuais, **sem teto**.
+- RAT de **1%, 2% ou 3%** (risco leve, médio, grave), ajustado pelo FAP.
+- Adicional para aposentadoria especial: **12%, 9% ou 6%** (15, 20 ou 25 anos).
+- Instituições financeiras: mais **2,5%**.
+- Clube de futebol profissional: **5%** da receita bruta, em substituição.
+- Empregador doméstico: **8% + 0,8%**.
+
+## O que não integra (§ 9º)
+Benefícios da previdência (menos o salário-maternidade), alimentação in natura de programa aprovado, férias indenizadas com o terço, vale-transporte, diárias, ajuda de custo única por mudança, bolsa de estágio, participação nos lucros conforme a lei, abonos expressamente desvinculados, uniformes e equipamentos, assistência médica, reembolso-creche.
+
+## Jurisprudência
+- STF: o **terço de férias gozadas** sofre contribuição patronal (Tema 985).
+- STF: **não** incide contribuição patronal sobre o salário-maternidade (Tema 72).
+- STJ: não incide sobre **aviso prévio indenizado** (Tema 478) nem sobre os **15 primeiros dias** de doença (Tema 738).
+- STF: inconstitucionais os arts. 45 e 46 da Lei 8.212 (prazos próprios de prescrição e decadência); valem 5 anos.
+
+## Recolhimento
+- Empresa: desconta e recolhe até o **dia 20** do mês seguinte.
+- Individual e facultativo por conta própria: **dia 15**.
+- Empregador doméstico: dia 20.
+- Cessão de mão de obra: a tomadora **retém 11%** do valor bruto da nota e a cedente compensa.
+`);
+LIVRO(1005,`
+## Prestações (art. 18)
+- **Segurado**: aposentadorias, incapacidade temporária, salário-família, salário-maternidade e auxílio-acidente (e, a partir de 2027, salário-paternidade).
+- **Dependente**: pensão por morte e auxílio-reclusão.
+- **Ambos**: serviço social e reabilitação.
+
+## Auxílio por incapacidade temporária
+- incapacidade por **mais de 15 dias** consecutivos
+- empregado: a empresa paga os 15 primeiros; o INSS, do 16º
+- demais: desde o início da incapacidade; pedido depois de 30 dias conta do requerimento
+- valor: **91%** do salário de benefício, limitado à média dos 12 últimos salários de contribuição
+- doença anterior à filiação só vale se houver agravamento
+- sem prazo fixado, cessa em **120 dias**, salvo pedido de prorrogação
+- análise só documental: até 30 dias
+- não é devido ao recluso em regime fechado
+
+## Aposentadoria por incapacidade permanente
+Para quem não pode ser reabilitado. Na EC 103: **60% da média + 2% por ano** acima de 20 de contribuição; **100%** se decorrer de acidente do trabalho ou doença profissional ou do trabalho. O STF julgou a regra **constitucional** (Tema 1.300).
+- adicional de **25%** para quem precisa de assistência permanente
+- voltar ao trabalho cancela o benefício
+
+## Auxílio-acidente
+Indenização de **50%** por sequela de acidente de qualquer natureza que reduza a capacidade habitual. Só empregado, doméstico, avulso e segurado especial. Começa no dia seguinte à cessação do auxílio por incapacidade, soma-se ao salário e **não** se acumula com aposentadoria.
+
+## Acidente do trabalho (arts. 19 a 22)
+- **Doença profissional**: típica da atividade. **Doença do trabalho**: das condições especiais em que se trabalha.
+- Não são do trabalho: degenerativa, própria da idade, sem incapacidade e endêmica (salvo se ligada ao trabalho).
+- Equiparam-se: concausa; agressão, imprudência de colega ou força maior no local e horário; acidente a serviço fora da empresa; intervalos de refeição e descanso.
+- **NTEP**: a perícia reconhece o nexo pela relação entre a atividade e a doença; a empresa pode contestar.
+- **CAT**: até o primeiro dia útil seguinte; morte, de imediato. Se a empresa omitir, podem emitir o acidentado, dependentes, sindicato, médico ou autoridade.
+
+## Salário-maternidade
+- **120 dias**, de 28 dias antes do parto até o parto
+- adoção ou guarda para adoção: 120 dias, pago pelo INSS, a um só adotante
+- internação acima de 2 semanas: paga a internação e mais 120 dias após a alta, descontado o já recebido
+- empregada: remuneração integral, paga pela empresa com compensação; avulsa, doméstica, empregada do MEI e demais: pagas pelo INSS
+- morte da segurada: passa ao cônjuge ou companheiro segurado
+
+## Salário-paternidade (Lei 15.371/2026)
+Começa em **1º/1/2027**: 10 dias; **15** em 2028; **20** em 2029, se cumprida a meta fiscal. Alcança os segurados do Regime Geral, inclusive na adoção. Até o fim de 2026 vale a licença de 5 dias.
+
+## Salário-família e auxílio-reclusão (2026)
+- Cota de **R$ 67,54** por filho até 14 anos ou inválido, para remuneração até **R$ 1.980,38**.
+- Auxílio-reclusão: segurado de **baixa renda** (média dos 12 meses anteriores dentro do limite), preso em **regime fechado**, sem remuneração nem benefício; **24** contribuições. Trabalho na prisão não tira o direito.
+`);
+LIVRO(1006,`
+## Regras permanentes para quem entrou depois da EC 103 (13/11/2019)
+| Caso | Idade | Contribuição |
+| Mulher | 62 | 15 anos |
+| Homem | 65 | 20 anos |
+| Professor (magistério) | 57 M / 60 H | 25 anos |
+| Rural | 55 M / 60 H | carência rural |
+
+Quem já era filiado: homem precisa de 15 anos.
+
+## Cálculo (art. 26 da EC 103)
+Média de **todos** os salários de contribuição desde julho de 1994. Coeficiente: **60% + 2% por ano** acima de 20 anos; para a mulher filiada ao Regime Geral, acima de 15.
+
+## Transições
+| Regra | Requisitos |
+| Pontos (art. 15) | 30/35 anos de contribuição; em 2026, **93 (M) e 103 (H)** pontos |
+| Idade progressiva (art. 16) | 30/35 anos; em 2026, **59,5 (M) e 64,5 (H)** anos |
+| Pedágio de 50% (art. 17) | estava a menos de 2 anos do tempo mínimo; cumpre o que faltava + 50%; há fator previdenciário |
+| Idade (art. 18) | M 62 e H 65, com 15 anos |
+| Pedágio de 100% (art. 20) | 57/60 anos, 30/35 de contribuição e pedágio igual ao tempo que faltava |
+
+## Aposentadoria especial
+15, 20 ou 25 anos de exposição a agentes nocivos. Na **ADI 6309** (junho de 2026), o STF **derrubou a idade mínima** de 55, 58 e 60 anos; **mantidas** a vedação de converter tempo especial posterior à EC 103 e a regra de cálculo. Há embargos de declaração pendentes.
+
+## Pensão por morte
+- sem carência; valor (EC 103): **50% + 10 pontos por dependente**, até 100%; cotas não revertem; dependente inválido ou com deficiência grave: 100% até o teto
+- início: no óbito, se pedida em **180 dias** (filho menor de 16) ou **90 dias** (demais); depois, no requerimento (atenção ao novo § 21 do art. 195)
+- morte presumida: provisória após **6 meses** de ausência; em acidente ou catástrofe, sem esperar
+- **4 meses** se menos de 18 contribuições ou menos de 2 anos de união (acidente dispensa)
+
+| Idade do cônjuge no óbito | Duração |
+| menos de 22 | 3 anos |
+| 22 a 27 | 6 anos |
+| 28 a 30 | 10 anos |
+| 31 a 41 | 15 anos |
+| 42 a 44 | 20 anos |
+| 45 ou mais | vitalícia |
+
+## Acumulação (art. 24 da EC 103)
+Vedadas duas pensões de cônjuge no mesmo regime. Quando permitida a acumulação, fica o maior por inteiro e, do outro, o mínimo mais 60%, 40%, 20% e 10% das faixas seguintes.
+
+## BPC (LOAS, art. 20): é assistência, não previdência
+- um salário mínimo ao idoso de **65+** ou à pessoa com deficiência (impedimento de 2 anos ou mais)
+- renda por pessoa até **1/4** do mínimo; inscrição no CPF e no CadÚnico
+- não acumula com benefício da seguridade, salvo exceções; não deixa pensão
+- o BPC de um idoso ou pessoa com deficiência não conta na renda para outro da família
+- revisto a cada **2 anos**; suspenso se a pessoa com deficiência passar a trabalhar; aprendiz pode acumular por até 2 anos
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -14907,7 +15174,7 @@ M|seg|R|O agente público ocupante exclusivamente de cargo em comissão vincula-
 M|seg|G|Sobre a competência para legislar, é correto afirmar que seguridade social e previdência social são, respectivamente, matérias de competência:|privativa da União e concorrente|concorrente e privativa da União|comum e exclusiva dos Municípios|exclusiva da União e dos Estados|privativa e delegada aos Municípios|Arts. 22, XXIII, e 24, XII.
 M|seg|F|A sociedade financia a seguridade de forma direta e indireta. É exemplo de financiamento indireto:|os recursos dos orçamentos dos entes federados|a contribuição descontada do salário do empregado|a contribuição da empresa sobre a folha de salários|a contribuição sobre a receita de concursos de prognósticos|a contribuição do importador de bens do exterior|O orçamento é formado por tributos em geral.
 M|seg|V|A assistência social será financiada com recursos do orçamento da seguridade, além de outras fontes, e organizada com base na:|descentralização e participação da população|centralização normativa e executiva na União|contribuição prévia dos beneficiários atendidos|gestão exclusiva por entidades privadas filantrópicas|filiação obrigatória das famílias em vulnerabilidade|Art. 204.
-M|seg|G|Lei transfere a alíquota de uma contribuição de 9% para 9% por mais dois anos, apenas prorrogando sua vigência. Segundo o STF, a prorrogação:|dispensa a espera de noventa dias, pois não houve majoração|exige a anterioridade nonagesimal, por equivaler a nova instituição|exige a anterioridade anual e a nonagesimal, de forma cumulativa|é inconstitucional, porque contribuições provisórias não se prorrogam|depende de emenda à Constituição, qualquer que seja a alíquota fixada|RE 566.032.
+M|seg|G|Uma lei apenas prorroga por mais dois anos uma contribuição para a seguridade social cuja vigência terminaria, mantendo a mesma alíquota. Segundo o STF, a prorrogação:|dispensa a espera de noventa dias, pois não houve majoração|exige a anterioridade nonagesimal, por equivaler a nova instituição|exige a anterioridade anual e a nonagesimal, de forma cumulativa|é inconstitucional, porque contribuições provisórias não se prorrogam|depende de emenda à Constituição, qualquer que seja a alíquota fixada|RE 566.032.
 M|seg|F|No sistema de repartição simples adotado, em regra, pelo Regime Geral:|as contribuições atuais financiam os benefícios atualmente pagos|cada segurado acumula em conta própria o que receberá no futuro|o benefício depende do rendimento das aplicações do contribuinte|o ente público garante retorno mínimo sobre as cotas individuais|os benefícios são custeados somente por impostos da União|Pacto entre gerações.
 M|seg|V|O art. 201, § 12, prevê sistema especial de inclusão previdenciária para:|trabalhadores de baixa renda e donas de casa de famílias de baixa renda|servidores municipais sem regime próprio e seus dependentes diretos|microempresas com até nove empregados e receita bruta limitada|estrangeiros residentes sem atividade remunerada formalizada|aposentados que voltaram a trabalhar em atividade de risco|Com alíquotas diferenciadas.
 C|seg|A assistência social é financiada exclusivamente por contribuições dos assistidos.|0|Independe de contribuição do usuário.
@@ -14998,7 +15265,7 @@ M|dep|F|Quanto à prova da dependência econômica, é correto:|é presumida par
 M|dep|V|Segurado sem cônjuge, companheiro ou filhos deixa a mãe, que dele dependia, e um irmão de 15 anos. Tem direito à pensão:|somente a mãe|somente o irmão menor|a mãe e o irmão, em partes iguais|a mãe, com metade, e o irmão, com um terço|nenhum deles, por não haver dependente presumido|Pais (2ª classe) excluem irmãos (3ª).
 M|dep|G|Filho de segurado, com 25 anos, tornou-se inválido aos 23, antes da morte do pai. Quanto à pensão:|pode ser dependente, pois a invalidez é anterior ao óbito e comprovada por perícia|não pode, porque a invalidez surgiu depois de ele completar 21 anos de idade|pode apenas se a invalidez tiver ocorrido antes de ele completar 18 anos|não pode, porque filhos maiores nunca integram a primeira classe de dependentes|pode somente se comprovar dependência econômica exclusiva por três anos|Entendimento do regulamento e da jurisprudência; a dependência econômica pode ser questionada.
 M|dep|F|O enteado do segurado, para ser equiparado a filho, depende de:|declaração do segurado e comprovação de dependência econômica|simples residência no mesmo endereço por prazo mínimo de um ano|adoção formal concluída antes do falecimento do segurado|presunção decorrente do casamento com o pai ou a mãe do menor|sentença de guarda definitiva proferida pela Justiça da Infância|Art. 16, § 2º.
-M|dep|G|Analise sobre o menor sob guarda:<br>I. Foi retirado do texto do art. 16, § 2º, em 1996.<br>II. O STF conferiu interpretação que o inclui, desde que comprovada a dependência econômica.<br>III. Ele integra a terceira classe de dependentes.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|Equipara-se a filho: primeira classe (ADIs 4878 e 5083).
+M|dep|G|Sobre o menor sob guarda judicial, após a Lei 15.108/2025, analise:<br>I. Voltou a constar do art. 16, § 2º, como equiparado a filho.<br>II. A equiparação exige declaração do segurado e falta de condições para o próprio sustento e educação.<br>III. Integra a terceira classe de dependentes.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|Equiparado a filho: primeira classe.
 M|dep|V|Homem casado, sem separação de fato, mantém paralelamente outra relação pública e duradoura. Morto o segurado, a segunda companheira:|não tem direito à pensão, segundo o STF|divide a pensão em partes iguais com a esposa|recebe um terço, se tiver filho com o segurado|recebe a pensão se a relação durou mais de dez anos|tem direito apenas às cotas correspondentes aos filhos|Temas 526 e 529.
 M|dep|G|Divorciada que recebia pensão alimentícia do segurado concorre à pensão por morte com a atual companheira. A ex-esposa:|concorre em igualdade de condições com os dependentes da primeira classe|fica excluída, pois a companheira atual tem preferência legal sobre ela|recebe apenas o valor dos alimentos, descontado da cota da companheira|passa à segunda classe e só recebe se não houver dependente preferencial|concorre apenas se o divórcio tiver ocorrido há menos de dois anos|Art. 76, § 2º; havendo alimentos temporários, há limite de prazo.
 M|dep|F|Qual situação faz cessar a qualidade de dependente do filho não inválido e sem deficiência?|completar 21 anos, ainda que esteja cursando o ensino superior|completar 24 anos, se estiver matriculado em curso universitário|começar a trabalhar antes dos 21 anos com carteira assinada|completar 18 anos, pela aquisição da maioridade civil|ter filho próprio antes de atingir os 21 anos de idade|Art. 77, § 2º, II.
@@ -15036,7 +15303,7 @@ C|dep|A pessoa designada maior de 60 anos ainda integra o rol de dependentes.|0|
 C|dep|A invalidez do filho ocorrida antes do óbito, ainda que após os 21 anos, pode garantir a dependência.|1|Jurisprudência e decreto.
 C|dep|Perde o direito à pensão o condenado com trânsito em julgado como autor de homicídio doloso contra o segurado.|1|Art. 74, § 1º.
 C|dep|Simulação ou fraude no casamento, apurada em juízo, afasta o direito à pensão.|1|Art. 74, § 2º.
-C|dep|O menor sob guarda está expressamente no rol do art. 16 sem controvérsia histórica.|0|Houve exclusão em 1996 e disputa no STF, que o reconheceu.
+C|dep|A Lei 15.108/2025 reincluiu o menor sob guarda judicial entre os equiparados a filho.|1|Art. 16, § 2º, da Lei 8.213.
 C|dep|O casamento do filho menor de 21 anos gera emancipação e cessa a dependência.|1|Art. 16, I.
 C|dep|A colação de grau em curso superior antes dos 21 anos sempre cessa a dependência do inválido.|0|Inválido segue dependente.
 C|dep|O STF admite o rateio de pensão entre viúva e concubina em união simultânea.|0|Temas 526 e 529 rejeitam.
@@ -15125,7 +15392,7 @@ C|fil|Súmula do STJ afirma que a prova só testemunhal não basta para comprova
 C|car|O período em gozo de benefício por incapacidade intercalado com contribuições conta como carência.|1|STF Tema 1.125.
 C|car|Contribuições em atraso do contribuinte individual, posteriores à primeira em dia e com qualidade mantida, podem contar para carência.|1|Jurisprudência e normas.
 C|car|A carência do contribuinte individual começa pela primeira contribuição paga em atraso.|0|Primeira sem atraso.
-C|car|A doméstica está sujeita a carência para salário-maternidade.|0|Dispensada.
+C|car|A empregada doméstica está sujeita a carência para o salário-maternidade.|0|Independe de carência.
 C|car|Os benefícios do segurado especial no valor de um salário mínimo dispensam contribuições, exigindo atividade rural.|1|Art. 26, III.
 C|car|A doença preexistente à filiação dá direito ao benefício mesmo sem agravamento posterior.|0|Só por progressão ou agravamento.
 C|car|Para a pensão, a falta de 18 contribuições impede qualquer pagamento ao cônjuge.|0|Paga por 4 meses.
@@ -15383,11 +15650,13 @@ C|fam|O salário-família é pago ao avulso pelo sindicato ou órgão gestor, me
 C|fam|O salário-família é devido ao contribuinte individual de baixa renda.|0|Não.
 C|fam|O direito ao salário-família cessa quando o filho completa 14 anos, salvo invalidez.|1|Art. 66.
 C|fam|Os dependentes do preso em regime semiaberto têm direito a auxílio-reclusão novo após 2019.|0|Só fechado.
-C|fam|O auxílio-reclusão é devido desde a prisão se requerido nos prazos legais da pensão.|1|Art. 80.
+C|fam|Pela Lei 8.213, o auxílio-reclusão segue as condições da pensão por morte quanto aos dependentes.|1|Art. 80.
 C|fam|O auxílio-reclusão converte-se em pensão se o segurado morrer preso.|1|Regra.
 C|fam|O preso que já recebe aposentadoria gera auxílio-reclusão.|0|Vedado.
 C|fam|Na licença-paternidade anterior à Lei 15.371, aplica-se o prazo de cinco dias.|1|ADCT, art. 10, § 1º.
 C|inc|A perícia judicial, pela EC 143, seguirá os parâmetros da administrativa na forma da lei.|1|Art. 195, § 22.
+M|fam|V|Segurado empregado terá um filho em fevereiro de 2027. Pela Lei 15.371/2026, o período coberto pela licença e pelo salário-paternidade será, em regra, de:|10 dias, subindo a 15 em 2028 e, com meta fiscal cumprida, a 20 em 2029|5 dias, mantidos até que lei complementar fixe um novo prazo|15 dias, subindo a 20 em 2028 e a 30 dias a partir de 2029|20 dias de imediato, para todas as categorias de segurados|120 dias, em igualdade com o salário-maternidade da mãe|Lei 15.371/2026, vigência em 1º/1/2027.
+M|fam|F|Sobre o salário-paternidade criado pela Lei 15.371/2026, é correto afirmar que:|é benefício do Regime Geral que alcança também quem adota para criar o filho|é verba trabalhista paga somente a empregados de grandes empresas|já vem sendo pago desde a publicação da lei, em março de 2026|é devido apenas ao segurado empregado com carteira assinada|substitui o salário-maternidade quando o casal preferir|Inclui adoção e guarda para fins de adoção.
 `);
 
 ;
@@ -15474,7 +15743,7 @@ C|apo|A aposentadoria é devida ao empregado desde o desligamento, se requerida 
 C|apo|O empregado precisa rescindir o contrato para requerer aposentadoria programada.|0|Não precisa.
 C|apo|O saque do primeiro pagamento torna a aposentadoria irreversível.|1|Decreto 3.048, art. 181-B.
 C|apo|Antes do primeiro saque, o segurado pode desistir do pedido.|1|Art. 181-B.
-C|apo|O adicional de insalubridade trabalhista garante, por si, tempo especial.|0|Exige prova de exposição.
+C|apo|Na ADI 6309, o STF afastou as idades mínimas de 55, 58 e 60 anos da aposentadoria especial prevista na EC 103.|1|Julgamento de junho de 2026, com embargos pendentes.
 C|apo|A eletricidade acima de limites já foi reconhecida pelo STJ como agente para tempo especial.|1|Tema 534.
 C|apo|O trabalhador pode somar tempo rural e urbano para aposentadoria híbrida por idade.|1|Art. 48, § 3º.
 C|apo|A aposentadoria rural por idade com um mínimo dispensa contribuições do segurado especial.|1|Art. 39, I.
@@ -15489,9 +15758,10 @@ C|pen|A acumulação com faixas reduz o benefício de maior valor.|0|Reduz o men
 C|bpc|O recebimento do BPC por um idoso impede outro idoso da família de requerê-lo.|0|Não entra na renda.
 C|bpc|O BPC cessa com a superação das condições que lhe deram origem.|1|Art. 21, § 1º.
 C|bpc|O BPC pode ser concedido a mais de um membro da mesma família, preenchidos os requisitos.|1|LOAS.
-C|apo|A EC 143 aumentou o tempo mínimo de contribuição.|0|Não mudou.
+C|apo|Na ADI 6309, o STF também liberou a conversão de tempo especial posterior à EC 103 em tempo comum.|0|A vedação à conversão foi mantida.
 C|apo|Pela EC 143, o início do pagamento observa a data do requerimento administrativo.|1|Art. 195, § 21.
 C|apo|O descumprimento de prazo pelo INSS concede automaticamente qualquer aposentadoria.|0|A concessão automática é do salário-maternidade.
+M|apo|C|Segundo o que o STF decidiu na ADI 6309, em 2026, quanto à aposentadoria especial da EC 103:|caiu a idade mínima, mantidas a vedação de conversão e a regra de cálculo|caíram a idade mínima, a vedação de conversão e a regra de cálculo|foi mantida a idade mínima, mas liberada a conversão de tempo|caiu apenas a regra de cálculo, mantida a idade mínima exigida|foi declarada inconstitucional toda a disciplina da EC 103|Há embargos de declaração pendentes.
 `);
 
 ;

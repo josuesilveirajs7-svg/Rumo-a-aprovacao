@@ -86,10 +86,12 @@ const achei=hs.filter(h=>h.t.includes(alvo));if(!achei.length)return'';
 const comuns=hs.filter(h=>COMUM.test(h.t)&&!achei.includes(h));
 const marca=new Set();achei.concat(comuns).forEach(h=>{const[a,b]=faixa(h);for(let i=a;i<b;i++)marca.add(i)});
 return l.filter((x,i)=>marca.has(i)).join('\n')}
-const INFO=[[/data.*prova|prova.*data|^quando/,/(data|realizacao|aplicacao).{0,40}provas?|provas?.{0,60}(\d{1,2}[\/.]\d{1,2}|\d{1,2} de [a-z]+)/g],
-[/inscric/,/inscric[a-z]*/g],[/taxa|valor/,/taxa de inscricao|valor da (taxa|inscricao)/g],[/isenc/,/isenc[a-z]*/g],
-[/salario|vencimento|remunerac/,/salario|vencimento|remuneracao|r\$ ?\d/g],[/vaga/,/vagas?\b/g],[/requisito|escolaridade/,/requisito|escolaridade|nivel (medio|superior|fundamental|tecnico)/g],
-[/banca|organizadora/,/banca|organizadora|sob a responsabilidade/g],[/etapa|fase/,/etapas?|fases? do concurso/g],[/jornada|carga horaria/,/jornada|carga horaria|horas semanais/g]];
+const DT='(\\d{1,2}[\\/.]\\d{1,2}[\\/.]20\\d\\d|\\d{1,2} de [a-z]+ de 20\\d\\d)',rx=p=>new RegExp(p,'g');
+const INFO=[[/data.*prova|prova.*data|^quando/,rx('provas? (objetivas? )?.{0,90}?'+DT)],
+[/taxa|valor/,rx('taxa de inscricao.{0,160}?r\\$ ?\\d|valor da taxa.{0,160}?r\\$ ?\\d')],[/isenc/,rx('isencao.{0,100}?'+DT+'|hipotese.{0,30}isencao|isencao da taxa')],
+[/inscric/,rx('inscricoes.{0,100}?'+DT+'|periodo de inscric.{0,100}?'+DT)],
+[/salario|vencimento|remunerac/,rx('r\\$ ?\\d{1,2}\\.\\d{3}|salario|vencimento base|remuneracao')],[/vaga/,rx('\\d+ ?(\\([a-z ]+\\) )?vagas?|total de vagas')],[/requisito|escolaridade/,rx('pre-?requisitos?|escolaridade|nivel (medio|superior|fundamental|tecnico)')],
+[/banca|organizadora/,rx('responsabilidade tecnica|banca|organizadora')],[/etapa|fase/,rx('seguintes (fases|etapas)|etapas? do concurso|fases? do concurso')],[/jornada|carga horaria/,rx('jornada|carga horaria|horas semanais|\\b\\d0h\\b')]];
 function trechos(txt,re){const plano=semMarca(txt).replace(/\s+/g,' '),s=semAc(plano),out=[];let m,ult=-999;re.lastIndex=0;
 /* mesmas posições com e sem acento: o texto é comparado caractere a caractere */
 const base=[...plano.normalize('NFC')].map(c=>semAc(c)[0]||' ').join('');
@@ -105,10 +107,14 @@ const forte=semAc([d.nomes[j],...Object.values(t.temas||{}).map(x=>x[0]),JSON.st
 return{id,forte,tudo:forte+' '+semAc(String(t.teoria).replace(/<[^>]+>/g,' ')+' '+Object.values(t.temas||{}).map(x=>x[1]).join(' '))}})))}
 const palavras=n=>[...new Set(n.split(/[^a-z0-9]+/).filter(p=>p.length>2&&!VAZIAS.has(p)).map(p=>p.length>6?p.slice(0,p.length>8?7:6):p.replace(/(oes|ao|s)$/,'')))].filter(p=>p.length>2);
 /* devolve os tópicos onde o assunto aparece; vazio = não achei */
-function cobre(n,sec){const ps=palavras(n);if(!ps.length)return[];const rx=ps.map(p=>new RegExp('\\b'+p));
+function cobre(n,sec,ids){const lei=n.match(/^(?:lei(?: federal| complementar)?|emenda constitucional|decreto)\D{0,6}([\d.]+)\/\d{4}/);
+if(lei){const num=lei[1].replace(/\./g,'\\.?'),re=new RegExp((n.startsWith('emenda')?'(emenda constitucional|\\bec)\\D{0,6}':'\\b')+num+'\\b');
+return indice().filter(t=>(!ids||ids.includes(t.id))&&re.test(t.tudo)).slice(0,2).map(t=>t.id)}
+const ps=palavras(n);if(!ps.length)return[];const rx=ps.map(p=>new RegExp('\\b'+p));
 const conta=(txt,r)=>(txt.match(new RegExp(r.source,'g'))||[]).length;
 let ach=indice().map(t=>{const f=rx.filter(r=>r.test(t.forte)).length,a=rx.filter(r=>r.test(t.tudo)).length;
-const vale=ps.length===1?f===1||conta(t.tudo,rx[0])>=3:a===ps.length&&(f>0||ps.length>2);return vale?{id:t.id,p:f*10+a}:null}).filter(Boolean);
+const vale=ps.length===1?f===1||conta(t.tudo,rx[0])>=3:(ps.length<4?a===ps.length&&(f>0||ps.length>2):a>=Math.ceil(ps.length*.75)&&f>0);return vale?{id:t.id,p:f*10+a}:null}).filter(Boolean);
+if(ids)ach=ach.filter(t=>ids.includes(t.id));
 /* dentro de uma matéria conhecida, só vale tópico dela */
 if(sec){const ds=RX_DISC.map((r,i)=>r.test(sec)?i:-1).filter(i=>i>=0);if(/raciocinio|matematic/.test(sec))ds.push(1,2);
 if(ds.length){const ok=new Set(ds.flatMap(i=>DISC[i]?DISC[i].ids:[]));ach=ach.filter(t=>ok.has(t.id))}}
@@ -142,10 +148,58 @@ if(t.length>4&&t.length<120&&!conhecida(n)&&!RX_NAO.test(n)&&!vistos.has(n)){vis
 /* mesma matéria escrita de dois jeitos aparece uma vez só */
 const unicas=materias.filter((m,i)=>!materias.some((o,j)=>{const a=semAc(m),b=semAc(o).replace(/ \(.*\)$/,'');return j<i?a.startsWith(b)||semAc(o).startsWith(a):j>i&&/\(/.test(o)&&a.startsWith(b)}));
 return{materias:unicas,assuntos,noApp}}
+/* edital organizado em "conhecimentos comuns" + "específicos por cargo": lê seção por seção */
+function semRepeticao(txt){const l=txt.split('\n'),chave=x=>semAc(x).replace(/^[\s#]+/,'').replace(/\s+/g,' ').trim(),q={};
+l.forEach(x=>{const k=chave(x);if(k)q[k]=(q[k]||0)+1});
+return l.filter(x=>{const k=chave(x);return!(k&&(q[k]>=3||/^\d{1,3}$/.test(k)||/^(c|idib|idb)$/.test(k)))}).join('\n')}
+const RX_CARGO=/^(cargo|agente|analista|tecnico|assistente|auxiliar|professor|guarda|fiscal|auditor|enfermeiro|medico|motorista|fisioterapeuta|assessor|escriturario|recepcionista|vigia|psicologo|dentista|nutricionista|farmaceutico|contador|procurador|engenheiro|pedagogo|orientador|cuidador|porteiro|merendeira|operador)\b/;
+function estrutura(txt){const secoes=[];let bloco='comum',cargo=null,atual=null,achouGrupo=false;
+for(const x of areaConteudo(semRepeticao(txt))){const md=x.match(/^\s*#{1,6}\s+(.*)/),p=(md?md[1]:x).trim();
+const caps=p.length>4&&p.length<90&&!/[a-zà-ÿ]/.test(p.replace(/\([^)]*\)/g,''))&&!/[;.]$/.test(p);
+if(md||caps){const n=semAc(p).replace(/^[\d.\- ]+/,'').replace(/[:\s]+$/,'');
+if(!n||/^anexo|conteudos? programaticos?/.test(n))continue;
+if(/^conhecimentos (basicos|comuns|gerais)( (a|para) .*)?$/.test(n)){bloco='comum';cargo=null;atual=null;achouGrupo=true;continue}
+if(/^conhecimentos especificos/.test(n)){bloco='esp';cargo=null;atual=null;achouGrupo=true;continue}
+if(RX_CARGO.test(n)){bloco='esp';atual={nome:p.replace(/[:\s]+$/,''),n,cargo:n,corpo:''};cargo=n;secoes.push(atual);continue}
+if(RX_CARA.test(n)||conhecida(n)){atual={nome:p.replace(/[:\s]+$/,''),n,cargo:bloco==='esp'?cargo:null,corpo:''};secoes.push(atual);continue}}
+if(atual)atual.corpo+=(atual.corpo?'\n':'')+x}
+const boas=secoes.filter(h=>h.corpo.trim().length>3);
+/* só vale quando as matérias são títulos próprios; senão, usa a leitura comum */
+return achouGrupo&&boas.length>1&&boas.some(h=>!h.cargo)?boas:null}
+const temPalavra=(n,t)=>new RegExp('(^|[^a-z0-9])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])').test(n);
+/* matérias do app que podem cobrir uma seção */
+function discDaSecao(h){if(h.cargo)return[4,9,11];const ds=RX_DISC.map((r,i)=>r.test(h.n)?i:-1).filter(i=>i>=0);
+DISC.forEach((d,i)=>{if(semAc(d.nome)===h.n&&!ds.includes(i))ds.push(i)});
+if(/raciocinio/.test(h.n)&&/matematic/.test(h.n))ds.push(2);
+/* "conhecimentos gerais do município" só é Fortaleza se o município for Fortaleza */
+return[...new Set(ds)].filter(i=>i!==5||/fortaleza/.test(h.n))}
+function lerSecoes(secoes,filtroD,filtroT,cargos){const achou={},tops={},materias=[],assuntos=[],vistos=new Set();
+const filtrando=filtroD.size||filtroT.size;
+const marca=id=>{const i=DISC.findIndex(d=>d.ids.includes(id));if(i<0||(filtrando&&!filtroD.has(i)&&!filtroT.has(id)))return;achou[i]=true;tops[id]=true};
+for(const h of secoes){if(h.cargo&&cargos.length&&!cargos.some(c=>temPalavra(h.cargo,c)))continue;
+const ds=discDaSecao(h);if(!ds.length){if(!filtrando&&!materias.includes(h.nome))materias.push(h.nome);continue}
+if(filtrando&&!h.cargo&&!ds.some(i=>filtroD.has(i)||DISC[i].ids.some(id=>filtroT.has(id))))continue;
+const ids=ds.flatMap(i=>DISC[i]?DISC[i].ids:[]),corpo=semAc(h.corpo).replace(/\s+/g,' ');let n0=0;
+if(!h.cargo)ids.forEach(id=>{if(RX_TOP[id]&&RX_TOP[id].test(corpo)){marca(id);n0++}});
+for(const a of h.corpo.split(/;|\.(?=\s|$)|:(?=\s)|\n/)){const t=a.trim().replace(/^[\d.\- )]+/,''),n=semAc(t);
+if(t.length<5||t.length>160)continue;
+const onde=cobre(n,null,ids);
+if(onde.length){onde.forEach(marca);n0+=onde.length}
+else if(!(!h.cargo&&ids.some(id=>RX_TOP[id]&&RX_TOP[id].test(n)))&&!ids.some(id=>temPalavra(semAc(DISC.find(d=>d.ids.includes(id)).nomes[DISC.find(d=>d.ids.includes(id)).ids.indexOf(id)]),n))){
+/* título de grupo, como "Saúde da mulher:", não conta como assunto que falta */
+if(!new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'\\s*:').test(h.corpo)&&!vistos.has(h.nome+n)&&!(filtrando&&h.cargo)){vistos.add(h.nome+n);assuntos.push(`${h.nome}: ${t}`)}}}
+if(!n0&&!h.cargo)ids.forEach(marca)}
+return{achou,tops,fora:materias,assuntos}}
+function dataProva(txt){let prova='';const M=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],todo=semAc(semMarca(txt)).replace(/\s+/g,' ');
+const re=/provas?( escritas?| objetivas?)?[^.;]{0,90}?(\d{1,2})(?:[\/.](\d{1,2})[\/.](20\d\d)| de (janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de (20\d\d))/g;let m;
+while((m=re.exec(todo))){const dt=`${m[4]||m[6]}-${String(m[3]||M.indexOf(m[5])+1).padStart(2,'0')}-${m[2].padStart(2,'0')}`;if(dt>chaveDia()&&!isNaN(new Date(dt+'T12:00'))){prova=dt;break}}
+return prova}
 function lerEdital(txt,pedido){txt=limpaMd(txt);
 const termos=String(pedido||'').split(/[,;\n]+/).map(x=>x.trim()).filter(Boolean),infos=[],filtroD=new Set(),filtroT=new Set(),filtroF=[],cargos=[],avisos=[];
+const secoes=estrutura(txt),doEdital=secoes?secoes.filter(h=>h.cargo):[],escolhidos=[];
 for(const orig of termos){const t=semAc(orig).replace(/^(so |somente |apenas )?((o |a )?(cargo|materia|disciplina)( de)?:? )?/,'').trim();if(!t)continue;
 const inf=INFO.find(x=>x[0].test(t));if(inf){infos.push({nome:orig,achados:trechos(txt,inf[1])});continue}
+if(doEdital.some(h=>temPalavra(h.cargo,t))){escolhidos.push(t);avisos.push(`Li os conhecimentos comuns e só o cargo “${orig}”.`);continue}
 const ds=DISC.map((d,i)=>i).filter(i=>semAc(DISC[i].nome).includes(t)||(RX_DISC[i]&&RX_DISC[i].test(t)));
 if(ds.length){ds.forEach(i=>filtroD.add(i));continue}
 const ts=Object.keys(RX_TOP).filter(id=>RX_TOP[id].test(t));if(ts.length&&!/^cargo|agente|analista|tecnico|assistente/.test(semAc(orig))){ts.forEach(id=>filtroT.add(+id));continue}
@@ -155,6 +209,12 @@ let alvo=txt;const l=txt.split('\n'),hs=titulos(l);
 for(const c of cargos){const tr=trecho(l,hs,c.t);if(tr){alvo=alvo===txt?tr:alvo+'\n'+tr;avisos.push(`Li só a parte de “${c.orig}” (mais os conhecimentos comuns, se houver).`)}
 else{const a=trechos(txt,new RegExp(c.t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'));infos.push({nome:c.orig,achados:a});
 if(a.length)avisos.push(`Não consegui separar a seção de “${c.orig}”, então li o edital inteiro. Em .md, coloque o nome como título (## ${c.orig}).`)}}
+if(secoes&&!cargos.length){const r=lerSecoes(secoes,filtroD,filtroT,escolhidos);
+const nomes=[...new Set(doEdital.map(h=>h.nome))];
+if(nomes.length>1&&!escolhidos.length)avisos.unshift(`Este edital tem mais de um cargo: ${nomes.join(' | ')}. Escreva o seu no campo de busca para ler só ele.`);
+filtroD.forEach(i=>{if(!r.achou[i])avisos.push(`Não achei “${DISC[i].nome}” no edital.`)});
+const so=termos.length>0&&infos.length>0&&!filtroD.size&&!filtroT.size&&!escolhidos.length;
+return{...r,fora:[...new Set(r.fora.concat(filtroF.map(f=>f[0])))],prova:dataProva(txt),infos,avisos,soInfo:so}}
 const s=semAc(semMarca(alvo)).replace(/-\n/g,'').replace(/\s+/g,' '),achou={},tops={};
 const filtrando=filtroD.size||filtroT.size||filtroF.length;
 let fora=FORA.filter(f=>f[1].test(s)).map(f=>f[0]);
@@ -168,9 +228,7 @@ if(tops['todos'+i])return;achou[i]=true;tops[id]=true});
 if(filtrando){fora=filtroF.filter(f=>f[1].test(s)).map(f=>f[0]);filtroF.filter(f=>!f[1].test(s)).forEach(f=>avisos.push(`Não achei “${f[0]}” no edital.`));
 const nomes=[...filtroD].map(i=>RX_DISC[i]);falta={materias:[],assuntos:falta.assuntos.filter(a=>nomes.some(r=>r&&r.test(semAc(a.split(':')[0]))))}}
 fora=[...new Set(fora.concat(falta.materias.filter(m=>!fora.some(f=>semAc(m).includes(semAc(f).replace(/ \(.*\)$/,''))))))];
-let prova='';const M=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],todo=semAc(semMarca(txt)).replace(/\s+/g,' ');
-const re=/provas?( escritas?| objetivas?)?[^.;]{0,90}?(\d{1,2})(?:[\/.](\d{1,2})[\/.](20\d\d)| de (janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de (20\d\d))/g;let m;
-while((m=re.exec(todo))){const dt=`${m[4]||m[6]}-${String(m[3]||M.indexOf(m[5])+1).padStart(2,'0')}-${m[2].padStart(2,'0')}`;if(dt>chaveDia()&&!isNaN(new Date(dt+'T12:00'))){prova=dt;break}}
+const prova=dataProva(txt);
 const soInfo=termos.length>0&&infos.length>0&&!filtrando&&alvo===txt&&cargos.every(c=>infos.some(x=>x.nome===c.orig));
 return{achou,tops,fora,assuntos:falta.assuntos,prova,infos,avisos,soInfo}}
 async function textoPdf(arq){if(!window.pdfjsLib)await new Promise((ok,erro)=>{const e=document.createElement('script');e.src='pdf.min.js';e.onload=ok;e.onerror=erro;document.head.appendChild(e)});

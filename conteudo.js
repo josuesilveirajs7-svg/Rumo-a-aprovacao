@@ -8605,6 +8605,171 @@ Vedadas duas pensões de cônjuge no mesmo regime. Quando permitida a acumulaç�
 `);
 
 ;
+LIVRO(901,`
+## Ética e moral
+- **Moral**: valores e regras vividos por um grupo. Responde "o que aqui se considera certo?".
+- **Ética**: reflexão sobre a moral. Responde "por que isso é certo ou justo?".
+- Ética vem do grego **ethos**; moral, do latim **mos**: as duas raízes falam de costume.
+
+> A banca gosta do costume aceito por todos que, na reflexão ética, é reprovável.
+
+## Três grandes teorias
+| Teoria | O que julga | Nomes |
+| Virtudes | o caráter de quem age | Aristóteles |
+| Dever (deontologia) | se a ação cumpre o dever | Kant |
+| Utilitarismo | as consequências | Bentham e Mill |
+
+### Aristóteles
+A virtude se adquire pelo **hábito** e está no **justo meio** entre excesso e falta: a coragem fica entre a covardia e a temeridade. A **phronesis** (sabedoria prática) é o que permite achar esse meio em cada caso.
+
+### Kant
+- **Agir por dever** (tem valor moral) é diferente de agir apenas **conforme ao dever** (por medo ou interesse).
+- **Imperativo hipotético**: "se quer X, faça Y".
+- **Imperativo categórico**: obriga sem condição; age segundo máxima que possa valer como lei universal e respeita a dignidade das pessoas.
+
+### Utilitarismo
+Avalia o resultado sobre a felicidade de **todos os afetados**, não só a de quem age.
+
+## Responsabilidade
+- **Max Weber**: a **ética da convicção** segue o princípio; a **ética da responsabilidade** pesa e assume as consequências previsíveis.
+- **Hans Jonas**: o princípio responsabilidade alcança as **gerações futuras** e a natureza, diante do poder da técnica.
+
+## Ética pública e usuário (Lei 13.460/2017)
+- vale para a administração direta e indireta de todos os entes
+- diretrizes: cortesia, **presunção de boa-fé**, igualdade, linguagem simples, sem exigência não prevista em lei
+- **Carta de Serviços**: informa serviços, acesso e padrões de qualidade
+- manifestações: reclamação, denúncia, sugestão, elogio; **nenhuma pode ser recusada**
+- ouvidoria: decisão final em **30 dias**, prorrogáveis uma vez; pedidos a agentes em **20 dias**, prorrogáveis uma vez
+- relatório anual de gestão, conselhos de usuários (sem remuneração) e pesquisa de satisfação ao menos anual
+- corte por inadimplência: aviso prévio; não começa em sexta, sábado, domingo, feriado ou véspera; sem aviso, não há taxa de religação (Lei 14.015/2020)
+
+## Governança (Decreto 9.203/2017)
+| Princípios | Mecanismos |
+| capacidade de resposta, integridade, confiabilidade, melhoria regulatória, prestação de contas e responsabilidade, transparência | liderança, estratégia e controle |
+
+**Programa de integridade**: prevenir, detectar, punir e remediar fraudes e corrupção. Eixos: apoio da alta administração, unidade responsável, gestão de riscos e monitoramento contínuo.
+`);
+LIVRO(902,`
+## O que é o Decreto 1.171/1994
+Aprova o Código de Ética Profissional do Servidor Público Civil do **Poder Executivo Federal**. Cada órgão constitui comissão de ética com **três** servidores ou empregados permanentes.
+
+## Regras deontológicas (incisos I a XIII)
+| Inciso | Ideia que cai |
+| I | dignidade, decoro, zelo, eficácia e consciência dos princípios morais, no cargo **ou fora dele** |
+| II | decidir não só entre legal e ilegal, mas principalmente entre **honesto e desonesto** |
+| III | o fim é o **bem comum**; equilíbrio entre **legalidade e finalidade** |
+| IV | o servidor é pago por todos, inclusive por ele; a moralidade é **fator de legalidade** |
+| V | o trabalho é acréscimo ao próprio bem-estar |
+| VI | a vida privada pode **acrescer ou diminuir** o conceito funcional |
+| VII | publicidade é requisito de **eficácia e moralidade**; exceções: segurança nacional, investigações policiais, interesse superior do Estado, com sigilo declarado na lei |
+| VIII | direito à **verdade**, mesmo contrária ao interesse da Administração |
+| IX | cortesia e zelo são esforço pela disciplina; maltratar causa **dano moral** |
+| X | fila e atraso são desumanidade e **grave dano moral** |
+| XI | atenção às ordens **legais**; descaso pode virar imprudência |
+| XII | ausência injustificada **desmoraliza** o serviço |
+| XIII | harmonia com a estrutura e com os colegas |
+
+## Caso concreto → inciso
+| Situação na questão | Onde está a resposta |
+| Escolhe a opção lícita para prejudicar um desafeto | II (honesto × desonesto) |
+| Escândalo fora do trabalho | VI (vida privada) |
+| Não divulga ato sem sigilo | VII (publicidade) |
+| Mente para evitar tumulto | VIII (verdade) |
+| Atende com ironia e desprezo | IX (dano moral) |
+| Conversa ao telefone enquanto a fila cresce | X (desumanidade e dano moral) |
+| Cumpre ordem legal com descaso | XI (negligência e imprudência) |
+| Falta sem justificar | XII (desmoralização) |
+
+## Frases que o código usa e a banca repete
+- o elemento ético não pode ser desprezado
+- o fim é sempre o bem comum
+- o êxito do trabalho é o maior patrimônio do servidor
+- a função pública se integra na vida particular de cada servidor
+- negar publicidade sem motivo compromete a ética
+
+## Como a banca derruba
+- troca "honesto e desonesto" por "legal e ilegal" como critério principal
+- diz que a vida privada só pode prejudicar
+- diz que publicidade é requisito de **validade** (o código diz eficácia e moralidade)
+- permite omitir a verdade para proteger a imagem do órgão
+`);
+LIVRO(903,`
+## Deveres (inciso XIV)
+Entre eles:
+- desempenhar a tempo, com rapidez e rendimento; resolver o que está parado, principalmente diante de filas
+- ser probo e escolher a opção **melhor e mais vantajosa para o bem comum**
+- **jamais retardar prestação de contas**
+- cortesia, respeito às limitações de cada usuário e nenhuma discriminação
+- respeitar a hierarquia **sem temor de representar** contra abuso
+- **resistir a pressões** indevidas e denunciá-las
+- na greve, zelar pela vida e pela segurança coletiva
+- comunicar **imediatamente** ato contrário ao interesse público
+- facilitar a fiscalização e usar as prerrogativas com moderação
+- não agir com fim estranho ao interesse público, **ainda que cumpra as formalidades**
+
+## Vedações (inciso XV)
+Entre elas: usar cargo ou influência para favorecimento; prejudicar **deliberadamente** a reputação de alguém; ser conivente, até por espírito de solidariedade; procrastinar direito; deixar de usar avanços técnicos; deixar simpatias interferirem; pedir ou receber vantagem; alterar documentos; iludir o usuário; desviar servidor para interesse particular; retirar documento **sem autorização**; usar informação privilegiada; embriaguez no serviço ou fora dele habitualmente; ligar o nome a empreendimento duvidoso.
+
+> Truque: "dever" é conduta a praticar; "vedação" é conduta proibida. A questão mistura as duas listas.
+
+## Comissão de ética e pena
+- a única pena da comissão é a **censura**, em parecer assinado por **todos**, com ciência do servidor (inciso XXII)
+- servidor, para o código, é quem presta serviço permanente, temporário ou excepcional, **mesmo sem remuneração**
+
+## Sistema de Gestão da Ética (Decreto 6.029/2007)
+| Órgão | Composição |
+| Comissão de Ética Pública (CEP) | 7 membros, 3 anos, uma recondução, sem remuneração; presidente com voto de qualidade |
+| Comissões setoriais | 3 titulares e 3 suplentes, mandatos de 3 anos não coincidentes |
+
+- a CEP é consultiva e administra o **Código de Conduta da Alta Administração**
+- o titular do órgão garante condições de trabalho à comissão
+- investigado manifesta-se em **10 dias**; prova nova, mais **10 dias**
+- contraditório e ampla defesa; processo **reservado** até a conclusão, com vista ao investigado
+- decisão divulgada em ementa, **sem o nome** do investigado
+- falta de previsão no código não dispensa decidir: analogia e princípios
+- se houver possível ilícito, envia cópia às autoridades competentes
+`);
+LIVRO(904,`
+## Conflito de interesses (Lei 12.813/2013)
+Confronto entre interesse público e privado que comprometa o interesse coletivo ou influencie a função. Basta a **situação**: não precisa de dano nem de vantagem. Vale também em licença ou afastamento.
+
+### Durante o cargo (art. 5º)
+- usar ou divulgar **informação privilegiada**
+- manter negócio com interessado em decisão sua
+- atividade incompatível com o cargo
+- atuar, **mesmo informalmente**, como procurador ou intermediário de interesse privado
+- beneficiar empresa sua, do cônjuge ou de parente até o **3º grau**
+- receber presente de interessado fora do regulamento
+- prestar serviço, ainda que eventual, a empresa fiscalizada ou regulada pelo seu ente
+
+### Depois do cargo (art. 6º)
+- informação privilegiada: proibida **a qualquer tempo**
+- por **6 meses**, salvo autorização da CEP ou CGU: prestar serviço a quem teve relacionamento relevante, aceitar cargo ou vínculo na área, contratar com o antigo órgão ou intervir perante ele
+
+Autoridades do art. 2º (incisos I a IV) divulgam **agenda diária** na internet e enviam **declaração anual**.
+
+## Lei de Acesso à Informação (12.527/2011)
+= Publicidade é a regra; sigilo é a exceção.
+
+- alcança todos os entes e Poderes, estatais, e entidades privadas sem fins lucrativos quanto ao **dinheiro público** recebido
+- novidades da Lei 15.141/2025: serviços sociais autônomos (art. 8º-A) e conselhos profissionais (art. 8º-B) com deveres de divulgar remunerações
+- municípios com até **10 mil** habitantes: dispensados do site, mas publicam a execução orçamentária em tempo real
+- pedido **sem exigir motivo**; acesso imediato ou **20 + 10** dias
+- gratuito, salvo custo de reprodução; isento quem não puder pagar
+- recurso em **10 dias**; autoridade decide em **5**; no Executivo federal, depois à **CGU** e, conforme o caso, à CMRI
+
+| Grau | Prazo | Quem classifica |
+| Ultrassecreta | 25 anos | Presidente, Vice, ministros, comandantes militares, chefes de missão diplomática |
+| Secreta | 15 anos | os acima e dirigentes de autarquias, fundações e estatais |
+| Reservada | 5 anos | os acima e cargos de direção DAS 101.5 ou superior |
+
+- prazo conta da **produção**; só a ultrassecreta pode ser prorrogada, uma vez, pela CMRI
+- informação pessoal: restrição de até **100 anos**
+- não se restringe informação sobre violação de direitos humanos por agentes públicos
+- servidor que descumpre: no mínimo **suspensão**; entidade privada: advertência, multa, rescisão, suspensão de licitar até 2 anos ou inidoneidade
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -14823,6 +14988,7 @@ C|pub|O acesso à informação é, ao mesmo tempo, direito fundamental e instrum
 C|pub|Os objetivos fundamentais da República incluem promover o bem de todos, sem preconceitos de origem, raça, sexo, cor e idade.|1|Art. 3º, IV.
 M|pub|R|Entre as condutas de um chefe, a que melhor exemplifica liderança ética é:|submeter-se às mesmas regras que exige da equipe|exigir da equipe regras das quais ele próprio se dispensa|evitar decisões polêmicas, transferindo-as aos subordinados|punir com rigor os erros, sem explicar o critério adotado|tolerar pequenos desvios, para manter o bom ambiente|O exemplo da liderança dá credibilidade às normas.
 C|pub|A diferença entre governança e gestão está em que a primeira direciona, avalia e monitora, e a segunda planeja e executa.|1|Distinção adotada nos referenciais de governança pública.
+M|pub|F|Sobre a interrupção de serviço público por inadimplência, a Lei 13.460/2017, com a redação da Lei 14.015/2020, determina que o desligamento:|seja avisado antes e não comece em sexta, fim de semana, feriado ou véspera|independa de aviso, desde que a dívida supere noventa dias de atraso|comece apenas às sextas-feiras, para reduzir o impacto no comércio|autorize taxa de religação mesmo quando não houve notificação prévia|seja vedado em qualquer hipótese para os serviços públicos essenciais|Arts. 5º, XVI, e 6º, VII.
 `);
 
 ;
@@ -15135,6 +15301,8 @@ C|lai|O pedido de desclassificação de informação é dirigido à Controladori
 C|lai|Entidade privada sem fins lucrativos que recebe recursos públicos deve dar publicidade também aos seus gastos com recursos próprios.|0|Só à parcela pública e à sua destinação.
 C|cfl|A quarentena da Lei 12.813/2013 começa a contar da dispensa, exoneração, destituição, demissão ou aposentadoria.|1|Art. 6º, II.
 C|cfl|A participação de agente em colegiado que decide sobre empresa com a qual ele mantém relação de negócio só gera conflito se o seu voto for decisivo.|0|O art. 5º, II, não faz essa exigência.
+M|lai|G|A Lei 15.141/2025 incluiu na LAI o dever de divulgar, individualmente, remunerações e vantagens pagas aos empregados. Esse dever específico recai sobre:|os conselhos de fiscalização profissional|as empresas privadas com fins lucrativos|os partidos políticos e suas fundações|os sindicatos e as centrais sindicais|os municípios com até 10 mil habitantes|Art. 8º-B da Lei 12.527.
+C|lai|Pela Lei 15.141/2025, serviços sociais autônomos com contrato de gestão federal devem divulgar remunerações e quadro de pessoal.|1|Art. 8º-A da LAI.
 `);
 
 ;

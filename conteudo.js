@@ -8770,6 +8770,289 @@ Autoridades do art. 2º (incisos I a IV) divulgam **agenda diária** na internet
 `);
 
 ;
+LIVRO(401,`
+## Antes do SUS
+| Marco | O que foi |
+| 1923, Lei Eloy Chaves | Caixas de Aposentadoria e Pensões (CAPs), por **empresa**, com destaque para ferroviários |
+| 1933 em diante | Institutos (IAPs), por **categoria** profissional, com presença do Estado |
+| 1953 | criação do **Ministério da Saúde** |
+| 1966 | unificação dos IAPs no **INPS** |
+| 1977 | criação do **INAMPS** |
+| anos 1980 | AIS e, em 1987, **SUDS**: integração e descentralização |
+| 1986 | **8ª Conferência Nacional de Saúde** |
+| 1988 | Constituição cria o SUS |
+| 1990 | Leis 8.080 e 8.142 |
+| 1993 | extinção do INAMPS |
+
+A assistência médica previdenciária era ligada à **contribuição**. Quem ficava de fora dependia de filantropia ou pagava.
+
+> A 8ª Conferência **não criou** o SUS: deu as bases. O INAMPS não acabou em 1988: foi extinto em 1993.
+
+## Constituição (arts. 196 a 200)
+- **196**: saúde é direito de todos e dever do Estado, garantido por políticas sociais e econômicas, com acesso universal e igualitário a promoção, proteção e recuperação
+- **197**: ações e serviços de **relevância pública**; execução direta, por terceiros ou por pessoa física ou jurídica privada
+- **198**: rede regionalizada e hierarquizada, sistema único. Diretrizes: descentralização com direção única; atendimento integral, com prioridade preventiva sem prejuízo da assistência; participação da comunidade; e a atuação permanente dos agentes de saúde e de endemias (EC 140/2026)
+- **199**: assistência livre à iniciativa privada; no SUS, complementar, por contrato de direito público ou convênio, preferindo filantrópicas e sem fins lucrativos; sem subvenção a empresa lucrativa; sem comércio de sangue, órgãos e tecidos
+- **200**: vigilâncias, saúde do trabalhador, formação de pessoal, saneamento, ciência, alimentos, substâncias psicoativas, meio ambiente
+
+## Seguridade social
+| Área | Quem tem direito |
+| Saúde | todos |
+| Assistência | quem dela necessitar |
+| Previdência | quem contribui |
+
+## Dois modelos anteriores
+- **Campanhista**: ações verticais contra doenças específicas, como a vacinação obrigatória da época de Oswaldo Cruz (Revolta da Vacina, 1904)
+- **Médico-assistencial privatista**: ênfase hospitalar e compra de serviços privados pela previdência
+
+A **Reforma Sanitária** defendeu saúde como direito, sistema único e participação social.
+
+## Pegadinhas
+| A banca diz | O certo |
+| CAPs eram por categoria | eram por empresa |
+| SUS nasceu da 8ª Conferência | nasceu na Constituição de 1988 |
+| iniciativa privada atua de forma suplementar no SUS | complementar |
+| só contribuinte tem acesso | acesso universal |
+`);
+LIVRO(402,`
+## Conceito de saúde (arts. 2º e 3º)
+Direito fundamental. O dever do Estado **não exclui** o das pessoas, famílias, empresas e sociedade. Determinantes: alimentação, moradia, saneamento, meio ambiente, trabalho, renda, educação, atividade física, transporte, lazer e acesso a bens e serviços essenciais.
+
+## Campo de atuação (art. 6º)
+- vigilância **sanitária** e **epidemiológica**, saúde do trabalhador, assistência terapêutica integral **inclusive farmacêutica**, saúde bucal
+- saneamento (participa), formação de pessoal, vigilância nutricional, meio ambiente, medicamentos e imunobiológicos, alimentos, água, sangue
+- assistência toxicológica (2023) e Complexo Econômico-Industrial da Saúde (2026)
+
+| Sanitária | Epidemiológica |
+| elimina, diminui ou previne **riscos** em bens, produção e serviços | acompanha a ocorrência de **doenças** e seus determinantes para recomendar medidas |
+
+## Princípios (art. 7º)
+| Princípio | Ideia |
+| universalidade | todos, em todos os níveis |
+| integralidade | ações preventivas e curativas, individuais e coletivas, articuladas e contínuas |
+| igualdade | sem preconceitos ou privilégios |
+| autonomia | integridade física e moral |
+| informação | sobre a própria saúde e sobre o potencial dos serviços |
+| epidemiologia | prioridades e recursos |
+| participação | comunidade |
+| descentralização | ênfase nos municípios; rede regionalizada e hierarquizada |
+| resolutividade | resolver em todos os níveis |
+| sem duplicidade | não repetir meios para o mesmo fim |
+
+Entraram depois: atendimento a mulheres e vítimas de violência (2017), proteção de direitos humanos (XV, 2023) e **atenção humanizada** (XVI, 2025).
+
+= Universalidade: quem. Integralidade: o quê. Equidade (termo da doutrina): quanto a cada um, conforme a necessidade.
+
+## Objetivos (art. 5º)
+- identificar e divulgar os fatores condicionantes e determinantes
+- formular política de saúde nos campos econômico e social
+- assistir as pessoas com promoção, proteção e recuperação, integrando assistência e prevenção, com estímulo ao autocuidado responsável (2026)
+
+## O que é o SUS (art. 4º)
+Conjunto de ações e serviços de órgãos e instituições públicas federais, estaduais e municipais, incluídas as de controle de qualidade, insumos, medicamentos e sangue. O privado participa de forma complementar.
+
+## Pegadinhas
+| Situação | Princípio |
+| cobrar contribuição para atender | universalidade |
+| furar fila por doação | igualdade |
+| mais equipes onde a mortalidade é maior | equidade |
+| consulta sem reabilitação nem especialista | integralidade |
+| tratar sem ouvir o paciente lúcido | autonomia |
+`);
+LIVRO(403,`
+## Direção única (art. 9º)
+União: Ministério da Saúde. Estados, DF e Municípios: Secretaria ou órgão equivalente. Consórcios seguem a direção única (art. 10).
+
+## Atribuições comuns (art. 15)
+Controle e fiscalização, orçamento, plano de saúde, informação em saúde, normas e padrões, **requisição** de bens e serviços em emergência com justa indenização.
+
+## Quem faz o quê
+| União (art. 16) | Estado (art. 17) | Município (art. 18) |
+| formula e coordena políticas | promove a descentralização | **gere e executa** os serviços |
+| Sistema Nacional de Auditoria | apoio técnico e financeiro e ação supletiva | consórcios intermunicipais |
+| portos, aeroportos e fronteiras | coordena rede de laboratórios e hemocentros | gere laboratórios e hemocentros públicos |
+| Sistema Nacional de Sangue | referência e alta complexidade estadual e regional | contrata e fiscaliza o privado |
+
+O DF acumula as atribuições estaduais e municipais. A União pode agir diretamente na vigilância em circunstâncias especiais (art. 16, § 1º).
+
+## Pactuação e articulação
+- **CIT** (três esferas) e **CIB** (Estado e municípios): gestores, decisões operacionais e financeiras
+- **Conass** (Estados), **Conasems** (municípios), Cosems vinculados ao Conasems
+- comissões intersetoriais, subordinadas ao Conselho Nacional de Saúde
+
+## Setor privado (arts. 22 a 26)
+- entra quando a rede pública for insuficiente, por contrato ou convênio
+- preferência a filantrópicas e sem fins lucrativos
+- direção nacional define remuneração, aprovada no Conselho Nacional
+- dirigente ou dono de contratada **não** pode chefiar no SUS
+- capital estrangeiro só nas hipóteses legais
+
+## Subsistemas e direitos (art. 19)
+- **Saúde indígena**: integra o SUS, base nos Distritos Sanitários Especiais Indígenas, financiado pela União
+- **Domiciliar**: equipe multidisciplinar, indicação médica e concordância do paciente e da família
+- **Acompanhante da mulher**: consultas, exames e procedimentos, públicos ou privados, sem aviso prévio; em centro cirúrgico ou UTI, só profissional de saúde
+
+## Verbos que decidem a questão
+- **definir e coordenar em nível nacional**: União
+- **coordenar e, em caráter complementar, executar** vigilâncias: Estado
+- **executar** vigilâncias, alimentação, saneamento, saúde do trabalhador e saúde bucal: Município
+- **apoiar técnica e financeiramente**: União apoia Estados, DF e Municípios; Estado apoia Municípios
+
+## Normas
+A União estabelece normas nacionais, o Estado **suplementa** e o Município **complementa**.
+
+## Indicadores e laboratórios
+Divulgar indicadores de morbidade e mortalidade da unidade federada é do Estado. Coordenar a rede estadual de laboratórios é do Estado; gerir laboratórios públicos e hemocentros aparece também no Município.
+`);
+LIVRO(404,`
+## Lei 8.142/1990
+Trata de **participação da comunidade** e **repasses** de recursos.
+
+## Conferência e Conselho
+| | Conferência | Conselho |
+| Quando | a cada **4 anos** | **permanente** |
+| Papel | avalia e propõe diretrizes | formula estratégias e controla, inclusive finanças; **deliberativo** |
+| Convocação ou decisão | Executivo; extraordinariamente, Executivo ou Conselho | decisões homologadas pelo chefe do poder |
+
+- quatro segmentos: governo, prestadores, profissionais e **usuários**
+- usuários **paritários** ao conjunto dos demais
+- recomendação do CNS: 50% usuários, 25% trabalhadores, 25% governo e prestadores
+
+## Repasses (arts. 2º a 4º)
+- regulares e automáticos, ao menos **70%** para municípios
+- municípios podem formar consórcio e remanejar cotas
+
+Para receber: **fundo, conselho, plano, relatório de gestão, contrapartida e comissão de PCCS**. Sem isso, o Estado ou a União administra os recursos.
+
+## Planejamento (Lei 8.080, arts. 33 a 38)
+- recursos em conta especial, fiscalizados pelos conselhos
+- planejamento **ascendente**, do local ao federal
+- não se financia ação fora do plano, salvo emergência ou calamidade
+- sem subvenção a instituição com fins lucrativos
+
+## Art. 2º: para onde vai o dinheiro do Fundo Nacional
+- custeio e capital do Ministério da Saúde e suas entidades
+- investimentos previstos em lei orçamentária, inclusive por iniciativa do Legislativo
+- investimentos do Plano Quinquenal do Ministério da Saúde
+- cobertura das ações e serviços de Municípios, Estados e DF
+
+## Critérios de transferência (Lei 8.080, art. 35)
+Perfil demográfico e epidemiológico, rede instalada, desempenho anterior, participação da saúde no orçamento, plano de investimentos da rede e ressarcimento de atendimentos a outros entes. Em áreas de migração intensa, o critério demográfico é ponderado.
+
+## Pegadinhas
+| A banca diz | O certo |
+| Conselho é consultivo | deliberativo |
+| Conferência é permanente | ocorre a cada 4 anos |
+| usuários são metade de cada segmento | paridade com o conjunto dos demais |
+| conselheiro recebe por reunião | função não remunerada |
+| Conselho substitui a Câmara | atua sem prejuízo do Legislativo |
+| basta fundo e plano para receber | são seis requisitos |
+`);
+LIVRO(405,`
+## Decreto 7.508/2011
+- **Região de Saúde**: municípios limítrofes, criada pelo Estado com os municípios. Mínimo: atenção primária, urgência, psicossocial, especializada e hospitalar, vigilância
+- **Portas de entrada**: atenção primária, urgência e emergência, psicossocial e serviços de acesso aberto. Hospital e especialista: por **referência**
+- acesso ordenado pela atenção primária, por **risco** e ordem de chegada
+- **planejamento** ascendente e integrado; **Mapa da Saúde** (oferta pública e privada)
+- **RENASES** (ações e serviços) e **RENAME** (medicamentos), atualizadas a cada 2 anos
+- assistência farmacêutica exige: usuário do SUS, prescrição no SUS, RENAME ou protocolo, e unidade indicada
+- comissões: CIT, CIB e **CIR** (regional)
+- **COAP**: contrato que define responsabilidades, metas e recursos
+
+## Mínimos (LC 141/2012 e CF)
+| Ente | Mínimo |
+| União | 15% da receita corrente líquida (CF, EC 86/2015) |
+| Estados | 12% de impostos e transferências, deduzido o dos municípios |
+| Municípios | 15% de impostos e transferências |
+
+> O art. 5º da LC 141 ainda fala em valor do ano anterior mais variação do PIB: regra superada para a União pela Constituição.
+
+| Conta | Não conta |
+| vigilância, atenção, pessoal **ativo** da saúde, capacitação, insumos, obras da rede | aposentadorias, merenda, limpeza urbana, assistência social, obras gerais, saneamento pago por tarifa |
+
+Relatório **quadrimestral**, apresentado em audiência pública na Casa Legislativa até o fim de maio, setembro e fevereiro.
+
+## Atenção Básica (PNAB, Portaria 2.436/2017)
+- termos equivalentes: atenção básica e atenção primária; Saúde da Família é a estratégia prioritária
+- diretrizes: regionalização, territorialização, população adscrita, cuidado centrado na pessoa, resolutividade, longitudinalidade, coordenação do cuidado, ordenação da rede, participação
+- eSF: médico, enfermeiro, auxiliar ou técnico e ACS; 2.000 a 3.500 pessoas por equipe
+- até 750 pessoas por ACS
+
+> A banca cobra o texto da PNAB de 2017. Regras posteriores de financiamento mudaram parâmetros de população por equipe.
+
+## Pegadinhas
+- assistência farmacêutica do SUS não atende receita de consulta particular por simples pedido: os requisitos são **cumulativos**
+- hospital não é porta de entrada aberta: depende de referência
+- saneamento só conta no mínimo em situações específicas, como domicílios ou pequenas comunidades aprovados pelo conselho
+- plano de saúde exclusivo de servidores não tem acesso universal: não conta
+- aposentadoria de enfermeiro não conta, mesmo sendo da saúde
+- o Distrito Federal segue a natureza do imposto; o que não se separa paga 12%
+
+## Atributos que a PNAB cobra
+| Atributo | Sinal na questão |
+| longitudinalidade | mesma equipe acompanha ao longo do tempo |
+| coordenação do cuidado | juntar condutas de vários serviços |
+| ordenação da rede | organizar o fluxo entre pontos de atenção |
+| territorialização | mapear área, riscos e famílias |
+`);
+LIVRO(406,`
+## Indicadores
+| Indicador | Conta |
+| incidência | casos **novos** ÷ população sob risco |
+| prevalência | casos **existentes** (novos e antigos) ÷ população |
+| letalidade | óbitos pela doença ÷ **doentes** × 100 |
+| mortalidade geral | óbitos ÷ população |
+| mortalidade infantil | óbitos de menores de 1 ano ÷ nascidos vivos × 1.000 |
+
+Óbito infantil: neonatal precoce (0 a 6 dias), neonatal tardio (7 a 27), pós-neonatal (28 a 364).
+
+= Incidência é a torneira; prevalência é o que está acumulado no tanque. Cura e morte são o ralo.
+
+## Ocorrência
+- **endemia**: frequência habitual na região
+- **surto**: aumento súbito e localizado
+- **epidemia**: acima do esperado
+- **pandemia**: espalhada pelo mundo
+
+## Prevenção
+| Nível | Exemplo |
+| primária | vacina, educação em saúde |
+| secundária | rastreamento, diagnóstico precoce |
+| terciária | reabilitação, limitar complicações |
+| quaternária | evitar intervenção desnecessária |
+
+**Sensibilidade**: acerta os doentes (poucos falso-negativos). **Especificidade**: acerta os sadios (poucos falso-positivos).
+
+## Notificação e sistemas
+- notifica-se **suspeita ou confirmação**, em serviço público ou privado, de forma imediata ou semanal
+- 2026: caxumba e Oropouche entraram na lista, a covid-19 saiu (Portaria 11.211); brucelose humana entrou, semanal (Portaria 12.508)
+
+| Sistema | Registra | Documento ou base |
+| SINAN | agravos notificáveis | notificação e investigação |
+| SIM | óbitos | Declaração de Óbito |
+| SINASC | nascidos vivos | Declaração de Nascido Vivo |
+
+## Endemias que caem
+- **Dengue**: fase crítica na queda da febre; alarme: dor abdominal intensa, vômitos persistentes, sangramento de mucosa; não usar AAS nem anti-inflamatórios
+- **Leishmaniose visceral**: protozoário, vetor flebotomíneo (mosquito-palha, Lutzomyia longipalpis), cão como reservatório urbano
+- **Leptospirose**: bactéria na urina de ratos, comum em enchentes
+- **Chagas**: vetorial e oral, além de outras vias
+
+## Vigilâncias
+| Vigilância | Exemplo |
+| epidemiológica | investigar contatos de um caso |
+| sanitária | interditar alimento ou medicamento irregular |
+| ambiental | qualidade da água, solo, vetores |
+| saúde do trabalhador | ligar o adoecimento ao processo de trabalho, formal ou informal |
+
+## Contas que a banca faz
+- população sob risco exclui quem já tem a doença
+- prevalência no fim do ano = casos iniciais + novos − curas − óbitos, dividido pela população
+- **letalidade** usa doentes no denominador; **mortalidade** usa população
+- cura mais rápida reduz a prevalência; tratamento que evita a morte sem curar a aumenta
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -11966,6 +12249,9 @@ C|con|A formulação da política de medicamentos e imunobiológicos, com partic
 C|con|Determinantes como moradia e renda são mencionados na lei apenas para fins estatísticos, sem relação com os níveis de saúde.|0|São condicionantes da saúde.
 C|org|A alocação de recursos com base na epidemiologia é facultativa quando houver consenso no conselho.|0|É princípio do sistema.
 C|dou|A integralidade envolve ações individuais e coletivas, e não apenas o atendimento clínico.|1|Art. 7º, II.
+C|con|A Lei nº 15.571/2026 acrescentou ao objetivo de assistência do SUS o estímulo ao autocuidado responsável.|1|Art. 5º, III.
+M|con|F|A política de informação e assistência toxicológica e a logística de antídotos integram o campo de atuação do SUS por:|inclusão de lei posterior na Lei nº 8.080, em 2023|previsão original do texto constitucional de 1988|portaria municipal, sem previsão na Lei nº 8.080|delegação da Anvisa às operadoras de saúde|regulamento exclusivo do Ministério do Trabalho|Art. 6º, XII, incluído pela Lei nº 14.715/2023.
+M|dou|C|A proteção integral dos direitos humanos dos usuários, com atenção a maus-tratos, negligência e violência sexual contra crianças e adolescentes, é na Lei nº 8.080:|princípio do art. 7º, incluído por lei de 2023|atribuição exclusiva do Conselho Tutelar, fora do SUS|competência privativa da direção nacional do SUS|diretriz apenas do Subsistema de Saúde Indígena|objetivo revogado em 2025 pela atenção humanizada|Art. 7º, XV (Lei nº 14.679/2023).
 `);
 TOPICOS[402].chave+='3';
 
@@ -12007,7 +12293,7 @@ C|com|A cooperação técnica e financeira da União alcança Estados e DF, mas 
 C|com|Identificar serviços estaduais e municipais de referência nacional é atribuição da direção nacional.|1|Art. 16.
 C|com|A descentralização para os Municípios é promovida pela direção nacional diretamente, sem papel para os Estados.|0|Há competência estadual expressa.
 C|com|O Planejamento Estratégico Nacional é elaborado pela União em cooperação com Estados, Municípios e DF.|1|Art. 16, XVIII.
-C|com|A atuação federal excepcional na vigilância exige circunstâncias especiais, como agravos inusitados com risco de disseminação nacional.|1|Art. 16, parágrafo único.
+C|com|A atuação federal excepcional na vigilância exige circunstâncias especiais, como agravos inusitados com risco de disseminação nacional.|1|Art. 16, § 1º.
 C|com|Acompanhar, controlar e avaliar as redes hierarquizadas do SUS é atribuição da direção estadual.|1|Art. 17, II.
 C|com|A direção estadual executa a vigilância epidemiológica em caráter principal, e o município, apenas supletivo.|0|O Estado atua em caráter complementar.
 C|com|Prestar apoio técnico e financeiro aos municípios e executar supletivamente ações é próprio da direção estadual.|1|Art. 17, III.
@@ -12016,7 +12302,7 @@ C|com|As normas estaduais sobre ações de saúde têm caráter suplementar.|1|A
 C|com|O saneamento básico não consta entre as matérias em que a direção estadual participa.|0|Consta.
 C|com|A direção municipal planeja, organiza, controla e avalia as ações e os serviços de saúde locais.|1|Art. 18, I.
 C|com|Gerir e executar os serviços públicos de saúde é atribuição expressa da direção estadual.|0|É da direção municipal.
-C|com|A direção municipal pode gerir laboratórios públicos de saúde e hemocentros.|1|Art. 18, VI.
+C|com|A direção municipal pode gerir laboratórios públicos de saúde e hemocentros.|1|Art. 18, VIII.
 C|com|A competência normativa do município é exercida em caráter complementar no seu âmbito.|1|Art. 18, XII.
 C|com|Os consórcios intermunicipais dependem de direção única própria, observada em conjunto pelos municípios.|1|Art. 10.
 C|com|A administração dos recursos orçamentários e financeiros da saúde é atribuição privativa do Fundo Nacional.|0|É atribuição comum aos entes.
@@ -12071,6 +12357,8 @@ C|ges|O Conass e o Conasems não podem receber recursos do orçamento geral da U
 C|ges|Os serviços privados de assistência à saúde sujeitam-se às normas do SUS quanto às condições de funcionamento.|1|Art. 22.
 C|ges|A lei não prevê direito a acompanhante no sistema de saúde.|0|Prevê, para a mulher.
 C|ges|A direção municipal avalia a execução dos contratos que celebra com prestadores privados.|1|Art. 18, X.
+M|ges|C|Uma mulher fará exame com sedação e não indicou acompanhante. Pelo art. 19-J da Lei nº 8.080, a unidade:|indica pessoa, de preferência profissional mulher, e ela pode recusar|realiza o exame sem acompanhante, pois o direito depende de aviso|adia o procedimento até que um familiar compareça ao local|exige autorização por escrito do cônjuge para prosseguir|indica um segurança da instituição, sem direito a recusa|§ 2º do art. 19-J.
+C|com|Em urgência em saúde pública reconhecida pelo Ministério da Saúde, a União pode, por tempo determinado, executar ações e contratar atenção especializada.|1|Art. 16, § 4º.
 `);
 TOPICOS[403].chave+='3';
 
@@ -12201,7 +12489,7 @@ M|fin|G|Uma secretaria lança como despesa de saúde a pavimentação da avenida
 M|fin|F|Para ser considerada ação e serviço público de saúde, a despesa deve, entre outros requisitos:|ser de acesso universal, igualitário e gratuito e constar dos planos de saúde|ser destinada prioritariamente a grupos de baixa renda e constar da lei municipal de assistência social|beneficiar a saúde ainda que indiretamente e ter aprovação do prefeito|ser de acesso contributivo e constar do plano plurianual de obras do ente|ser executada por órgão de qualquer área, sem exigência de plano de saúde|LC 141, art. 2º.
 M|fin|R|Um plano de saúde exclusivo para os servidores municipais, custeado pela prefeitura:|não entra no mínimo, por não atender ao acesso universal|entra no mínimo, por se tratar de assistência à saúde de servidores ativos|entra no mínimo, se os servidores não contribuírem para o custeio do plano|entra pela metade, por beneficiar também os dependentes dos servidores|entra no mínimo, desde que o plano seja contratado por licitação pública|Art. 4º, III.
 M|fin|V|Pela LC nº 141, os Estados devem aplicar, no mínimo, em saúde:|12% da arrecadação de impostos e das transferências indicadas, deduzido o repassado aos Municípios|15% da receita corrente líquida, deduzidas as transferências da União|12% da arrecadação de impostos próprios, sem qualquer dedução dos repasses|15% da arrecadação de impostos e das transferências, deduzidas as dívidas|25% da arrecadação de todos os impostos, incluídos os repasses obrigatórios feitos aos Municípios|Art. 6º.
-M|fin|G|Ao Distrito Federal, quanto ao mínimo, aplica-se:|12% ou 15%, conforme a base de cálculo seja de natureza estadual ou municipal|somente o percentual de 15%, por acumular competências estaduais e municipais|somente o percentual de 12%, por ser equiparado aos Estados para todos os fins|a soma de 12% e 15%, aplicada sobre o total de suas receitas correntes|o percentual de 10% da receita corrente líquida, fixado para a capital federal|LC 141, art. 8º: segue a natureza do imposto.
+M|fin|G|Ao Distrito Federal, quanto ao mínimo, aplica-se:|12% ou 15%, conforme a base de cálculo seja de natureza estadual ou municipal|somente o percentual de 15%, por acumular competências estaduais e municipais|somente o percentual de 12%, por ser equiparado aos Estados para todos os fins|a soma de 12% e 15%, aplicada sobre o total de suas receitas correntes|o percentual de 10% da receita corrente líquida, fixado para a capital federal|LC 141: segue a natureza do imposto (arts. 6º e 7º); o que não se separa paga 12% (art. 8º).
 M|fin|F|Os recursos destinados à saúde, segundo a LC nº 141, devem ser aplicados:|por meio dos respectivos fundos de saúde|diretamente pelo gabinete do prefeito|em qualquer conta do tesouro|por fundações privadas|pelo Legislativo|Art. 14 e art. 2º, parágrafo único.
 M|ab|R|Um paciente é acompanhado por anos pela mesma equipe. Outro retorna do especialista e a equipe integra as condutas. As diretrizes são, respectivamente:|longitudinalidade e coordenação do cuidado|coordenação do cuidado e longitudinalidade|territorialização e ordenação da rede|resolutividade e população adscrita|integralidade e participação social|PNAB.
 M|ab|V|A equipe de Saúde da Família é composta, no mínimo, por:|médico, enfermeiro, auxiliar ou técnico de enfermagem e agente comunitário de saúde|médico, cirurgião-dentista, fisioterapeuta, psicólogo e assistente social, ao menos um de cada|enfermeiro e agente administrativo|médico especialista e nutricionista|agente de endemias e vigilante|PNAB; podem agregar ACE e saúde bucal.
@@ -12281,6 +12569,7 @@ C|ab|A regionalização e a hierarquização constam entre as diretrizes da aten
 C|fin|A queda de arrecadação dispensa a União de cumprir o mínimo.|0|Não dispensa.
 C|dec|A atenção psicossocial figura entre as portas de entrada.|1|Art. 9º.
 C|dec|Os serviços especiais de acesso aberto ficam fora das portas de entrada.|0|São portas de entrada.
+M|dec|F|Pelo Decreto nº 7.508, na redação atual, a RENAME deve ser atualizada:|a cada dois anos|a cada quatro anos, junto à Conferência de Saúde|a cada quadrimestre, em audiência pública|apenas quando houver lei específica do Congresso|a cada cinco anos, com a lei complementar|Art. 26, parágrafo único (Decreto nº 11.161/2022).
 `);
 TOPICOS[405].chave+='3';
 

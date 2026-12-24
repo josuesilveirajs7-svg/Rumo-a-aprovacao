@@ -13,9 +13,7 @@ function numeros(){const hj=Math.floor((Date.now()-new Date().getTimezoneOffset(
 return DISC.map((d,i)=>{const tops=d.ids.map((id,j)=>{const t=TOPICOS[id];const s=pega(t.chave,{}),r=Object.values(s.r||{}),e=Object.values(s.e||{});
 return{id,d:i,nome:d.nomes[j],total:t.questoes.length,feitas:r.length,certas:r.filter(Boolean).length,erros:e.length,hoje:e.filter(x=>x.due<=hj).length}});
 const soma=k=>tops.reduce((a,t)=>a+t[k],0);return{i,nome:d.nome,tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
-let convite=null;
-function mostraInstalar(){const b=$('.instalar');if(!b||!convite)return;b.hidden=false;b.onclick=()=>{convite.prompt();convite=null;b.hidden=true}}
-addEventListener('beforeinstallprompt',e=>{e.preventDefault();convite=e;mostraInstalar()});
+
 if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 const total=(N,k)=>N.reduce((a,d)=>a+d[k],0);
 function tela(qual,titulo,sobre,placarTxt){const aula=qual==='aula';$('#home').hidden=aula;$('#aula').hidden=!aula;
@@ -35,12 +33,12 @@ b.querySelectorAll('[data-h]').forEach(x=>x.onclick=()=>{location.hash=x.dataset
 function verInicio(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),h=pega('hist_v1',{})[chaveDia()]||[0,0],meta=pega('meta_v1',100),sem=naSemana(),ult=pega('ultimo_v1',0),fr=fracos(N,3);
 const hr=new Date().getHours();tela('inicio',(hr<12?'Bom dia':hr<18?'Boa tarde':'Boa noite')+'! Bora estudar?','Rumo à Aprovação',`<span class="pl">🔥 ${sequencia()} dia(s) seguidos</span><span class="pl">${f} de ${total(N,'total')} questões</span>`);
 let prox='';if(ult&&TOPICOS[ult]){const t=N.flatMap(d=>d.tops).find(t=>t.id===ult);if(t)prox=`<h2>Continuar de onde parou</h2>`+linhaTop(t,'▶')}
-$('#home').innerHTML=`<button class="opt instalar" hidden>📲 Instalar no celular</button>${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
+$('#home').innerHTML=`${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
 <div class="card"><div class="lin"><b>Meta da semana</b><span>${sem} de ${meta}</span></div><div class="barra"><i style="width:${Math.min(100,pct(sem,meta))}%;background:var(--ac)"></i></div></div>
 <div class="card">${rosca(c,f-c,total(N,'total'))}</div>${prox}
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
 <h2>🎯 Estude mais isto</h2>${fr.length?fr.map(t=>linhaTop(t,pct(t.certas,t.feitas)+'%')).join(''):'<div class="card mu">Aparece quando um tópico tiver 5 respostas ou mais e menos de 80% de acerto.</div>'}
-${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);mostraInstalar()}
+${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio)}
 function verMaterias(){const N=numeros();tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
 $('#home').innerHTML='<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${COR[d.i]}" data-h="d${d.i}"><span>${ICO[d.i]||'📗'}</span><b>${d.nome}</b><small>${d.tops.length} tópicos · ${d.feitas?pct(d.certas,d.feitas)+'% de acerto':'não começou'}</small><div class="barra"><i style="width:${d.certas/d.total*100}%;background:var(--ok)"></i><i style="width:${(d.feitas-d.certas)/d.total*100}%;background:var(--er)"></i></div></button>`).join('')+'</div>';liga()}
 function verDisc(i){disc=i;const d=numeros()[i];tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);

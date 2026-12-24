@@ -7809,6 +7809,244 @@ Vale para **acumulação ilegal, abandono de cargo e inassiduidade habitual**.
 `);
 
 ;
+/* Direito Constitucional: teoria completa, conferida em 23/12/2026 (texto do Planalto e emendas até a EC 143) */
+LIVRO(601,`
+## Classificação da Constituição de 1988
+| Critério | A CF/88 é | O contrário |
+| Conteúdo | formal | material |
+| Forma | escrita | não escrita |
+| Elaboração | dogmática | histórica |
+| Origem | promulgada | outorgada |
+| Extensão | analítica | sintética |
+| Estabilidade | rígida | flexível ou semirrígida |
+| Finalidade | dirigente | garantia |
+Na classificação ontológica de Loewenstein há a **normativa** (rege a política), a **nominal** (vale juridicamente, mas não consegue reger) e a **semântica** (só legitima quem já está no poder).
+> Norma apenas formalmente constitucional: está no texto sem tratar de matéria essencial.
+## Eficácia das normas (José Afonso da Silva)
+| Tipo | Aplicação | Exemplo |
+| Plena | direta, imediata e integral | dispensa lei para produzir todos os efeitos |
+| Contida | direta e imediata, pode ser restringida | liberdade de profissão |
+| Limitada | depende de regulamentação | greve do servidor |
+A limitada pode ser **institutiva** (organiza órgãos e entes) ou **programática** (fixa fins). Mesmo antes da lei ela **produz efeitos**: revoga o que a contraria e vincula o legislador. Os direitos fundamentais têm aplicação imediata (art. 5º, § 1º).
+## Poder constituinte
+- **originário:** inicial, juridicamente ilimitado e incondicionado;
+- **derivado reformador:** emendas, com limites;
+- **derivado revisor:** art. 3º do ADCT, sessão unicameral, maioria absoluta, feito uma única vez;
+- **decorrente:** Constituições estaduais, com simetria;
+- **difuso:** mutação constitucional, muda o sentido sem mudar o texto.
+Recepção: a lei anterior compatível no **conteúdo** é recebida, podendo mudar de status. Não há repristinação automática nem constitucionalidade superveniente.
+## Interpretação
+Unidade, concordância prática, máxima efetividade e interpretação conforme. O preâmbulo não tem força normativa (ADI 2076). O ADCT tem a mesma hierarquia do corpo e pode ser emendado.
+## Fundamentos, objetivos e princípios internacionais
+### Art. 1º: fundamentos (substantivos)
+Soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, pluralismo político. O poder emana do povo, exercido por representantes ou diretamente. A união de Estados, Municípios e DF é **indissolúvel**.
+### Art. 3º: objetivos (verbos)
+- construir uma sociedade livre, justa e solidária;
+- garantir o desenvolvimento nacional;
+- erradicar a pobreza e a marginalização e reduzir desigualdades;
+- promover o bem de todos, sem preconceitos.
+### Art. 4º: relações internacionais
+Independência nacional; prevalência dos direitos humanos; autodeterminação dos povos; não intervenção; igualdade entre os Estados; defesa da paz; solução pacífica dos conflitos; repúdio ao terrorismo e ao racismo; cooperação entre os povos; concessão de asilo político. Parágrafo único: integração da **América Latina**.
+= Forma de Estado: federação. Forma de governo: república. Sistema: presidencialismo. Regime: democracia.
+## Tratados
+Direitos humanos aprovados em dois turnos, por três quintos, em cada Casa: **emenda**. Sem esse rito: **supralegal**.
+`);
+LIVRO(602,`
+## Liberdades (art. 5º)
+- manifestação do pensamento livre, **vedado o anonimato**;
+- resposta proporcional ao agravo, mais indenização;
+- crença livre; assistência religiosa em internação coletiva;
+- **escusa de consciência:** recusar a obrigação e também a prestação alternativa leva à privação de direitos;
+- atividade intelectual, artística, científica e de comunicação sem censura ou licença;
+- profissão livre, atendidas as qualificações da lei;
+- acesso à informação com sigilo da fonte quando necessário ao trabalho;
+- locomoção livre em tempo de paz.
+### Reunião e associação
+Reunião pacífica, sem armas, em local aberto, sem autorização, desde que não frustre outra já marcada, com prévio aviso (o STF dispensa aviso formal se o poder público já puder saber do ato). Associação: criação livre, vedada a paramilitar; ninguém é obrigado a entrar ou ficar; **suspensão** exige decisão judicial; **dissolução** exige trânsito em julgado. Representar filiados exige autorização expressa.
+## Casa, sigilo e dados
+| Entrar na casa | Quando |
+| Consentimento do morador | a qualquer hora |
+| Flagrante, desastre, socorro | a qualquer hora |
+| Ordem judicial | só durante o dia |
+Casa inclui escritório fechado ao público e quarto de hotel ocupado. Interceptação telefônica: ordem judicial, para investigação criminal ou instrução penal. CPI quebra sigilo bancário, fiscal e de dados, mas não intercepta. A proteção de dados pessoais é direito expresso, e legislar sobre ela é privativo da União.
+## Propriedade
+Função social. Desapropriação: justa e prévia indenização em dinheiro, com exceções constitucionais. Iminente perigo: uso com indenização **posterior**, se houver dano. Pequena propriedade rural familiar não é penhorada por dívida da produção. Culturas ilegais ou trabalho escravo: expropriação **sem indenização** (art. 243).
+## Garantias penais e processuais
+| Crime | Regime |
+| Racismo | inafiançável e imprescritível, reclusão |
+| Ação de grupos armados | inafiançável e imprescritível |
+| Tortura, tráfico, terrorismo, hediondos | inafiançáveis, sem graça ou anistia |
+- penas vedadas: morte (salvo guerra declarada), perpétua, trabalhos forçados, banimento, cruéis;
+- nato não é extraditado; naturalizado, por crime comum anterior ou tráfico;
+- estrangeiro não é extraditado por crime político ou de opinião;
+- prisão: flagrante ou ordem escrita e fundamentada, com comunicação imediata ao juiz e à família;
+- prova ilícita é inadmissível; presunção de inocência até o trânsito em julgado;
+- prisão civil: só o devedor de alimentos (SV 25);
+- algemas são excepcionais (SV 11); falta de advogado no PAD não anula (SV 5).
+> Emendas: a EC 115 incluiu os dados pessoais; a EC 142/2026 trouxe regras sobre organizações criminosas e tutela das vítimas.
+`);
+LIVRO(603,`
+## Escolha do remédio
+| Situação | Ação |
+| liberdade de ir e vir | habeas corpus |
+| informação sobre o próprio impetrante | habeas data |
+| direito líquido e certo, fora de HC e HD | mandado de segurança |
+| falta de norma que inviabiliza direito | mandado de injunção |
+| ato lesivo ao patrimônio público, moralidade, meio ambiente, patrimônio histórico | ação popular |
+## Habeas corpus
+Protege a liberdade de locomoção; pode ser preventivo ou liberatório. Não cabe contra multa isolada (Súmula 693) nem com a pena extinta (695).
+## Habeas data (Lei 9.507/1997)
+Conhecer, retificar ou anotar explicação. Exige prova da recusa ou da demora. Gratuito, na via administrativa e judicial. Sem resposta: 10 dias para acesso, 15 para retificação ou anotação.
+## Mandado de segurança (Lei 12.016/2009)
+- prazo decadencial de **120 dias**;
+- prova pré-constituída, sem dilação;
+- não cabe: contra ato com recurso administrativo com efeito suspensivo, decisão judicial com recurso suspensivo ou transitada em julgado;
+- sem condenação em honorários advocatícios;
+- não substitui ação de cobrança (Súmula 269).
+### Coletivo
+Partido com representação no Congresso; sindicato, entidade de classe e associação (**só a associação** precisa de 1 ano). A sentença alcança os membros do grupo substituído.
+## Mandado de injunção (Lei 13.300/2016)
+Omissão total ou parcial. Reconhecida a mora, fixa-se prazo e, sem norma, as condições do direito. Efeito em regra entre as partes. Coletivo: MP, Defensoria, partido, sindicato, entidade de classe e associação (1 ano). No coletivo, o autor individual só se beneficia se desistir em 30 dias.
+## Ação popular (Lei 4.717/1965)
+Só o **cidadão**, provado com o título de eleitor. Isento de custas salvo má-fé. Prescreve em **5 anos**. Improcedência por falta de prova permite nova ação.
+## Competências que caem
+Contra ato do Presidente: **STF**. Contra ato de Ministro de Estado: **STJ**.
+`);
+LIVRO(604,`
+## Direitos sociais (art. 6º)
+Educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância, assistência aos desamparados. A EC 114/2021 assegurou **renda básica familiar** ao vulnerável.
+## Trabalhadores (art. 7º)
+- salário mínimo em lei, nacionalmente unificado, vedada a vinculação;
+- irredutibilidade, salvo negociação coletiva;
+- 13º, férias com 1/3, hora extra de no mínimo 50%;
+- turnos ininterruptos: 6 horas, salvo negociação;
+- licença-gestante de 120 dias; paternidade nos termos da lei;
+- aviso prévio de no mínimo 30 dias;
+- prescrição: 5 anos, até 2 anos após o fim do contrato;
+- proibido trabalho noturno, perigoso ou insalubre ao menor de 18 e qualquer trabalho ao menor de 16, salvo aprendiz a partir de 14.
+### EC 141/2026: jornada (novidade)
+| Ponto | Regra |
+| Limite diário | 8 horas (mantido) |
+| Limite semanal | 40 horas, por etapas |
+| Desde 16/12/2026 | 42 horas e 2 repousos remunerados |
+| A partir de 16/12/2027 | 40 horas |
+| Repousos | 2, um preferencialmente aos domingos |
+Sem redução de salário. Jornadas de 40 horas ou menos **não** são reduzidas proporcionalmente. Lei complementar pode criar transição para MEI, micro e pequena empresa.
+> Há liminar do STF (ADIs 8041 e 8042), ainda sem referendo do Plenário: manteve o calendário e, sem norma coletiva, admite até 8h24 por dia na fase de 42 horas.
+## Sindicatos e greve (arts. 8º a 11)
+Liberdade sindical com **unicidade** (base mínima de um Município); ninguém é obrigado a filiar-se; aposentado vota e é votado; dirigente tem estabilidade do registro da candidatura até 1 ano após o mandato. Greve: os trabalhadores decidem oportunidade e interesses. Mais de 200 empregados: um representante eleito.
+## Nacionalidade (art. 12)
+| Nato | Naturalizado |
+| nascido no Brasil, salvo pais estrangeiros a serviço do país deles | lusófono: 1 ano de residência e idoneidade |
+| pai ou mãe brasileiros a serviço do Brasil | outros: mais de 15 anos, sem condenação, a pedido |
+| registro em repartição, ou residir e optar após a maioridade | |
+**Privativos de nato:** Presidente e Vice, Presidentes da Câmara e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas, Ministro da Defesa. **Perda** (EC 131): cancelamento judicial da naturalização por fraude ou atentado à democracia, ou pedido expresso, salvo apatridia.
+## Direitos políticos (arts. 14 a 16)
+Voto obrigatório de 18 a 70; facultativo para analfabeto, maior de 70 e de 16 a 18. Estrangeiro e conscrito não se alistam.
+| Idade | Cargo |
+| 35 | Presidente, Vice, Senador |
+| 30 | Governador e Vice |
+| 21 | Deputado, Prefeito e Vice, juiz de paz |
+| 18 | Vereador |
+Reeleição para um período subsequente. Para outro cargo, o chefe do Executivo renuncia 6 meses antes. Parentes até o 2º grau são inelegíveis no território, salvo quem já tem mandato e busca reeleição; o divórcio no curso do mandato não afasta (SV 18). Impugnação do mandato: 15 dias da diplomação, em segredo de justiça. **Cassação é vedada**; há perda ou suspensão. A EC 142/2026 incluiu a prisão provisória, durante o recolhimento. Lei eleitoral não vale para eleição em até 1 ano.
+## Partidos (art. 17)
+Criação livre, caráter nacional, sem dinheiro estrangeiro, prestação de contas, registro no TSE. Coligação só nas majoritárias. Desfiliação sem anuência ou justa causa custa o mandato proporcional. Fundo e propaganda dependem de cláusula de desempenho. Mínimo de 30% do fundo eleitoral para candidatas e 30% para pretos e pardos. A EC 143/2026 passou a tratar de doações a campanhas, nos termos da lei.
+`);
+LIVRO(605,`
+## Federação
+União, Estados, DF e Municípios, autônomos. Criar ou desmembrar **Estado:** plebiscito e lei complementar federal. Criar **Município:** lei estadual, no período fixado por lei complementar federal, após estudos e plebiscito.
+## Repartição de competências
+| Tipo | Natureza | Ponto-chave |
+| Art. 21 | material exclusiva da União | administrar |
+| Art. 22 | legislativa privativa | delegável por lei complementar |
+| Art. 23 | material comum | todos os entes |
+| Art. 24 | legislativa concorrente | União faz normas gerais |
+| Art. 30 | Municípios | interesse local e suplementar |
+Critério geral: **predominância do interesse**. Estados ficam com o que não é vedado.
+### Concorrente
+Sem norma geral federal, o Estado tem competência plena; a lei federal que vier **suspende** (não revoga) a estadual contrária.
+- privativa: civil, penal, processual, trabalho, trânsito, desapropriação, registros públicos, seguridade social, dados pessoais;
+- concorrente: tributário, financeiro, penitenciário, econômico, urbanístico, previdência, saúde, orçamento, procedimentos.
+> EC 142/2026: segurança pública passou a ser comum e concorrente, e a polícia ferroviária federal saiu do art. 144. Criou-se a polícia municipal.
+## Estados, DF e Municípios
+Deputados estaduais: triplo da bancada federal; passando de 36, soma-se o que exceder 12. DF não se divide em Municípios e acumula competências. Município: lei orgânica em 2 turnos, 2/3; 2º turno para prefeito só com mais de 200 mil **eleitores**; prefeito julgado no TJ. É vedado criar tribunal de contas municipal.
+## Intervenção
+União intervém em Estado e DF (e em Município de Território); Estado, nos seus Municípios: dívida fundada sem pagar por 2 anos, contas não prestadas, mínimos de saúde e ensino, representação ao TJ. Decreto vai ao Legislativo em **24 horas**. Judiciário coagido: requisição do STF.
+## Administração pública (art. 37)
+**LIMPE.** Concurso: até 2 anos, prorrogável uma vez; aprovado anterior tem prioridade. Função de confiança: só efetivo. Teto: Ministros do STF; no Município, o Prefeito. Vedadas vinculação e equiparação. Publicidade sem promoção pessoal.
+### Acumulação (com compatibilidade de horários)
+- professor com cargo de qualquer natureza (**EC 138/2025**);
+- dois cargos de profissionais de saúde com profissão regulamentada.
+### Responsabilidade civil (§ 6º)
+Objetiva para o Estado e privadas prestadoras de serviço público; regresso contra o agente com **dolo ou culpa**. A vítima processa o Estado, não o agente (Tema 940).
+### Improbidade (§ 4º)
+Suspensão dos direitos políticos, perda da função, indisponibilidade e ressarcimento.
+## Servidores (arts. 38 a 41)
+Mandato federal, estadual ou distrital: afasta. Prefeito: afasta e opta. Vereador: acumula se couber. Estabilidade: 3 anos e avaliação especial. Estável perde o cargo por sentença, processo ou avaliação periódica. A EC 140/2026 deu aposentadoria diferenciada a ACS e ACE; a EC 143/2026 exige divulgação individualizada dos valores pagos a agentes públicos.
+= Concurso 2+2. Estável 3 anos. Deputado estadual = triplo até 36.
+`);
+LIVRO(606,`
+## Congresso
+| | Câmara | Senado |
+| Representa | povo | Estados e DF |
+| Sistema | proporcional | majoritário |
+| Número | 8 a 70 por unidade; Território 4 | 3 por unidade, 2 suplentes |
+| Mandato | 4 anos | 8 anos (renova 1/3 e 2/3) |
+Deliberação comum: maioria dos votos, presente a maioria absoluta.
+### Competências
+Congresso (art. 49, decreto legislativo, sem sanção): tratados com encargo gravoso, guerra e paz, sustar ato que exorbite, julgar contas do Presidente, autorizar referendo e convocar plebiscito. Câmara: autorizar processo contra o Presidente por **2/3**. Senado: julgar crime de responsabilidade, aprovar autoridades, limites de dívida.
+## Parlamentares e CPI
+Invioláveis por opiniões, palavras e votos; preso só em flagrante de crime inafiançável; foro no STF. A Casa pode sustar ação por crime posterior à diplomação. Perde o mandato por proibições, decoro, faltar a 1/3 das sessões, direitos políticos, condenação ou decisão eleitoral. Ministro ou Secretário de Estado **não** perde. **CPI:** 1/3, fato determinado, prazo certo; conclusões ao MP.
+## Processo legislativo
+### Emenda (art. 60)
+Iniciativa: 1/3 da Câmara ou do Senado, Presidente, mais da metade das Assembleias. Dois turnos, **3/5**, sem sanção, promulgada pelas Mesas. Não se emenda em intervenção, defesa ou sítio. Rejeitada, não volta na mesma sessão legislativa. **Pétreas:** forma federativa; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais.
+### Leis
+Complementar: maioria absoluta. Ordinária: simples. Iniciativa popular: 1% do eleitorado, 5 Estados, 0,3% em cada. Veto: 15 dias úteis (silêncio é sanção); derrubada por maioria absoluta em sessão conjunta. Veto parcial: texto integral de artigo, parágrafo, inciso ou alínea.
+### Medida provisória
+Relevância e urgência; **60 + 60** dias; tranca a pauta após 45; não trata de direito penal, processual, nacionalidade, orçamento, entre outros; não se reedita na mesma sessão.
+## Fiscalização
+TCU (9 ministros) **aprecia** as contas do Presidente e **julga** as dos administradores. A EC 139/2026 tornou os tribunais de contas permanentes.
+## Executivo
+Maioria absoluta dos válidos; mandato de 4 anos desde 5 de janeiro. Sucessão: Câmara, Senado, STF. Dupla vaga: primeiros 2 anos, direta em **90 dias**; últimos 2, indireta em **30**. Ausência por mais de 15 dias exige licença. Processo: suspenso por até 180 dias; no crime comum não é preso antes da sentença; não responde por atos estranhos à função. Condenação no Senado: 2/3, perda do cargo e 8 anos inabilitado.
+## Judiciário
+| Órgão | Composição |
+| STF | 11, de 35 a 70 anos |
+| STJ | mínimo 33 |
+| CNJ | 15, mandato de 2 anos |
+| TST | 27 |
+| TRFs | mínimo 7 |
+Vitaliciedade em 2 anos no primeiro grau, inamovibilidade, irredutibilidade. Quarentena de 3 anos. Ingresso com 3 anos de atividade jurídica. Quinto: MP e advogados. Reserva de plenário (art. 97). Súmula vinculante: 2/3 do STF; não prende o legislador. Precatórios em ordem cronológica, alimentares com preferência.
+`);
+LIVRO(607,`
+## Base
+A rigidez dá supremacia formal, que permite o controle. Vício **formal** (processo ou competência) ou **material** (conteúdo).
+## Momento
+Preventivo: comissões, veto jurídico, mandado de segurança de parlamentar. Repressivo: Judiciário; Congresso ao sustar lei delegada ou rejeitar MP.
+## Difuso × concentrado
+| | Difuso | Concentrado |
+| Quem | qualquer juiz | STF (ou TJ, na Constituição estadual) |
+| Objeto | questão incidental | pedido principal |
+| Efeito | em regra entre as partes | contra todos e vinculante |
+Em tribunal, o órgão fracionário remete ao plenário ou órgão especial (art. 97, SV 10), salvo se já houver pronunciamento. O STF passou a dar eficácia geral às decisões do Plenário, com o Senado dando publicidade (art. 52, X).
+## Ações
+| Ação | Objeto |
+| ADI | lei federal ou estadual, pós-1988 |
+| ADC | só lei **federal**, com controvérsia relevante |
+| ADO | omissão; órgão administrativo tem 30 dias |
+| ADPF | subsidiária: lei municipal e direito pré-constitucional |
+### Legitimados (art. 103)
+Presidente; Mesas do Senado, da Câmara e de Assembleia ou Câmara Legislativa; Governador; PGR; Conselho Federal da OAB; partido com representação; confederação sindical ou entidade de classe nacional. **Pertinência temática:** Governador, Mesa estadual, confederação e entidade.
+### Regras
+Sem desistência, sem prazo; PGR é ouvido; AGU defende a norma. Decisão irrecorrível, salvo embargos. Efeito em regra **ex tunc**, com modulação por 2/3. Cautelar em regra para o futuro, restaurando a lei anterior. Norma originária não se impugna.
+## Funções essenciais
+**MP:** unidade, indivisibilidade, independência funcional; vitaliciedade em 2 anos; PGR por 2 anos, com reconduções; PGJ por lista tríplice; ação penal pública privativa (ação civil pública não é exclusiva). CNMP: 14.
+**AGU:** representa a União; AGU de livre nomeação, mais de 35 anos; dívida ativa tributária é da PGFN.
+**Procuradores dos Estados:** concurso, estabilidade em 3 anos.
+**Defensoria:** necessitados, autonomia, vedada a advocacia fora do cargo.
+**Advocacia:** indispensável; inviolável nos limites da lei.
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -12023,7 +12261,7 @@ M|seg|G|Lei penal mais grave é editada durante a prática de um crime permanent
 M|seg|F|Sobre o princípio do juiz natural e a vedação de tribunal de exceção, é correto afirmar que a Constituição:|proíbe juízo criado depois do fato para julgar caso determinado|proíbe qualquer justiça especializada, como a militar e a eleitoral|veda o foro por prerrogativa de função, por criar privilégio pessoal|permite tribunal de exceção em estado de sítio aprovado pelo Congresso|admite o juízo criado após o fato quando houver clamor público|Art. 5º, XXXVII e LIII.
 M|seg|V|Os direitos ao contraditório e à ampla defesa, com os meios e recursos a ela inerentes, são assegurados:|aos litigantes, em processo judicial ou administrativo, e aos acusados em geral|apenas aos acusados em processo penal, desde o oferecimento da denúncia|aos litigantes em processo judicial, excluídos os processos administrativos|aos investigados em inquérito policial, com contraditório pleno obrigatório|apenas aos servidores públicos submetidos a processo disciplinar|Art. 5º, LV; no inquérito não há contraditório pleno.
 M|seg|G|Segundo a Súmula Vinculante 14, o defensor, no interesse do representado, tem direito de acesso:|às provas já documentadas no procedimento investigatório|a todas as diligências, inclusive as que ainda estejam em curso|somente aos autos após o oferecimento da denúncia pelo MP|apenas às provas que a autoridade policial entender pertinentes|ao inquérito, desde que o investigado esteja preso preventivamente|Diligências em andamento podem ficar sob sigilo.
-M|seg|F|A Constituição determina que o contribuinte dos direitos penitenciários receba a pena em estabelecimentos distintos, de acordo com:|a natureza do delito, a idade e o sexo do apenado|a escolaridade, a profissão anterior e a renda familiar|a nacionalidade, a religião professada e o estado civil|o tempo de pena restante e o comportamento carcerário|a vontade do condenado, ouvida a família no processo de execução|Art. 5º, XLVIII.
+M|seg|F|A Constituição determina que o condenado cumpra a pena em estabelecimentos distintos, de acordo com:|a natureza do delito, a idade e o sexo do apenado|a escolaridade, a profissão anterior e a renda familiar|a nacionalidade, a religião professada e o estado civil|o tempo de pena restante e o comportamento carcerário|a vontade do condenado, ouvida a família no processo de execução|Art. 5º, XLVIII.
 M|pro|G|Um cientista cria invento industrial. Quanto à proteção, a Constituição assegura aos autores:|privilégio temporário para a utilização do invento|propriedade perpétua, transmissível aos sucessores sem limite de tempo|direito exclusivo enquanto viver o inventor, extinto com sua morte|apenas uma remuneração única, passando o invento ao domínio público|proteção somente se o invento for registrado em tratado internacional|Art. 5º, XXIX; difere do direito autoral.
 M|pro|F|A imagem e a honra de pessoa jurídica, segundo a jurisprudência sumulada:|admitem reparação, pois ela pode sofrer dano moral|não admitem reparação, por serem atributos exclusivamente humanos|admitem reparação apenas quando houver prejuízo material comprovado|são protegidas somente quando a pessoa jurídica for de direito público|dependem de condenação criminal prévia do autor da ofensa|Súmula 227 do STJ.
 M|pro|G|Analise:<br>I. O sigilo de correspondência de preso é absoluto, sem qualquer exceção.<br>II. A casa pode ser invadida a qualquer hora para prestar socorro.<br>III. A quebra do sigilo de dados telefônicos exige os mesmos requisitos da interceptação.<br>Está correto o que se afirma em:|II, apenas|I e II, apenas|I e III, apenas|II e III, apenas|I, II e III|Registros de chamadas não são interceptação; a correspondência do preso pode ser aberta em casos justificados.
@@ -12457,7 +12695,7 @@ M|exe|F|Caso nenhum candidato à Presidência alcance maioria absoluta no primei
 M|exe|V|Se, decorridos dez dias da data fixada para a posse, o Presidente ou o Vice, salvo força maior, não tiver assumido, o cargo será:|declarado vago|preenchido pelo Presidente do Senado até o fim do mandato|mantido à disposição por mais sessenta dias improrrogáveis|objeto de nova eleição convocada pelo Supremo Tribunal|assumido pelo segundo colocado no pleito presidencial|Art. 78, parágrafo único.
 M|exe|G|Compete privativamente ao Presidente, e pode ser delegado a Ministro de Estado, ao PGR ou ao AGU:|conceder indulto e comutar penas|sancionar, promulgar e fazer publicar as leis|vetar projetos de lei, total ou parcialmente|decretar o estado de defesa e o estado de sítio|nomear os Ministros do Supremo Tribunal Federal|Art. 84, parágrafo único: VI, XII e XXV, primeira parte.
 M|exe|F|Autorizado o processo por crime de responsabilidade, a condenação do Presidente pelo Senado exige:|dois terços dos votos, com perda do cargo e inabilitação por oito anos|maioria absoluta, com perda do cargo e suspensão dos direitos por cinco anos|três quintos, com perda do cargo, sem qualquer outra consequência jurídica|dois terços, com pena de prisão fixada pelo Presidente do STF na sessão|maioria simples, com inelegibilidade de oito anos declarada pelo TSE|Art. 52, parágrafo único.
-M|jud|G|Para ingresso em órgão especial de tribunal com mais de vinte e cinco julgadores, pode-se constituí-lo com:|o mínimo de onze e o máximo de vinte e cinco membros|o mínimo de sete e o máximo de quinze membros|exatamente onze membros, todos por antiguidade|o mínimo de quinze e o máximo de trinta membros|um terço dos desembargadores, sem número máximo|Art. 93, XI: metade por antiguidade e metade por eleição.
+M|jud|G|Nos tribunais com número superior a vinte e cinco julgadores, pode ser constituído órgão especial com:|o mínimo de onze e o máximo de vinte e cinco membros|o mínimo de sete e o máximo de quinze membros|exatamente onze membros, todos por antiguidade|o mínimo de quinze e o máximo de trinta membros|um terço dos desembargadores, sem número máximo|Art. 93, XI: metade por antiguidade e metade por eleição.
 M|jud|F|Os Ministros do STF são escolhidos entre cidadãos com:|mais de trinta e cinco e menos de setenta anos, notável saber e reputação ilibada|mais de trinta e menos de sessenta e cinco anos, bacharéis em Direito com dez anos|mais de trinta e cinco e menos de sessenta e cinco anos, juízes de carreira|mais de quarenta e menos de setenta e cinco anos, indicados pela própria Corte|qualquer idade, desde que brasileiros natos ou naturalizados há dez anos|Art. 101; nomeados após aprovação por maioria absoluta do Senado.
 M|jud|V|Os Ministros do STJ são nomeados pelo Presidente, após aprovação do Senado, sendo o número mínimo de:|trinta e três|onze Ministros|vinte e sete Ministros|quinze Ministros|quarenta e cinco|Art. 104.
 M|jud|G|A edição de súmula vinculante pelo STF exige:|decisão de dois terços, após reiteradas decisões sobre matéria constitucional|decisão da maioria absoluta, a partir de um único julgamento de repercussão|decisão de três quintos, mediante aprovação posterior pelo Senado Federal|unanimidade dos Ministros em sessão administrativa convocada pelo Presidente|maioria simples da Turma que julgou o recurso paradigma sobre o tema|Art. 103-A: oito Ministros.

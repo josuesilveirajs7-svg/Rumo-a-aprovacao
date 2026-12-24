@@ -9057,253 +9057,6 @@ LIVRO(406,`
 `);
 
 ;
-(function(){
-function AP(n,texto){const a=TOPICOS[n].teoria;LIVRO(n,texto);TOPICOS[n].teoria=a+TOPICOS[n].teoria;}
-AP(107,`
-## Roteiro para qualquer problema de verdade e mentira
-- Anote cada fala e quem a disse.
-- Procure um **par contraditório** (uma fala afirma exatamente o que a outra nega). Nesse par há uma verdadeira e uma falsa.
-- Se o enunciado disser que **só uma** fala é verdadeira, ela está dentro do par. Logo, todas as falas de fora do par são **falsas**.
-- Sem par contraditório, teste as hipóteses uma a uma e, em cada uma, **conte** quantas falas ficam verdadeiras.
-- Só aceite a hipótese que respeita a contagem do enunciado.
-
-## Exemplo resolvido
-Um único culpado entre Ana, Beto e Caio, e só uma fala é verdadeira. Ana: "foi Beto". Beto: "não fui eu". Caio: "não fui eu".
-
-- Ana e Beto se contradizem, então a verdade está entre os dois.
-- A fala de Caio é, portanto, falsa: **foi Caio**.
-- Conferindo: Ana mente, Beto diz a verdade, Caio mente.
-
-> Terminou? Volte ao enunciado e confira todas as condições com a resposta montada. Quando a pergunta é o que é **necessariamente** verdadeiro, não basta achar um cenário que funciona: veja se existe outro.
-`);
-AP(108,`
-## Método em cinco passos
-- Liste as **categorias** (pessoas, profissões, cidades) e os itens de cada uma.
-- Separe as **restrições**: o que é afirmado e o que é negado.
-- Marque primeiro as informações **diretas**.
-- Em relação de um para um, cada "sim" elimina o resto da linha e da coluna. Cruze as informações até fechar.
-- Se travar, faça uma hipótese, siga até o fim e verifique se é a **única** possível.
-
-## Pistas de ordem
-| Frase | Como anotar |
-| A chegou antes de B | A antes de B, podendo haver gente entre eles |
-| A chegou imediatamente antes de B | bloco AB, sem ninguém no meio |
-| A e B estão juntos | bloco que pode ser AB ou BA |
-| C não é o primeiro | risque a posição 1 para C |
-
-> A regra "uma marca por linha e coluna" só vale quando o enunciado garante correspondência de um para um. Se duas pessoas podem ter a mesma profissão, não elimine a coluna.
-`);
-AP(109,`
-## Ordem de ataque quando o padrão não aparece
-- Diferença entre termos vizinhos (soma constante).
-- Quociente entre termos vizinhos (multiplicação constante).
-- Diferença das diferenças.
-- Duas sequências **intercaladas**: separe posições ímpares e pares.
-- Padrões conhecidos: quadrados, cubos, primos, triangulares e Fibonacci.
-
-## Sequências intercaladas
-Em 2, 30, 4, 27, 6, 24, as posições ímpares são 2, 4, 6 (soma 2) e as pares são 30, 27, 24 (subtrai 3). Os próximos termos são **8** e **21**.
-
-## Ciclos e restos
-Em uma sequência que repete um bloco de tamanho k, divida a posição pedida por k. O **resto** indica o lugar dentro do bloco, e resto **zero** indica o **último** elemento do bloco.
-
-= No bloco A, B, C, D, E, a posição 123 deixa resto 3 na divisão por 5: é a letra C. A posição 125 deixa resto 0: é a letra E.
-
-## Calendário
-A semana é um ciclo de 7. Conte os dias decorridos e use o resto da divisão por 7: se hoje é segunda, daqui a 100 dias (resto 2) será **quarta**.
-`);
-AP(110,`
-## Leis da álgebra dos conjuntos
-| Lei | Forma |
-| comutativa | A∪B = B∪A e A∩B = B∩A |
-| associativa | (A∪B)∪C = A∪(B∪C) |
-| distributiva | A∩(B∪C) = (A∩B)∪(A∩C) |
-| identidade | A∪∅ = A e A∩U = A |
-| complemento | A∪Aᶜ = U e A∩Aᶜ = ∅ |
-| idempotência | A∪A = A e A∩A = A |
-| involução | o complementar do complementar de A é A |
-| De Morgan com diferença | C−(A∪B) = (C−A)∩(C−B) |
-
-## Conjuntos numéricos
-= ℕ está contido em ℤ, que está contido em ℚ, que está contido em ℝ, que está contido em ℂ.
-
-- ℤ acrescenta os negativos; ℚ são as frações de inteiros com denominador não nulo (inclui decimais exatos e dízimas periódicas).
-- Os **irracionais** (como √2 e π) são reais que não são racionais.
-
-> O vazio se escreve ∅ ou { }. Já {∅} **não** é vazio: é um conjunto com um elemento.
-`);
-AP(204,`
-## Testando a proporcionalidade
-| Tipo | O que fica constante | Exemplo |
-| direta | o quociente x/y | 3 kg custam 12, 5 kg custam 20: quociente constante |
-| inversa | o produto x·y | 4 operários em 6 dias ou 8 operários em 3 dias: produto 24 |
-
-> Crescer junto não basta para ser direta. Em y = x + 2 as duas crescem, mas o quociente muda: não há proporcionalidade.
-
-## Escala
-Escala é a razão entre a medida do **desenho** e a medida **real**, na mesma unidade. Na redução o primeiro número é o menor (1:50 000); na ampliação é o maior (10:1).
-
-= Em 1:50 000, cada 1 cm do mapa vale 50 000 cm, ou seja, 500 m. Então 8 cm representam 4 km.
-
-## Escala em áreas e volumes
-Na escala linear 1:k, a área fica na razão 1:k² e o volume na razão 1:k³. Uma planta 1:100 com um cômodo de 12 cm² representa 12 × 10 000 cm², isto é, **12 m²**.
-`);
-AP(209,`
-## Domínio, contradomínio e imagem
-- **Domínio**: valores que x pode assumir.
-- **Contradomínio**: conjunto onde as respostas estão.
-- **Imagem**: as respostas realmente atingidas.
-
-Restrições que mais caem: denominador diferente de zero e radicando de raiz quadrada maior ou igual a zero.
-
-## O que o Δ informa
-| Δ = b² − 4ac | Raízes reais | Gráfico |
-| maior que zero | duas distintas | corta o eixo x em dois pontos |
-| igual a zero | duas iguais | encosta no eixo x |
-| menor que zero | nenhuma | não toca o eixo x |
-
-## Soma, produto e forma fatorada
-= Soma das raízes: −b/a. Produto: c/a. Forma fatorada: f(x) = a(x − x₁)(x − x₂).
-
-Exemplo: raízes 2 e 5 e f(0) = 20. Então f(x) = a(x − 2)(x − 5), e f(0) = 10a = 20, logo a = 2. O x do vértice é a média das raízes, 3,5, e f(3,5) = −4,5.
-
-> Não esqueça o **a** na forma fatorada: há infinitas parábolas com as mesmas raízes.
-`);
-AP(210,`
-## Classificação da PG
-| Caso | Comportamento |
-| crescente | a1 positivo e q maior que 1, ou a1 negativo e q entre 0 e 1 |
-| decrescente | a1 positivo e q entre 0 e 1, ou a1 negativo e q maior que 1 |
-| constante | q = 1 |
-| alternante | q negativo: os sinais se alternam |
-
-## Propriedades que encurtam a conta
-- Na PA, cada termo interno é a **média aritmética** dos vizinhos, e termos equidistantes dos extremos têm a mesma **soma**.
-- Na PG, o quadrado de cada termo interno é o produto dos vizinhos, e termos equidistantes dos extremos têm o mesmo **produto**.
-
-## Soma infinita
-= Se o módulo de q for menor que 1: S = a1/(1 − q).
-
-Uma bola cai de 9 m e sobe sempre 2/3 da altura anterior. Descidas: 9/(1 − 2/3) = 27 m. Subidas: 6/(1 − 2/3) = 18 m. Percurso total: **45 m**.
-
-## Ponte com juros
-- Juros **simples**: os montantes formam uma PA.
-- Juros **compostos**: os montantes formam uma PG.
-`);
-AP(211,`
-## Unidades de área rural
-| Unidade | Em m² | Em hectares |
-| hectare | 10 000 | 1 |
-| alqueire paulista | 24 200 | 2,42 |
-| alqueire mineiro ou goiano | 48 400 | 4,84 |
-
-> "Alqueire" sozinho não define medida: varia conforme a região. Há ainda outros tipos, e a prova deve informar qual usar.
-
-## Potências nas conversões
-| Grandeza | Cada degrau vale |
-| comprimento | 10 |
-| área | 100 |
-| volume | 1 000 |
-
-= 1 m³ = 1 000 L, 1 dm³ = 1 L e 1 cm³ = 1 mL.
-
-## Tempo não é decimal
-2,4 h não são 2 h 40 min. A parte decimal se multiplica por 60: 0,4 × 60 = 24, logo **2 h 24 min**.
-`);
-AP(213,`
-## Sólidos de Platão
-| Sólido | Faces | Arestas | Vértices |
-| tetraedro | 4 | 6 | 4 |
-| cubo (hexaedro) | 6 | 12 | 8 |
-| octaedro | 8 | 12 | 6 |
-| dodecaedro | 12 | 30 | 20 |
-| icosaedro | 20 | 30 | 12 |
-
-Todos obedecem a Euler: V − A + F = 2.
-
-## Tetraedro e octaedro regulares de aresta a
-| Sólido | Área total | Volume |
-| tetraedro | a²√3 | a³√2/12 |
-| octaedro | 2a²√3 | a³√2/3 |
-
-## Tronco de pirâmide
-= V = (h/3)·(AB + Ab + √(AB·Ab)), com AB e Ab as áreas das bases e h a altura do tronco.
-
-Bases quadradas de lados 6 e 3 e altura 4: V = (4/3)(36 + 9 + 18) = **84**.
-
-## Tronco de cone
-| Item | Fórmula |
-| geratriz | g² = h² + (R − r)² |
-| área lateral | π·g·(R + r) |
-| área total | área lateral + πR² + πr² |
-
-## Volume do tronco por semelhança
-Calcule o sólido inteiro e subtraia o pequeno retirado. Se o corte paralelo à base reduz as medidas por k, o sólido pequeno tem volume k³ vezes o inteiro. Cortando um cone na metade da altura, o cone pequeno tem 1/8 do volume e o tronco tem **7/8**.
-`);
-AP(214,`
-## Posição das medidas conforme a assimetria
-| Distribuição | Relação usual |
-| simétrica | média, mediana e moda próximas |
-| cauda à direita | média maior que a mediana |
-| cauda à esquerda | média menor que a mediana |
-
-A média é puxada pelos valores extremos; a mediana resiste a eles.
-
-## Outras médias
-- **Geométrica**: raiz enésima do produto; serve para taxas de crescimento acumuladas.
-- **Harmônica**: inverso da média dos inversos; aparece em velocidades em trechos de **mesma distância**.
-
-= Ida a 60 km/h e volta a 40 km/h no mesmo trajeto: média harmônica 48 km/h, e não 50.
-
-## Comparando dispersões
-Coeficiente de variação: CV = (desvio-padrão ÷ média) × 100%. Série com média 50 e desvio 5 tem CV de 10%; série com média 200 e desvio 10 tem CV de 5%. A segunda é **mais homogênea**, apesar do desvio maior.
-
-> Na variância de uma **amostra** o divisor é n − 1; na da população é n.
-`);
-AP(215,`
-## Quadro dos agrupamentos
-| Situação | A ordem importa? | Fórmula |
-| arranjo simples | sim | n!/(n − p)! |
-| arranjo com repetição | sim | n elevado a p |
-| combinação simples | não | n!/[p!(n − p)!] |
-| combinação com repetição | não | C(n + p − 1, p) |
-| permutação circular | posições relativas | (n − 1)! |
-
-## Combinação com repetição
-Sorveteria com 5 sabores, copo com 3 bolas, podendo repetir: C(7, 3) = **35**.
-
-O mesmo cálculo conta as soluções inteiras não negativas de x + y + z = 10, ou seja, distribuir 10 objetos iguais entre 3 pessoas: C(12, 2) = **66**. Se cada uma precisa receber ao menos 1, entregue 1 a cada e distribua os 7 restantes: C(9, 2) = **36**.
-
-## Números binomiais
-- **Complementares**: C(n, p) = C(n, n − p).
-- **Stifel**: C(n, p) = C(n − 1, p − 1) + C(n − 1, p).
-- **Teorema das linhas**: a soma da linha n do triângulo de Pascal é 2ⁿ.
-
-= Grupos com pelo menos 3 pessoas tiradas de 10: 2¹⁰ − C(10,0) − C(10,1) − C(10,2) = 1024 − 56 = **968**.
-`);
-AP(603,`
-## Ação popular pela Lei 4.717/1965
-| Ponto | Regra |
-| autor | **cidadão**, provado pelo título de eleitor ou documento correspondente |
-| quem não pode | pessoa jurídica (Súmula 365 do STF) e sindicato |
-| litisconsórcio | qualquer cidadão pode entrar como litisconsorte ou assistente |
-| contestação | 20 dias, prorrogáveis por mais 20 |
-| liminar | cabe suspensão do ato lesivo |
-| desistência ou abandono | outro cidadão ou o Ministério Público pode prosseguir em até 90 dias |
-| prescrição | 5 anos |
-
-## O que a Constituição protege (art. 5º, LXXIII)
-Patrimônio público ou de entidade de que o Estado participe, **moralidade administrativa**, **meio ambiente** e patrimônio histórico e cultural.
-
-> O autor fica isento de custas e de sucumbência, **salvo comprovada má-fé**.
-`);
-})();
-
-// segunda opção de vídeo
-(function(){const V={"109": ["50 questões de sequências lógicas", "NfwKHoVsOzI"], "110": ["Problemas com 2 ou 3 conjuntos (questões de concurso)", "cFc1IMnfO8c"], "203": ["Potenciação, radiciação e racionalização", "L0va0IZ7G8U"], "211": ["Sistemas de medidas para concurso", "td1dXuX0xTA"], "302": ["Windows 10 e 11: pastas, arquivos e atalhos", "2x4zW3GOfL0"], "305": ["Animações no PowerPoint para concursos", "LOumR13WaoE"], "309": ["Criptografia, assinatura e certificado digital", "Pi-FQJ0NzfI"], "401": ["Saúde na Constituição, arts. 196 a 200 (Natale Souza)", "lZQt3vTUqUY"], "405": ["Decreto 7.508 (Natale Souza)", "pRV6Nh-Oq7U"], "406": ["Vigilância em saúde em questões (Natale Souza)", "9rGGz88DS5A"], "503": ["História de Fortaleza (concurso da Guarda)", "BVDsp7CdKfg"], "504": ["Lei Orgânica de Fortaleza (concurso da Guarda)", "u-iIDsZhrnA"], "602": ["Art. 5º com questões da FGV", "TuXnl2vUenQ"], "603": ["Remédios constitucionais", "1bCiGt5B5XI"], "604": ["Direitos sociais, arts. 6º a 11", "LlEKrSk0LFw"], "606": ["Poder Legislativo", "CJqdLf6cGdA"], "607": ["Controle de constitucionalidade, parte 1", "22Q4VCTiJ44"], "702": ["Administração indireta", "gYgL1d5yaes"], "803": ["Vantagens e indenizações, arts. 49 a 57 (Tanaka)", "JYEtkF2zZaA"], "804": ["Licenças e afastamentos, arts. 81 a 96, com questões", "os0UuosGqGg"], "805": ["Penalidades, arts. 127 a 142", "zEXn7mJK1OI"], "806": ["Processo administrativo disciplinar, parte 1", "I3SrAG_1_jY"], "904": ["Lei de Acesso à Informação (aula completa)", "kdj7QA1z5ms"], "1001": ["Seguridade social: conceitos e princípios (INSS)", "UCaY-IJXoSI"], "1002": ["Segurados e dependentes do RGPS", "p4PBXquHQBM"], "1003": ["Qualidade de segurado e período de graça", "vRJJ46XZ9LM"], "1004": ["Salário de contribuição (INSS)", "gJ1Kw6bMwJQ"], "1005": ["Auxílio por incapacidade temporária (Adriana Menezes)", "T6zknLOJvxs"], "1204": ["Fisioterapia domiciliar para concursos", "rIg1qRZyT5o"]};
-for(const n in V){const t=TOPICOS[n];t.videos=(t.videos||[]).concat([V[n]]);}})();
-
-;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -20135,3 +19888,250 @@ const dados=r=>{const k=R(r,4,11),cond=P(r,[['os dois resultados são diferentes
 const indep=r=>{const d=()=>P(r,[[1,2],[2,3],[3,4],[2,5],[3,5],[4,5],[5,6],[1,3],[1,4]]),[a,b]=d(),[c,e]=d(),[f,h]=d(),den=b*e*h,q=P(r,[0,1]),um=a*(e-c)*(h-f)+(b-a)*c*(h-f)+(b-a)*(e-c)*f,dois=a*c*(h-f)+a*(e-c)*f+(b-a)*c*f,num=q?dois:um;return T('comp',`Três técnicos tentam, de forma independente, localizar um defeito. As probabilidades de sucesso de cada um são ${a}/${b}, ${c}/${e} e ${f}/${h}.`,`A probabilidade de exatamente ${q?'dois':'um'} deles ter sucesso é`,Fr(num,den),[Fr(q?um:dois,den),Fr(a*c*f,den),Fr(den-(b-a)*(e-c)*(h-f),den),Fr((b-a)*(e-c)*(h-f),den),Fr(num+1,den)],String,`Some os três casos possíveis.`)};
 monta(216,91216,[bayes,menos,urna,dados,indep]);
 })();
+
+;
+(function(){
+function AP(n,texto){const a=TOPICOS[n].teoria;LIVRO(n,texto);TOPICOS[n].teoria=a+TOPICOS[n].teoria;}
+AP(107,`
+## Roteiro para qualquer problema de verdade e mentira
+- Anote cada fala e quem a disse.
+- Procure um **par contraditório** (uma fala afirma exatamente o que a outra nega). Nesse par há uma verdadeira e uma falsa.
+- Se o enunciado disser que **só uma** fala é verdadeira, ela está dentro do par. Logo, todas as falas de fora do par são **falsas**.
+- Sem par contraditório, teste as hipóteses uma a uma e, em cada uma, **conte** quantas falas ficam verdadeiras.
+- Só aceite a hipótese que respeita a contagem do enunciado.
+
+## Exemplo resolvido
+Um único culpado entre Ana, Beto e Caio, e só uma fala é verdadeira. Ana: "foi Beto". Beto: "não fui eu". Caio: "não fui eu".
+
+- Ana e Beto se contradizem, então a verdade está entre os dois.
+- A fala de Caio é, portanto, falsa: **foi Caio**.
+- Conferindo: Ana mente, Beto diz a verdade, Caio mente.
+
+> Terminou? Volte ao enunciado e confira todas as condições com a resposta montada. Quando a pergunta é o que é **necessariamente** verdadeiro, não basta achar um cenário que funciona: veja se existe outro.
+`);
+AP(108,`
+## Método em cinco passos
+- Liste as **categorias** (pessoas, profissões, cidades) e os itens de cada uma.
+- Separe as **restrições**: o que é afirmado e o que é negado.
+- Marque primeiro as informações **diretas**.
+- Em relação de um para um, cada "sim" elimina o resto da linha e da coluna. Cruze as informações até fechar.
+- Se travar, faça uma hipótese, siga até o fim e verifique se é a **única** possível.
+
+## Pistas de ordem
+| Frase | Como anotar |
+| A chegou antes de B | A antes de B, podendo haver gente entre eles |
+| A chegou imediatamente antes de B | bloco AB, sem ninguém no meio |
+| A e B estão juntos | bloco que pode ser AB ou BA |
+| C não é o primeiro | risque a posição 1 para C |
+
+> A regra "uma marca por linha e coluna" só vale quando o enunciado garante correspondência de um para um. Se duas pessoas podem ter a mesma profissão, não elimine a coluna.
+`);
+AP(109,`
+## Ordem de ataque quando o padrão não aparece
+- Diferença entre termos vizinhos (soma constante).
+- Quociente entre termos vizinhos (multiplicação constante).
+- Diferença das diferenças.
+- Duas sequências **intercaladas**: separe posições ímpares e pares.
+- Padrões conhecidos: quadrados, cubos, primos, triangulares e Fibonacci.
+
+## Sequências intercaladas
+Em 2, 30, 4, 27, 6, 24, as posições ímpares são 2, 4, 6 (soma 2) e as pares são 30, 27, 24 (subtrai 3). Os próximos termos são **8** e **21**.
+
+## Ciclos e restos
+Em uma sequência que repete um bloco de tamanho k, divida a posição pedida por k. O **resto** indica o lugar dentro do bloco, e resto **zero** indica o **último** elemento do bloco.
+
+= No bloco A, B, C, D, E, a posição 123 deixa resto 3 na divisão por 5: é a letra C. A posição 125 deixa resto 0: é a letra E.
+
+## Calendário
+A semana é um ciclo de 7. Conte os dias decorridos e use o resto da divisão por 7: se hoje é segunda, daqui a 100 dias (resto 2) será **quarta**.
+`);
+AP(110,`
+## Leis da álgebra dos conjuntos
+| Lei | Forma |
+| comutativa | A∪B = B∪A e A∩B = B∩A |
+| associativa | (A∪B)∪C = A∪(B∪C) |
+| distributiva | A∩(B∪C) = (A∩B)∪(A∩C) |
+| identidade | A∪∅ = A e A∩U = A |
+| complemento | A∪Aᶜ = U e A∩Aᶜ = ∅ |
+| idempotência | A∪A = A e A∩A = A |
+| involução | o complementar do complementar de A é A |
+| De Morgan com diferença | C−(A∪B) = (C−A)∩(C−B) |
+
+## Conjuntos numéricos
+= ℕ está contido em ℤ, que está contido em ℚ, que está contido em ℝ, que está contido em ℂ.
+
+- ℤ acrescenta os negativos; ℚ são as frações de inteiros com denominador não nulo (inclui decimais exatos e dízimas periódicas).
+- Os **irracionais** (como √2 e π) são reais que não são racionais.
+
+> O vazio se escreve ∅ ou { }. Já {∅} **não** é vazio: é um conjunto com um elemento.
+`);
+AP(204,`
+## Testando a proporcionalidade
+| Tipo | O que fica constante | Exemplo |
+| direta | o quociente x/y | 3 kg custam 12, 5 kg custam 20: quociente constante |
+| inversa | o produto x·y | 4 operários em 6 dias ou 8 operários em 3 dias: produto 24 |
+
+> Crescer junto não basta para ser direta. Em y = x + 2 as duas crescem, mas o quociente muda: não há proporcionalidade.
+
+## Escala
+Escala é a razão entre a medida do **desenho** e a medida **real**, na mesma unidade. Na redução o primeiro número é o menor (1:50 000); na ampliação é o maior (10:1).
+
+= Em 1:50 000, cada 1 cm do mapa vale 50 000 cm, ou seja, 500 m. Então 8 cm representam 4 km.
+
+## Escala em áreas e volumes
+Na escala linear 1:k, a área fica na razão 1:k² e o volume na razão 1:k³. Uma planta 1:100 com um cômodo de 12 cm² representa 12 × 10 000 cm², isto é, **12 m²**.
+`);
+AP(209,`
+## Domínio, contradomínio e imagem
+- **Domínio**: valores que x pode assumir.
+- **Contradomínio**: conjunto onde as respostas estão.
+- **Imagem**: as respostas realmente atingidas.
+
+Restrições que mais caem: denominador diferente de zero e radicando de raiz quadrada maior ou igual a zero.
+
+## O que o Δ informa
+| Δ = b² − 4ac | Raízes reais | Gráfico |
+| maior que zero | duas distintas | corta o eixo x em dois pontos |
+| igual a zero | duas iguais | encosta no eixo x |
+| menor que zero | nenhuma | não toca o eixo x |
+
+## Soma, produto e forma fatorada
+= Soma das raízes: −b/a. Produto: c/a. Forma fatorada: f(x) = a(x − x₁)(x − x₂).
+
+Exemplo: raízes 2 e 5 e f(0) = 20. Então f(x) = a(x − 2)(x − 5), e f(0) = 10a = 20, logo a = 2. O x do vértice é a média das raízes, 3,5, e f(3,5) = −4,5.
+
+> Não esqueça o **a** na forma fatorada: há infinitas parábolas com as mesmas raízes.
+`);
+AP(210,`
+## Classificação da PG
+| Caso | Comportamento |
+| crescente | a1 positivo e q maior que 1, ou a1 negativo e q entre 0 e 1 |
+| decrescente | a1 positivo e q entre 0 e 1, ou a1 negativo e q maior que 1 |
+| constante | q = 1 |
+| alternante | q negativo: os sinais se alternam |
+
+## Propriedades que encurtam a conta
+- Na PA, cada termo interno é a **média aritmética** dos vizinhos, e termos equidistantes dos extremos têm a mesma **soma**.
+- Na PG, o quadrado de cada termo interno é o produto dos vizinhos, e termos equidistantes dos extremos têm o mesmo **produto**.
+
+## Soma infinita
+= Se o módulo de q for menor que 1: S = a1/(1 − q).
+
+Uma bola cai de 9 m e sobe sempre 2/3 da altura anterior. Descidas: 9/(1 − 2/3) = 27 m. Subidas: 6/(1 − 2/3) = 18 m. Percurso total: **45 m**.
+
+## Ponte com juros
+- Juros **simples**: os montantes formam uma PA.
+- Juros **compostos**: os montantes formam uma PG.
+`);
+AP(211,`
+## Unidades de área rural
+| Unidade | Em m² | Em hectares |
+| hectare | 10 000 | 1 |
+| alqueire paulista | 24 200 | 2,42 |
+| alqueire mineiro ou goiano | 48 400 | 4,84 |
+
+> "Alqueire" sozinho não define medida: varia conforme a região. Há ainda outros tipos, e a prova deve informar qual usar.
+
+## Potências nas conversões
+| Grandeza | Cada degrau vale |
+| comprimento | 10 |
+| área | 100 |
+| volume | 1 000 |
+
+= 1 m³ = 1 000 L, 1 dm³ = 1 L e 1 cm³ = 1 mL.
+
+## Tempo não é decimal
+2,4 h não são 2 h 40 min. A parte decimal se multiplica por 60: 0,4 × 60 = 24, logo **2 h 24 min**.
+`);
+AP(213,`
+## Sólidos de Platão
+| Sólido | Faces | Arestas | Vértices |
+| tetraedro | 4 | 6 | 4 |
+| cubo (hexaedro) | 6 | 12 | 8 |
+| octaedro | 8 | 12 | 6 |
+| dodecaedro | 12 | 30 | 20 |
+| icosaedro | 20 | 30 | 12 |
+
+Todos obedecem a Euler: V − A + F = 2.
+
+## Tetraedro e octaedro regulares de aresta a
+| Sólido | Área total | Volume |
+| tetraedro | a²√3 | a³√2/12 |
+| octaedro | 2a²√3 | a³√2/3 |
+
+## Tronco de pirâmide
+= V = (h/3)·(AB + Ab + √(AB·Ab)), com AB e Ab as áreas das bases e h a altura do tronco.
+
+Bases quadradas de lados 6 e 3 e altura 4: V = (4/3)(36 + 9 + 18) = **84**.
+
+## Tronco de cone
+| Item | Fórmula |
+| geratriz | g² = h² + (R − r)² |
+| área lateral | π·g·(R + r) |
+| área total | área lateral + πR² + πr² |
+
+## Volume do tronco por semelhança
+Calcule o sólido inteiro e subtraia o pequeno retirado. Se o corte paralelo à base reduz as medidas por k, o sólido pequeno tem volume k³ vezes o inteiro. Cortando um cone na metade da altura, o cone pequeno tem 1/8 do volume e o tronco tem **7/8**.
+`);
+AP(214,`
+## Posição das medidas conforme a assimetria
+| Distribuição | Relação usual |
+| simétrica | média, mediana e moda próximas |
+| cauda à direita | média maior que a mediana |
+| cauda à esquerda | média menor que a mediana |
+
+A média é puxada pelos valores extremos; a mediana resiste a eles.
+
+## Outras médias
+- **Geométrica**: raiz enésima do produto; serve para taxas de crescimento acumuladas.
+- **Harmônica**: inverso da média dos inversos; aparece em velocidades em trechos de **mesma distância**.
+
+= Ida a 60 km/h e volta a 40 km/h no mesmo trajeto: média harmônica 48 km/h, e não 50.
+
+## Comparando dispersões
+Coeficiente de variação: CV = (desvio-padrão ÷ média) × 100%. Série com média 50 e desvio 5 tem CV de 10%; série com média 200 e desvio 10 tem CV de 5%. A segunda é **mais homogênea**, apesar do desvio maior.
+
+> Na variância de uma **amostra** o divisor é n − 1; na da população é n.
+`);
+AP(215,`
+## Quadro dos agrupamentos
+| Situação | A ordem importa? | Fórmula |
+| arranjo simples | sim | n!/(n − p)! |
+| arranjo com repetição | sim | n elevado a p |
+| combinação simples | não | n!/[p!(n − p)!] |
+| combinação com repetição | não | C(n + p − 1, p) |
+| permutação circular | posições relativas | (n − 1)! |
+
+## Combinação com repetição
+Sorveteria com 5 sabores, copo com 3 bolas, podendo repetir: C(7, 3) = **35**.
+
+O mesmo cálculo conta as soluções inteiras não negativas de x + y + z = 10, ou seja, distribuir 10 objetos iguais entre 3 pessoas: C(12, 2) = **66**. Se cada uma precisa receber ao menos 1, entregue 1 a cada e distribua os 7 restantes: C(9, 2) = **36**.
+
+## Números binomiais
+- **Complementares**: C(n, p) = C(n, n − p).
+- **Stifel**: C(n, p) = C(n − 1, p − 1) + C(n − 1, p).
+- **Teorema das linhas**: a soma da linha n do triângulo de Pascal é 2ⁿ.
+
+= Grupos com pelo menos 3 pessoas tiradas de 10: 2¹⁰ − C(10,0) − C(10,1) − C(10,2) = 1024 − 56 = **968**.
+`);
+AP(603,`
+## Ação popular pela Lei 4.717/1965
+| Ponto | Regra |
+| autor | **cidadão**, provado pelo título de eleitor ou documento correspondente |
+| quem não pode | pessoa jurídica (Súmula 365 do STF) e sindicato |
+| litisconsórcio | qualquer cidadão pode entrar como litisconsorte ou assistente |
+| contestação | 20 dias, prorrogáveis por mais 20 |
+| liminar | cabe suspensão do ato lesivo |
+| desistência ou abandono | outro cidadão ou o Ministério Público pode prosseguir em até 90 dias |
+| prescrição | 5 anos |
+
+## O que a Constituição protege (art. 5º, LXXIII)
+Patrimônio público ou de entidade de que o Estado participe, **moralidade administrativa**, **meio ambiente** e patrimônio histórico e cultural.
+
+> O autor fica isento de custas e de sucumbência, **salvo comprovada má-fé**.
+`);
+})();
+
+// segunda opção de vídeo
+(function(){const V={"109": ["50 questões de sequências lógicas", "NfwKHoVsOzI"], "110": ["Problemas com 2 ou 3 conjuntos (questões de concurso)", "cFc1IMnfO8c"], "203": ["Potenciação, radiciação e racionalização", "L0va0IZ7G8U"], "211": ["Sistemas de medidas para concurso", "td1dXuX0xTA"], "302": ["Windows 10 e 11: pastas, arquivos e atalhos", "2x4zW3GOfL0"], "305": ["Animações no PowerPoint para concursos", "LOumR13WaoE"], "309": ["Criptografia, assinatura e certificado digital", "Pi-FQJ0NzfI"], "401": ["Saúde na Constituição, arts. 196 a 200 (Natale Souza)", "lZQt3vTUqUY"], "405": ["Decreto 7.508 (Natale Souza)", "pRV6Nh-Oq7U"], "406": ["Vigilância em saúde em questões (Natale Souza)", "9rGGz88DS5A"], "503": ["História de Fortaleza (concurso da Guarda)", "BVDsp7CdKfg"], "504": ["Lei Orgânica de Fortaleza (concurso da Guarda)", "u-iIDsZhrnA"], "602": ["Art. 5º com questões da FGV", "TuXnl2vUenQ"], "603": ["Remédios constitucionais", "1bCiGt5B5XI"], "604": ["Direitos sociais, arts. 6º a 11", "LlEKrSk0LFw"], "606": ["Poder Legislativo", "CJqdLf6cGdA"], "607": ["Controle de constitucionalidade, parte 1", "22Q4VCTiJ44"], "702": ["Administração indireta", "gYgL1d5yaes"], "803": ["Vantagens e indenizações, arts. 49 a 57 (Tanaka)", "JYEtkF2zZaA"], "804": ["Licenças e afastamentos, arts. 81 a 96, com questões", "os0UuosGqGg"], "805": ["Penalidades, arts. 127 a 142", "zEXn7mJK1OI"], "806": ["Processo administrativo disciplinar, parte 1", "I3SrAG_1_jY"], "904": ["Lei de Acesso à Informação (aula completa)", "kdj7QA1z5ms"], "1001": ["Seguridade social: conceitos e princípios (INSS)", "UCaY-IJXoSI"], "1002": ["Segurados e dependentes do RGPS", "p4PBXquHQBM"], "1003": ["Qualidade de segurado e período de graça", "vRJJ46XZ9LM"], "1004": ["Salário de contribuição (INSS)", "gJ1Kw6bMwJQ"], "1005": ["Auxílio por incapacidade temporária (Adriana Menezes)", "T6zknLOJvxs"], "1204": ["Fisioterapia domiciliar para concursos", "rIg1qRZyT5o"]};
+for(const n in V){const t=TOPICOS[n];t.videos=(t.videos||[]).concat([V[n]]);}})();

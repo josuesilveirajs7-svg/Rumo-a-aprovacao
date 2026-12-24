@@ -8047,6 +8047,297 @@ Sem desistência, sem prazo; PGR é ouvido; AGU defende a norma. Decisão irreco
 `);
 
 ;
+/* Direito Administrativo: teoria conferida em 23/12/2026 (Planalto: CF, Leis 9.784, 14.133, 8.429, 13.303, DL 200; STF: ADIs 7156 e 7236) */
+LIVRO(701,`
+## Princípios expressos (art. 37, caput): LIMPE
+### Legalidade
+O particular faz tudo que a lei não proíbe; a Administração só faz o que a lei autoriza ou determina. Há restrições excepcionais previstas na própria Constituição (medida provisória, estado de defesa e de sítio).
+### Impessoalidade
+Três faces:
+- tratamento isonômico (concurso, licitação);
+- atos imputados à pessoa jurídica, não ao agente (teoria do órgão);
+- proibição de promoção pessoal: publicidade só educativa, informativa ou de orientação, sem nomes, símbolos ou imagens (art. 37, § 1º).
+### Moralidade
+Ética jurídica, de probidade e boa-fé. É autônoma: ato legal pode ser imoral. A **SV 13** veda nepotismo, inclusive cruzado, sem precisar de lei. Em cargo político, em regra não se aplica, salvo fraude ou falta de qualificação.
+### Publicidade
+Condição de **eficácia** dos atos com efeitos externos. Sigilo só nas hipóteses constitucionais (segurança da sociedade e do Estado, intimidade).
+### Eficiência
+Incluída pela **EC 19/1998**. Vale para a atuação do agente e para a organização. Não dispensa a lei.
+## Princípios implícitos e legais
+| Princípio | Ideia central |
+| Supremacia do interesse público | prerrogativas, sempre dentro da lei |
+| Indisponibilidade | o gestor não dispõe do que não é seu |
+| Autotutela | anula o ilegal e revoga o inconveniente (Súmulas 346 e 473) |
+| Segurança jurídica | proteção da confiança e decadência |
+| Continuidade | serviço público não para |
+| Especialidade | entidade presa à finalidade da lei |
+| Razoabilidade e proporcionalidade | adequação entre meios e fins |
+= Supremacia e indisponibilidade são as "pedras de toque" do regime (Celso Antônio).
+## Lei 9.784, art. 2º
+Legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa, contraditório, segurança jurídica, interesse público e eficiência. Critérios: sem cobrança de despesas processuais, salvo lei; impulso de ofício; **vedada a aplicação retroativa de nova interpretação**.
+## Decadência e convalidação
+Anular ato favorável: **5 anos**, salvo má-fé. Efeito patrimonial contínuo: conta do primeiro pagamento.
+## LINDB na gestão pública
+- não se decide com valores abstratos sem considerar consequências (art. 20);
+- quem invalida indica as consequências (art. 21);
+- consideram-se as dificuldades reais do gestor (art. 22);
+- o agente responde por **dolo ou erro grosseiro** (art. 28).
+## Aplicando os princípios
+| Situação | Princípio atingido |
+| nome do prefeito em placa de obra | impessoalidade |
+| parente nomeado para cargo em comissão | moralidade e impessoalidade |
+| edital só em mural interno | publicidade |
+| sanção máxima para falta levíssima | proporcionalidade |
+| critério de eliminação fora do edital | vinculação ao edital |
+| autoridade com interesse no processo | impessoalidade e moralidade |
+## Publicidade e sigilo
+Publicar não é o mesmo que promover. Informação é regra; sigilo é exceção com prazo (Lei 12.527). O STF admite divulgar a remuneração nominal de servidores.
+## Segurança jurídica
+Tem lado objetivo (estabilidade das relações) e subjetivo (confiança legítima). Fundamenta a decadência de 5 anos, a modulação de efeitos, a proibição de interpretação nova retroativa e a teoria do agente de fato.
+## Continuidade
+Greve do servidor é exercida nos limites da lei. Na concessão (Lei 8.987), interromper por razão técnica ou falta de pagamento, com aviso, não quebra a continuidade; há restrição para cortar em sexta, fim de semana e véspera de feriado.
+`);
+LIVRO(702,`
+## Desconcentração × descentralização
+| | Desconcentração | Descentralização |
+| Pessoas | uma só | duas ou mais |
+| Relação | hierarquia | vinculação, sem hierarquia |
+| Resultado | órgãos | entidade ou delegatário |
+**Outorga** (por serviços): lei cria a entidade e transfere titularidade e execução, segundo a doutrina majoritária. **Delegação** (por colaboração): contrato ou ato transfere só a execução.
+## Órgãos
+Sem personalidade jurídica; a atuação é imputada à pessoa (teoria do órgão). Quanto à posição: **independentes** (Presidência, Casas, tribunais), **autônomos** (Ministérios, Secretarias), superiores e **subalternos**. Alguns têm capacidade processual para defender prerrogativas.
+## Competência (Lei 9.784)
+Irrenunciável, salvo delegação e avocação. Delegação pode alcançar órgão não subordinado. **Indelegáveis:** atos normativos, decisão de recursos e competência exclusiva. O ato delegado é do delegado. Avocação: excepcional, temporária e motivada. Publica-se a delegação e a revogação.
+## Administração indireta (DL 200, art. 4º)
+| Entidade | Personalidade | Criação |
+| Autarquia | pública | criada por lei específica |
+| Fundação | pública ou privada | criada ou autorizada |
+| Empresa pública | privada | lei autoriza; registro cria |
+| Sociedade de economia mista | privada | lei autoriza; registro cria |
+**Empresa pública:** capital integralmente público, qualquer forma. **Mista:** obrigatoriamente S.A., maioria do capital votante público.
+### Estatais (Lei 13.303)
+Vale para União, Estados, DF e Municípios. Criação exige interesse coletivo ou segurança nacional. Licitação é a regra; dispensa em obras até R$ 100 mil e demais até R$ 50 mil (atualizáveis); emergência até 180 dias. Não se sujeitam à falência. Empregados celetistas, com concurso, sem a estabilidade do art. 41; a dispensa exige motivação.
+### Autarquias
+Atividades típicas de Estado, bens impenhoráveis, responsabilidade objetiva, prazo processual em dobro. Conselhos profissionais são autarquias; a **OAB** é entidade ímpar. Agências reguladoras: autarquias especiais, dirigentes aprovados pelo Senado, mandato de 5 anos sem recondução.
+## Terceiro setor (fora da Administração)
+| Entidade | Instrumento |
+| Sistema S | contribuições; TCU fiscaliza; sem concurso |
+| OS (Lei 9.637) | contrato de gestão |
+| OSCIP (Lei 9.790) | termo de parceria; qualificação vinculada |
+| OSC (Lei 13.019) | fomento, colaboração, acordo de cooperação |
+Todas sem fins lucrativos.
+## Delegação na prática (art. 14)
+O ato indica matérias, poderes, limites, duração, objetivos e o recurso cabível; é revogável a qualquer tempo, e a decisão deve dizer que foi tomada por delegação. Sem competência específica, o processo começa na autoridade de menor grau.
+## Estatais: detalhes cobrados
+- subsidiária e participação em empresa privada exigem autorização legislativa;
+- na empresa pública, outros entes públicos podem entrar se a maioria do capital votante ficar com o instituidor;
+- o controlador da mista responde como acionista controlador;
+- receita operacional bruta abaixo de R$ 90 milhões afasta parte das regras de governança;
+- licitação dispensada na venda direta ligada ao objeto social e nas oportunidades de negócio em que a competição é inviável.
+## Casos de justiça
+Causas de empresa pública **federal** vão à Justiça Federal; de sociedade de economia mista, em regra, à Estadual. Estatal de serviço essencial sem concorrência pode ter precatório e bens protegidos.
+## Consórcio público (Lei 11.107)
+Protocolo de intenções ratificado por lei. Se for de direito público, é associação pública e integra a indireta de todos os consorciados.
+`);
+LIVRO(703,`
+## Elementos (requisitos)
+| Elemento | Pergunta | Vinculado? | Convalida? |
+| Competência | quem | sim | sim, se não exclusiva |
+| Finalidade | para quê | sim | não |
+| Forma | como | sim | sim, se não essencial |
+| Motivo | por quê | pode ser discricionário | não |
+| Objeto | o quê | pode ser discricionário | em regra, não (admite conversão) |
+O **mérito** está no motivo e no objeto dos atos discricionários. **Motivação** é expor o motivo. Pela **teoria dos motivos determinantes**, o motivo declarado vincula.
+### Motivação obrigatória (art. 50)
+Negar ou limitar direitos, impor deveres ou sanções, decidir recursos, afastar jurisprudência firmada, anular, revogar, suspender ou convalidar, entre outras. Pode remeter a parecer (**aliunde**).
+## Atributos
+- **presunção de legitimidade e veracidade:** relativa, em todos os atos;
+- **tipicidade:** figura prevista em lei, em todos;
+- **imperatividade:** impõe-se a terceiros; não há nos atos negociais;
+- **autoexecutoriedade:** só com previsão em lei ou urgência; cobrança de multa vai à Justiça.
+## Classificações
+Simples (um órgão), **complexo** (vontades fundidas), **composto** (ato principal e outro de aprovação). Aposentadoria com registro no TCU: complexo. Perfeição é ciclo completo; validade é conformidade; eficácia é aptidão para produzir efeitos.
+## Extinção
+| Forma | Causa | Efeito |
+| Anulação | ilegalidade | ex tunc |
+| Revogação | conveniência e oportunidade | ex nunc |
+| Cassação | beneficiário descumpre condições | sanção |
+| Caducidade | lei nova incompatível | |
+| Contraposição | ato novo de efeito oposto | |
+Anulam a Administração e o Judiciário; revoga só quem exerce a função administrativa. **Não se revogam:** atos vinculados, exauridos, com direito adquirido e meros atos enunciativos.
+## Convalidação (art. 55)
+Defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros; efeito retroativo.
+> Anular ato que afeta interesse de alguém exige contraditório prévio.
+## Espécies de atos
+| Espécie | Exemplos |
+| Normativos | decreto, regulamento, resolução |
+| Ordinatórios | portaria, instrução, ordem de serviço |
+| Negociais | licença, autorização, permissão |
+| Enunciativos | certidão, atestado, parecer, apostila |
+**Licença:** vinculada. **Autorização:** discricionária e precária.
+## Forma e tempo (Lei 9.784)
+Sem forma determinada, salvo lei; por escrito, em português, com data, local e assinatura. Firma reconhecida só em caso de dúvida. Atos em dias úteis, no expediente.
+## Situações especiais
+- **silêncio:** só produz efeito se a lei disser;
+- **agente de fato:** investidura irregular, atos preservados; usurpação é não ter investidura alguma;
+- **ratificação:** convalida a competência; **reforma:** retira a parte inválida; **conversão:** transforma em outro ato válido;
+- **parecer opinativo:** responsabiliza o parecerista só com dolo ou erro grosseiro;
+- **decadência:** qualquer medida que impugne a validade já conta como exercício do direito.
+`);
+LIVRO(704,`
+## Hierárquico
+Ordenar, fiscalizar, rever, delegar e avocar, dentro da mesma pessoa jurídica. Não há hierarquia entre entes, entre Poderes, com autarquias, nem na função de julgar. Ordem manifestamente ilegal não se cumpre.
+## Disciplinar
+Pune servidores e quem tem **vínculo especial** (contratado, aluno). Há dever de apurar; margem na dosagem prevista em lei.
+## Regulamentar e normativo
+Decreto para fiel execução (art. 84, IV): não cria obrigação nova. **Decreto autônomo** (art. 84, VI): organização sem aumento de despesa nem criação de órgão, e extinção de cargos vagos. Congresso susta o que exorbita (art. 49, V).
+## Polícia
+Limita liberdade e propriedade em favor do interesse coletivo (CTN, art. 78); dá origem a **taxa**.
+### Ciclo
+| Fase | Exemplo | Delegável a estatal? |
+| Ordem | lei e norma geral | não |
+| Consentimento | licença, CNH | sim |
+| Fiscalização | vistoria, radar | sim |
+| Sanção | multa, interdição | sim |
+**Tema 532:** por lei, a pessoa de direito privado da Administração indireta, de capital majoritariamente público, que preste serviço em regime não concorrencial.
+### Atributos
+Discricionariedade (nem sempre: licença é vinculada), autoexecutoriedade e coercibilidade. Limite: proporcionalidade. Prescrição federal: **5 anos** (intercorrente, 3).
+## Abuso de poder
+- **excesso:** vai além da competência;
+- **desvio:** competente, mas com fim diverso; ato nulo, prova por indícios.
+Pode ser comissivo ou omissivo. Remédio: mandado de segurança.
+### Lei 13.869
+Exige finalidade específica; não há forma culposa; divergência de interpretação não é crime; ação penal pública incondicionada; perda do cargo e inabilitação dependem de reincidência.
+## Polícia administrativa × judiciária
+A administrativa atua sobre bens, direitos e atividades contra ilícitos administrativos; a judiciária prepara a persecução penal.
+## Medidas urgentes
+Em risco iminente, a Administração pode adotar providência cautelar sem ouvir antes o interessado (Lei 9.784, art. 45): interdição, apreensão de alimento estragado. O contraditório vem depois.
+## Súmulas e temas
+- **SV 38:** o Município fixa o horário do comércio;
+- **Súmula 19 do STJ:** horário bancário é da União;
+- **Súmula 323 do STF:** não se apreende mercadoria para forçar pagamento de tributo;
+- **Tema 472:** guardas municipais podem fiscalizar trânsito e multar;
+- limitação geral (gabarito de prédio) não gera indenização.
+## Poder vinculado e discricionário
+No vinculado, a lei dita a conduta. No discricionário há escolha dentro da lei, da finalidade e da razoabilidade; o Judiciário controla o excesso, não a conveniência. Atos materiais de apoio (instalar radar) podem ser contratados, sem passar a decisão da sanção ao particular.
+`);
+LIVRO(705,`
+## Agentes públicos
+Políticos, administrativos (servidor estatutário, empregado celetista, temporário), honoríficos (mesário, jurado), delegados e credenciados. **Agente de fato:** investidura irregular; atos preservados perante terceiros de boa-fé.
+## Concurso e cargos
+Validade de até 2 anos, prorrogável uma vez. Aprovado nas vagas tem direito à nomeação, salvo situação excepcional; preterição também gera direito. Restrição (idade, altura, psicotécnico) exige lei. Função de confiança: só efetivo. Cargo em comissão: direção, chefia e assessoramento. **SV 43:** sem provimento em carreira diversa sem concurso.
+## Estabilidade e provimento
+3 anos e avaliação. Perde o cargo: sentença, processo, avaliação periódica ou excesso de despesa. **Reintegração:** demissão invalidada. Extinto o cargo: disponibilidade proporcional. Vitalício: só sentença transitada.
+## Acumulação
+Compatibilidade de horários e teto: professor com cargo de qualquer natureza (EC 138/2025) ou dois de profissionais de saúde.
+## Responsabilidade civil (art. 37, § 6º)
+Pessoas de direito público e privadas prestadoras de serviço público. Elementos: **conduta, dano e nexo**. Estatal que explora atividade econômica fica fora.
+| Teoria | Excludentes? |
+| Risco administrativo (regra) | sim |
+| Risco integral (dano nuclear, na doutrina) | não |
+| Culpa do serviço (omissão genérica) | exige falha do serviço |
+Excluem: culpa exclusiva da vítima, fato de terceiro, força maior. Culpa concorrente **reduz**. Omissão específica (preso sob custódia): objetiva.
+### Teses
+- **Tema 940:** a vítima processa o Estado, não o agente;
+- **Tema 777:** Estado responde por tabeliães, com regresso;
+- preso foragido: só com nexo direto;
+- ato legislativo: lei de efeitos concretos ou inconstitucional; judicial: erro judiciário e prisão além da pena;
+- ato lícito: dano anormal e específico.
+**Regresso:** dolo ou culpa, depois de indenizar. Ação contra a Fazenda: 5 anos. Ressarcimento por **ato doloso de improbidade** é imprescritível; ilícito civil comum prescreve.
+## Servidor em mandato eletivo (art. 38)
+| Cargo eletivo | Situação |
+| federal, estadual ou distrital | afasta-se |
+| Prefeito | afasta-se e escolhe a remuneração |
+| Vereador | acumula se houver horário; senão, escolhe |
+## Remuneração
+Subsídio em parcela única para membros de Poder, detentores de mandato, Ministros e Secretários. Teto: Ministros do STF. Parcelas indenizatórias ficam fora. Vedadas vinculação e equiparação.
+## Greve e sindicato
+Civil pode sindicalizar-se e fazer greve (enquanto não há lei, aplica-se a do setor privado, no que couber). Os dias parados são descontados, salvo conduta ilícita da Administração. Militar não pode.
+## Acidentes e exemplos de banca
+- policial de folga com arma da corporação: o Estado pode responder;
+- obra pública que causa dano por si só: objetiva;
+- culpa só do empreiteiro: ele responde primeiro;
+- cancelamento de prova por fraude: a banca privada responde antes, o Estado subsidiariamente;
+- perícia inconclusiva em operação policial não afasta, por si, a responsabilidade;
+- a denunciação da lide ao agente não é obrigatória para o regresso.
+`);
+LIVRO(706,`
+## Alcance (Lei 14.133)
+Administração direta, autárquica e fundacional de todos os entes. **Estatais ficam fora** (Lei 13.303).
+## Modalidades (art. 28)
+| Modalidade | Uso |
+| Pregão | bens e serviços comuns |
+| Concorrência | bens e serviços especiais e obras |
+| Concurso | trabalho técnico, científico ou artístico |
+| Leilão | alienação; sem habilitação |
+| Diálogo competitivo | inovação sem solução pronta |
+É proibido criar ou combinar modalidades. Diálogo: 25 dias úteis para manifestar interesse e 60 para propostas finais.
+**Critérios:** menor preço, maior desconto, melhor técnica ou conteúdo artístico, técnica e preço, maior lance, maior retorno econômico.
+## Fases (art. 17)
+Preparatória, edital, propostas, julgamento, **habilitação**, recurso, homologação. Inversão exige motivação e previsão no edital. Forma eletrônica é preferencial. Conduz o agente de contratação (no pregão, pregoeiro); comissão de 3 para objeto especial.
+## Contratação direta
+**Inexigibilidade (art. 74):** competição inviável (exclusivo, artista consagrado, serviço intelectual com notória especialização, credenciamento). Publicidade é vedada. **Dispensa (art. 75):** rol taxativo; valores atualizados por decreto a cada ano; emergência por até 1 ano, sem prorrogar.
+**Auxiliares (art. 78):** credenciamento, pré-qualificação, manifestação de interesse, registro de preços, registro cadastral. Ata: 1 ano, prorrogável.
+## Contratos
+Prerrogativas (art. 104): modificar, extinguir, fiscalizar, punir, ocupar. Cláusula econômico-financeira só muda com concordância.
+| Tema | Número |
+| Acréscimo ou supressão | 25%; reforma, acréscimo de 50% |
+| Garantia | 5%, até 10% justificada; grande vulto com seguro, 30% |
+| Serviço contínuo | 5 anos, prorrogável até 10 |
+| Atraso de pagamento que dá direito à extinção | mais de 2 meses |
+| Suspensão | mais de 3 meses, ou 90 dias úteis somados |
+## Sanções (arts. 155 e 156)
+| Sanção | Regra |
+| Advertência | inexecução parcial leve |
+| Multa | 0,5% a 30% |
+| Impedimento | até 3 anos, no ente |
+| Inidoneidade | 3 a 6 anos, todos os entes |
+## Regras de condução
+Princípios do art. 5º incluem planejamento, julgamento objetivo, segregação de funções e desenvolvimento sustentável. Pregão não serve a serviço técnico de natureza intelectual nem à maioria das obras. No concurso de projeto, o vencedor cede os direitos patrimoniais. Leilão pode ser conduzido por leiloeiro oficial ou servidor.
+## Alterações (art. 124)
+- **unilaterais:** ajuste técnico do projeto e mudança de quantidade;
+- **por acordo:** troca de garantia, regime de execução, forma de pagamento (sem antecipar) e reequilíbrio por força maior, fato do príncipe ou fato imprevisível.
+Não se pode transformar o objeto (art. 126).
+## Extinção (art. 137)
+Descumprimento, desobediência à fiscalização, falência ou morte, caso fortuito ou força maior, licença ambiental, atraso na liberação de área, interesse público e descumprimento de reserva de cargos.
+## Infrações mais cobradas
+Inexecução parcial ou total, não manter a proposta, não assinar quando convocado, retardar a execução, documento falso, fraude, conduta inidônea e ato da Lei Anticorrupção.
+`);
+LIVRO(707,`
+## Controles
+| Critério | Tipos |
+| Quem | administrativo, legislativo, judicial, social |
+| Posição | interno e externo |
+| Momento | prévio, concomitante, posterior |
+| Aspecto | legalidade ou mérito |
+Judiciário só controla legalidade (jurisdição única). Indireta: controle finalístico.
+## Recurso administrativo (Lei 9.784)
+10 dias; autoridade reconsidera em 5 ou envia à superior; decisão em 30, prorrogáveis; até 3 instâncias; sem efeito suspensivo, salvo lei ou risco; sem depósito (SV 21). Pode piorar a situação, ouvido antes o recorrente; na **revisão** de sanção, não pode agravar.
+### Outros prazos da lei
+Atos em 5 dias (até o dobro); intimação com 3 dias úteis; impedimento (interesse, perito, litígio) e suspeição (amizade íntima ou inimizade notória).
+## Controle externo
+Congresso com o TCU: parecer prévio nas contas do Presidente; julga as dos administradores; registra admissões e aposentadorias (menos comissionados); débito e multa são título executivo; susta ato, e o contrato é sustado pelo Congresso. SV 3; aposentadoria: 5 anos para o TCU decidir. CPI não intercepta telefone.
+## Improbidade (Lei 8.429)
+Só conduta **dolosa**. Divergência de jurisprudência não é improbidade.
+| Ato | Suspensão dos direitos | Multa | Proibição de contratar |
+| Art. 9º, enriquecimento | até 14 anos | valor acrescido | até 14 |
+| Art. 10, lesão ao erário (exige perda efetiva) | até 12 anos | valor do dano | até 12 |
+| Art. 11, princípios (rol taxativo) | não há | até 24 remunerações | até 4 |
+Perda da função e suspensão: só com trânsito em julgado. Afastamento cautelar: até 90 dias, prorrogável, com salário. **Acordo de não persecução cível:** ressarcimento integral e devolução da vantagem. Prescrição: **8 anos** do fato ou do fim da permanência.
+### ADIs 7156 e 7236 (julgadas em 1º/7/2026)
+- bloqueio de bens **não** exige mais perigo concreto de dano, bastando indícios robustos;
+- caiu a contagem pela metade depois de interrompida a prescrição, com teto de 20 anos para o processo;
+- absolvição criminal só vincula em casos como inexistência do fato ou negativa de autoria, com trânsito em julgado.
+> O acórdão ainda não tinha sido publicado na fonte consultada; o alcance nos processos em curso pode mudar.
+## Exemplos de cada ato
+**Enriquecimento ilícito:** presente de interessado, usar bem público em proveito próprio, patrimônio incompatível com a renda, emprego de quem é afetado pela atuação, vantagem para omitir ato.
+**Lesão ao erário:** vender abaixo ou comprar acima do mercado, doar bem sem formalidade, frustrar licitação com perda efetiva, despesa não autorizada, benefício fiscal irregular.
+**Princípios:** revelar segredo, negar publicidade, frustrar concurso, deixar de prestar contas para ocultar irregularidade, nepotismo e publicidade com promoção pessoal. Exige finalidade de benefício indevido e lesividade relevante.
+## Processo
+Indisponibilidade pode atingir contas no exterior; em regra não alcança até 40 salários mínimos em conta ou poupança nem o bem de família, salvo se fruto do ilícito. O acordo ouve o ente lesado, exige aprovação do órgão do Ministério Público e homologação judicial; descumprido, fica 5 anos sem novo acordo. A sanção independe de aprovação de contas e, fora o art. 10 e o ressarcimento, de dano efetivo.
+`);
+
+;
 /* Questões difíceis autorais, no estilo das bancas. ME: a 1ª alternativa é a certa. CE: true = Certo. */
 const DIF=[];const D=(n,t,b,e,o,c)=>DIF.push({n,t,b,e,o,c});
 const CE=(n,t,e,v,c)=>DIF.push({n,t,b:'Cebraspe',e,v,c});
@@ -12960,7 +13251,7 @@ C|ent|O dirigente de agência reguladora pode ser exonerado livremente pelo Pres
 C|ent|O consórcio público de direito privado observa normas de direito público quanto a licitação e contratos.|1|Lei 11.107.
 C|con|A concentração é a reunião de competências, com extinção de órgãos.|1|Inverso da desconcentração.
 C|con|A Administração Indireta existe apenas na esfera federal.|0|Em todos os entes.
-C|ent|A estatal pode ser criada para exercer poder de polícia sancionatório em nenhuma hipótese, segundo o STF.|0|O STF admite delegação a estatal de capital majoritariamente público em certas condições.
+C|ent|Segundo o STF, em nenhuma hipótese o poder de polícia sancionatório pode ser delegado a empresa estatal.|0|O STF admite delegação a estatal de capital majoritariamente público em certas condições.
 C|ent|A falência não se aplica às empresas públicas e sociedades de economia mista.|1|Lei 11.101, art. 2º, I.
 C|ent|Autarquias respondem objetivamente pelos danos causados por seus agentes.|1|Art. 37, § 6º.
 C|con|Um órgão pode ter CNPJ sem por isso adquirir personalidade jurídica.|1|CNPJ é fiscal.
@@ -12979,7 +13270,7 @@ C|ent|Os empregados de estatais têm a estabilidade do art. 41.|0|Não têm.
 C|ent|A dispensa de empregado concursado de estatal exige motivação, segundo o STF.|1|Tema 1022.
 C|ent|Os bens de estatal prestadora de serviço vinculados ao serviço podem ser protegidos contra penhora.|1|Continuidade.
 C|ent|As universidades federais podem ser autarquias ou fundações.|1|Autonomia do art. 207.
-C|ent|A OSCIP deve ter estar em funcionamento há pelo menos três anos.|1|Lei 9.790, art. 1º.
+C|ent|A OSCIP deve estar em funcionamento há pelo menos três anos.|1|Lei 9.790, art. 1º.
 C|ent|Sindicatos e partidos políticos podem se qualificar como OSCIP.|0|A lei veda.
 C|ent|A seleção de organização da sociedade civil na Lei 13.019 é feita, em regra, por chamamento público.|1|Art. 24.
 C|ent|O prazo prescricional das ações contra autarquias é, em regra, de cinco anos.|1|Decreto 20.910.
@@ -13100,7 +13391,7 @@ M|ele|G|A motivação que consiste em concordar com parecer anterior, adotando-o
 M|ele|F|A licença para exercer profissão regulamentada, quando preenchidos os requisitos:|deve ser concedida, pois é ato vinculado|pode ser negada por razões de conveniência|depende de avaliação discricionária do órgão|é precária e revogável a qualquer momento|é concedida apenas após autorização judicial|Direito subjetivo.
 M|ext|V|A anulação de um ato administrativo pode ser feita:|pela Administração ou pelo Judiciário|somente pelo Poder Judiciário competente|somente pela própria Administração|apenas pelo Legislativo, por decreto|apenas pelo Tribunal de Contas|Judiciário quando provocado.
 M|ext|G|A revogação de um ato pode ser feita pelo Poder Judiciário?|apenas quanto aos seus próprios atos, no exercício de função administrativa|sim, sobre atos de qualquer Poder, sempre que provocado por interessado|não, em hipótese alguma, ainda que se trate de ato do próprio tribunal|sim, quando o ato do Executivo for inoportuno ao interesse público geral|sim, desde que o autor peça a revogação em vez da anulação na inicial|Mérito é de quem praticou.
-M|ext|F|Plano anulatório: a anulação de nomeação ilegal produz efeitos:|retroativos, resguardados terceiros de boa-fé|apenas a partir da publicação da decisão anulatória|prospectivos, como ocorre na revogação do ato|nulos, pois o ato ilegal nunca pode ser desfeito|retroativos, inclusive contra terceiros de boa-fé|Ex tunc.
+M|ext|F|A anulação de nomeação ilegal produz efeitos:|retroativos, resguardados terceiros de boa-fé|apenas a partir da publicação da decisão anulatória|prospectivos, como ocorre na revogação do ato|nulos, pois o ato ilegal nunca pode ser desfeito|retroativos, inclusive contra terceiros de boa-fé|Ex tunc.
 M|ext|V|A contraposição é a extinção do ato por:|outro ato, de efeitos opostos, fundado em competência diversa|simples decurso do prazo de vigência fixado em seu texto|desaparecimento do sujeito ou do objeto sobre o qual recaía|descumprimento das condições pelo beneficiário do ato|renúncia expressa do particular por ele favorecido|Ex.: exoneração extingue nomeação.
 M|ext|G|A morte do servidor extingue o ato de nomeação por:|extinção subjetiva|caducidade|cassação|contraposição|anulação|Extinção natural subjetiva.
 M|ele|F|O parecer meramente opinativo, em regra, quanto à responsabilidade do parecerista:|só a gera em caso de dolo ou erro grosseiro|sempre a gera, por vincular a autoridade|nunca a gera, ainda que haja fraude|gera responsabilidade objetiva perante o TCU|equipara-o ao ordenador de despesas|LINDB, art. 28; MS 24.631.
@@ -13147,7 +13438,7 @@ M|pod|G|A limitação administrativa de gabarito de altura imposta a todos os im
 M|pod|F|Segundo a Súmula Vinculante 38, fixar o horário de funcionamento de estabelecimento comercial é competência:|do Município|do Estado|da União|do Distrito Federal apenas|de agência reguladora|SV 38.
 M|abu|V|O remédio constitucional apontado contra ilegalidade ou abuso de poder que viole direito líquido e certo não ligado à locomoção é o:|mandado de segurança|habeas corpus|mandado de injunção|habeas data|recurso de ofício|Art. 5º, LXIX.
 C|pod|A discricionariedade está presente em todo ato de polícia.|0|Há atos vinculados, como licenças.
-C|pod|A fiscalização de polícia pode ser delegada a particulares.|1|Consentimento e fiscalização admitem delegação nas hipóteses aceitas.
+C|pod|A fiscalização de polícia pode ser delegada, por lei, a estatal de capital majoritariamente público que preste serviço sem concorrência.|1|Consentimento e fiscalização admitem delegação nas hipóteses aceitas.
 C|pod|A ordem de polícia, como função legislativa, é livremente delegável a particulares.|0|É indelegável.
 C|pod|Atos materiais preparatórios, como instalar radares, podem ser contratados.|1|Apoio material.
 C|pod|A polícia administrativa pode ser preventiva ou repressiva.|1|Ambas.
@@ -13379,7 +13670,7 @@ C|cont|Todo contrato administrativo deve ser verbal quando for urgente.|0|Regra 
 C|cont|É admitido contrato verbal para pequenas compras de pronto pagamento, dentro do limite legal.|1|Art. 95, § 2º.
 C|cont|A garantia contratual é escolhida pelo contratado entre as modalidades legais.|1|Art. 96.
 C|cont|O contratado pode pedir extinção se os pagamentos atrasarem mais de dois meses.|1|Art. 137, § 2º.
-C|cont|A meio de solução de controvérsias, a lei proíbe a arbitragem.|0|Admite.
+C|cont|Como meio de solução de controvérsias nos contratos, a lei proíbe a arbitragem.|0|Admite.
 C|cont|A nulidade do contrato é sempre declarada, sem avaliar o interesse público.|0|Art. 147 manda ponderar.
 C|cont|A nulidade não exonera o dever de indenizar o que foi executado, se não houver culpa do contratado.|1|Art. 149.
 C|cont|A desconsideração da personalidade jurídica é prevista na lei.|1|Art. 160.
@@ -13454,7 +13745,7 @@ M|imp|F|No ato que atenta contra os princípios (art. 11), a Lei 14.230 manteve 
 M|imp|V|A ação de improbidade tem natureza:|sancionatória civil, sem ser ação penal|penal, julgada pelo juízo criminal|administrativa, decidida pelo órgão|eleitoral, perante o TRE competente|disciplinar, por comissão de servidores|Art. 17-D.
 M|imp|G|O particular que, mesmo não sendo agente público, induz ou concorre dolosamente para o ato:|responde nos termos da Lei de Improbidade|não responde, pois a lei só alcança servidores|responde apenas na esfera penal comum|responde somente se obtiver lucro direto|responde apenas perante o Tribunal de Contas|Art. 3º; não sozinho.
 M|imp|F|O acordo de não persecução civil, na improbidade, exige ao menos:|ressarcimento do dano e reversão da vantagem indevida|confissão criminal e cumprimento de pena alternativa|renúncia ao cargo e inelegibilidade por dez anos|pagamento de multa em dobro, sem reparar o dano|aprovação prévia do Poder Legislativo local|Art. 17-B.
-M|imp|V|Sobre a indisponibilidade de bens após a Lei 14.230, é necessário:|demonstrar perigo de dano irreparável ou risco ao resultado|apenas apresentar indícios, pois o perigo é sempre presumido|aguardar a sentença condenatória transitada em julgado|que o réu concorde com a medida em audiência|que o valor supere quarenta salários mínimos|Art. 16, § 3º.
+M|imp|V|No julgamento das ADIs 7156 e 7236 (2026), sobre a exigência de perigo de dano concreto para a indisponibilidade de bens, o STF:|a declarou inconstitucional, admitindo o bloqueio com indícios robustos, mesmo sem urgência|a manteve, exigindo prova de que o réu já iniciou a dilapidação do seu patrimônio|a manteve apenas para os atos que violam princípios da administração pública|a substituiu pela exigência de sentença condenatória de primeiro grau|proibiu o bloqueio de valores correspondentes ao enriquecimento ilícito alegado|STF, 1º/7/2026: afastou o art. 16, §§ 3º, 4º e 10.
 M|imp|G|A prescrição para a ação de improbidade, pela Lei 14.230, é de:|8 anos, contados do fato ou do fim da permanência|5 anos, contados do término do mandato exercido|10 anos, contados do conhecimento pelo Ministério Público|3 anos, contados do trânsito em julgado penal|20 anos, como nos crimes contra o patrimônio|Art. 23.
 M|ctr|F|Analise sobre o controle:<br>I. A autotutela é controle interno.<br>II. O Legislativo pode sustar atos normativos que exorbitem o regulamento.<br>III. O Judiciário age de ofício para anular atos ilegais.<br>Está correto o que se afirma em:|I e II, apenas|I e III, apenas|II e III, apenas|II, apenas|I, II e III|Judiciário depende de provocação.
 M|ctr|V|O controle exercido antes da prática ou da eficácia do ato é chamado:|prévio|concomitante|subsequente|finalístico|de mérito puro|Ex.: aprovação do Senado para PGR.
@@ -13527,7 +13818,7 @@ M|imp|F|A perda da função pública e a suspensão dos direitos políticos, na 
 M|imp|V|O afastamento cautelar do agente na ação de improbidade:|preserva a remuneração e tem prazo limitado|suspende a remuneração até a sentença final|implica a perda definitiva do cargo ocupado|pode durar indefinidamente, a critério do juiz|só é possível após a condenação em segundo grau|Art. 20, §§ 1º e 2º: até 90 dias, prorrogável uma vez.
 M|imp|G|A mera divergência interpretativa da lei, baseada em jurisprudência não pacificada:|não configura improbidade|configura ato do art. 11|gera lesão ao erário culposa|exige multa de menor valor|suspende direitos políticos|Art. 1º, § 8º.
 M|imp|F|Quanto aos sucessores de quem causou dano ao erário, a obrigação de reparar:|vai até o limite do patrimônio transferido|alcança todo o patrimônio do herdeiro|extingue-se com a morte do responsável|inclui todas as sanções pessoais da lei|depende de o herdeiro ter agido com dolo|Art. 8º.
-M|imp|V|A absolvição criminal que reconhece a inexistência do fato:|impede o trâmite da ação de improbidade sobre o mesmo fato|não produz qualquer efeito sobre a ação de improbidade|reduz apenas o valor da multa civil que vier a ser aplicada|obriga o juiz cível a suspender o processo por dois anos|transfere o julgamento da improbidade para o juízo penal|Art. 21, § 3º.
+M|imp|V|A absolvição criminal transitada em julgado que reconhece a inexistência do fato:|impede o trâmite da ação de improbidade sobre o mesmo fato|não produz qualquer efeito sobre a ação de improbidade|reduz apenas o valor da multa civil que vier a ser aplicada|obriga o juiz cível a suspender o processo por dois anos|transfere o julgamento da improbidade para o juízo penal|Art. 21, § 3º.
 M|ctr|G|Analise:<br>I. O Tribunal de Contas integra o Poder Judiciário.<br>II. Seus ministros têm garantias equiparadas às de ministros do STJ.<br>III. Pode aplicar sanções previstas em lei.<br>Está correto o que se afirma em:|II e III, apenas|I e II, apenas|I e III, apenas|III, apenas|I, II e III|Art. 73, § 3º.
 M|ctr|F|Segundo a Súmula 473 do STF, a anulação e a revogação pela própria Administração:|não afastam, em todos os casos, a apreciação judicial|impedem qualquer exame posterior pelo Poder Judiciário|dependem de autorização prévia do tribunal de contas|produzem sempre os mesmos efeitos retroativos no tempo|somente podem ocorrer mediante pedido do interessado|Autotutela.
 M|imp|V|O agente que pratica ato doloso com o fim de obter proveito indevido é alcançado pela lei:|ainda que o mandato seja temporário ou sem remuneração|somente se ocupar cargo efetivo com estabilidade|apenas quando receber remuneração dos cofres públicos|desde que o vínculo seja celetista ou estatutário|somente enquanto permanecer no exercício da função|Art. 2º.

@@ -4957,7 +4957,7 @@ A redistribuição exige vinculação entre os graus de responsabilidade e compl
 Se o cargo for extinto, o servidor estável fica em disponibilidade até o aproveitamento.|Extinto o cargo, o estável é demitido.|mov
 Os ocupantes de função de direção ou chefia têm substitutos indicados.|A chefia nunca tem substituto.|mov
 O substituto assume automaticamente nos afastamentos e impedimentos do titular.|O substituto precisa de novo concurso para assumir.|mov
-O substituto faz jus à retribuição da função quando a substituição supera trinta dias consecutivos, na proporção dos dias.|O substituto jamais recebe retribuição pela substituição.|mov
+O substituto faz jus à retribuição da função quando a substituição supera trinta dias consecutivos, na proporção dos dias que excederem os trinta.|O substituto jamais recebe retribuição pela substituição.|mov
 A disponibilidade tem remuneração proporcional ao tempo de serviço, pela Constituição.|O servidor em disponibilidade nada recebe.|mov
 A vacância por promoção abre a vaga no cargo anteriormente ocupado.|A promoção extingue o cargo anteriormente ocupado.|vac`,
 `## Vacância
@@ -4999,6 +4999,7 @@ O adicional de férias é de um terço da remuneração.|Não há adicional de f
 As férias só podem ser interrompidas por hipóteses legais, como calamidade ou necessidade declarada do serviço.|O chefe interrompe férias por mera preferência pessoal.|fer`,
 `## Remuneração
 = Vencimento (básico) + vantagens permanentes = remuneração.
+**Descontos (art. 45):** só por lei ou mandado judicial. A **consignação em folha saiu do art. 45**: os §§ 1º e 2º foram revogados e hoje ela é tratada pela **Lei 14.509/2022**.
 ## Vantagens
 | Tipo | Exemplos | Incorpora? |
 | Indenizações | ajuda de custo, diárias, transporte, moradia | **não** |
@@ -13151,7 +13152,7 @@ M|ven|V|O servidor demitido em débito com o erário tem, para quitá-lo, prazo 
 M|ven|G|Um servidor recebeu a mais, de boa-fé, porque a Administração interpretou mal a lei. Segundo o STJ (Tema 531), o valor:|não deve ser devolvido|deve ser devolvido em parcela única|deve ser devolvido, sem correção monetária|deve ser devolvido pela metade do total|só não será devolvido se for inferior a um salário|Interpretação errônea da lei cria falsa expectativa de legalidade.
 M|ven|C|Diferentemente da interpretação errônea da lei, o pagamento indevido por erro operacional ou de cálculo, segundo o STJ (Tema 1009):|deve ser devolvido, salvo se o servidor provar sua boa-fé objetiva|nunca deve ser devolvido, por ter natureza alimentar presumida|deve ser devolvido, mesmo que o servidor prove boa-fé objetiva|só deve ser devolvido se a Administração provar dolo do servidor|deve ser devolvido apenas depois de encerrado o vínculo funcional|Em especial, se não lhe era possível constatar o pagamento indevido.
 M|ven|R|O vencimento do cargo efetivo, acrescido das vantagens de caráter permanente, é:|irredutível|impenhorável em qualquer caso|vinculado ao salário mínimo|reajustável por decreto|isento de contribuição|Art. 41, § 3º.
-C|ven|Salvo por imposição legal ou mandado judicial, nenhum desconto incidirá sobre a remuneração, admitida consignação em folha autorizada pelo servidor.|1|Art. 45.
+C|ven|A possibilidade de consignação em folha autorizada pelo servidor continua disciplinada em parágrafos do art. 45 da Lei 8.112/1990.|0|Os §§ 1º e 2º do art. 45 foram revogados pela Lei 14.509/2022, que passou a tratar da consignação.
 C|ven|O provento é a retribuição paga ao servidor em atividade que ocupa cargo em comissão.|0|É a retribuição do aposentado.
 C|ven|O servidor investido em cargo em comissão de órgão diverso do de lotação recebe a remuneração na forma do regulamento da cessão.|1|Art. 41, § 2º, remete ao art. 93, § 1º.
 C|ven|As indenizações são consideradas para verificar se a remuneração do servidor é inferior ao salário mínimo.|0|O que se exige é que a remuneração, sem indenizações, não seja inferior ao mínimo.
@@ -13225,7 +13226,7 @@ M|van|C|Servidor que atua como instrutor em curso do próprio órgão, durante o
 M|van|G|Mudando-se para Brasília para ocupar cargo em comissão, um servidor pede auxílio-moradia. É óbice à concessão ter sido, no local, nos doze meses anteriores à nomeação:|proprietário de imóvel residencial|estudante de curso de curta duração|beneficiário de diárias em viagem a serviço|visitante em período inferior a sessenta dias|candidato aprovado em concurso público local|Art. 60-B, III. Permanência inferior a sessenta dias no período é desconsiderada.
 M|fer|C|Um servidor pretende usar dez faltas injustificadas para reduzir as férias e não perder remuneração. O pedido:|deve ser negado, pois é vedado levar faltas à conta de férias|deve ser aceito, pois é mais vantajoso para o serviço público|deve ser aceito, se houver concordância da chefia imediata|deve ser negado, pois só faltas justificadas podem reduzir férias|deve ser aceito, limitado a um terço do período de férias|Art. 77, § 2º; as faltas geram perda da remuneração do dia.
 M|fer|R|O servidor comissionado exonerado sem ter completado doze meses de exercício:|recebe indenização de férias na proporção de 1/12 por mês ou fração superior a 14 dias|não recebe indenização de férias, por não ter completado o primeiro período aquisitivo|recebe indenização de férias de valor integral, por se tratar de exoneração sem culpa|recebe indenização de férias somente se tiver sido exonerado a juízo da autoridade|recebe indenização de férias na proporção de 1/30 por dia efetivamente trabalhado|Art. 78, § 3º: alcança o efetivo e o comissionado.
-C|ven|O total de consignações facultativas em folha depende de autorização do servidor, na forma definida em regulamento.|1|Art. 45, § 1º.
+C|ven|O servidor regido pela Lei 8.112/1990 pode autorizar consignação em folha em favor de terceiros, com fundamento hoje na Lei 14.509/2022.|1|Essa lei revogou os §§ 1º e 2º do art. 45 e passou a disciplinar o tema.
 C|ven|Cargos de atribuições iguais ou assemelhadas do mesmo Poder têm isonomia de vencimentos assegurada pela Lei 8.112/1990, ressalvadas vantagens individuais e as relativas à natureza ou ao local de trabalho.|1|Art. 41, § 4º.
 C|ven|O Judiciário pode estender gratificação a servidores não contemplados, com fundamento na isonomia.|0|Súmula Vinculante 37 veda o aumento de vencimentos sob esse fundamento.
 C|ven|Ausência justificada, sem previsão de concessão legal, pode acarretar perda da parcela de remuneração diária proporcional, se não houver compensação.|1|Art. 44, II.

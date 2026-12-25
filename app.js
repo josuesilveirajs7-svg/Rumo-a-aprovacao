@@ -292,7 +292,10 @@ $('#home').innerHTML=`<div class="card"><div class="lin"><b>Edital cumprido</b><
 ${p.sobra&&p.sobra.length?`<div class="card warn">No tempo até a prova ficaram <b>${p.sobra.length} blocos</b> de fora. Aumente os minutos por dia ou tire assuntos.</div>`:''}
 ${atr?`<div class="card warn">${atr} bloco(s) ficaram para trás.<button class="opt on" id="reorg">Reorganizar a partir de hoje</button></div>`:''}
 ${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${dias[k].map(a=>linhaPlano(...a)).join('')}</div>`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
-${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
+${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="renomeia">✏️ Mudar o nome do concurso</button><button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
+$('#renomeia').onclick=()=>{const b=$('#renomeia');if(FIXOS.some(f=>f.id===ativo().id)){b.textContent='Este concurso já vem com o nome oficial';return}
+b.insertAdjacentHTML('afterend',`<div class="card"><input type="text" id="novonome" value="${escH(ativo().nome)}" aria-label="Novo nome"><button class="opt on" id="salvanome">Salvar o nome</button></div>`);b.remove();
+$('#salvanome').onclick=()=>{renomeia($('#novonome').value.trim());verPlano();scrollTo(0,0)}};
 $('#outroed').onclick=()=>{verEnvio();scrollTo(0,0)};
 $('#home').insertAdjacentHTML('afterbegin',seletor());ligaSeletor(verPlano);
 ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
@@ -300,13 +303,22 @@ if($('#mais'))$('#mais').onclick=()=>{const y=scrollY;verDias+=14;verPlano();scr
 if($('#reorg'))$('#reorg').onclick=()=>{const fila=p.itens.filter(x=>!x.rev&&!x.feito).map(({data,...r})=>r).concat(p.sobra||[]);
 const novo=distribui(fila,p.horas,p.prova>hj?p.prova:'');p.itens=p.itens.filter(x=>x.feito).concat(novo.itens).sort((a,b)=>a.data<b.data?-1:a.data>b.data?1:0);p.sobra=novo.sobra;salvaPlano(p);verPlano()};
 $('#apaga').onclick=()=>{if($('#apaga').dataset.c){const id=ativo().id;guarda('concursos_v1',FIXOS.some(f=>f.id===id)?salvos().map(x=>x.id===id?{...x,plano:null}:x):salvos().filter(x=>x.id!==id));verPlano()}else{$('#apaga').dataset.c=1;$('#apaga').textContent='Toque de novo para apagar o cronograma'}}}
+/* dá ao cronograma o nome do cargo e do município, e não o do arquivo */
+function nomeDoEdital(txt,pedido,reserva){const t=limpaMd(txt),s=estrutura(t)||[];
+let cargos=[...new Set(s.filter(h=>h.cargo).map(h=>h.nome))];
+const p=semAc(pedido||'');if(cargos.length>1)cargos=cargos.filter(c=>p.includes(semAc(c)));
+const cargo=cargos.length===1?cargos[0].toLowerCase().replace(/(^|[\s(/-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/ (De|Da|Do|Das|Dos|E) /g,m=>m.toLowerCase()):'';
+const cidade=/itaitinga/i.test(t)?'Itaitinga':'',ano=(dataProva(t)||'').slice(0,4);
+if(!cargo)return reserva||cidade||'Meu concurso';
+return(cidade?cidade+(ano==='2027'?' 2026':'')+' · ':'')+cargo}
+function renomeia(nome){const c=ativo();if(!c||!nome)return;mudaConcurso(c.id,{nome,...(c.plano?{plano:{...c.plano,nome}}:{})})}
 function verEnvio(){tela('plano','Meu edital','Cronograma automático','<span class="pl">Envie o edital e eu monto os dias</span>');
 $('#home').innerHTML=`<div class="card"><b>O que você quer que eu busque?</b><p class="mu">Separe por vírgula: cargo, matérias, data da prova, salário, vagas, inscrição. Vazio = o edital todo.</p><input type="text" id="busca" placeholder="Ex.: Agente Administrativo, informática, data da prova"></div>
 <label class="solta"><span>📄</span><b>Escolher o arquivo do edital</b><small>.md, .pdf ou .txt, lido no seu aparelho</small><input type="file" id="arq" accept=".md,.markdown,.txt,.pdf,text/markdown,text/plain,application/pdf" hidden></label>
 <p class="mu" id="aviso"></p><h2>Ou cole o texto</h2><div class="card"><p class="mu">O melhor resultado é colar só o <b>conteúdo programático do seu cargo</b>. Edital com vários cargos mistura as matérias.</p><textarea id="txt" rows="7" placeholder="Língua Portuguesa: interpretação de textos, ortografia..."></textarea><button class="opt on" id="ler">Ler o conteúdo</button></div>`;
 const usa=(t,nome)=>{if(t.replace(/\s/g,'').length<40){$('#aviso').textContent='Não achei texto suficiente. Se o PDF for foto ou escaneado, cole o texto abaixo.';return}
-const r=lerEdital(t,$('#busca').value);if(!Object.keys(r.achou).length&&!r.fora.length&&!r.infos.some(x=>x.achados.length)){$('#aviso').textContent='Não reconheci nenhuma matéria. Confira se o trecho tem o conteúdo programático.';return}rascunho={...r,nome};if(/itaitinga/i.test(t)&&r.prova==='2027-03-20'&&!/acs|comunit/i.test($('#busca').value))rascunho.concurso='itaitinga-ace';verConfere()};
-$('#ler').onclick=()=>usa($('#txt').value,'Edital colado');
+const r=lerEdital(t,$('#busca').value);if(!Object.keys(r.achou).length&&!r.fora.length&&!r.infos.some(x=>x.achados.length)){$('#aviso').textContent='Não reconheci nenhuma matéria. Confira se o trecho tem o conteúdo programático.';return}rascunho={...r,nome:nomeDoEdital(t,$('#busca').value,nome)};if(/itaitinga/i.test(t)&&r.prova==='2027-03-20'&&!/acs|comunit/i.test($('#busca').value))rascunho.concurso='itaitinga-ace';verConfere()};
+$('#ler').onclick=()=>usa($('#txt').value,'');
 $('#arq').onchange=async e=>{const f=e.target.files[0];if(!f)return;const av=$('#aviso');av.textContent='Lendo o edital...';
 try{usa(/\.pdf$/i.test(f.name)||f.type==='application/pdf'?await textoPdf(f):await f.text(),f.name.replace(/\.(pdf|txt|md|markdown)$/i,''))}catch(x){av.textContent='Não consegui ler esse arquivo. Cole o texto abaixo.'}}}
 function verConfere(){const r=rascunho;if(r.soInfo){tela('plano','O que achei',r.nome,'');
@@ -322,6 +334,7 @@ ${r.tops['todos'+i]?'<p class="mu">O edital cita a matéria sem detalhar os assu
 <p><label>Peso na prova <select data-p="${i}"><option value="1">baixo</option><option value="2"${forte.includes(i)?'':' selected'}>médio</option><option value="3"${forte.includes(i)?' selected':''}>alto</option></select></label></p>
 ${d.ids.map((id,j)=>`<label class="chk"><input type="checkbox" data-t="${id}" data-d="${i}" ${r.tops[id]?'checked':''}> ${d.nomes[j]}</label>`).join('')}</details>`}).join('')}
 <h2>Incluir no cronograma com material seu</h2><div class="card">${r.fora.map(f=>`<label class="chk"><input type="checkbox" data-f="${escH(f)}" ${'checked'}> ${f}</label>`).join('')}<p class="mu">Outra? Escreva (separe por vírgula):</p><input type="text" id="outra"></div>
+<h2>Nome do concurso</h2><div class="card"><input type="text" id="nomec" value="${escH(r.nome)}" aria-label="Nome do concurso"></div>
 <h2>Seu tempo</h2><div class="card"><label class="chk">Data da prova <input type="date" id="prova" value="${r.prova}" min="${chaveDia()}"></label><p class="mu">Sem data, o cronograma vai até acabar o conteúdo. Minutos de estudo por dia:</p>
 <div class="semana">${[1,2,3,4,5,6,0].map(n=>`<label>${DIAS_S[n].slice(0,3)}<input type="number" inputmode="numeric" min="0" step="30" data-h2="${n}" value="${hz[n]}"></label>`).join('')}</div></div>
 <p class="mu" id="aviso"></p><button class="opt on" id="monta">Montar meu cronograma</button><button class="opt" id="cancela">Cancelar</button>`;
@@ -335,6 +348,7 @@ const sel=q('[data-t]:checked').map(c=>+c.dataset.t),pesos={},horas={};q('[data-
 const fora=q('[data-f]:checked').map(c=>c.dataset.f).concat($('#outra').value.split(',').map(x=>x.trim()).filter(Boolean));
 if(!sel.length&&!fora.length){$('#aviso').textContent='Marque pelo menos um assunto.';return}
 if(!Object.values(horas).some(h=>h>=30)){$('#aviso').textContent='Coloque pelo menos 30 minutos em algum dia.';return}
+if($('#nomec')&&$('#nomec').value.trim())r.nome=$('#nomec').value.trim();
 const prova=$('#prova').value,res=distribui(montaFila(sel,pesos,fora),horas,prova);
 const id=r.concurso||'c'+Date.now(),dados={plano:{nome:r.nome,prova,horas,itens:res.itens,sobra:res.sobra}};
 if(!FIXOS.some(f=>f.id===id))Object.assign(dados,{nome:r.nome,prova,topicos:sel,fora});mudaConcurso(id,dados);guarda('ativo_v1',id);rascunho=null;verDias=14;verPlano();scrollTo(0,0)}}
@@ -347,7 +361,8 @@ fora:[]}];
 function salvos(){let l=pega('concursos_v1',null);if(l)return l;l=[];const p=pega('plano_v1',null);
 if(p){const todos=p.itens.concat(p.sobra||[]);l.push({id:p.prova==='2027-03-20'?'itaitinga-ace':'meu-edital',nome:p.nome,prova:p.prova,topicos:[...new Set(todos.filter(x=>x.t).map(x=>x.t))],fora:[...new Set(todos.filter(x=>x.nome).map(x=>x.nome))],plano:p})}
 guarda('concursos_v1',l);return l}
-function concursos(){const l=salvos();return FIXOS.map(f=>({...l.find(x=>x.id===f.id),...f})).concat(l.filter(x=>!FIXOS.some(f=>f.id===x.id)))}
+function arruma(l){let mudou=false;l.forEach(c=>{if((c.nome==='Edital colado'||/^edital.*tecnico administrativo/i.test(c.nome||''))&&(c.topicos||[]).includes(1401)){c.nome='Itaitinga 2026 · Técnico Administrativo';if(c.plano)c.plano.nome=c.nome;mudou=true}});if(mudou)guarda('concursos_v1',l);return l}
+function concursos(){const l=arruma(salvos());return FIXOS.map(f=>({...l.find(x=>x.id===f.id),...f})).concat(l.filter(x=>!FIXOS.some(f=>f.id===x.id)))}
 const ativo=()=>{const id=pega('ativo_v1','itaitinga-ace');return id==='todos'?null:concursos().find(c=>c.id===id)||concursos()[0]};
 function mudaConcurso(id,dados){const l=salvos();let c=l.find(x=>x.id===id);if(!c)l.push(c={id});Object.assign(c,dados);guarda('concursos_v1',l)}
 const noConcurso=id=>{const c=ativo();return!c||c.topicos.includes(id)};

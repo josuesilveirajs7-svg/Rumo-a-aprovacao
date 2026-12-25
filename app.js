@@ -66,7 +66,7 @@ const RX_TOP={1111:/agentes? etiologic|criterios tecnicos para aplicacao|tipos d
 201:/multiplos|divisores|\bmmc\b|\bmdc\b|numeros (inteiros|naturais)|operacoes com numeros/,202:/fracoes|decimais|fracionari|numeros racionais/,203:/potenciac|radiciac|potencias/,204:/\brazao\b|proporc/,205:/regra de tres/,206:/porcentagem|percentagem/,207:/juros/,208:/equacao|equacoes|sistemas? de (equac|1)|inequac/,209:/funcoes? (afim|quadratic|exponencia|logaritm|do (1|primeiro|2|segundo))|relacoes e funcoes/,210:/progressao|progressoes|\bpa e pg\b/,211:/unidades? de medida|sistema (metrico|legal de medidas)|medidas de (tempo|comprimento|massa)/,212:/geometria plana|geometria basica|areas? e perimetros?/,213:/geometria espacial|volumes?\b.{0,30}solidos|solidos geometricos/,214:/estatistica|media aritmetica|mediana/,215:/analise combinatoria|principio de contagem|permutac/,216:/probabilidade/,
 301:/hardware|perifericos/,302:/windows|sistemas? operaciona|arquivos e pastas|linux/,303:/editor(es)? de texto|\bword\b|writer/,304:/planilhas?|\bexcel\b|\bcalc\b/,305:/apresentacoes|powerpoint|impress\b/,306:/\binternet\b|redes de computadores|protocolos?.{0,20}(internet|redes?)|intranet|conceitos.{0,30}internet/,307:/navegadores?|correio eletronico|\be-?mail\b|sitios? de busca/,308:/virus|malware|phishing|seguranca (da|de) informacao/,309:/backup|copia de seguranca|antivirus|firewall|seguranca (da|de) informacao/,310:/nuvem|cloud|colaborativ/,
 401:/historia (do sus|das politicas de saude)|reforma sanitaria|evolucao.{0,30}saude|sus na constituicao/,402:/8\.?080/,403:/8\.?080|competencias.{0,30}(sus|direcao)/,404:/8\.?142|controle social|participacao (social|da comunidade)|conselhos? de saude/,405:/7\.?508|atencao basica|atencao primaria|financiamento (do|da) (sus|saude)|\bpnab\b/,406:/vigilancia (em saude|epidemiologica|sanitaria|ambiental)|endemias|11\.?350/,
-1302:/lei organica/,1305:/estatuto dos servidores/,1301:/historia de itaitinga|aspectos geograficos e municipios|emancipacao e fundacao|datas significativas|fatores economicos/,501:/historia (de|do municipio de) fortaleza|aspectos historicos/,502:/geografia (de|do municipio de) fortaleza|aspectos geograficos/,503:/cultura.{0,30}fortaleza|aspectos culturais/,504:/economia.{0,30}fortaleza|aspectos economicos|turisticos/,
+1302:/lei organica/,1303:/lei organica/,1304:/lei organica/,1305:/estatuto dos servidores/,1306:/estatuto dos servidores/,1307:/estatuto dos servidores/,1308:/estatuto dos servidores/,1301:/historia de itaitinga|aspectos geograficos e municipios|emancipacao e fundacao|datas significativas|fatores economicos/,501:/historia (de|do municipio de) fortaleza|aspectos historicos/,502:/geografia (de|do municipio de) fortaleza|aspectos geograficos/,503:/cultura.{0,30}fortaleza|aspectos culturais/,504:/economia.{0,30}fortaleza|aspectos economicos|turisticos/,
 601:/principios fundamentais|teoria da constituicao|conceito de constituicao/,602:/direitos e garantias fundamentais|direitos (e deveres )?individuais|art(igo|\.) ?5/,603:/habeas|mandado de seguranca|remedios constitucionais/,604:/direitos sociais|nacionalidade|direitos politicos/,605:/organizacao (politico|do estado)|administracao publica na constituicao/,606:/poder (legislativo|executivo|judiciario)|organizacao dos poderes/,607:/controle de constitucionalidade|funcoes essenciais/,
 701:/principios (da administracao|administrativos|basicos|expressos)/,702:/administracao (direta|indireta)|organizacao administrativa|autarqui|descentralizacao/,703:/atos? administrativos?/,704:/poderes administrativos|poder de policia|poderes da administracao/,705:/agentes publicos|responsabilidade civil do estado|servidores publicos/,706:/licitac|14\.?133|contratos administrativos/,707:/improbidade|controle (da|na) administracao|8\.?429|14\.?230/,
 801:/provimento|posse e exercicio/,802:/vacancia|remocao|redistribuicao/,803:/vencimento|remuneracao|vantagens|ferias/,804:/licencas|afastamentos|concessoes/,805:/deveres|proibicoes|penalidades|regime disciplinar/,806:/sindicancia|processo (administrativo )?disciplinar/,
@@ -98,7 +98,7 @@ const base=[...plano.normalize('NFC')].map(c=>semAc(c)[0]||' ').join('');
 while((m=re.exec(base))&&out.length<4){if(m.index-ult<220)continue;ult=m.index;out.push('…'+plano.normalize('NFC').slice(Math.max(0,m.index-60),m.index+180).trim()+'…')}
 return out}
 /* outros jeitos que o edital escreve um assunto que já está no app */
-const RX_ALIAS={3:/relacoes que estabelecem/,106:/logica (dedutiva|argumentativa)|quantitativa/,110:/pertinencia|inclusao e igualdade/,111:/regress|reversao/,112:/numeracao/,208:/algebra basica|sistemas lineares/,401:/organizacao, estrutura e funcionamento/,1101:/mobilizacao comunitaria/,1102:/caracteristicas biologicas dos vetores|criadouros|proliferacao de vetores/,1104:/visitas domiciliares|inspec|controle quimico|manejo ambiental|pesquisa entomologica|bloqueio|pesquisa de focos|depositos e recipientes|preenchimento de formularios|atualizacao cadastral/,1105:/situacoes de risco/,1106:/orientacao a populacao|mobilizacao comunitaria|orientacao comunitaria|campanhas educativas|articulacao com escolas|agua para consumo|esgotamento|condicoes de moradia|limpeza urbana/,1107:/acidentes de trabalho|seguranca durante as atividades|higienizacao e armazenamento/};
+const RX_ALIAS={201:/numeros reais/,215:/principio (aditivo|multiplicativo)/,701:/principios constitucionais da administracao|^administracao publica$/,901:/etica e relacionamento/,3:/relacoes que estabelecem/,106:/logica (dedutiva|argumentativa)|quantitativa/,110:/pertinencia|inclusao e igualdade/,111:/regress|reversao/,112:/numeracao/,208:/algebra basica|sistemas lineares/,401:/organizacao, estrutura e funcionamento/,1101:/mobilizacao comunitaria/,1102:/caracteristicas biologicas dos vetores|criadouros|proliferacao de vetores/,1104:/visitas domiciliares|inspec|controle quimico|manejo ambiental|pesquisa entomologica|bloqueio|pesquisa de focos|depositos e recipientes|preenchimento de formularios|atualizacao cadastral/,1105:/situacoes de risco/,1106:/orientacao a populacao|mobilizacao comunitaria|orientacao comunitaria|campanhas educativas|articulacao com escolas|agua para consumo|esgotamento|condicoes de moradia|limpeza urbana/,1107:/acidentes de trabalho|seguranca durante as atividades|higienizacao e armazenamento/};
 const RX_NAO=/cargo|anexo|conteudo|programa|edital|requisito|inscric|\bprovas?\b|\bvagas?\b|disposic|atribuic|\bnivel\b|observac|total|quadro|cronograma|resultado|recurso|remunera|salario|vencimento|taxa|etapa|isencao|\bdata\b|capitulo|secao|local|horario|questoes|pontos|peso|conhecimentos? (basicos|gerais|especificos|comuns)$|^disciplinas?$/;
 const conhecida=n=>RX_DISC.some(r=>r.test(n))||Object.values(RX_TOP).some(r=>r.test(n))||DISC.some(d=>semAc(d.nome)===n);
 /* procura o assunto dentro do próprio conteúdo do app (teoria, temas e mapa de cada tópico) */
@@ -170,7 +170,12 @@ const boas=secoes.filter(h=>h.corpo.trim().length>3);
 return achouGrupo&&boas.length>1&&boas.some(h=>!h.cargo)?boas:null}
 const temPalavra=(n,t)=>new RegExp('(^|[^a-z0-9])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])').test(n);
 /* matérias do app que podem cobrir uma seção */
-function discDaSecao(h){if(h.cargo)return[4,9,11];const ds=RX_DISC.map((r,i)=>r.test(h.n)?i:-1).filter(i=>i>=0);
+const RX_SAUDE=/endemias|comunitario de saude|enferm|medico|dentista|odonto|farmac|nutricion|fisioterap|psicolog|saude/;
+/* cargo fora da saúde: as matérias saem do que a própria seção pede */
+const DO_CARGO=[[3,/informatica|planilhas|editor(es)? de texto/],[4,/\bsus\b|saude publica/],[6,/direito constitucional/],[7,/administracao publica|atos? administrativos?|licitac|organizacao administrativa|14\.?133/],[9,/\betica\b/],[10,/previdenci/]];
+const geral=h=>!!h.cargo&&!RX_SAUDE.test(h.n);
+function discDaSecao(h){if(geral(h)){const c=semAc(h.corpo);return DO_CARGO.filter(x=>x[1].test(c)).map(x=>x[0])}
+if(h.cargo)return/fisioterap/.test(h.n)?[4,9,12]:[4,9,11];const ds=RX_DISC.map((r,i)=>r.test(h.n)?i:-1).filter(i=>i>=0);
 DISC.forEach((d,i)=>{if(semAc(d.nome)===h.n&&!ds.includes(i))ds.push(i)});
 if(/raciocinio/.test(h.n)&&/matematic/.test(h.n))ds.push(2);
 /* "conhecimentos gerais do município" só é Fortaleza se o município for Fortaleza */
@@ -182,7 +187,11 @@ for(const h of secoes){if(h.cargo&&cargos.length&&!cargos.some(c=>temPalavra(h.c
 const ds=discDaSecao(h);if(!ds.length){if(!filtrando&&!materias.includes(h.nome))materias.push(h.nome);continue}
 if(filtrando&&!h.cargo&&!ds.some(i=>filtroD.has(i)||DISC[i].ids.some(id=>filtroT.has(id))))continue;
 const ids=ds.flatMap(i=>DISC[i]?DISC[i].ids:[]),corpo=semAc(h.corpo).replace(/\s+/g,' ');let n0=0;
-if(!h.cargo)ids.forEach(id=>{if(RX_TOP[id]&&RX_TOP[id].test(corpo)){marca(id);n0++}});
+if(!h.cargo||geral(h))ids.forEach(id=>{if([RX_TOP[id],RX_ALIAS[id]].some(r=>r&&r.test(corpo))){marca(id);n0++}});
+if(geral(h)){/* cada frase "Assunto: detalhes": o assunto só conta se o app tiver o título dele */
+for(const f of h.corpo.replace(/\s+/g,' ').split(/\.(?=\s|$)/)){const t=f.trim(),cab=t.split(':')[0].trim(),n=semAc(cab);if(cab.length<5)continue;
+const tem=ds.some(i=>RX_DISC[i]&&RX_DISC[i].test(n))||ids.some(id=>[RX_TOP[id],RX_ALIAS[id]].some(r=>r&&r.test(n)));
+if(!tem&&!vistos.has(h.nome+n)){vistos.add(h.nome+n);assuntos.push(`${h.nome}: ${cab}`)}}continue}
 for(const a of h.corpo.split(/;|\.(?=\s|$)|:(?=\s)|\n/)){const t=a.trim().replace(/^[\d.\- )]+/,''),n=semAc(t);
 if(t.length<5||t.length>160)continue;
 const onde=cobre(n,null,ids);
@@ -283,7 +292,8 @@ $('#home').innerHTML=`<div class="card"><div class="lin"><b>Edital cumprido</b><
 ${p.sobra&&p.sobra.length?`<div class="card warn">No tempo até a prova ficaram <b>${p.sobra.length} blocos</b> de fora. Aumente os minutos por dia ou tire assuntos.</div>`:''}
 ${atr?`<div class="card warn">${atr} bloco(s) ficaram para trás.<button class="opt on" id="reorg">Reorganizar a partir de hoje</button></div>`:''}
 ${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${dias[k].map(a=>linhaPlano(...a)).join('')}</div>`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
-${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="apaga">Apagar este cronograma</button>`;
+${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
+$('#outroed').onclick=()=>{verEnvio();scrollTo(0,0)};
 $('#home').insertAdjacentHTML('afterbegin',seletor());ligaSeletor(verPlano);
 ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
 if($('#mais'))$('#mais').onclick=()=>{const y=scrollY;verDias+=14;verPlano();scrollTo(0,y)};

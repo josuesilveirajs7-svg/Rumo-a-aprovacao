@@ -35,7 +35,7 @@ b.querySelectorAll('[data-h]').forEach(x=>x.onclick=()=>{location.hash=x.dataset
 function verInicio(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),h=pega('hist_v1',{})[chaveDia()]||[0,0],meta=pega('meta_v1',100),sem=naSemana(),ult=pega('ultimo_v1',0),fr=fracos(N,3);
 const hr=new Date().getHours();tela('inicio',(hr<12?'Bom dia':hr<18?'Boa tarde':'Boa noite')+'! Bora estudar?','Rumo à Aprovação',`<span class="pl">🔥 ${sequencia()} dia(s) seguidos</span><span class="pl">${f} de ${total(N,'total')} questões</span>`);
 let prox='';if(ult&&TOPICOS[ult]&&noConcurso(ult)){const t=N.flatMap(d=>d.tops).find(t=>t.id===ult);if(t)prox=`<h2>Continuar de onde parou</h2>`+linhaTop(t,'▶')}
-$('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado com prova em PDF</b><span>Envie uma prova e veja seus pontos fortes e fracos →</span></button>${seletor()}${cartaoConcurso()}${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
+$('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado com prova em PDF</b><span>Envie uma prova e veja seus pontos fortes e fracos →</span></button>${cartaoConta()}${seletor()}${cartaoConcurso()}${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
 <div class="card"><div class="lin"><b>Meta da semana</b><span>${sem} de ${meta}</span></div><div class="barra"><i style="width:${Math.min(100,pct(sem,meta))}%;background:var(--ac)"></i></div></div>
 <div class="card">${rosca(c,f-c,total(N,'total'))}</div>${prox}
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
@@ -607,6 +607,66 @@ $('#recalc').onclick=()=>{p.g=lerGabarito($('#tg').value);guarda('prova_v1',p);r
 if($('#salva'))$('#salva').onclick=()=>{try{localStorage.removeItem('prova_v1')}catch(e){}verProvas();scrollTo(0,0)}}
 
 ;
+/* ---------- conta e sincronização: o progresso de cada pessoa vai e volta entre os aparelhos dela ---------- */
+const SUPA_URL='https://tzbmbfhzgyjosjbfamew.supabase.co',SUPA_K='sb_publishable_H8ytP1ReaUT2Kp8wYzNgNQ_eejrAEj_';
+const temConta=()=>location.hostname.endsWith('.github.io')||location.hostname==='localhost';
+/* só as chaves deste app: outros apps do mesmo endereço ficam intocados */
+const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
+const conta=()=>pega('rumo_conta',null);
+let SINC=null,AVISO='';
+function avisa(t){AVISO=t;const e=$('#sinc');if(e)e.textContent=t}
+async function pede(caminho,op={}){const r=await fetch(SUPA_URL+caminho,{...op,headers:{apikey:SUPA_K,'Content-Type':'application/json',...op.headers}});
+if(!r.ok){const e=new Error('http '+r.status);e.status=r.status;throw e}const t=await r.text();return t?JSON.parse(t):null}
+const sessao=d=>({email:d.user.email,uid:d.user.id,access:d.access_token,refresh:d.refresh_token,exp:Date.now()+d.expires_in*1000});
+async function token(){let c=conta();if(Date.now()<c.exp-60000)return c.access;
+try{c=sessao(await pede('/auth/v1/token?grant_type=refresh_token',{method:'POST',body:JSON.stringify({refresh_token:c.refresh})}))}
+catch(e){if(e.status===400||e.status===401)e.entrar=true;throw e}guarda('rumo_conta',c);return c.access}
+const ler=(t,vazio)=>{try{return JSON.parse(t)??vazio}catch(e){return vazio}};
+/* primeira vez num aparelho: junta o que está nele com o que está na conta, sem apagar nenhum dos lados */
+function une(k,L,R){if(L===null)return R;if(R===null)return L;const a=ler(L,null),b=ler(R,null);if(a===null)return R;if(b===null)return L;
+if(Array.isArray(a)&&Array.isArray(b)){const m=new Map();a.concat(b).forEach((x,i)=>m.set(x&&x.id!==undefined?x.id:'s'+i,x));return JSON.stringify([...m.values()])}
+if(k==='hist_v1'){const o={...a};for(const d in b)o[d]=o[d]?[Math.max(o[d][0],b[d][0]),Math.max(o[d][1],b[d][1])]:b[d];return JSON.stringify(o)}
+if(k==='prova_v1')return Object.keys(a.r||{}).length>Object.keys(b.r||{}).length?L:R;
+if(typeof a==='object'&&typeof b==='object'){const o={...a,...b};for(const s of['r','f','e'])if(a[s]||b[s])o[s]={...a[s],...b[s]};return JSON.stringify(o)}
+return R}
+const mudouAqui=()=>{const c=conta(),base=pega('rumo_base',null);if(!c)return false;if(!base||base.uid!==c.uid)return true;return chavesSync().some(k=>localStorage.getItem(k)!==(base.dados[k]??null))};
+function sincroniza(){if(!temConta()||!conta())return Promise.resolve(false);return SINC||(SINC=faz_sinc().finally(()=>SINC=null))}
+async function faz_sinc(){const uid=conta().uid;try{avisa('Sincronizando...');
+const h={Authorization:'Bearer '+await token()},linha=await pede('/rest/v1/rumo_progresso?select=dados&user_id=eq.'+uid,{headers:h});
+if(!conta()||conta().uid!==uid)return false;
+const remoto=linha[0]?linha[0].dados:{},base=pega('rumo_base',null),primeira=!base||base.uid!==uid,novo={...remoto},igual={};let chegou=false;
+for(const k of chavesSync()){const L=localStorage.getItem(k),R=remoto[k]??null;
+/* depois da primeira vez: quem mudou desde a última sincronização vale; se os dois mudaram, vale este aparelho */
+const v=L===R?L:primeira?une(k,L,R):L===(base.dados[k]??null)?R:L;
+if(v!==L){v===null?localStorage.removeItem(k):localStorage.setItem(k,v);chegou=true}
+if(v===null)delete novo[k];else{novo[k]=v;igual[k]=v}}
+const chaves=new Set([...Object.keys(novo),...Object.keys(remoto)]);
+if([...chaves].some(k=>novo[k]!==remoto[k]))await pede('/rest/v1/rumo_progresso?on_conflict=user_id',{method:'POST',headers:{...h,Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({user_id:uid,dados:novo,atualizado_em:new Date().toISOString()})});
+guarda('rumo_base',{uid,dados:igual});
+avisa('Sincronizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}));
+/* redesenha a tela com o que chegou, sem interromper quem está digitando ou fazendo simulado */
+if(chegou&&!/^#(provas|plano|concurso|conta)$/.test(location.hash)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))rota();
+return true}
+catch(e){avisa(e.entrar?'Sua sessão venceu: saia e entre de novo':navigator.onLine?'Não consegui sincronizar. Tento de novo já já.':'Sem internet. Sincroniza quando voltar.');return false}}
+async function sair(forcar){const ok=await sincroniza()&&!mudouAqui();if(!ok&&!forcar)return false;
+try{await pede('/auth/v1/logout?scope=local',{method:'POST',headers:{Authorization:'Bearer '+conta().access}})}catch(e){}
+chavesSync().concat('rumo_conta','rumo_base').forEach(k=>localStorage.removeItem(k));AVISO='';return true}
+function cartaoConta(){if(!temConta())return'';const c=conta();return c?`<button class="lin" data-h="conta"><span>☁️ ${escH(c.email)}<br><small class="mu" id="sinc">${AVISO||'Toque para trocar de conta'}</small></span><b>›</b></button>`:'<button class="opt" data-h="conta">☁️ Entrar para sincronizar celular e tablet</button>'}
+function verConta(){const c=temConta()&&conta();tela('inicio','Minha conta','Sincronização',c?`<span class="pl">${escH(c.email)}</span>`:'');
+if(!temConta()){$('#home').innerHTML='<div class="card">A sincronização funciona no app instalado pelo link do GitHub.</div>';return}
+if(c){$('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button><div class="card"><p class="mu" id="sinc">${AVISO||'Conectado.'}</p><button class="opt on" id="agora">🔄 Sincronizar agora</button><button class="opt" id="sai">Sair desta conta</button><p class="mu" id="msg">Ao sair, o progresso é enviado e sai deste aparelho. Ele volta quando você entrar de novo.</p></div>`;liga();
+$('#agora').onclick=sincroniza;
+$('#sai').onclick=async()=>{const b=$('#sai'),forcar=!!b.dataset.f;b.disabled=true;if(await sair(forcar)){location.hash='inicio';rota();return}
+b.disabled=false;if(!forcar&&/sessão venceu/.test(AVISO)){b.dataset.f=1;b.textContent='Sair assim mesmo (perde o que não foi enviado)'}
+$('#msg').textContent='Não saí: ainda há progresso que não foi enviado. Confira a internet e tente de novo.'};return}
+$('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button><form class="card" id="entra"><b>Entrar</b><p class="mu">Cada pessoa usa a própria conta. O que já foi estudado neste aparelho sem entrar vai para a conta que entrar agora.</p><input type="text" id="em" inputmode="email" autocapitalize="none" autocomplete="username" placeholder="E-mail" aria-label="E-mail"><input type="password" id="se" autocomplete="current-password" placeholder="Senha" aria-label="Senha"><button class="opt on" id="ok">Entrar</button><p class="mu" id="msg"></p></form>`;liga();
+$('#entra').onsubmit=async e=>{e.preventDefault();const b=$('#ok'),m=$('#msg');b.disabled=true;m.textContent='Entrando...';
+try{const d=await pede('/auth/v1/token?grant_type=password',{method:'POST',body:JSON.stringify({email:$('#em').value.trim(),password:$('#se').value})});guarda('rumo_conta',sessao(d));await sincroniza();location.hash='inicio';rota()}
+catch(x){b.disabled=false;m.textContent=x.status===400?'E-mail ou senha errados.':'Não consegui entrar. Confira a internet.'}}}
+if(temConta()){setTimeout(sincroniza,0);addEventListener('online',sincroniza);document.addEventListener('visibilitychange',sincroniza);
+setInterval(()=>{if(!document.hidden&&mudouAqui())sincroniza()},15000)}
+
+;
 const $=s=>document.querySelector(s);let K,S,Q,TEMA,FL,MAPA;
 const le=k=>{let s={};try{s=JSON.parse(localStorage.getItem(k))||{}}catch(e){}s.r=s.r||{};s.f=s.f||{};s.e=s.e||{};return s};
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
@@ -670,5 +730,5 @@ arvore();sel('#fb_b','Todas as bancas',[...new Set(Q.map(q=>q.b))].sort().map(b=
 fi=0;verso=false;fila=FL.map((_,i)=>i).sort((a,b)=>(S.f[a]||0)-(S.f[b]||0));placar();monta('todas');flash();aba('teoria');scrollTo(0,0)}
 function rota(){const h=location.hash,m=h.match(/^#t(\d+)$/);if(m&&TOPICOS[m[1]])return abrir(+m[1]);
 const d=h.match(/^#d(\d+)$/);if(d&&DISC[d[1]])return verDisc(+d[1]);
-({'#materias':verMaterias,'#plano':verPlano,'#concurso':verConcurso,'#provas':verProvas,'#simulados':verSimulados,'#erros':verErros,'#desempenho':verDesempenho}[h]||verInicio)()}
+({'#materias':verMaterias,'#plano':verPlano,'#concurso':verConcurso,'#provas':verProvas,'#conta':verConta,'#simulados':verSimulados,'#erros':verErros,'#desempenho':verDesempenho}[h]||verInicio)()}
 $('#volta').onclick=()=>{location.hash='d'+disc};addEventListener('hashchange',rota);rota();

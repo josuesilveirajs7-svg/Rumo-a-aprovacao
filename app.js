@@ -478,21 +478,35 @@ return pags.flatMap(p=>p.filter(l=>!l.borda||pags.length<2||n[chave(l.t)]<2||ALT
 
 const MATERIA=/^(L[IÍ]NGUA |PORTUGU[EÊ]S|RACIOC|MATEM[AÁ]TICA|INFORM[AÁ]TICA|NO[CÇ][OÕ]ES |CONHECIMENTOS|LEGISLA[CÇ]|DIREITO |SA[UÚ]DE |ATUALIDADES)/;
 const ALT=/^\(?\s*([A-Ea-e])\s*[).\-–]\s*(.*)$/;
-function lerProva(linhas){const comPalavra=linhas.filter(l=>/^quest[aã]o\s*\d+/i.test(l)).length>=5;
-const inicio=l=>{const m=comPalavra?l.match(/^quest[aã]o\s*0*(\d{1,3})\b[\s.:)\-–]*(.*)$/i):l.match(/^0*(\d{1,3})\s*(?:[.)\-–]\s*(?!\d)(.*))?$/);return m?{n:+m[1],resto:m[2]||''}:null};
-const qs=[];let q=null,mat='',ctx='',solto=[],lendoTexto=false;
+/* o PDF quebra a frase no fim de cada linha: aqui ela volta a ser um parágrafo */
+function junta(ls){const max=Math.max(0,...ls.map(l=>l.length));let out='',ant='';
+for(const l of ls){if(!out)out=l;
+else if(/[a-zà-ú]-$/i.test(ant)&&/^[a-zà-ú]/.test(l))out=/^(se|lo|la|los|las|me|te|lhe|lhes|nos|o|a|os|as)([^a-zà-ú]|$)/.test(l)?out+l:out.slice(0,-1)+l;
+else if(/^([IVX]{1,4}\s*[.)\-–]\s|[•▪]|\(\s{0,3}\)|\d{1,2}[.)]\s)/.test(l)||(/[.:?!”"]$/.test(ant)&&/^[A-ZÀ-Ú“"(]/.test(l)&&ant.length<max*.7))out+='\n'+l;
+else out+=' '+l;ant=l}
+return out}
+function lerProva(linhas){linhas=linhas.map(l=>l.trim()).filter(Boolean);const comPalavra=linhas.filter(l=>/^quest[aã]o\s*\d+/i.test(l)).length>=5;
+const temA=i=>linhas.slice(i,i+15).some(l=>/^\(?\s*a\s*\)/i.test(l));
+const inicio=(l,i,ult)=>{if(comPalavra){const m=l.match(/^quest[aã]o\s*0*(\d{1,3})\b[\s.:)\-–]*(.*)$/i);return m?{n:+m[1],resto:m[2]}:null}
+let m=l.match(/^0*(\d{1,3})\s*(?:[.)\-–]\s*(?!\d)(.*))?$/);if(m)return{n:+m[1],resto:m[2]||''};
+/* "3 No período..." sem ponto: só vale se for o número esperado e vierem alternativas logo depois */
+m=l.match(/^0*(\d{1,3})\s+([A-ZÀ-Ú“"(].*)$/);return m&&+m[1]===ult+1&&temA(i)?{n:+m[1],resto:m[2]}:null};
+const qs=[];let q=null,mat='',ctx=[],solto=[],lendoTexto=false;
 const fecha=()=>{if(q)qs.push(q);q=null};
-for(const bruta of linhas){const l=bruta.trim();if(!l)continue;
-if(l.length<70&&l===l.toUpperCase()&&MATERIA.test(l)){fecha();mat=l;ctx='';solto=[];lendoTexto=false;continue}
-const m=inicio(l),ult=q?q.n:qs.length?qs[qs.length-1].n:0;
-if(m&&(ult?m.n>ult&&m.n<=ult+3:m.n<=3)&&!(q&&!comPalavra&&!q.alt.length&&m.n!==ult+1)){fecha();if(solto.length){ctx=solto.join('\n');solto=[]}lendoTexto=false;q={n:m.n,mat,ctx,en:m.resto?[m.resto]:[],alt:[]};continue}
-if(!lendoTexto&&/^(leia |texto\b|observe o texto|considere o texto|aten[cç][aã]o:? )/i.test(l)&&(!q||q.alt.length>=4)){fecha();lendoTexto=true;solto=[l];continue}
-if(lendoTexto||!q){if(lendoTexto)solto.push(l);continue}
+linhas.forEach((l,i)=>{
+if(l.length<70&&l===l.toUpperCase()&&MATERIA.test(l)){fecha();mat=l;ctx=[];solto=[];lendoTexto=false;return}
+const ult=q?q.n:qs.length?qs[qs.length-1].n:0,m=inicio(l,i,ult);
+if(m&&(ult?m.n>ult&&m.n<=ult+3:m.n<=3)&&!(q&&!comPalavra&&!q.alt.length&&m.n!==ult+1)){fecha();if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:m.n,mat,ctx,en:m.resto?[m.resto]:[],alt:[]};return}
+if(!lendoTexto&&/^(leia |texto\b|observe o texto|considere o texto|aten[cç][aã]o:? )/i.test(l)&&(!q||q.alt.length>=4)){fecha();lendoTexto=true;solto=[l];return}
+if(lendoTexto||!q){if(lendoTexto)solto.push(l);return}
+/* recomeçou na letra A sem o número ter sido visto: é outra questão grudada na última alternativa */
+if(q.alt.length>=4&&/^\(?\s*a\s*\)/i.test(l)){const u=q.alt[q.alt.length-1];let k=u.findIndex(x=>/[.?!”"]$/.test(x));if(k<0||k===u.length-1)k=0;
+const en=u.splice(k+1).filter(x=>!/^\d{1,3}$/.test(x));if(en.length){const n=q.n+1;fecha();q={n,mat,ctx,en,alt:[]}}}
 const partes=ALT.test(l)?l.split(/\s+(?=\(?[A-Ea-e]\)\s)/):[l];
 for(const p of partes){const a=p.match(ALT),letra=a&&a[1].toUpperCase();
-if(a&&letra==='ABCDE'[q.alt.length])q.alt.push(a[2]);else if(q.alt.length)q.alt[q.alt.length-1]+=' '+p;else q.en.push(p)}}
-fecha();const boas=qs.filter(q=>q.alt.length>=4&&q.alt.every(a=>a.trim()));
-return{questoes:boas.map(q=>({n:q.n,mat:q.mat,ctx:q.ctx,en:q.en.join('\n'),alt:q.alt.map(a=>a.trim())})),puladas:qs.length-boas.length}}
+if(a&&letra==='ABCDE'[q.alt.length])q.alt.push([a[2]]);else if(q.alt.length)q.alt[q.alt.length-1].push(p);else q.en.push(p)}});
+fecha();qs.forEach(q=>q.alt=q.alt.map(a=>junta(a.filter(Boolean)).trim()));const boas=qs.filter(q=>q.alt.length>=4&&q.alt.every(Boolean));
+return{questoes:boas.map(q=>({n:q.n,mat:q.mat,ctx:junta(q.ctx),en:junta(q.en),alt:q.alt})),puladas:qs.length-boas.length}}
 
 /* aceita "1A 2B", "1-A", tabela (linha de números e linha de letras) ou só as letras em sequência */
 function lerGabarito(t){const g={},so=t.replace(/[\s,;]/g,'');if(/^[A-EXa-ex*]{5,}$/.test(so)){[...so.toUpperCase()].forEach((x,i)=>g[i+1]=x);return g}

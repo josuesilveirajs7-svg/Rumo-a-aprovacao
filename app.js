@@ -52,11 +52,11 @@ $('#home').querySelectorAll('[data-rev]').forEach(b=>b.onclick=()=>{history.push
 function verDesempenho(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),meta=pega('meta_v1',100);
 tela('desempenho','Desempenho','Seus números',`<span class="pl ok">✔ ${c}</span><span class="pl er">✘ ${f-c}</span><span class="pl">🔥 ${sequencia()}</span>`);
 const m=N.filter(d=>d.feitas).sort((a,b)=>pct(a.certas,a.feitas)-pct(b.certas,b.feitas));
-$('#home').innerHTML=`${seletor()}<div class="card">${rosca(c,f-c,total(N,'total'))}</div>
+$('#home').innerHTML=`<button class="chamada" data-h="simulados"><b>📊 Desempenho nos simulados</b><span>Evolução, pontos fortes e fracos das provas que você fez →</span></button>${seletor()}<div class="card">${rosca(c,f-c,total(N,'total'))}</div>
 <h2>Últimos 7 dias</h2><div class="card">${semana()}<p class="mu">O gráfico por dia soma todos os concursos, a partir de 23/12/2026.</p></div>
 <h2>Acerto por matéria</h2><div class="card">${m.length?m.map(d=>{const p=pct(d.certas,d.feitas);return`<div class="lin"><span>${ICO[d.i]||'📗'} ${d.nome}</span><b>${p}%</b></div><div class="barra"><i style="width:${p}%;background:var(--${p<60?'er':p<80?'wn':'ok'})"></i></div><small class="mu">${d.certas} certas · ${d.feitas-d.certas} erradas</small>`}).join(''):'<p class="mu">Responda questões para ver o gráfico.</p>'}</div>
 <div class="card"><label>Meta de questões por semana: <input class="meta" id="meta" type="number" min="1" inputmode="numeric" value="${meta}"></label></div>`;
-ligaSeletor(verDesempenho);$('#meta').onchange=e=>{const v=Math.round(+e.target.value);if(v>0)guarda('meta_v1',v);else e.target.value=pega('meta_v1',100)}}
+liga();ligaSeletor(verDesempenho);$('#meta').onchange=e=>{const v=Math.round(+e.target.value);if(v>0)guarda('meta_v1',v);else e.target.value=pega('meta_v1',100)}}
 
 ;
 /* edital -> matérias -> cronograma. Leitura por palavras-chave, no próprio celular. */
@@ -533,12 +533,13 @@ return nota[0]&&nota[0].p>=(ids?.45:.6)&&(!nota[1]||nota[0].p-nota[1].p>=.03)?no
 const textoGab=g=>Object.keys(g).sort((a,b)=>a-b).map(n=>n+g[n]).join(' ');
 function verProvas(){const p=pega('prova_v1',null),h=pega('testes_v1',[]);tela('inicio','Simulado de prova','Teste de nível','<span class="pl">Envie o PDF, responda e veja seu diagnóstico</span>');
 $('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button>
-${p?`<button class="chamada" id="continua"><b>Continuar: ${escH(p.nome)}</b><span>${Object.keys(p.r).length} de ${p.q.length} respondidas →</span></button>`:''}
+${p?`<button class="chamada" id="continua"><b>Continuar: ${escH(p.nome)}</b><span>${Object.keys(p.r).length} de ${p.q.length} respondidas →</span></button><button class="opt" id="descarta">🗑 Excluir este simulado em andamento</button>`:''}
+${h.length?'<button class="opt" data-h="simulados">📊 Desempenho nos simulados</button>':''}
 <p class="mu">Baixe a prova e o gabarito na internet e envie aqui.</p>
 <label class="solta"><span>📝</span><b>1. Escolher o PDF da prova</b><small>precisa ter texto, não pode ser foto</small><input type="file" id="pdfp" accept=".pdf,application/pdf" hidden></label>
 <p class="mu" id="aviso"></p><div id="gab"></div>
-${h.length?`<h2>Seus simulados</h2>${h.map((x,i)=>`<button class="lin" data-hi="${i}"><span>${escH(x.nome)}<br><small class="mu">${br(x.data)} · ${x.ok} de ${x.total}</small></span><b>${x.pc}%</b></button>`).reverse().join('')}`:''}`;liga();
-$('#home').querySelectorAll('[data-hi]').forEach(b=>b.onclick=()=>verAntigo(h[+b.dataset.hi]));
+${h.length?`<h2>Seus simulados</h2>${cartoesSim(h)}`:''}`;liga();ligaLista(verProvas);
+if(p)confirma($('#descarta'),()=>{apagaProva();verProvas()});
 if(p)$('#continua').onclick=()=>faz();
 $('#pdfp').onchange=async e=>{const f=e.target.files[0];if(!f)return;const av=$('#aviso');av.textContent='Lendo a prova...';
 try{const r=lerProva(await linhasPdf(f));if(r.questoes.length<3){av.textContent='Não consegui separar as questões desse PDF. Se for foto ou escaneado, não dá para ler.';return}
@@ -573,7 +574,26 @@ ${ass.some(x=>x.pc>=50&&x.pc<70)?bloco('🟡 Atenção',ass.filter(x=>x.pc>=50&&
 ${bloco('💪 Pontos fortes',ass.filter(x=>x.pc>=70).reverse(),'Ainda nenhum assunto com 70% ou mais.')}
 <h2>Por matéria</h2><div class="card">${(d.mat||[]).map(([k,x,t])=>`<div class="lin"><span>${escH(k)}</span><b>${pct(x,t)}%</b></div><div class="barra"><i style="width:${pct(x,t)}%;background:var(--${cor(pct(x,t))})"></i></div><small class="mu">${x} de ${t}</small>`).join('')}</div>
 <p class="mu">O assunto de cada questão é uma estimativa do app, pela comparação com o conteúdo dele. Com 1 ou 2 questões, o ponto forte ou fraco é só um indício.</p>`}
-function verAntigo(d){tela('inicio',d.nome,'Diagnóstico','');$('#home').innerHTML=`<button class="opt" id="volta">← Simulados</button>${quadro(d)}`;liga();$('#volta').onclick=verProvas}
+/* excluir pede um segundo toque, para não apagar sem querer */
+function confirma(b,faz){b.onclick=()=>{if(b.dataset.c)return faz();b.dataset.c=1;b.textContent='Toque de novo para excluir';setTimeout(()=>{if(b.isConnected){delete b.dataset.c;b.textContent=b.dataset.t}},4000)};b.dataset.t=b.textContent}
+const apagaProva=()=>{try{localStorage.removeItem('prova_v1')}catch(e){}};
+function apagaSim(i){const h=pega('testes_v1',[]),x=h.splice(i,1)[0],p=pega('prova_v1',null);guarda('testes_v1',h);if(x&&p&&x.id&&p.id===x.id)apagaProva()}
+const cartoesSim=h=>h.map((x,i)=>`<div class="card"><button class="lin" data-hi="${i}"><span>${escH(x.nome)}<br><small class="mu">${br(x.data)} · ${x.ok} de ${x.total} · ver diagnóstico</small></span><b style="color:var(--${cor(x.pc)})">${x.pc}%</b></button><button class="opt" data-del="${i}">🗑 Excluir</button></div>`).reverse().join('');
+function ligaLista(volta){const h=pega('testes_v1',[]);$('#home').querySelectorAll('[data-hi]').forEach(b=>b.onclick=()=>verAntigo(+b.dataset.hi,volta));
+$('#home').querySelectorAll('[data-del]').forEach(b=>confirma(b,()=>{apagaSim(+b.dataset.del);volta()}))}
+function verAntigo(i,volta){const d=pega('testes_v1',[])[i];if(!d)return volta();tela('desempenho',d.nome,'Diagnóstico','');
+$('#home').innerHTML=`<button class="opt" id="volta">← Voltar</button>${quadro(d)}<button class="opt" id="del">🗑 Excluir este simulado</button>`;liga();$('#volta').onclick=()=>{volta();scrollTo(0,0)};confirma($('#del'),()=>{apagaSim(i);volta()})}
+/* desempenho somando todos os simulados */
+function verSimulados(){const h=pega('testes_v1',[]);const ok=h.reduce((a,x)=>a+x.ok,0),t=h.reduce((a,x)=>a+x.total,0),m={},a={};
+h.forEach(x=>{(x.mat||[]).forEach(([k,c,n])=>{const u=k.toUpperCase();m[u]=m[u]||[k,0,0];m[u][1]+=c;m[u][2]+=n});(x.ass||[]).forEach(y=>{const k=y.id||y.nome;a[k]=a[k]||{id:y.id,nome:y.nome,ok:0,t:0};a[k].ok+=y.ok;a[k].t+=y.t})});
+tela('desempenho','Desempenho nos simulados','Seus números',h.length?`<span class="pl">${h.length} simulado(s)</span><span class="pl ok">✔ ${ok}</span><span class="pl er">✘ ${t-ok}</span>`:'');
+if(!h.length){$('#home').innerHTML='<button class="opt" data-h="desempenho">← Desempenho</button><div class="card mu">Nenhum simulado corrigido ainda.</div><button class="opt on" data-h="provas">📝 Fazer um simulado</button>';return liga()}
+const ult=h[h.length-1].pc,dif=h.length>1?ult-h[h.length-2].pc:null;
+$('#home').innerHTML=`<button class="opt" data-h="desempenho">← Desempenho</button>
+<div class="tres"><div class="card"><b>${pct(ok,t)}%</b><small>média geral</small></div><div class="card"><b>${Math.max(...h.map(x=>x.pc))}%</b><small>melhor</small></div><div class="card"><b style="color:var(--${cor(ult)})">${ult}%</b><small>último</small></div></div>
+<h2>Evolução</h2><div class="card">${h.slice(-10).map(x=>`<div class="lin"><span>${escH(x.nome)} <small class="mu">${br(x.data)}</small></span><b>${x.pc}%</b></div><div class="barra"><i style="width:${x.pc}%;background:var(--${cor(x.pc)})"></i></div>`).join('')}<p class="mu">${dif===null?'Com o segundo simulado dá para comparar.':dif>0?`Subiu ${dif} ponto(s) em relação ao anterior.`:dif<0?`Caiu ${-dif} ponto(s) em relação ao anterior.`:'Igual ao anterior.'}</p></div>
+<h2>Somando todos os simulados</h2>${quadro({ok,total:t,pc:pct(ok,t),mat:Object.values(m),ass:Object.values(a)})}
+<h2>Seus simulados</h2>${cartoesSim(h)}<button class="opt on" data-h="provas">📝 Fazer outro simulado</button>`;liga();ligaLista(verSimulados)}
 function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();const d=diagnostico(p),val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
 /* o diagnóstico fica salvo sozinho; corrigir o gabarito atualiza o mesmo registro */
 const h=pega('testes_v1',[]).filter(x=>x.id!==p.id||!p.id);if(d.total)guarda('testes_v1',h.concat(d).slice(-30));
@@ -650,5 +670,5 @@ arvore();sel('#fb_b','Todas as bancas',[...new Set(Q.map(q=>q.b))].sort().map(b=
 fi=0;verso=false;fila=FL.map((_,i)=>i).sort((a,b)=>(S.f[a]||0)-(S.f[b]||0));placar();monta('todas');flash();aba('teoria');scrollTo(0,0)}
 function rota(){const h=location.hash,m=h.match(/^#t(\d+)$/);if(m&&TOPICOS[m[1]])return abrir(+m[1]);
 const d=h.match(/^#d(\d+)$/);if(d&&DISC[d[1]])return verDisc(+d[1]);
-({'#materias':verMaterias,'#plano':verPlano,'#concurso':verConcurso,'#provas':verProvas,'#erros':verErros,'#desempenho':verDesempenho}[h]||verInicio)()}
+({'#materias':verMaterias,'#plano':verPlano,'#concurso':verConcurso,'#provas':verProvas,'#simulados':verSimulados,'#erros':verErros,'#desempenho':verDesempenho}[h]||verInicio)()}
 $('#volta').onclick=()=>{location.hash='d'+disc};addEventListener('hashchange',rota);rota();

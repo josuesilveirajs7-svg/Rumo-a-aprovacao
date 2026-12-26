@@ -464,17 +464,19 @@ const lerTempo=()=>{const h={};$('#home').querySelectorAll('[data-h2]').forEach(
 ;
 /* ---------- teste de nível: prova antiga em PDF vira simulado. Tudo é lido no aparelho ---------- */
 async function linhasPdf(arq){await carregaPdf();const doc=await pdfjsLib.getDocument({data:new Uint8Array(await arq.arrayBuffer()),isEvalSupported:false}).promise,pags=[];
-for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),vp=pg.getViewport({scale:1}),meio=vp.width/2,it=(await pg.getTextContent()).items.filter(x=>x.str.trim());
-const cruza=it.filter(x=>x.transform[4]<meio-6&&x.transform[4]+x.width>meio+6).length,esq=it.filter(x=>x.transform[4]+x.width<=meio+6),dir=it.filter(x=>x.transform[4]>=meio-6);
-const duas=it.length>30&&cruza<it.length*.05&&esq.length>it.length*.2&&dir.length>it.length*.2;
-const cols=duas?[it.filter(x=>x.transform[4]<meio-6),dir]:[it],ls=[];
-cols.forEach(c=>{c.sort((a,b)=>b.transform[5]-a.transform[5]||a.transform[4]-b.transform[4]);const g=[];
-c.forEach(x=>{const u=g[g.length-1];if(u&&Math.abs(u.y-x.transform[5])<3)u.l.push(x);else g.push({y:x.transform[5],l:[x]})});
-g.forEach(u=>{u.l.sort((a,b)=>a.transform[4]-b.transform[4]);let s='',fim=null;u.l.forEach(x=>{if(fim!==null&&x.transform[4]-fim>1.5&&!/\s$/.test(s))s+=' ';s+=x.str;fim=x.transform[4]+x.width});ls.push({t:s.replace(/\s+/g,' ').trim(),borda:u.y>vp.height*.92||u.y<vp.height*.08})})});
-pags.push(ls)}
-/* cabeçalho e rodapé: só linhas na borda da página que se repetem */
-const chave=l=>l.replace(/\d+/g,'#'),n={};pags.forEach(p=>new Set(p.filter(l=>l.borda).map(l=>chave(l.t))).forEach(k=>n[k]=(n[k]||0)+1));
-return pags.flatMap(p=>p.filter(l=>!l.borda||pags.length<2||n[chave(l.t)]<2||ALT.test(l.t)).map(l=>l.t))}
+for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),vp=pg.getViewport({scale:1}),meio=vp.width/2,/* sem a marca RASCUNHO e sem texto girado (marca-d'água, código da margem): eles cruzam o meio da página e embaralham as colunas */
+it=(await pg.getTextContent()).items.filter(x=>x.str.trim()&&!/^\s*R\s*A\s*S\s*C\s*U\s*N\s*H\s*O\s*$/.test(x.str)&&Math.abs(x.transform[1])<.01&&Math.abs(x.transform[2])<.5);
+const ls=[],poe=(itens,y)=>{if(!itens.length)return;itens.sort((a,b)=>a.transform[4]-b.transform[4]);let t='',fim=null;itens.forEach(x=>{if(fim!==null&&x.transform[4]-fim>1.5&&!/\s$/.test(t))t+=' ';t+=x.str;fim=x.transform[4]+x.width});ls.push({t:t.replace(/\s+/g,' ').trim(),p:i-1,borda:y>vp.height*.92||y<vp.height*.08})};
+it.sort((a,b)=>b.transform[5]-a.transform[5]||a.transform[4]-b.transform[4]);const rows=[];it.forEach(x=>{const u=rows[rows.length-1];if(u&&Math.abs(u.y-x.transform[5])<3)u.l.push(x);else rows.push({y:x.transform[5],l:[x]})});
+/* linha que atravessa o meio separa as faixas; dentro de cada faixa vai a coluna esquerda inteira e depois a direita */
+let esq=[],dir=[];const solta=()=>{esq.concat(dir).forEach(u=>poe(u.l,u.y));esq=[];dir=[]};
+rows.forEach(u=>{const e=u.l.filter(x=>x.transform[4]+x.width/2<meio),d=u.l.filter(x=>x.transform[4]+x.width/2>=meio);
+const atravessa=u.l.some(x=>x.transform[4]<meio-8&&x.transform[4]+x.width>meio+8)||(e.length&&d.length&&Math.min(...d.map(x=>x.transform[4]))-Math.max(...e.map(x=>x.transform[4]+x.width))<9);
+if(atravessa){solta();poe(u.l,u.y)}else{if(e.length)esq.push({l:e,y:u.y});if(d.length)dir.push({l:d,y:u.y})}});solta();pags.push(ls)}
+/* cabeçalho e rodapé: linhas na borda que se repetem, e linhas em maiúsculas repetidas em 3 páginas ou mais */
+const chave=l=>l.replace(/\d+/g,'#'),n={},m={};pags.forEach(p=>{new Set(p.filter(l=>l.borda).map(l=>chave(l.t))).forEach(k=>n[k]=(n[k]||0)+1);new Set(p.map(l=>chave(l.t))).forEach(k=>m[k]=(m[k]||0)+1)});
+return pags.flatMap(p=>p.filter(l=>{if(ALT.test(l.t)||/^(quest[aã]o\s*)?0*\d{1,3}[.)]?$/i.test(l.t)&&!l.borda)return true;const k=chave(l.t);
+if(l.borda&&pags.length>1&&n[k]>=2)return false;return!(m[k]>=3&&l.t.length>8&&l.t===l.t.toUpperCase())}))}
 
 const MATERIA=/^(L[IÍ]NGUA |PORTUGU[EÊ]S|RACIOC|MATEM[AÁ]TICA|INFORM[AÁ]TICA|NO[CÇ][OÕ]ES |CONHECIMENTOS|LEGISLA[CÇ]|DIREITO |SA[UÚ]DE |ATUALIDADES)/;
 const ALT=/^\(?\s*([A-Ea-e])\s*[).\-–]\s*(.*)$/;
@@ -485,7 +487,30 @@ else if(/[a-zà-ú]-$/i.test(ant)&&/^[a-zà-ú]/.test(l))out=/^(se|lo|la|los|las
 else if(/^([IVX]{1,4}\s*[.)\-–]\s|[•▪]|\(\s{0,3}\)|\d{1,2}[.)]\s)/.test(l)||(/[.:?!”"]$/.test(ant)&&/^[A-ZÀ-Ú“"(]/.test(l)&&ant.length<max*.7))out+='\n'+l;
 else out+=' '+l;ant=l}
 return out}
-function lerProva(linhas){linhas=linhas.map(l=>l.trim()).filter(Boolean);const comPalavra=linhas.filter(l=>/^quest[aã]o\s*\d+/i.test(l)).length>=5;
+/* título de matéria ("... Questões de 13 a 15") que grudou no fim de uma alternativa: sai dali e vale para aquelas questões.
+   Também tira a palavra RASCUNHO, que a coluna ao lado mistura no texto. Serve para provas já salvas. */
+const RX_SECAO=/\s*((?:(?:[A-ZÀ-Ú][A-ZÀ-Ú\/\-]*)[,;:]?\s+){1,30})[Qq](?:uest[õo]es|UEST[ÕO]ES)\s+(?:de\s+|DE\s+)?0*(\d{1,3})\s+(?:a|A|à|À|até|ATÉ)\s+0*(\d{1,3})\.?\s*$/;
+function secoes(qs){let mudou=false;const limpa=t=>{const n=String(t||'').replace(/\bRASCUNHO\b[ \t]*/g,'').trim();if(n!==(t||''))mudou=true;return n};
+const faixas=[];qs.forEach(q=>{q.en=limpa(q.en);q.ctx=limpa(q.ctx);q.alt=q.alt.map(a=>{a=limpa(a);const m=a.match(RX_SECAO);if(!m)return a;const t=m[1].replace(/\s+/g,' ').trim();if(t.length<6)return a;mudou=true;faixas.push([t,+m[2],+m[3]]);return a.slice(0,m.index).trim()})});
+faixas.forEach(([t,a,b])=>qs.forEach(q=>{if(q.n>=a&&q.n<=b)q.mat=t}));return mudou}
+const RX_FAIXA=/quest[õoÕO]es\s+(?:de\s+)?0*(\d{1,3})\s+(?:a|à|até)\s+0*(\d{1,3})/i;
+const RX_ASSUNTO=/portugu|racioc|matem|inform|conhecimentos|espec[ií]fic|realidade|hist[oó]ri|geogr|sa[uú]de|sus\b|legisla|direito|no[cç][oõ]es|atualidades|[eé]tica|reda[cç]/i;
+const soCaixa=t=>t===t.toUpperCase()&&/[A-ZÀ-Ú]{2}/.test(t)&&t.length<110&&!ALT.test(t)&&!/^\d+\s*[.)\-–]/.test(t)&&!/[.?!:”"]$/.test(t);
+/* acha "Questões de 13 a 15" e o quadro da capa, devolve as faixas e tira os títulos do meio das questões */
+function faixasDe(ls){const faixas=[],fora=new Set();
+ls.forEach((l,i)=>{const m=l.t.match(RX_FAIXA);
+if(m&&l.t.length<170){let resto=l.t.replace(m[0],'').replace(/^[\s\-–:|(),.]+|[\s\-–:|(),.]+$/g,'');
+if(/[a-zà-ú]/.test(resto)&&(/texto|responder|leia|refere|base|seguir/i.test(resto)||!RX_ASSUNTO.test(resto)||resto.length>70))return;
+let j=i-1;const antes=[];while(j>=0&&antes.length<6&&soCaixa(ls[j].t)){antes.unshift(ls[j].t);fora.add(j);j--}
+let t=antes.concat(resto?[resto]:[]).join(' ');
+if(!t){let k=i+1;const depois=[];while(k<ls.length&&depois.length<4&&soCaixa(ls[k].t)){depois.push(ls[k].t);fora.add(k);k++}t=depois.join(' ')}
+if(t){faixas.push([t,+m[1],+m[2]]);fora.add(i)}return}
+const q=l.p<2&&l.t.match(/^([A-Za-zÀ-ú][A-Za-zÀ-ú ,\-\/]{4,90}?)[\s.:|]+0*(\d{1,3})\s*(?:a|à|-|–)\s*0*(\d{1,3})$/);
+if(q&&RX_ASSUNTO.test(q[1])&&+q[3]>=+q[2]){faixas.push([q[1].trim(),+q[2],+q[3]]);fora.add(i)}});
+/* no lugar do título fica uma marca: a questão anterior termina ali */
+return{faixas,resto:ls.map((l,i)=>fora.has(i)?{t:'\u0001',p:l.p}:l)}}
+function lerProva(entrada){const todas=entrada.map(l=>typeof l==='string'?{t:l,p:0}:l).map(l=>({t:l.t.replace(/\bRASCUNHO\b[ \t]*/g,'').trim(),p:l.p})).filter(l=>l.t);
+const{faixas,resto}=faixasDe(todas),linhas=resto.map(l=>l.t),pags=resto.map(l=>l.p);const comPalavra=linhas.filter(l=>/^quest[aã]o\s*\d+/i.test(l)).length>=5;
 const temA=i=>linhas.slice(i,i+15).some(l=>/^\(?\s*a\s*\)/i.test(l));
 const inicio=(l,i,ult)=>{if(comPalavra){const m=l.match(/^quest[aã]o\s*0*(\d{1,3})\b[\s.:)\-–]*(.*)$/i);return m?{n:+m[1],resto:m[2]}:null}
 let m=l.match(/^0*(\d{1,3})\s*(?:[.)\-–]\s*(?!\d)(.*))?$/);if(m)return{n:+m[1],resto:m[2]||''};
@@ -494,19 +519,28 @@ m=l.match(/^0*(\d{1,3})\s+([A-ZÀ-Ú“"(].*)$/);return m&&+m[1]===ult+1&&temA(i
 const qs=[];let q=null,mat='',ctx=[],solto=[],lendoTexto=false;
 const fecha=()=>{if(q)qs.push(q);q=null};
 linhas.forEach((l,i)=>{
+if(l==='\u0001'){fecha();ctx=[];solto=[];lendoTexto=false;return}
 if(l.length<70&&l===l.toUpperCase()&&MATERIA.test(l)){fecha();mat=l;ctx=[];solto=[];lendoTexto=false;return}
 const ult=q?q.n:qs.length?qs[qs.length-1].n:0,m=inicio(l,i,ult);
-if(m&&(ult?m.n>ult&&m.n<=ult+3:m.n<=3)&&!(q&&!comPalavra&&!q.alt.length&&m.n!==ult+1)){fecha();if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:m.n,mat,ctx,en:m.resto?[m.resto]:[],alt:[]};return}
+/* as instruções da capa também são numeradas: quando a questão 1 de verdade chega, o que veio antes é descartado */
+if(m&&m.n===1&&ult&&!qs.some(x=>x.alt.length>=4)&&!(q&&q.alt.length>=4)){qs.length=0;q=null;if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:1,mat,ctx,pg:pags[i],en:m.resto?[m.resto]:[],alt:[]};return}
+if(m&&(ult?m.n>ult&&m.n<=ult+3:m.n<=3)&&!(q&&!comPalavra&&!q.alt.length&&m.n!==ult+1)){fecha();if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:m.n,mat,ctx,pg:pags[i],en:m.resto?[m.resto]:[],alt:[]};return}
 if(!lendoTexto&&/^(leia |texto\b|observe o texto|considere o texto|aten[cç][aã]o:? )/i.test(l)&&(!q||q.alt.length>=4)){fecha();lendoTexto=true;solto=[l];return}
 if(lendoTexto||!q){if(lendoTexto)solto.push(l);return}
 /* recomeçou na letra A sem o número ter sido visto: é outra questão grudada na última alternativa */
 if(q.alt.length>=4&&/^\(?\s*a\s*\)/i.test(l)){const u=q.alt[q.alt.length-1];let k=u.findIndex(x=>/[.?!”"]$/.test(x));if(k<0||k===u.length-1)k=0;
-const en=u.splice(k+1).filter(x=>!/^\d{1,3}$/.test(x));if(en.length){const n=q.n+1;fecha();q={n,mat,ctx,en,alt:[]}}}
+const en=u.splice(k+1).filter(x=>!/^\d{1,3}$/.test(x));if(en.length){const n=q.n+1;fecha();q={n,mat,ctx,pg:pags[i],en,alt:[]}}}
 const partes=ALT.test(l)?l.split(/\s+(?=\(?[A-Ea-e]\)\s)/):[l];
 for(const p of partes){const a=p.match(ALT),letra=a&&a[1].toUpperCase();
 if(a&&letra==='ABCDE'[q.alt.length])q.alt.push([a[2]]);else if(q.alt.length)q.alt[q.alt.length-1].push(p);else q.en.push(p)}});
 fecha();qs.forEach(q=>q.alt=q.alt.map(a=>junta(a.filter(Boolean)).trim()));const boas=qs.filter(q=>q.alt.length>=4&&q.alt.every(Boolean));
-return{questoes:boas.map(q=>({n:q.n,mat:q.mat,ctx:junta(q.ctx),en:junta(q.en),alt:q.alt})),puladas:qs.length-boas.length}}
+const saida=boas.map(q=>({n:q.n,mat:q.mat,ctx:junta(q.ctx),en:junta(q.en),alt:q.alt,pg:q.pg}));secoes(saida);
+/* a numeração tem de bater com a da prova: o que não deu para separar entra marcado, para responder olhando a página */
+const fim=Math.max(0,...faixas.map(f=>f[2]),...qs.map(q=>q.n)),falhas=[];
+if(saida.length>=3&&fim<=200&&fim-saida.length<=fim*.4){const nAlt=Math.max(4,...saida.map(q=>q.alt.length));
+for(let n=1;n<=fim;n++)if(!saida.some(q=>q.n===n)){const ant=saida.filter(q=>q.n<n).pop()||saida[0];falhas.push(n);saida.push({n,mat:'',ctx:'',en:'',alt:Array(nAlt).fill(''),pg:ant.pg,falha:true});saida.sort((a,b)=>a.n-b.n)}}
+saida.forEach(q=>{const f=faixas.find(f=>q.n>=f[1]&&q.n<=f[2]);if(f)q.mat=f[0].toUpperCase()});
+return{questoes:saida,falhas,puladas:falhas.length}}
 
 /* aceita "1A 2B", "1-A", tabela (linha de números e linha de letras) ou só as letras em sequência */
 function lerGabarito(t){const g={},so=t.replace(/[\s,;]/g,'');if(/^[A-EXa-ex*]{5,}$/.test(so)){[...so.toUpperCase()].forEach((x,i)=>g[i+1]=x);return g}
@@ -518,7 +552,7 @@ for(const m of t.matchAll(/(?<![\d\/.,])(\d{1,3})\s*[-–.:)=]?\s*(anulad[ao]|[A
 let CORPUS=null;
 const nomeTop=id=>{const{d,i}=acha(id);return DISC[d].nomes[i]};
 function corpus(){return CORPUS||(CORPUS=indice().map(t=>{const tx=t.tudo+' '+semAc(TOPICOS[t.id].questoes.map(x=>String(x.e).replace(/<[^>]+>/g,' ')).join(' '));return{id:t.id,set:new Set(tx.split(/[^a-z0-9]+/).map(w=>w.slice(0,7)))}}))}
-function assunto(q){const sec=semAc(q.mat||''),en=semAc(q.en),ds=RX_DISC.map((r,i)=>r.test(sec)?i:-1).filter(i=>i>=0);
+function assunto(q){if(q.falha)return 0;const sec=semAc(q.mat||''),en=semAc(q.en),ds=RX_DISC.map((r,i)=>r.test(sec)?i:-1).filter(i=>i>=0);
 if(/raciocinio|matematic/.test(sec))ds.push(1,2);
 if(sec&&!ds.length&&!/especificos|basicos|gerais/.test(sec))return 0;
 const ids=ds.length?new Set(ds.flatMap(i=>DISC[i]?DISC[i].ids:[])):null,vale=id=>!ids||ids.has(id);
@@ -543,21 +577,37 @@ if(p)confirma($('#descarta'),()=>{apagaProva();verProvas()});
 if(p)$('#continua').onclick=()=>faz();
 $('#pdfp').onchange=async e=>{const f=e.target.files[0];if(!f)return;const av=$('#aviso');av.textContent='Lendo a prova...';
 try{const r=lerProva(await linhasPdf(f));if(r.questoes.length<3){av.textContent='Não consegui separar as questões desse PDF. Se for foto ou escaneado, não dá para ler.';return}
-av.textContent=`Achei ${r.questoes.length} questões${r.puladas?` (${r.puladas} não deu para ler e ficaram de fora)`:''}.`;pedeGabarito(f.name.replace(/\.pdf$/i,''),r.questoes)}catch(x){av.textContent='Não consegui ler esse arquivo.'}}}
-function pedeGabarito(nome,q){$('#gab').innerHTML=`<div class="card"><b>2. Gabarito</b><p class="mu">Envie o PDF ou cole (ex.: 1A 2C 3E). Se ele tiver vários cargos ou tipos de prova, cole só o seu.</p><input type="file" id="pdfg" accept=".pdf,.txt,application/pdf" aria-label="Arquivo do gabarito"><textarea id="tg" rows="4" placeholder="1A 2C 3E ..."></textarea><p class="mu" id="ng"></p><button class="opt on" id="comeca">Começar o teste</button><p class="mu">Sem gabarito dá para começar e colar no final.</p></div>`;
+av.textContent=`A prova tem ${r.questoes.length} questões.${r.falhas.length?` Não consegui separar o texto de: ${r.falhas.join(', ')}. Elas entram mesmo assim, e você responde olhando a página.`:' Separei todas.'}`;pedeGabarito(f.name.replace(/\.pdf$/i,''),r.questoes,f)}catch(x){av.textContent='Não consegui ler esse arquivo.'}}}
+function pedeGabarito(nome,q,arq){$('#gab').innerHTML=`<div class="card"><b>2. Gabarito</b><p class="mu">Envie o PDF ou cole (ex.: 1A 2C 3E). Se ele tiver vários cargos ou tipos de prova, cole só o seu.</p><input type="file" id="pdfg" accept=".pdf,.txt,application/pdf" aria-label="Arquivo do gabarito"><textarea id="tg" rows="4" placeholder="1A 2C 3E ..."></textarea><p class="mu" id="ng"></p><button class="opt on" id="comeca">Começar o teste</button><p class="mu">Sem gabarito dá para começar e colar no final.</p></div>`;
 const conta=()=>{const g=lerGabarito($('#tg').value);$('#ng').textContent=$('#tg').value?`Gabarito para ${q.filter(x=>g[x.n]).length} das ${q.length} questões. Confira se bate com o oficial.`:''};$('#tg').oninput=conta;
-$('#pdfg').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const t=/\.txt$/i.test(f.name)?await f.text():(await linhasPdf(f)).join('\n');$('#tg').value=textoGab(lerGabarito(t));conta();if(!$('#tg').value)$('#ng').textContent='Não achei o gabarito nesse arquivo. Cole as respostas.'}catch(x){$('#ng').textContent='Não consegui ler esse arquivo. Cole as respostas.'}};
-$('#comeca').onclick=()=>{const p={id:Date.now(),nome,q,r:{},g:lerGabarito($('#tg').value),i:0};guarda('prova_v1',p);if(!pega('prova_v1',null)){$('#ng').textContent='Sem espaço no aparelho para salvar a prova.';return}faz()}}
-function faz(){const p=pega('prova_v1',null);if(!p)return verProvas();const q=p.q[p.i],feitas=Object.keys(p.r).length;
-tela('inicio',p.nome,'Teste de nível',`<span class="pl">${p.i+1} de ${p.q.length}</span><span class="pl">${feitas} respondidas</span>`);
-$('#home').innerHTML=`<button class="opt" id="sai">← Sair (fica salvo)</button>${q.mat?`<p class="mu">${escH(q.mat)}</p>`:''}
+$('#pdfg').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const t=/\.txt$/i.test(f.name)?await f.text():(await linhasPdf(f)).map(l=>l.t).join('\n');$('#tg').value=textoGab(lerGabarito(t));conta();if(!$('#tg').value)$('#ng').textContent='Não achei o gabarito nesse arquivo. Cole as respostas.'}catch(x){$('#ng').textContent='Não consegui ler esse arquivo. Cole as respostas.'}};
+$('#comeca').onclick=()=>{const p={id:Date.now(),nome,q,r:{},g:lerGabarito($('#tg').value),i:0};guarda('prova_v1',p);if(!pega('prova_v1',null)){$('#ng').textContent='Sem espaço no aparelho para salvar a prova.';return}salvandoPdf=guardaPdf(p.id,arq);faz()}}
+/* o PDF fica só neste aparelho, para mostrar a página original (figuras, tabelas, tirinhas) */
+const bancoPdf=()=>new Promise((ok,erro)=>{const r=indexedDB.open('rumo_pdf',1);r.onupgradeneeded=()=>r.result.createObjectStore('pdf');r.onsuccess=()=>ok(r.result);r.onerror=erro});
+let salvandoPdf=Promise.resolve();
+async function guardaPdf(id,arq){try{const db=await bancoPdf();await new Promise(ok=>{const t=db.transaction('pdf','readwrite');t.objectStore('pdf').put({id,arq},'atual');t.oncomplete=t.onerror=t.onabort=ok})}catch(e){}}
+async function pegaPdf(id){try{await salvandoPdf;const db=await bancoPdf(),v=await new Promise(ok=>{const r=db.transaction('pdf').objectStore('pdf').get('atual');r.onsuccess=()=>ok(r.result);r.onerror=()=>ok(null)});return v&&v.id===id?v.arq:null}catch(e){return null}}
+async function mostraPagina(arq,n,onde){onde.innerHTML='<p class="mu">Abrindo a página...</p>';try{await carregaPdf();const doc=await pdfjsLib.getDocument({data:new Uint8Array(await arq.arrayBuffer()),isEvalSupported:false}).promise;
+let atual=Math.max(0,Math.min(doc.numPages-1,n));const desenha=async()=>{const pg=await doc.getPage(atual+1),base=pg.getViewport({scale:1}),vp=pg.getViewport({scale:1400/base.width}),c=document.createElement('canvas');c.width=vp.width;c.height=vp.height;c.style.width='100%';c.style.display='block';
+await pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+onde.innerHTML=`<div class="navq" style="position:static;align-items:center"><button class="opt" id="pa">← Página</button><span class="mu" style="white-space:nowrap">${atual+1} de ${doc.numPages}</span><button class="opt" id="pp">Página →</button></div><p class="mu">Toque na página para aumentar.</p><div style="overflow:auto;background:#fff"></div>`;
+onde.lastChild.appendChild(c);c.onclick=()=>c.style.width=c.style.width==='100%'?'220%':'100%';
+onde.querySelector('#pa').onclick=()=>{if(atual>0){atual--;desenha()}};onde.querySelector('#pp').onclick=()=>{if(atual<doc.numPages-1){atual++;desenha()}}};await desenha()}
+catch(e){onde.innerHTML='<p class="mu">Não consegui abrir a página.</p>'}}
+function faz(modo){const p=pega('prova_v1',null);if(!p)return verProvas();if(secoes(p.q))guarda('prova_v1',p);const q=p.q[p.i],feitas=Object.keys(p.r).length,y=scrollY,fim=p.q[p.q.length-1].n;
+tela('inicio',p.nome,'Simulado',`<span class="pl">Questão ${q.n} de ${fim}</span><span class="pl">${feitas} de ${p.q.length} respondidas</span>`);
+$('#home').innerHTML=`<button class="opt" id="sai">← Sair (fica salvo)</button><div id="questao">${q.mat?`<p class="mu">${escH(q.mat)}</p>`:''}
 ${q.ctx?`<details class="card"><summary>📄 Texto de apoio</summary><p style="white-space:pre-line">${escH(q.ctx)}</p></details>`:''}
-<div class="card"><p style="white-space:pre-line"><b>${q.n}.</b> ${escH(q.en)}</p></div>
-${q.alt.map((a,i)=>{const l='ABCDE'[i];return`<button class="opt${p.r[q.n]===l?' on':''}" data-l="${l}">${p.r[q.n]===l?'● ':''}<b>${l})</b> ${escH(a)}</button>`}).join('')}
-<div class="lin"><button class="opt" id="ant">← Anterior</button><button class="opt" id="prox">Próxima →</button></div>
-<button class="opt on" id="fim">Terminar e ver o resultado</button><p class="mu">Se a questão depender de figura ou tabela, confira no PDF.</p>`;
-const vai=i=>{p.i=Math.max(0,Math.min(p.q.length-1,i));guarda('prova_v1',p);faz()};
-$('#home').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{p.r[q.n]=b.dataset.l;guarda('prova_v1',p);faz();});
+<div class="card"><p style="white-space:pre-line"><b>${q.n}.</b> ${q.falha?'Não consegui separar o texto desta questão. Abra a página abaixo, leia e marque a letra.':escH(q.en)}</p></div>
+${q.alt.map((a,i)=>{const l='ABCDE'[i];return`<button class="opt${p.r[q.n]===l?' on':''}" data-l="${l}">${p.r[q.n]===l?'● ':''}<b>${l})</b> ${q.falha?'(ver na página)':escH(a)}</button>`}).join('')}</div>
+<div class="navq"><button class="opt" id="ant">← Anterior</button><button class="opt" id="prox">Próxima →</button></div>
+<button class="opt" id="verpg" hidden>📄 Ver a página original</button><div id="pagina"></div>
+<button class="opt on" id="fim">Terminar e ver o resultado</button>`;
+/* marcar não mexe na tela; trocar de questão leva ao começo dela */
+if(modo==='marcou')scrollTo(0,y);else if(modo==='trocou')$('#questao').scrollIntoView();
+pegaPdf(p.id).then(arq=>{const b=$('#verpg');if(!arq||!b)return;b.hidden=false;b.onclick=()=>mostraPagina(arq,q.pg||0,$('#pagina'));if(q.falha)b.click()});
+const vai=i=>{p.i=Math.max(0,Math.min(p.q.length-1,i));guarda('prova_v1',p);faz('trocou')};
+$('#home').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{p.r[q.n]=b.dataset.l;guarda('prova_v1',p);faz('marcou')});
 $('#sai').onclick=verProvas;$('#ant').onclick=()=>vai(p.i-1);$('#prox').onclick=()=>vai(p.i+1);
 $('#fim').onclick=()=>{const b=$('#fim');if(feitas<p.q.length&&!b.dataset.c){b.dataset.c=1;b.textContent=`Faltam ${p.q.length-feitas}. Toque de novo para terminar`;return}resultado()}}
 function diagnostico(p){const val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n])),m={},a={};let ok=0;
@@ -576,7 +626,7 @@ ${bloco('💪 Pontos fortes',ass.filter(x=>x.pc>=70).reverse(),'Ainda nenhum ass
 <p class="mu">O assunto de cada questão é uma estimativa do app, pela comparação com o conteúdo dele. Com 1 ou 2 questões, o ponto forte ou fraco é só um indício.</p>`}
 /* excluir pede um segundo toque, para não apagar sem querer */
 function confirma(b,faz){b.onclick=()=>{if(b.dataset.c)return faz();b.dataset.c=1;b.textContent='Toque de novo para excluir';setTimeout(()=>{if(b.isConnected){delete b.dataset.c;b.textContent=b.dataset.t}},4000)};b.dataset.t=b.textContent}
-const apagaProva=()=>{try{localStorage.removeItem('prova_v1')}catch(e){}};
+const apagaProva=()=>{try{localStorage.removeItem('prova_v1');indexedDB.deleteDatabase('rumo_pdf')}catch(e){}};
 function apagaSim(i){const h=pega('testes_v1',[]),x=h.splice(i,1)[0],p=pega('prova_v1',null);guarda('testes_v1',h);if(x&&p&&x.id&&p.id===x.id)apagaProva()}
 const cartoesSim=h=>h.map((x,i)=>`<div class="card"><button class="lin" data-hi="${i}"><span>${escH(x.nome)}<br><small class="mu">${br(x.data)} · ${x.ok} de ${x.total} · ver diagnóstico</small></span><b style="color:var(--${cor(x.pc)})">${x.pc}%</b></button><button class="opt" data-del="${i}">🗑 Excluir</button></div>`).reverse().join('');
 function ligaLista(volta){const h=pega('testes_v1',[]);$('#home').querySelectorAll('[data-hi]').forEach(b=>b.onclick=()=>verAntigo(+b.dataset.hi,volta));
@@ -594,7 +644,7 @@ $('#home').innerHTML=`<button class="opt" data-h="desempenho">← Desempenho</bu
 <h2>Evolução</h2><div class="card">${h.slice(-10).map(x=>`<div class="lin"><span>${escH(x.nome)} <small class="mu">${br(x.data)}</small></span><b>${x.pc}%</b></div><div class="barra"><i style="width:${x.pc}%;background:var(--${cor(x.pc)})"></i></div>`).join('')}<p class="mu">${dif===null?'Com o segundo simulado dá para comparar.':dif>0?`Subiu ${dif} ponto(s) em relação ao anterior.`:dif<0?`Caiu ${-dif} ponto(s) em relação ao anterior.`:'Igual ao anterior.'}</p></div>
 <h2>Somando todos os simulados</h2>${quadro({ok,total:t,pc:pct(ok,t),mat:Object.values(m),ass:Object.values(a)})}
 <h2>Seus simulados</h2>${cartoesSim(h)}<button class="opt on" data-h="provas">📝 Fazer outro simulado</button>`;liga();ligaLista(verSimulados)}
-function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();const d=diagnostico(p),val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
+function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();if(secoes(p.q))guarda('prova_v1',p);const d=diagnostico(p),val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
 /* o diagnóstico fica salvo sozinho; corrigir o gabarito atualiza o mesmo registro */
 const h=pega('testes_v1',[]).filter(x=>x.id!==p.id||!p.id);if(d.total)guarda('testes_v1',h.concat(d).slice(-30));
 tela('inicio','Diagnóstico',p.nome,d.total?`<span class="pl ok">✔ ${d.ok}</span><span class="pl er">✘ ${d.total-d.ok}</span>`:'');
@@ -603,8 +653,8 @@ $('#home').innerHTML=`${d.total?`${quadro(d)}${d.total<p.q.length?`<p class="mu"
 <button class="opt on" id="salva">Encerrar simulado</button>`:'<div class="card warn">Falta o gabarito para corrigir.</div>'}
 <div class="card"><b>${d.total?'Corrigir o gabarito':'Cole o gabarito'}</b><textarea id="tg" rows="4" placeholder="1A 2C 3E ...">${textoGab(p.g)}</textarea><button class="opt" id="recalc">Corrigir de novo</button></div>
 <button class="opt" id="volta">← Voltar às questões</button>`;liga();
-$('#recalc').onclick=()=>{p.g=lerGabarito($('#tg').value);guarda('prova_v1',p);resultado();scrollTo(0,0)};$('#volta').onclick=faz;
-if($('#salva'))$('#salva').onclick=()=>{try{localStorage.removeItem('prova_v1')}catch(e){}verProvas();scrollTo(0,0)}}
+$('#recalc').onclick=()=>{p.g=lerGabarito($('#tg').value);guarda('prova_v1',p);resultado();scrollTo(0,0)};$('#volta').onclick=()=>faz();
+if($('#salva'))$('#salva').onclick=()=>{apagaProva();verProvas();scrollTo(0,0)}}
 
 ;
 /* ---------- conta e sincronização: o progresso de cada pessoa vai e volta entre os aparelhos dela ---------- */

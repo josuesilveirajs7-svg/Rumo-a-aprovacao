@@ -14,7 +14,9 @@ return DISC.map((d,i)=>{const tops=d.ids.map((id,j)=>{if(!noConcurso(id))return 
 return{id,d:i,nome:d.nomes[j],total:t.questoes.length,feitas:r.length,certas:r.filter(Boolean).length,erros:e.length,hoje:e.filter(x=>x.due<=hj).length}}).filter(Boolean);
 const soma=k=>tops.reduce((a,t)=>a+t[k],0);return{i,nome:d.nome,tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
 
-if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator){/* versão nova entra sozinha, sem precisar fechar e abrir duas vezes */
+if(navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});
+navigator.serviceWorker.register('sw.js').catch(()=>{})}
 const total=(N,k)=>N.reduce((a,d)=>a+d[k],0);
 function tela(qual,titulo,sobre,placarTxt){const aula=qual==='aula';$('#home').hidden=aula;$('#aula').hidden=!aula;
 document.querySelectorAll('#tabbar a').forEach(a=>a.classList.toggle('on',a.hash==='#'+(aula||qual==='disc'?'materias':qual)));
@@ -33,11 +35,10 @@ b.querySelectorAll('[data-h]').forEach(x=>x.onclick=()=>{location.hash=x.dataset
 function verInicio(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),h=pega('hist_v1',{})[chaveDia()]||[0,0],meta=pega('meta_v1',100),sem=naSemana(),ult=pega('ultimo_v1',0),fr=fracos(N,3);
 const hr=new Date().getHours();tela('inicio',(hr<12?'Bom dia':hr<18?'Boa tarde':'Boa noite')+'! Bora estudar?','Rumo à Aprovação',`<span class="pl">🔥 ${sequencia()} dia(s) seguidos</span><span class="pl">${f} de ${total(N,'total')} questões</span>`);
 let prox='';if(ult&&TOPICOS[ult]&&noConcurso(ult)){const t=N.flatMap(d=>d.tops).find(t=>t.id===ult);if(t)prox=`<h2>Continuar de onde parou</h2>`+linhaTop(t,'▶')}
-$('#home').innerHTML=`${seletor()}${cartaoConcurso()}${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
+$('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado com prova em PDF</b><span>Envie uma prova e veja seus pontos fortes e fracos →</span></button>${seletor()}${cartaoConcurso()}${resumoHoje()}<div class="tres"><div class="card"><b>${h[0]+h[1]}</b><small>hoje</small></div><div class="card"><b style="color:var(--ok)">${h[0]}</b><small>certas hoje</small></div><div class="card"><b style="color:var(--er)">${h[1]}</b><small>erradas hoje</small></div></div>
 <div class="card"><div class="lin"><b>Meta da semana</b><span>${sem} de ${meta}</span></div><div class="barra"><i style="width:${Math.min(100,pct(sem,meta))}%;background:var(--ac)"></i></div></div>
 <div class="card">${rosca(c,f-c,total(N,'total'))}</div>${prox}
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
-<button class="chamada" data-h="provas"><b>📝 Teste de nível</b><span>Responda uma prova antiga e veja como se sai →</span></button>
 <h2>🎯 Estude mais isto</h2>${fr.length?fr.map(t=>linhaTop(t,pct(t.certas,t.feitas)+'%')).join(''):'<div class="card mu">Aparece quando um tópico tiver 5 respostas ou mais e menos de 80% de acerto.</div>'}
 ${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);ligaSeletor(verInicio)}
 function verMaterias(){const N=numeros().filter(d=>d.tops.length);tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
@@ -499,16 +500,31 @@ const ls=t.split('\n').map(l=>l.trim().split(/[\s|]+/).filter(Boolean));
 for(let i=0;i<ls.length-1;i++){const a=ls[i].filter(x=>/^\d{1,3}$/.test(x)),b=ls[i+1].filter(x=>/^([A-E]|X|\*)$/i.test(x));if(a.length>=4&&a.length===b.length)a.forEach((n,j)=>g[+n]=b[j].toUpperCase())}
 for(const m of t.matchAll(/(?<![\d\/.,])(\d{1,3})\s*[-–.:)=]?\s*(anulad[ao]|[A-E]|X|\*)(?![A-Za-zÀ-ú])/gi))if(!(+m[1] in g))g[+m[1]]=/^anul/i.test(m[2])?'X':m[2].toUpperCase();return g}
 
+/* descobre o assunto de cada questão comparando com o conteúdo do próprio app. É uma estimativa */
+let CORPUS=null;
+const nomeTop=id=>{const{d,i}=acha(id);return DISC[d].nomes[i]};
+function corpus(){return CORPUS||(CORPUS=indice().map(t=>{const tx=t.tudo+' '+semAc(TOPICOS[t.id].questoes.map(x=>String(x.e).replace(/<[^>]+>/g,' ')).join(' '));return{id:t.id,set:new Set(tx.split(/[^a-z0-9]+/).map(w=>w.slice(0,7)))}}))}
+function assunto(q){const sec=semAc(q.mat||''),en=semAc(q.en),ds=RX_DISC.map((r,i)=>r.test(sec)?i:-1).filter(i=>i>=0);
+if(/raciocinio|matematic/.test(sec))ds.push(1,2);
+if(sec&&!ds.length&&!/especificos|basicos|gerais/.test(sec))return 0;
+const ids=ds.length?new Set(ds.flatMap(i=>DISC[i]?DISC[i].ids:[])):null,vale=id=>!ids||ids.has(id);
+const direto=Object.keys(RX_TOP).map(Number).filter(id=>TOPICOS[id]&&vale(id)&&RX_TOP[id].test(en));
+if(direto.length===1)return direto[0];
+if(ds.includes(0)&&/\b(o texto|do texto|no texto|segundo o autor|o autor|depreende|infere|infer[ie]-se)\b/.test(en))return 15;
+const ws=[...new Set((en+' '+semAc(q.alt.join(' '))).split(/[^a-z0-9]+/).filter(w=>w.length>3&&!VAZIAS.has(w)).map(w=>w.slice(0,7)))];
+const C=corpus(),idf={};ws.forEach(w=>{const n=C.filter(t=>t.set.has(w)).length;idf[w]=n?Math.log(C.length/n):0});
+const tot=ws.reduce((a,w)=>a+idf[w],0);if(tot<6)return 0;
+const nota=C.filter(t=>vale(t.id)).map(t=>({id:t.id,p:ws.reduce((a,w)=>a+(t.set.has(w)?idf[w]:0),0)/tot})).sort((a,b)=>b.p-a.p);
+return nota[0]&&nota[0].p>=(ids?.45:.6)&&(!nota[1]||nota[0].p-nota[1].p>=.03)?nota[0].id:0}
 const textoGab=g=>Object.keys(g).sort((a,b)=>a-b).map(n=>n+g[n]).join(' ');
-function verProvas(){const p=pega('prova_v1',null),h=pega('testes_v1',[]);tela('inicio','Teste de nível','Provas antigas','<span class="pl">Faça uma prova de verdade e veja como se sai</span>');
+function verProvas(){const p=pega('prova_v1',null),h=pega('testes_v1',[]);tela('inicio','Simulado de prova','Teste de nível','<span class="pl">Envie o PDF, responda e veja seu diagnóstico</span>');
 $('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button>
 ${p?`<button class="chamada" id="continua"><b>Continuar: ${escH(p.nome)}</b><span>${Object.keys(p.r).length} de ${p.q.length} respondidas →</span></button>`:''}
-<div class="card"><b>🔎 Buscar prova antiga</b><p class="mu">Abre a busca na internet. Baixe a <b>prova</b> e o <b>gabarito</b>.</p><input type="text" id="bc" placeholder="Concurso ou órgão" aria-label="Concurso ou órgão"><input type="text" id="bg" placeholder="Cargo (opcional)" aria-label="Cargo"><input type="text" id="ba" inputmode="numeric" maxlength="4" placeholder="Ano (opcional)" aria-label="Ano"><a class="opt on" id="bpdf" target="_blank" rel="noopener">Buscar a prova</a><p class="mu" id="bav"></p></div>
+<p class="mu">Baixe a prova e o gabarito na internet e envie aqui.</p>
 <label class="solta"><span>📝</span><b>1. Escolher o PDF da prova</b><small>precisa ter texto, não pode ser foto</small><input type="file" id="pdfp" accept=".pdf,application/pdf" hidden></label>
 <p class="mu" id="aviso"></p><div id="gab"></div>
-${h.length?`<h2>Seus testes</h2>${h.slice().reverse().map(x=>`<div class="card"><div class="lin"><b>${escH(x.nome)}</b><span>${x.pc}%</span></div><p class="mu">${br(x.data)} · ${x.ok} de ${x.total}</p></div>`).join('')}`:''}`;liga();
-const monta=()=>{const c=$('#bc').value.trim(),q=['prova objetiva gabarito concurso',c,$('#bg').value.trim(),$('#ba').value.trim()].filter(Boolean).join(' ')+' filetype:pdf';c?$('#bpdf').href='https://www.google.com/search?q='+encodeURIComponent(q):$('#bpdf').removeAttribute('href')};
-['#bc','#bg','#ba'].forEach(i=>$(i).oninput=()=>{$('#bav').textContent='';monta()});$('#bpdf').onclick=()=>{if(!$('#bc').value.trim())$('#bav').textContent='Escreva o concurso ou o órgão primeiro.'};
+${h.length?`<h2>Seus simulados</h2>${h.map((x,i)=>`<button class="lin" data-hi="${i}"><span>${escH(x.nome)}<br><small class="mu">${br(x.data)} · ${x.ok} de ${x.total}</small></span><b>${x.pc}%</b></button>`).reverse().join('')}`:''}`;liga();
+$('#home').querySelectorAll('[data-hi]').forEach(b=>b.onclick=()=>verAntigo(h[+b.dataset.hi]));
 if(p)$('#continua').onclick=()=>faz();
 $('#pdfp').onchange=async e=>{const f=e.target.files[0];if(!f)return;const av=$('#aviso');av.textContent='Lendo a prova...';
 try{const r=lerProva(await linhasPdf(f));if(r.questoes.length<3){av.textContent='Não consegui separar as questões desse PDF. Se for foto ou escaneado, não dá para ler.';return}
@@ -516,7 +532,7 @@ av.textContent=`Achei ${r.questoes.length} questões${r.puladas?` (${r.puladas} 
 function pedeGabarito(nome,q){$('#gab').innerHTML=`<div class="card"><b>2. Gabarito</b><p class="mu">Envie o PDF ou cole (ex.: 1A 2C 3E). Se ele tiver vários cargos ou tipos de prova, cole só o seu.</p><input type="file" id="pdfg" accept=".pdf,.txt,application/pdf" aria-label="Arquivo do gabarito"><textarea id="tg" rows="4" placeholder="1A 2C 3E ..."></textarea><p class="mu" id="ng"></p><button class="opt on" id="comeca">Começar o teste</button><p class="mu">Sem gabarito dá para começar e colar no final.</p></div>`;
 const conta=()=>{const g=lerGabarito($('#tg').value);$('#ng').textContent=$('#tg').value?`Gabarito para ${q.filter(x=>g[x.n]).length} das ${q.length} questões. Confira se bate com o oficial.`:''};$('#tg').oninput=conta;
 $('#pdfg').onchange=async e=>{const f=e.target.files[0];if(!f)return;try{const t=/\.txt$/i.test(f.name)?await f.text():(await linhasPdf(f)).join('\n');$('#tg').value=textoGab(lerGabarito(t));conta();if(!$('#tg').value)$('#ng').textContent='Não achei o gabarito nesse arquivo. Cole as respostas.'}catch(x){$('#ng').textContent='Não consegui ler esse arquivo. Cole as respostas.'}};
-$('#comeca').onclick=()=>{const p={nome,q,r:{},g:lerGabarito($('#tg').value),i:0};guarda('prova_v1',p);if(!pega('prova_v1',null)){$('#ng').textContent='Sem espaço no aparelho para salvar a prova.';return}faz()}}
+$('#comeca').onclick=()=>{const p={id:Date.now(),nome,q,r:{},g:lerGabarito($('#tg').value),i:0};guarda('prova_v1',p);if(!pega('prova_v1',null)){$('#ng').textContent='Sem espaço no aparelho para salvar a prova.';return}faz()}}
 function faz(){const p=pega('prova_v1',null);if(!p)return verProvas();const q=p.q[p.i],feitas=Object.keys(p.r).length;
 tela('inicio',p.nome,'Teste de nível',`<span class="pl">${p.i+1} de ${p.q.length}</span><span class="pl">${feitas} respondidas</span>`);
 $('#home').innerHTML=`<button class="opt" id="sai">← Sair (fica salvo)</button>${q.mat?`<p class="mu">${escH(q.mat)}</p>`:''}
@@ -529,17 +545,32 @@ const vai=i=>{p.i=Math.max(0,Math.min(p.q.length-1,i));guarda('prova_v1',p);faz(
 $('#home').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{p.r[q.n]=b.dataset.l;guarda('prova_v1',p);faz();});
 $('#sai').onclick=verProvas;$('#ant').onclick=()=>vai(p.i-1);$('#prox').onclick=()=>vai(p.i+1);
 $('#fim').onclick=()=>{const b=$('#fim');if(feitas<p.q.length&&!b.dataset.c){b.dataset.c=1;b.textContent=`Faltam ${p.q.length-feitas}. Toque de novo para terminar`;return}resultado()}}
-function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();const val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n])),ok=val.filter(q=>p.r[q.n]===p.g[q.n]),pc=pct(ok.length,val.length),m={};
-val.forEach(q=>{const k=q.mat||'Geral';m[k]=m[k]||[0,0];m[k][1]++;if(p.r[q.n]===p.g[q.n])m[k][0]++});
-tela('inicio','Resultado',p.nome,val.length?`<span class="pl ok">✔ ${ok.length}</span><span class="pl er">✘ ${val.length-ok.length}</span>`:'');
-$('#home').innerHTML=`${val.length?`<div class="card"><div class="lin"><b>Seu aproveitamento</b><span>${pc}%</span></div><div class="barra"><i style="width:${pc}%;background:var(--ok)"></i></div><p class="mu">${pc>=80?'Nível forte.':pc>=50?'No caminho, mas precisa reforçar.':'Precisa reforçar a base.'} Contei ${val.length} de ${p.q.length} questões${val.length<p.q.length?' (as demais estão sem gabarito ou anuladas)':''}.</p></div>
-<h2>Por matéria</h2>${Object.entries(m).map(([k,[a,t]])=>`<div class="card"><div class="lin"><span>${escH(k)}</span><b>${a} de ${t}</b></div></div>`).join('')}
-<h2>O que você errou</h2>${val.filter(q=>p.r[q.n]!==p.g[q.n]).map(q=>`<details class="card"><summary>Questão ${q.n}: marcou ${p.r[q.n]||'nada'}, certa ${p.g[q.n]}</summary><p style="white-space:pre-line">${escH(q.en)}</p>${q.alt.map((a,i)=>`<p class="mu">${'ABCDE'[i]}) ${escH(a)}</p>`).join('')}</details>`).join('')||'<div class="card mu">Nenhum erro.</div>'}
-<button class="opt on" id="salva">Salvar resultado e encerrar</button>`:'<div class="card warn">Falta o gabarito para corrigir.</div>'}
-<div class="card"><b>${val.length?'Corrigir o gabarito':'Cole o gabarito'}</b><textarea id="tg" rows="4" placeholder="1A 2C 3E ...">${textoGab(p.g)}</textarea><button class="opt" id="recalc">Corrigir de novo</button></div>
-<button class="opt" id="volta">← Voltar às questões</button>`;
+function diagnostico(p){const val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n])),m={},a={};let ok=0;
+val.forEach(q=>{const certo=p.r[q.n]===p.g[q.n],id=assunto(q),k=q.mat||(id?DISC[acha(id).d].nome:'Outras questões');if(certo)ok++;
+m[k]=m[k]||[0,0];m[k][1]++;if(certo)m[k][0]++;
+const c=id||k;a[c]=a[c]||{id,nome:id?nomeTop(id):k+' (assunto não identificado)',ok:0,t:0};a[c].t++;if(certo)a[c].ok++});
+return{id:p.id,nome:p.nome,data:chaveDia(),ok,total:val.length,pc:pct(ok,val.length),mat:Object.entries(m).map(([k,[x,t]])=>[k,x,t]),ass:Object.values(a)}}
+const cor=p=>p>=70?'ok':p>=50?'wn':'er';
+function quadro(d){const ass=(d.ass||[]).map(x=>({...x,pc:pct(x.ok,x.t)})).sort((a,b)=>a.pc-b.pc||b.t-a.t);
+const bloco=(titulo,l,vazio)=>`<h2>${titulo}</h2>${l.length?l.map(x=>`<div class="card"><div class="lin"><span>${escH(x.nome)}</span><b style="color:var(--${cor(x.pc)})">${x.ok} de ${x.t}</b></div>${x.id&&x.pc<70&&TOPICOS[x.id]?`<button class="opt" data-n="${x.id}">📖 Estudar este assunto</button>`:''}</div>`).join(''):`<div class="card mu">${vazio}</div>`}`;
+return`<div class="card"><div class="lin"><b>Seu aproveitamento</b><span>${d.pc}% (${d.ok} de ${d.total})</span></div><div class="barra"><i style="width:${d.pc}%;background:var(--${cor(d.pc)})"></i></div><p class="mu">${d.pc>=80?'Nível forte.':d.pc>=50?'No caminho, mas precisa reforçar.':'Precisa reforçar a base.'}</p></div>
+${bloco('🔴 Pontos fracos',ass.filter(x=>x.pc<50),'Nenhum assunto abaixo de 50%.')}
+${ass.some(x=>x.pc>=50&&x.pc<70)?bloco('🟡 Atenção',ass.filter(x=>x.pc>=50&&x.pc<70),''):''}
+${bloco('💪 Pontos fortes',ass.filter(x=>x.pc>=70).reverse(),'Ainda nenhum assunto com 70% ou mais.')}
+<h2>Por matéria</h2><div class="card">${(d.mat||[]).map(([k,x,t])=>`<div class="lin"><span>${escH(k)}</span><b>${pct(x,t)}%</b></div><div class="barra"><i style="width:${pct(x,t)}%;background:var(--${cor(pct(x,t))})"></i></div><small class="mu">${x} de ${t}</small>`).join('')}</div>
+<p class="mu">O assunto de cada questão é uma estimativa do app, pela comparação com o conteúdo dele. Com 1 ou 2 questões, o ponto forte ou fraco é só um indício.</p>`}
+function verAntigo(d){tela('inicio',d.nome,'Diagnóstico','');$('#home').innerHTML=`<button class="opt" id="volta">← Simulados</button>${quadro(d)}`;liga();$('#volta').onclick=verProvas}
+function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();const d=diagnostico(p),val=p.q.filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
+/* o diagnóstico fica salvo sozinho; corrigir o gabarito atualiza o mesmo registro */
+const h=pega('testes_v1',[]).filter(x=>x.id!==p.id||!p.id);if(d.total)guarda('testes_v1',h.concat(d).slice(-30));
+tela('inicio','Diagnóstico',p.nome,d.total?`<span class="pl ok">✔ ${d.ok}</span><span class="pl er">✘ ${d.total-d.ok}</span>`:'');
+$('#home').innerHTML=`${d.total?`${quadro(d)}${d.total<p.q.length?`<p class="mu">${p.q.length-d.total} questão(ões) sem gabarito ou anuladas não contaram.</p>`:''}
+<h2>O que você errou</h2>${val.filter(q=>p.r[q.n]!==p.g[q.n]).map(q=>{const id=assunto(q);return`<details class="card"><summary>Questão ${q.n}: marcou ${p.r[q.n]||'nada'}, certa ${p.g[q.n]}</summary>${id?`<p class="mu">Assunto provável: ${escH(nomeTop(id))}</p>`:''}<p style="white-space:pre-line">${escH(q.en)}</p>${q.alt.map((a,i)=>`<p class="mu">${'ABCDE'[i]}) ${escH(a)}</p>`).join('')}</details>`}).join('')||'<div class="card mu">Nenhum erro.</div>'}
+<button class="opt on" id="salva">Encerrar simulado</button>`:'<div class="card warn">Falta o gabarito para corrigir.</div>'}
+<div class="card"><b>${d.total?'Corrigir o gabarito':'Cole o gabarito'}</b><textarea id="tg" rows="4" placeholder="1A 2C 3E ...">${textoGab(p.g)}</textarea><button class="opt" id="recalc">Corrigir de novo</button></div>
+<button class="opt" id="volta">← Voltar às questões</button>`;liga();
 $('#recalc').onclick=()=>{p.g=lerGabarito($('#tg').value);guarda('prova_v1',p);resultado();scrollTo(0,0)};$('#volta').onclick=faz;
-if($('#salva'))$('#salva').onclick=()=>{guarda('testes_v1',pega('testes_v1',[]).concat({nome:p.nome,data:chaveDia(),ok:ok.length,total:val.length,pc}));try{localStorage.removeItem('prova_v1')}catch(e){}verProvas()}}
+if($('#salva'))$('#salva').onclick=()=>{try{localStorage.removeItem('prova_v1')}catch(e){}verProvas();scrollTo(0,0)}}
 
 ;
 const $=s=>document.querySelector(s);let K,S,Q,TEMA,FL,MAPA;

@@ -356,7 +356,9 @@ function salvos(){let l=pega('concursos_v1',null);if(l)return l;l=[];const p=peg
 if(p){const todos=p.itens.concat(p.sobra||[]);l.push({id:p.prova==='2027-03-20'?'itaitinga-ace':'meu-edital',nome:p.nome,prova:p.prova,topicos:[...new Set(todos.filter(x=>x.t).map(x=>x.t))],fora:[...new Set(todos.filter(x=>x.nome).map(x=>x.nome))],plano:p})}
 guarda('concursos_v1',l);return l}
 function arruma(l){let mudou=false;l.forEach(c=>{if((c.nome==='Edital colado'||/^edital.*tecnico administrativo/i.test(c.nome||''))&&(c.topicos||[]).includes(1401)){c.nome='Itaitinga 2026 · Técnico Administrativo';if(c.plano)c.plano.nome=c.nome;mudou=true}});if(mudou)guarda('concursos_v1',l);return l}
-function concursos(){const l=arruma(salvos());return FIXOS.map(f=>({...l.find(x=>x.id===f.id),...f})).concat(l.filter(x=>!FIXOS.some(f=>f.id===x.id)))}
+/* concurso de fábrica só aparece para quem já usa ou enviou o edital; quem já tinha o seu continua vendo (roda uma vez) */
+function migraFixo(l){if(pega('fixo_v2',0))return l;guarda('fixo_v2',1);if(l.some(x=>(x.topicos||[]).includes(1401)||x.plano)&&!l.some(x=>x.id==='itaitinga-ace')){l.push({id:'itaitinga-ace'});guarda('concursos_v1',l)}return l}
+function concursos(){const l=migraFixo(arruma(salvos()));return FIXOS.filter(f=>l.some(x=>x.id===f.id)).map(f=>({...l.find(x=>x.id===f.id),...f})).concat(l.filter(x=>!FIXOS.some(f=>f.id===x.id)))}
 const ativo=()=>{const id=pega('ativo_v1','itaitinga-ace');return id==='todos'?null:concursos().find(c=>c.id===id)||concursos()[0]};
 function mudaConcurso(id,dados){const l=salvos();let c=l.find(x=>x.id===id);if(!c)l.push(c={id});Object.assign(c,dados);guarda('concursos_v1',l)}
 const noConcurso=id=>{const c=ativo();return!c||c.topicos.includes(id)};

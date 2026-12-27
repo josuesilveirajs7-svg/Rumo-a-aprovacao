@@ -14,13 +14,18 @@ return DISC.map((d,i)=>{const tops=d.ids.map((id,j)=>{if(!noConcurso(id))return 
 return{id,d:i,nome:d.nomes[j],total:t.questoes.length,feitas:r.length,certas:r.filter(Boolean).length,erros:e.length,hoje:e.filter(x=>x.due<=hj).length}}).filter(Boolean);
 const soma=k=>tops.reduce((a,t)=>a+t[k],0);return{i,nome:d.nome,tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
 
+/* ordem do Anexo II dos editais nos conhecimentos específicos (Analista; depois ACE). Vale para Matérias, Andamento e cronograma */
+const ORDEM_ESP=[1501,1502,1503,1504,1505,1506,1507,1508,1509,1510,702,703,1511,1512,1513,706,707,1514,1402,
+401,402,403,404,405,406,1101,1105,1109,1102,1103,1108,1106,1104,1110,1111,1107,1112,901];
+const discDe=t=>DISC.findIndex(d=>d.ids.includes(t));
+function posTopico(t){const i=ORDEM_ESP.indexOf(t),d=discDe(t);return i>=0?100000+i:d*1000+DISC[d].ids.indexOf(t)}
 /* concurso de Itaitinga: as pastas seguem o edital (comuns separadas, o que é do cargo numa só) */
 const COMUNS=[[0,[0]],[1,[1,2],'Raciocínio Lógico Matemático'],[13,[13]]];
 const porEdital=()=>{const c=ativo();return!!c&&/itaitinga/i.test(c.nome||'')};
 const nomeDisc=i=>{if(!porEdital())return DISC[i].nome;const g=COMUNS.find(x=>x[1].includes(i));return g?g[2]||DISC[i].nome:'Conhecimentos Específicos'};
 function pastas(){const N=numeros();if(!porEdital())return N.map(d=>({...d,discs:[d.i],ico:ICO[d.i]||'📗',cor:COR[d.i]}));
 const comuns=COMUNS.flatMap(x=>x[1]),esp=N.map(d=>d.i).filter(i=>!comuns.includes(i));
-return COMUNS.concat([[esp[0],esp,'Conhecimentos Específicos','🎯','#c2410c']]).map(([i,discs,nome,ico,cor])=>{const tops=discs.flatMap(x=>N[x].tops),soma=k=>tops.reduce((a,t)=>a+t[k],0);
+return COMUNS.concat([[esp[0],esp,'Conhecimentos Específicos','🎯','#c2410c']]).map(([i,discs,nome,ico,cor])=>{const tops=discs.flatMap(x=>N[x].tops);if(nome==='Conhecimentos Específicos')tops.sort((a,b)=>posTopico(a.id)-posTopico(b.id));const soma=k=>tops.reduce((a,t)=>a+t[k],0);
 return{i,discs,nome:nome||N[i].nome,ico:ico||ICO[i],cor:cor||COR[i],tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
 if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator){/* versão nova entra sozinha, sem precisar fechar e abrir duas vezes */
 if(navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});
@@ -358,7 +363,7 @@ return`<h2>📝 Aula vista, questões para fazer (${l.length})</h2><div class="c
 function verAndamento(){completaRev();const l=topicosDoEdital(),vistos=planosVistos(),soma=k=>l.reduce((a,x)=>a+x[k],0),aulas=l.filter(x=>x.aula).length,fim=l.filter(x=>x.fim).length,f=soma('f'),n=soma('n');
 const barra=(rot,a,b)=>`<div class="lin"><b>${rot}</b><span>${a} de ${b}</span></div><div class="barra"><i style="width:${pct(a,b)}%;background:var(--ok)"></i></div>`;
 const passa=x=>filtroEd==='aula'?!x.aula:filtroEd==='questao'?x.falta>0:filtroEd==='aberto'?!x.fim:true;
-const grupos=new Map();l.slice().sort((a,b)=>a.d-b.d||DISC[a.d].ids.indexOf(a.t)-DISC[b.d].ids.indexOf(b.t)).forEach(x=>{const g=nomeDisc(x.d);(grupos.get(g)||grupos.set(g,[]).get(g)).push(x)});
+const grupos=new Map();l.slice().sort((a,b)=>posTopico(a.t)-posTopico(b.t)).forEach(x=>{const g=nomeDisc(x.d);(grupos.get(g)||grupos.set(g,[]).get(g)).push(x)});
 const ordem=[...grupos].sort((a,b)=>(a[0]==='Conhecimentos Específicos')-(b[0]==='Conhecimentos Específicos'));
 const dono=x=>vistos.length<2?'':x.de.size>1?'Comum aos dois':curto(vistos.find(c=>x.de.has(c.id)));
 const item=x=>`<div class="topico"><div data-n="${x.t}"><b>${x.fim&&!x.falta?'✅':x.aula||x.fim||x.f?'🟨':'⬜'} ${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b>${dono(x)?`<small>${escH(dono(x))}</small>`:''}${selo(x.t)}${resumoRev(x.t)}<div class="barra"><i style="width:${pct(x.f,x.n)}%;background:var(--ok)"></i></div></div>
@@ -537,7 +542,10 @@ const reta=p=>{const t=dist(p);return t>21?Math.min(14,Math.round(t*.12)):0};
 const ultima=Math.max(0,...ps.map(dist));
 /* uma fila por disciplina, somando os concursos (o que é comum entra uma vez só) */
 const filas=new Map(),donos=new Map(),maior=Math.max(0,...ps.map(p=>p.meus.length));
-for(let j=0;j<maior;j++)ps.forEach(p=>{const x=p.meus[j];if(!x)return;const k=chaveBloco(x);if(!donos.has(k)){donos.set(k,[]);const disc=x.t?x.d:'n'+x.nome;(filas.get(disc)||filas.set(disc,[]).get(disc)).push(k)}donos.get(k).push(p)});
+for(let j=0;j<maior;j++)ps.forEach(p=>{const x=p.meus[j];if(!x)return;const k=chaveBloco(x);if(!donos.has(k)){donos.set(k,[]);/* nos concursos de Itaitinga a fila é a mesma pasta que aparece em Matérias */
+const disc=!x.t?'n'+x.nome:!/itaitinga/i.test(p.nome||'')?x.d:x.d===1||x.d===2?'rlm':x.d===0||x.d===13?x.d:'esp'+p.id;(filas.get(disc)||filas.set(disc,[]).get(disc)).push(k)}donos.get(k).push(p)});
+/* o que é de um concurso só entra no lugar certo da matéria, não no fim */
+const onde=k=>k[0]==='t'?posTopico(parseInt(k.slice(1))):1e9;filas.forEach(l=>l.sort((a,b)=>onde(a)-onde(b)||(a.endsWith('|Teoria e mapa')?0:1)-(b.endsWith('|Teoria e mapa')?0:1)));
 for(let n=0;n<730;n++,d.setDate(d.getDate()+1)){
 const k=chaveDia(d),abertos=ps.filter(p=>!p.prova||n<dist(p)),livre=c=>!marcado.has(c)&&donos.get(c).some(p=>abertos.includes(p)),resta=disc=>filas.get(disc).filter(livre);
 if(n>=ultima&&![...filas.keys()].some(x=>resta(x).length))break;
@@ -562,10 +570,11 @@ dupla.forEach(o=>{for(let q=0;q<metade&&blocos>0;q++)if(!usa(o))break});
 while(blocos>0){const o=dupla.concat(com).find(o=>o.l.some(c=>!marcado.has(c)));if(!o)break;usa(o)}
 while(blocos-->0&&abertos.some(p=>p.prova))revs.push({data:k,tipo:'Refazer erradas e questões novas',rev:1})}
 return{marcado,revs}}
+const emOrdem=l=>l.sort((a,b)=>(a.t?posTopico(a.t):1e9)-(b.t?posTopico(b.t):1e9)||(a.tipo==='Teoria e mapa'?0:1)-(b.tipo==='Teoria e mapa'?0:1));
 function simula(planos,horas){const hj=chaveDia(),feitas=new Set(),hoje=new Set();
 planos.forEach(p=>p.feitos.forEach(x=>{if(x.rev)return;feitas.add(chaveBloco(x));if(x.data===hj)hoje.add(chaveBloco(x))}));
 const ativos=planos.filter(p=>!p.prova||p.prova>hj).map(p=>{const vistos=new Set(p.feitos.filter(x=>!x.rev).map(chaveBloco)),meus=[],ja=[];
-p.fila.forEach(x=>{const c=chaveBloco(x);if(vistos.has(c))return;vistos.add(c);if(feitas.has(c))ja.push({...x,feito:true,data:hj});else meus.push(x)});return{...p,meus,ja,i:0}});
+p.fila.forEach(x=>{const c=chaveBloco(x);if(vistos.has(c))return;vistos.add(c);if(feitas.has(c))ja.push({...x,feito:true,data:hj});else meus.push(x)});emOrdem(meus);return{...p,meus,ja,i:0}});
 const tenta=modo=>{const lista=ativos.map(p=>({...p,i:0})),a=agenda(lista,horas,modo,hoje.size);
 const res=lista.map(p=>{const itens=[],sobra=[];p.meus.forEach(x=>{const data=a.marcado.get(chaveBloco(x));if(data&&(!p.prova||data<p.prova))itens.push({...x,data});else sobra.push(x)});
 const fim=p.prova||itens.reduce((m,x)=>x.data>m?x.data:m,hj);
@@ -579,13 +588,13 @@ function minutosAMais(planos,horas){for(let m=30;m<=720;m+=30){const h={};for(le
 /* mesclado: os concursos dividem o mesmo tempo; individual: cada cronograma é montado sozinho, com o tempo todo */
 const mesclar=()=>!!pega('junto_v1',1);
 function aplica(){const horas=meuTempo(),ps=comPlano().map(paraEncaixe),l=salvos();
-(mesclar()?[ps]:ps.map(p=>[p])).flatMap(g=>simula(g,horas).res).forEach(r=>{const c=l.find(x=>x.id===r.id);if(c&&c.plano)c.plano={...c.plano,horas,v:2,itens:r.itens,sobra:r.sobra}});guarda('concursos_v1',l)}
+(mesclar()?[ps]:ps.map(p=>[p])).flatMap(g=>simula(g,horas).res).forEach(r=>{const c=l.find(x=>x.id===r.id);if(c&&c.plano)c.plano={...c.plano,horas,v:3,itens:r.itens,sobra:r.sobra}});guarda('concursos_v1',l)}
 /* quem já usava o app com dois cronogramas passa a dividir o mesmo tempo */
 /* o que não foi feito passa sozinho para os próximos dias; com conta, espera sincronizar para não passar por cima do outro aparelho */
 let REORG=0;
 const atrasados=()=>{const hj=chaveDia(),F=folgas();return comPlano().filter(c=>!c.plano.prova||c.plano.prova>hj).reduce((a,c)=>a+c.plano.itens.filter(x=>!x.feito&&(!x.rev&&x.data<hj||x.data>=hj&&F.has(x.data))).length,0)};
 function prepara(){if(!comPlano().length)return false;if(typeof temConta==='function'&&temConta()&&conta()&&!SINCOU&&navigator.onLine)return false;
-if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());const n=atrasados();if(!n&&comPlano().every(c=>c.plano.v===2))return false;aplica();if(n)REORG=n;return true}
+if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());const n=atrasados();if(!n&&comPlano().every(c=>c.plano.v===3))return false;aplica();if(n)REORG=n;return true}
 /* o dia virou com o app aberto, ou acabou de sincronizar */
 function atualizaAtraso(){if(prepara()&&!/^#(provas|concurso|conta)$/.test(location.hash)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!$('#home').hidden&&!rascunho)rota()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualizaAtraso()});

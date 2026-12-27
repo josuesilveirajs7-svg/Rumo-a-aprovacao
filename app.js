@@ -815,6 +815,7 @@ if(v===null)delete novo[k];else{novo[k]=v;igual[k]=v}}
 const chaves=new Set([...Object.keys(novo),...Object.keys(remoto)]);
 if([...chaves].some(k=>novo[k]!==remoto[k]))await pede('/rest/v1/rumo_progresso?on_conflict=user_id',{method:'POST',headers:{...h,Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({user_id:uid,dados:novo,atualizado_em:new Date().toISOString()})});
 guarda('rumo_base',{uid,dados:igual});
+if(typeof sincRevTela==='function')sincRevTela();
 avisa('Sincronizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}));
 /* redesenha a tela com o que chegou, sem interromper quem está digitando ou fazendo simulado */
 if(chegou&&!/^#(provas|plano|concurso|conta)$/.test(location.hash)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))rota();
@@ -927,13 +928,31 @@ if(segue||virou)u.s=/[a-zà-ÿ]-$/.test(u.s)&&/^[a-zà-ÿ]/.test(s)?u.s.slice(0,
 else if(u&&titulo&&u.t==='h'&&ant&&Math.abs(ant.h-l.h)<1&&ant.y-l.y<l.h*1.6&&ant.y>l.y)u.s+=' '+s;
 else if(s)out.push({t:titulo?'h':marca?'li':'p',s});ant=l});
 return out}
-async function mostraGran(){const t=pega('ultimo_v1',0),el=$('#gran');
-let l=[];try{l=await opRev('readonly',s=>s.index('t').getAll(t))}catch(e){el.innerHTML='<p class="mu">Este navegador não deixou guardar arquivos. Abra o app fora da aba anônima.</p>';return}
-el.innerHTML=`<label class="solta"><span>📄</span><b>Adicionar PDF de revisão do Gran</b><small>Pode adicionar um por aula. Fica guardado neste aparelho.</small><input type="file" id="arqrev" accept=".pdf,application/pdf" multiple hidden></label><p class="mu" id="avrev"></p>`+
+/* sincroniza as revisões na conta da pessoa (tabela rumo_revisoes, cada um só enxerga as suas) */
+const donoRev=()=>temConta()&&conta()?conta().uid:null;
+const minhas=r=>!r.dono||r.dono===donoRev();
+let SINCR=null;
+function sincRev(){if(!donoRev())return Promise.resolve(false);return SINCR||(SINCR=fazRev().finally(()=>SINCR=null))}
+async function fazRev(){const eu=donoRev(),h={Authorization:'Bearer '+await token()};
+const remoto=new Map((await pede('/rest/v1/rumo_revisoes?select=uid,apagado&user_id=eq.'+eu,{headers:h})).map(r=>[r.uid,r.apagado]));
+const locais=(await opRev('readonly',s=>s.getAll())).filter(r=>!r.dono||r.dono===eu),tenho=new Set();let mudou=false;
+for(const r of locais){if(!r.uid)r.uid=crypto.randomUUID();tenho.add(r.uid);
+if(!r.apagado&&remoto.get(r.uid)===true){await opRev('readwrite',s=>s.delete(r.id));mudou=true;continue}
+if(r.enviado&&remoto.has(r.uid))continue;
+await pede('/rest/v1/rumo_revisoes?on_conflict=user_id,uid',{method:'POST',headers:{...h,Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({user_id:eu,uid:r.uid,topico:r.t,nome:r.nome.slice(0,300),blocos:r.blocos,apagado:!!r.apagado})});
+await opRev('readwrite',s=>s.put({...r,dono:eu,enviado:true}))}
+for(const [uid,apagado] of remoto){if(apagado||tenho.has(uid))continue;const [x]=await pede('/rest/v1/rumo_revisoes?select=topico,nome,blocos&user_id=eq.'+eu+'&uid=eq.'+uid,{headers:h});
+if(x){await opRev('readwrite',s=>s.add({uid,dono:eu,enviado:true,t:x.topico,nome:x.nome,blocos:x.blocos}));mudou=true}}
+return mudou}
+const sincRevTela=()=>sincRev().then(m=>{if(m&&!$('#gran').hidden)mostraGran(true)}).catch(()=>{const a=$('#avrev');if(a&&!a.textContent)a.textContent='Ainda não sincronizou. Tento de novo quando houver internet.'});
+async function mostraGran(semSinc){const t=pega('ultimo_v1',0),el=$('#gran');
+let l=[];try{l=(await opRev('readonly',s=>s.index('t').getAll(t))).filter(r=>minhas(r)&&!r.apagado)}catch(e){el.innerHTML='<p class="mu">Este navegador não deixou guardar arquivos. Abra o app fora da aba anônima.</p>';return}
+el.innerHTML=`<label class="solta"><span>📄</span><b>Adicionar PDF de revisão do Gran</b><small>Pode adicionar um por aula. ${donoRev()?'Vai também para os outros aparelhos da sua conta.':'Entre na sua conta para ver nos outros aparelhos.'}</small><input type="file" id="arqrev" accept=".pdf,application/pdf" multiple hidden></label><p class="mu" id="avrev"></p>`+
 l.map((r,i)=>`<details class="card rev" ${l.length===1?'open':''}><summary>${escH(r.nome)}</summary>${r.blocos.map(b=>b.t==='h'?`<h3>${escH(b.s)}</h3>`:b.t==='li'?`<p class="li">${escH(b.s)}</p>`:`<p>${escH(b.s)}</p>`).join('')}<button class="opt" data-tira="${r.id}">🗑️ Apagar esta revisão</button></details>`).join('');
 $('#arqrev').onchange=async e=>{const av=$('#avrev'),ruins=[];for(const f of e.target.files){av.textContent='Lendo '+f.name+'...';
 try{const blocos=await lePdfRev(f);if(blocos.reduce((a,b)=>a+b.s.length,0)<80){ruins.push(f.name+' (é imagem, sem texto)');continue}
-await opRev('readwrite',s=>s.add({t,nome:f.name.replace(/\.pdf$/i,''),blocos}))}catch(x){ruins.push(f.name)}}
+await opRev('readwrite',s=>s.add({uid:crypto.randomUUID(),dono:donoRev(),t,nome:f.name.replace(/\.pdf$/i,''),blocos}))}catch(x){ruins.push(f.name)}}
 await mostraGran();if(ruins.length)$('#avrev').textContent='Não consegui ler: '+ruins.join(', ')};
-el.querySelectorAll('[data-tira]').forEach(b=>b.onclick=async()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent='Toque de novo para apagar';return}await opRev('readwrite',s=>s.delete(+b.dataset.tira));mostraGran()})}
+el.querySelectorAll('[data-tira]').forEach(b=>b.onclick=async()=>{if(!b.dataset.c){b.dataset.c=1;b.textContent='Toque de novo para apagar';return}const r=l.find(r=>r.id===+b.dataset.tira);await opRev('readwrite',s=>r.dono?s.put({...r,blocos:[],apagado:true,enviado:false}):s.delete(r.id));mostraGran()});
+if(!semSinc)sincRevTela()}
 $('#nav').addEventListener('click',e=>{if(e.target.dataset.v==='gran')mostraGran()});

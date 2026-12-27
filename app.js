@@ -14,6 +14,14 @@ return DISC.map((d,i)=>{const tops=d.ids.map((id,j)=>{if(!noConcurso(id))return 
 return{id,d:i,nome:d.nomes[j],total:t.questoes.length,feitas:r.length,certas:r.filter(Boolean).length,erros:e.length,hoje:e.filter(x=>x.due<=hj).length}}).filter(Boolean);
 const soma=k=>tops.reduce((a,t)=>a+t[k],0);return{i,nome:d.nome,tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
 
+/* concurso de Itaitinga: as pastas seguem o edital (comuns separadas, o que é do cargo numa só) */
+const COMUNS=[[0,[0]],[1,[1,2],'Raciocínio Lógico Matemático'],[13,[13]]];
+const porEdital=()=>{const c=ativo();return!!c&&/itaitinga/i.test(c.nome||'')};
+const nomeDisc=i=>{if(!porEdital())return DISC[i].nome;const g=COMUNS.find(x=>x[1].includes(i));return g?g[2]||DISC[i].nome:'Conhecimentos Específicos'};
+function pastas(){const N=numeros();if(!porEdital())return N.map(d=>({...d,discs:[d.i],ico:ICO[d.i]||'📗',cor:COR[d.i]}));
+const comuns=COMUNS.flatMap(x=>x[1]),esp=N.map(d=>d.i).filter(i=>!comuns.includes(i));
+return COMUNS.concat([[esp[0],esp,'Conhecimentos Específicos','🎯','#c2410c']]).map(([i,discs,nome,ico,cor])=>{const tops=discs.flatMap(x=>N[x].tops),soma=k=>tops.reduce((a,t)=>a+t[k],0);
+return{i,discs,nome:nome||N[i].nome,ico:ico||ICO[i],cor:cor||COR[i],tops,total:soma('total'),feitas:soma('feitas'),certas:soma('certas'),erros:soma('erros'),hoje:soma('hoje')}})}
 if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator){/* versão nova entra sozinha, sem precisar fechar e abrir duas vezes */
 if(navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});
 navigator.serviceWorker.register('sw.js').then(r=>{/* o app que fica aberto no celular procura versão nova toda vez que você volta para ele */
@@ -30,7 +38,7 @@ const max=Math.max(1,...ds.map(d=>d.c+d.e));
 return`<div class="dias">${ds.map(d=>`<div><span>${d.c+d.e||''}</span><div class="col"><i style="height:${d.e/max*100}%;background:var(--er)"></i><i style="height:${d.c/max*100}%;background:var(--ok)"></i></div><span>${d.l}</span></div>`).join('')}</div>`}
 const naSemana=()=>{const h=pega('hist_v1',{});let n=0;for(let i=0;i<=(new Date().getDay()+6)%7;i++){const v=h[chaveDia(diaAtras(i))];if(v)n+=v[0]+v[1]}return n};
 function fracos(N,n){return N.flatMap(d=>d.tops).filter(t=>t.feitas>=5&&pct(t.certas,t.feitas)<80).sort((a,b)=>pct(a.certas,a.feitas)-pct(b.certas,b.feitas)).slice(0,n)}
-const linhaTop=(t,dir)=>`<button class="lin" data-n="${t.id}"><span>${ICO[t.d]||'📗'} ${t.nome}<br><small class="mu">${DISC[t.d].nome}</small></span><b>${dir}</b></button>`;
+const linhaTop=(t,dir)=>`<button class="lin" data-n="${t.id}"><span>${ICO[t.d]||'📗'} ${t.nome}<br><small class="mu">${nomeDisc(t.d)}</small></span><b>${dir}</b></button>`;
 function liga(){const b=$('#home');b.querySelectorAll('[data-n]').forEach(x=>x.onclick=()=>{location.hash='t'+x.dataset.n});
 b.querySelectorAll('[data-h]').forEach(x=>x.onclick=()=>{location.hash=x.dataset.h})}
 function verInicio(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),h=pega('hist_v1',{})[chaveDia()]||[0,0],meta=pega('meta_v1',100),sem=naSemana(),ult=pega('ultimo_v1',0),fr=fracos(N,3);
@@ -42,13 +50,13 @@ $('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado c
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
 <h2>🎯 Estude mais isto</h2>${fr.length?fr.map(t=>linhaTop(t,pct(t.certas,t.feitas)+'%')).join(''):'<div class="card mu">Aparece quando um tópico tiver 5 respostas ou mais e menos de 80% de acerto.</div>'}
 ${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);ligaSeletor(verInicio)}
-function verMaterias(){const N=numeros().filter(d=>d.tops.length);tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
-$('#home').innerHTML=seletor()+'<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${COR[d.i]}" data-h="d${d.i}"><span>${ICO[d.i]||'📗'}</span><b>${d.nome}</b><small>${d.tops.length} tópicos · ${d.feitas?pct(d.certas,d.feitas)+'% de acerto':'não começou'}</small><div class="barra"><i style="width:${d.certas/d.total*100}%;background:var(--ok)"></i><i style="width:${(d.feitas-d.certas)/d.total*100}%;background:var(--er)"></i></div></button>`).join('')+'</div>';liga();ligaSeletor(verMaterias)}
-function verDisc(i){disc=i;const d=numeros()[i];tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);
+function verMaterias(){const N=pastas().filter(d=>d.tops.length);tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
+$('#home').innerHTML=seletor()+'<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${d.cor}" data-h="d${d.i}"><span>${d.ico}</span><b>${d.nome}</b><small>${d.tops.length} tópicos · ${d.feitas?pct(d.certas,d.feitas)+'% de acerto':'não começou'}</small><div class="barra"><i style="width:${d.certas/d.total*100}%;background:var(--ok)"></i><i style="width:${(d.feitas-d.certas)/d.total*100}%;background:var(--er)"></i></div></button>`).join('')+'</div>';liga();ligaSeletor(verMaterias)}
+function verDisc(i){disc=i;const d=pastas().find(p=>p.discs.includes(i));tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);
 $('#home').innerHTML='<button class="opt" data-h="materias">← Matérias</button>'+d.tops.map((t,j)=>`<button class="top" data-n="${t.id}"><b>${j+1}</b><span>${t.nome}<div class="barra"><i style="width:${t.certas/t.total*100}%;background:var(--ok)"></i><i style="width:${(t.feitas-t.certas)/t.total*100}%;background:var(--er)"></i></div><small class="mu">${t.feitas} de ${t.total} feitas · ${t.erros} no caderno de erros</small></span></button>`).join('');liga()}
 function verErros(){const N=numeros(),l=N.flatMap(d=>d.tops).filter(t=>t.erros).sort((a,b)=>b.hoje-a.hoje||b.erros-a.erros);
 tela('erros','Caderno de erros','Revisão',`<span class="pl er">${total(N,'erros')} no caderno</span><span class="pl">${total(N,'hoje')} para hoje</span>`);
-$('#home').innerHTML=seletor()+(l.length?'<p class="mu">Toque num tópico para abrir a revisão dele.</p>'+l.map(t=>`<button class="lin" data-rev="${t.id}"><span>${ICO[t.d]||'📗'} ${t.nome}<br><small class="mu">${DISC[t.d].nome}${t.hoje?' · '+t.hoje+' para hoje':''}</small></span><b style="color:var(--er)">${t.erros}</b></button>`).join(''):'<div class="card">Nenhum erro guardado. Cada questão que você errar aparece aqui.</div>');ligaSeletor(verErros);
+$('#home').innerHTML=seletor()+(l.length?'<p class="mu">Toque num tópico para abrir a revisão dele.</p>'+l.map(t=>`<button class="lin" data-rev="${t.id}"><span>${ICO[t.d]||'📗'} ${t.nome}<br><small class="mu">${nomeDisc(t.d)}${t.hoje?' · '+t.hoje+' para hoje':''}</small></span><b style="color:var(--er)">${t.erros}</b></button>`).join(''):'<div class="card">Nenhum erro guardado. Cada questão que você errar aparece aqui.</div>');ligaSeletor(verErros);
 $('#home').querySelectorAll('[data-rev]').forEach(b=>b.onclick=()=>{history.pushState(null,'','#t'+b.dataset.rev);abrir(+b.dataset.rev);aba('rev')})}
 function verDesempenho(){const N=numeros(),f=total(N,'feitas'),c=total(N,'certas'),meta=pega('meta_v1',100);
 tela('desempenho','Desempenho','Seus números',`<span class="pl ok">✔ ${c}</span><span class="pl er">✘ ${f-c}</span><span class="pl">🔥 ${sequencia()}</span>`);
@@ -286,7 +294,7 @@ let rascunho=null,verDias=14;
 const crono=()=>{const c=ativo();return c&&c.plano||null};
 const salvaPlano=p=>mudaConcurso(ativo().id,{plano:p});
 const nomeItem=x=>x.t?DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)]:x.nome||x.tipo;
-function linhaPlano(x,i){const vale=tambemEm(x),sub=(x.t?`${DISC[x.d].nome} · ${x.tipo}`:x.nome?x.tipo:'')+(vale.length?' · vale para '+(vale.length+1)+' concursos':'');
+function linhaPlano(x,i){const vale=tambemEm(x),sub=(x.t?`${nomeDisc(x.d)} · ${x.tipo}`:x.nome?x.tipo:'')+(vale.length?' · vale para '+(vale.length+1)+' concursos':'');
 return`<div class="item${x.feito?' feito':''}"><input type="checkbox" data-ok="${i}" ${x.feito?'checked':''} aria-label="Marcar como feito"><div ${x.t?`data-n="${x.t}"`:x.rev?'data-h="erros"':''}><b>${escH(nomeItem(x))}</b>${sub?`<small>${escH(sub)}</small>`:''}</div><em>30 min</em></div>`}
 function ligaPlano(redesenha){liga();$('#home').querySelectorAll('[data-ok]').forEach(c=>c.onchange=()=>{marcaBloco(ativo().id,+c.dataset.ok,c.checked);redesenha()})}
 function resumoHoje(){prepara();const p=crono();if(!p&&ativo())return`<button class="chamada" data-h="plano"><b>Monte seu cronograma</b><span>Organize os dias até a prova deste concurso →</span></button>`;if(!p)return`<button class="chamada" data-h="plano"><b>Tem um edital?</b><span>Envie e receba seu cronograma de estudos pronto →</span></button>`;
@@ -398,11 +406,11 @@ const f=l.reduce((a,t)=>a+t.feitas,0),tt=l.reduce((a,t)=>a+t.total,0),d=c.prova?
 return`<div class="card"><div class="lin"><b>Seu progresso</b><span>${pct(f,tt)}%</span></div><div class="barra"><i style="width:${tt?f/tt*100:0}%;background:var(--ok)"></i></div>
 <p class="mu">${ok} tópico(s) concluído(s) · ${ab} começado(s) · ${l.length-ok-ab} sem começar${d===null?'':d>0?' · faltam '+d+' dias para a prova':''}</p>
 <button class="opt on" data-h="concurso">📋 O que já estudei e o que falta</button></div>`}
-function verConcurso(){const c=ativo();if(!c)return location.hash='inicio';const N=numeros().filter(d=>d.tops.length),l=N.flatMap(d=>d.tops);
+function verConcurso(){const c=ativo();if(!c)return location.hash='inicio';const N=pastas().filter(d=>d.tops.length),l=N.flatMap(d=>d.tops);
 tela('inicio',c.nome,'Meu concurso',`<span class="pl ok">✔ ${l.filter(t=>situacao(t)===2).length} concluídos</span><span class="pl">${l.filter(t=>situacao(t)===1).length} começados</span><span class="pl">${l.filter(t=>!t.feitas).length} sem começar</span>`);
 const item=t=>`<button class="lin" data-n="${t.id}"><span>${['⬜','🟨','✅'][situacao(t)]} ${t.nome}<br><small class="mu">${t.feitas?t.feitas+' de '+t.total+' questões · '+pct(t.certas,t.feitas)+'% de acerto':'não comecei'}</small></span><b>▶</b></button>`;
 $('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button><p class="mu">✅ todas as questões respondidas · 🟨 comecei · ⬜ falta começar</p>`+
-N.map(d=>`<h2>${ICO[d.i]||'📗'} ${d.nome}</h2><p class="mu">${d.feitas} de ${d.total} questões</p>${d.tops.map(item).join('')}`).join('')+
+N.map(d=>`<h2>${d.ico} ${d.nome}</h2><p class="mu">${d.feitas} de ${d.total} questões</p>${d.tops.map(item).join('')}`).join('')+
 (c.fora&&c.fora.length?`<h2>⚠️ Cai na prova e ainda não está no app</h2><div class="card warn">${c.fora.map(x=>`<p>${escH(x)}</p>`).join('')}</div>`:'');liga()}
 /* leva os tópicos do concurso para a tela de montar o cronograma */
 function cronogramaDoConcurso(){const c=ativo(),achou={},tops={};DISC.forEach((d,i)=>d.ids.forEach(id=>{if(c.topicos.includes(id)){achou[i]=true;tops[id]=true}}));

@@ -405,7 +405,7 @@ function cartaoConcurso(){const c=ativo();if(!c)return'';const l=numeros().flatM
 const f=l.reduce((a,t)=>a+t.feitas,0),tt=l.reduce((a,t)=>a+t.total,0),d=c.prova?diasPara(c.prova):null;
 return`<div class="card"><div class="lin"><b>Seu progresso</b><span>${pct(f,tt)}%</span></div><div class="barra"><i style="width:${tt?f/tt*100:0}%;background:var(--ok)"></i></div>
 <p class="mu">${ok} tópico(s) concluído(s) · ${ab} começado(s) · ${l.length-ok-ab} sem começar${d===null?'':d>0?' · faltam '+d+' dias para a prova':''}</p>
-<button class="opt on" data-h="concurso">📋 O que já estudei e o que falta</button></div>`}
+<button class="opt on" data-h="concurso">📋 O que já estudei e o que falta</button><button class="opt" data-envia>📤 Enviar meu cronograma para uma IA</button></div>`}
 function verConcurso(){const c=ativo();if(!c)return location.hash='inicio';const N=pastas().filter(d=>d.tops.length),l=N.flatMap(d=>d.tops);
 tela('inicio',c.nome,'Meu concurso',`<span class="pl ok">✔ ${l.filter(t=>situacao(t)===2).length} concluídos</span><span class="pl">${l.filter(t=>situacao(t)===1).length} começados</span><span class="pl">${l.filter(t=>!t.feitas).length} sem começar</span>`);
 const item=t=>`<button class="lin" data-n="${t.id}"><span>${['⬜','🟨','✅'][situacao(t)]} ${t.nome}<br><small class="mu">${t.feitas?t.feitas+' de '+t.total+' questões · '+pct(t.certas,t.feitas)+'% de acerto':'não comecei'}</small></span><b>▶</b></button>`;
@@ -415,6 +415,24 @@ N.map(d=>`<h2>${d.ico} ${d.nome}</h2><p class="mu">${d.feitas} de ${d.total} que
 /* leva os tópicos do concurso para a tela de montar o cronograma */
 function cronogramaDoConcurso(){const c=ativo(),achou={},tops={};DISC.forEach((d,i)=>d.ids.forEach(id=>{if(c.topicos.includes(id)){achou[i]=true;tops[id]=true}}));
 rascunho={concurso:c.id,nome:c.nome,prova:c.prova||'',achou,tops,fora:[],assuntos:[],infos:[],avisos:[]};verConfere()}
+
+/* resumo em texto para colar no Muse (ou outra IA): o link do app sozinho abre sem o progresso, e senha não se passa */
+function textoResumo(){const c=ativo(),p=c.plano,hj=chaveDia(),lim=chaveDia(diaAtras(-13)),br2=k=>k.split('-').reverse().join('/');
+const nome=x=>x.t?`${nomeDisc(x.d)}: ${DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)]} (${x.tipo})`:x.nome||x.tipo;
+const L=['Este é o meu cronograma e o meu progresso de estudo. Não precisa abrir o app.',
+'Pedido: procure no Gran a aula de cada assunto dos próximos dias e me mande os links, na ordem do cronograma. Se não encontrar alguma, diga qual, sem inventar link.','',
+'Concurso: '+c.nome+(c.prova?' · prova em '+br2(c.prova):''),'Hoje: '+br2(hj),''];
+if(p){const atr=p.itens.filter(x=>!x.rev&&!x.feito&&x.data<hj),prox=p.itens.filter(x=>!x.feito&&x.data>=hj&&x.data<=lim);
+if(atr.length)L.push('ATRASADOS:',...atr.map(x=>'- '+br2(x.data)+' · '+nome(x)),'');
+L.push('PRÓXIMOS 14 DIAS:',...(prox.length?prox.map(x=>'- '+br2(x.data)+' · '+nome(x)):['- nada marcado']),'')}
+else L.push('Ainda não montei o cronograma deste concurso no app.','');
+L.push('PROGRESSO POR ASSUNTO (questões feitas e % de acerto):');
+pastas().filter(d=>d.tops.length).forEach(d=>{L.push('',d.nome.toUpperCase());d.tops.forEach(t=>L.push('- '+t.nome+': '+(t.feitas?t.feitas+' de '+t.total+', '+pct(t.certas,t.feitas)+'%':'não comecei')))});
+return L.join('\n')}
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-envia]');if(!b)return;const t=textoResumo();
+if(navigator.share){try{await navigator.share({title:'Meu cronograma de estudo',text:t});return}catch(x){if(x.name==='AbortError')return}}
+try{await navigator.clipboard.writeText(t);b.textContent='✔ Copiado. Agora cole na conversa da IA.'}
+catch(x){const a=document.createElement('textarea');a.value=t;a.rows=10;a.readOnly=true;a.style.width='100%';b.after(a);a.select();b.textContent='Copie o texto abaixo'}});
 
 ;
 /* ---------- encaixe: um tempo de estudo só, dividido entre todos os concursos ---------- */

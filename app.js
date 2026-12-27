@@ -153,9 +153,10 @@ if(t.length>4&&t.length<120&&!conhecida(n)&&!RX_NAO.test(n)&&!vistos.has(n)){vis
 const unicas=materias.filter((m,i)=>!materias.some((o,j)=>{const a=semAc(m),b=semAc(o).replace(/ \(.*\)$/,'');return j<i?a.startsWith(b)||semAc(o).startsWith(a):j>i&&/\(/.test(o)&&a.startsWith(b)}));
 return{materias:unicas,assuntos,noApp}}
 /* edital organizado em "conhecimentos comuns" + "específicos por cargo": lê seção por seção */
-function semRepeticao(txt){const l=txt.split('\n'),chave=x=>semAc(x).replace(/^[\s#]+/,'').replace(/\s+/g,' ').trim(),q={};
+function semRepeticao(txt){const l=txt.replace(/_{5,}/g,'').split('\n'),chave=x=>{const k=semAc(x).replace(/^[\s#]+/,'').replace(/\s+/g,' ').trim();return k.length>20?k.replace(/\d+/g,'0'):k},q={};
 l.forEach(x=>{const k=chave(x);if(k)q[k]=(q[k]||0)+1});
-return l.filter(x=>{const k=chave(x);return!(k&&(q[k]>=3||/^\d{1,3}$/.test(k)||/^(c|idib|idb)$/.test(k)))}).join('\n')}
+/* a frase que o rodapé partiu volta a ser uma só */
+return l.filter(x=>{const k=chave(x);return!(k&&(q[k]>=3||/^\d{1,3}$/.test(k)||/^(c|idib|idb)$/.test(k)))}).join('\n').replace(/(\b(?:da|de|do|das|dos|e)|,)[ \t]*\n\s*(?=[^#\s])/g,'$1 ')}
 const RX_CARGO=/^(cargo|agente|analista|tecnico|assistente|auxiliar|professor|guarda|fiscal|auditor|enfermeiro|medico|motorista|fisioterapeuta|assessor|escriturario|recepcionista|vigia|psicologo|dentista|nutricionista|farmaceutico|contador|procurador|engenheiro|pedagogo|orientador|cuidador|porteiro|merendeira|operador)\b/;
 function estrutura(txt){const secoes=[];let bloco='comum',cargo=null,atual=null,achouGrupo=false;
 for(const x of areaConteudo(semRepeticao(txt))){const md=x.match(/^\s*#{1,6}\s+(.*)/),p=(md?md[1]:x).trim();
@@ -171,6 +172,15 @@ const boas=secoes.filter(h=>h.corpo.trim().length>3);
 /* só vale quando as matérias são títulos próprios; senão, usa a leitura comum */
 return achouGrupo&&boas.length>1&&boas.some(h=>!h.cargo)?boas:null}
 const temPalavra=(n,t)=>new RegExp('(^|[^a-z0-9])'+t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'($|[^a-z0-9])').test(n);
+/* acha o cargo mesmo abreviado ("analista adm", "vaga de analista"): cada palavra digitada começa uma palavra do nome.
+   Nome igual ganha de nome parecido ("assistente social" não leva o "escolar" junto). */
+const palavrasCargo=x=>semAc(x).replace(/[^a-z0-9]+/g,' ').trim().split(' ').filter(p=>p&&!/^(de|da|do|em|e|o|a|vaga|cargo|para|so|somente|apenas)$/.test(p));
+function achaCargos(cargos,termo){const t=palavrasCargo(termo);if(!t.length||t.every(p=>p.length<3))return[];
+const igual=cargos.filter(c=>palavrasCargo(c).join(' ')===t.join(' '));if(igual.length)return igual;
+return cargos.filter(c=>{const w=palavrasCargo(c);return t.every(p=>w.some(x=>p.length<3?x===p:x.startsWith(p)))})}
+/* nível de escolaridade do cargo, pelo quadro de requisitos */
+function nivelDoCargo(bruto,cargo){const t=semAc(bruto).replace(/<br>/g,' ').replace(/[*_#]/g,'').replace(/[ \t]+/g,' '),nome=cargo.replace(/[.*+?^${}()|[\]\\]/g,'\\$&').replace(/ /g,'\\s*');
+const m=t.match(new RegExp(nome+'\\s*\\|\\s*[^|]{0,60}?(superior|ensino medio|nivel medio)'));return m?(m[1]==='superior'?'superior':'medio'):''}
 /* matérias do app que podem cobrir uma seção */
 const RX_SAUDE=/endemias|comunitario de saude|enferm|medico|dentista|odonto|farmac|nutricion|fisioterap|psicolog|saude/;
 /* cargo fora da saúde: as matérias saem do que a própria seção pede */
@@ -185,7 +195,7 @@ return[...new Set(ds)].filter(i=>i!==5||/fortaleza/.test(h.n))}
 function lerSecoes(secoes,filtroD,filtroT,cargos){const achou={},tops={},materias=[],assuntos=[],vistos=new Set();
 const filtrando=filtroD.size||filtroT.size;
 const marca=id=>{const i=DISC.findIndex(d=>d.ids.includes(id));if(i<0||(filtrando&&!filtroD.has(i)&&!filtroT.has(id)))return;achou[i]=true;tops[id]=true};
-for(const h of secoes){if(h.cargo&&cargos.length&&!cargos.some(c=>temPalavra(h.cargo,c)))continue;
+for(const h of secoes){if(h.cargo&&cargos.length&&!cargos.includes(h.cargo))continue;
 const ds=discDaSecao(h);if(!ds.length){if(!filtrando&&!materias.includes(h.nome))materias.push(h.nome);continue}
 if(filtrando&&!h.cargo&&!ds.some(i=>filtroD.has(i)||DISC[i].ids.some(id=>filtroT.has(id))))continue;
 const ids=ds.flatMap(i=>DISC[i]?DISC[i].ids:[]),corpo=semAc(h.corpo).replace(/\s+/g,' ');let n0=0;
@@ -208,12 +218,13 @@ function dataProva(txt){let prova='';const M=['janeiro','fevereiro','marco','abr
 const re=/provas?( escritas?| objetivas?)?[^.;]{0,90}?(\d{1,2})(?:[\/.](\d{1,2})[\/.](20\d\d)| de (janeiro|fevereiro|marco|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro) de (20\d\d))/g;let m;
 while((m=re.exec(todo))){const dt=`${m[4]||m[6]}-${String(m[3]||M.indexOf(m[5])+1).padStart(2,'0')}-${m[2].padStart(2,'0')}`;if(dt>chaveDia()&&!isNaN(new Date(dt+'T12:00'))){prova=dt;break}}
 return prova}
-function lerEdital(txt,pedido){txt=limpaMd(txt);
+function lerEdital(txt,pedido){const bruto=txt;txt=limpaMd(txt);
 const termos=String(pedido||'').split(/[,;\n]+/).map(x=>x.trim()).filter(Boolean),infos=[],filtroD=new Set(),filtroT=new Set(),filtroF=[],cargos=[],avisos=[];
 const secoes=estrutura(txt),doEdital=secoes?secoes.filter(h=>h.cargo):[],escolhidos=[];
-for(const orig of termos){const t=semAc(orig).replace(/^(so |somente |apenas )?((o |a )?(cargo|materia|disciplina)( de)?:? )?/,'').trim();if(!t)continue;
+for(const orig of termos){const t=semAc(orig).replace(/^(so |somente |apenas )?((o |a )?(cargo|vaga|materia|disciplina)( de| para)?:? )?/,'').trim();if(!t)continue;
 const inf=INFO.find(x=>x[0].test(t));if(inf){infos.push({nome:orig,achados:trechos(txt,inf[1])});continue}
-if(doEdital.some(h=>temPalavra(h.cargo,t))){escolhidos.push(t);avisos.push(`Li os conhecimentos comuns e só o cargo “${orig}”.`);continue}
+const casados=achaCargos(doEdital.map(h=>h.cargo),t);if(casados.length){escolhidos.push(...casados);const n=[...new Set(doEdital.filter(h=>casados.includes(h.cargo)).map(h=>h.nome))];
+avisos.push(`Li os conhecimentos comuns e só ${n.length>1?'os cargos':'o cargo'}: ${n.join(' | ')}.`);continue}
 const ds=DISC.map((d,i)=>i).filter(i=>semAc(DISC[i].nome).includes(t)||(RX_DISC[i]&&RX_DISC[i].test(t)));
 if(ds.length){ds.forEach(i=>filtroD.add(i));continue}
 const ts=Object.keys(RX_TOP).filter(id=>RX_TOP[id].test(t));if(ts.length&&!/^cargo|agente|analista|tecnico|assistente/.test(semAc(orig))){ts.forEach(id=>filtroT.add(+id));continue}
@@ -223,7 +234,10 @@ let alvo=txt;const l=txt.split('\n'),hs=titulos(l);
 for(const c of cargos){const tr=trecho(l,hs,c.t);if(tr){alvo=alvo===txt?tr:alvo+'\n'+tr;avisos.push(`Li só a parte de “${c.orig}” (mais os conhecimentos comuns, se houver).`)}
 else{const a=trechos(txt,new RegExp(c.t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'));infos.push({nome:c.orig,achados:a});
 if(a.length)avisos.push(`Não consegui separar a seção de “${c.orig}”, então li o edital inteiro. Em .md, coloque o nome como título (## ${c.orig}).`)}}
-if(secoes&&!cargos.length){const r=lerSecoes(secoes,filtroD,filtroT,escolhidos);
+if(secoes&&!cargos.length){/* cargo de um nível só lê o português e o raciocínio do nível dele */
+let usadas=secoes;const niveis=[...new Set(escolhidos.map(c=>nivelDoCargo(bruto,c)))];
+if(niveis.length===1&&niveis[0]){const outro=niveis[0]==='superior'?/nivel (medio|tecnico|fundamental)/:/nivel superior/;usadas=secoes.filter(h=>h.cargo||!outro.test(h.n))}
+const r=lerSecoes(usadas,filtroD,filtroT,escolhidos);
 const nomes=[...new Set(doEdital.map(h=>h.nome))];
 if(nomes.length>1&&!escolhidos.length)avisos.unshift(`Este edital tem mais de um cargo: ${nomes.join(' | ')}. Escreva o seu no campo de busca para ler só ele.`);
 filtroD.forEach(i=>{if(!r.achou[i])avisos.push(`Não achei “${DISC[i].nome}” no edital.`)});
@@ -298,7 +312,7 @@ $('#apaga').onclick=()=>{if($('#apaga').dataset.c){const id=ativo().id;guarda('c
 /* dá ao cronograma o nome do cargo e do município, e não o do arquivo */
 function nomeDoEdital(txt,pedido,reserva){const t=limpaMd(txt),s=estrutura(t)||[];
 let cargos=[...new Set(s.filter(h=>h.cargo).map(h=>h.nome))];
-const p=semAc(pedido||'');if(cargos.length>1)cargos=cargos.filter(c=>p.includes(semAc(c)));
+if(cargos.length>1){const l=String(pedido||'').split(/[,;\n]+/).flatMap(x=>achaCargos(cargos,x));cargos=[...new Set(l)]}
 const cargo=cargos.length===1?cargos[0].toLowerCase().replace(/(^|[\s(/-])([a-zà-ÿ])/g,(m,a,b)=>a+b.toUpperCase()).replace(/ (De|Da|Do|Das|Dos|E) /g,m=>m.toLowerCase()):'';
 const cidade=/itaitinga/i.test(t)?'Itaitinga':'',ano=(dataProva(t)||'').slice(0,4);
 if(!cargo)return reserva||cidade||'Meu concurso';

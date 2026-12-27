@@ -375,6 +375,9 @@ if(!FIXOS.some(f=>f.id===id))Object.assign(dados,{nome:r.nome,prova,topicos:sel,
 /* ---------- concursos: cada um com seus tópicos, seu cronograma e seu progresso ---------- */
 const FIXOS=[{id:'itaitinga-ace',nome:'Itaitinga 2026 · Agente de Endemias (ACE)',prova:'2027-03-20',
 topicos:[1301,1302,1303,1304,1305,1306,1307,1308,1,2,3,4,5,6,10,11,12,13,14,15,101,102,103,104,105,106,109,110,111,112,201,204,208,210,212,215,216,401,402,403,404,405,406,901,1101,1102,1103,1104,1105,1106,1107,1108,1109,1110,1111,1112],
+fora:[]},
+{id:'itaitinga-analista',nome:'Itaitinga 2026 · Analista Administrativo',prova:'2027-03-21',
+topicos:[1,2,3,4,5,6,7,8,9,10,11,12,14,15,16,17,18,101,102,103,104,106,109,110,113,114,202,204,205,206,215,702,703,706,707,1301,1302,1303,1304,1305,1306,1307,1308,1402,1501,1502,1503,1504,1505,1506,1507,1508,1509,1510,1511,1512,1513,1514],
 fora:[]}];
 function salvos(){let l=pega('concursos_v1',null);if(l)return l;l=[];const p=pega('plano_v1',null);
 if(p){const todos=p.itens.concat(p.sobra||[]);l.push({id:p.prova==='2027-03-20'?'itaitinga-ace':'meu-edital',nome:p.nome,prova:p.prova,topicos:[...new Set(todos.filter(x=>x.t).map(x=>x.t))],fora:[...new Set(todos.filter(x=>x.nome).map(x=>x.nome))],plano:p})}
@@ -705,6 +708,12 @@ if(k==='hist_v1'){const o={...a};for(const d in b)o[d]=o[d]?[Math.max(o[d][0],b[
 if(k==='prova_v1')return Object.keys(a.r||{}).length>Object.keys(b.r||{}).length?L:R;
 if(typeof a==='object'&&typeof b==='object'){const o={...a,...b};for(const s of['r','f','e'])if(a[s]||b[s])o[s]={...a[s],...b[s]};return JSON.stringify(o)}
 return R}
+/* lista de concursos alterada nos dois lados: junta por concurso, para um aparelho atrasado não apagar o que o outro criou */
+function une3(B,L,R){const b=ler(B,[])||[],l=ler(L,null),r=ler(R,null);if(!Array.isArray(l))return R;if(!Array.isArray(r))return L;
+const mapa=a=>new Map(a.map(x=>[x.id,x])),mb=mapa(b),ml=mapa(l),mr=mapa(r),out=[];
+for(const id of new Set([...ml.keys(),...mr.keys()])){const x=ml.get(id),y=mr.get(id),o=mb.get(id),ig=(p,q)=>JSON.stringify(p)===JSON.stringify(q);
+if(x&&y)out.push(o&&ig(x,o)?y:x);else{const z=x||y;if(!o||!ig(z,o))out.push(z)}}
+return JSON.stringify(out)}
 const mudouAqui=()=>{const c=conta(),base=pega('rumo_base',null);if(!c)return false;if(!base||base.uid!==c.uid)return true;return chavesSync().some(k=>localStorage.getItem(k)!==(base.dados[k]??null))};
 function sincroniza(){if(!temConta()||!conta())return Promise.resolve(false);return SINC||(SINC=faz_sinc().finally(()=>SINC=null))}
 async function faz_sinc(){const uid=conta().uid;try{avisa('Sincronizando...');
@@ -713,7 +722,7 @@ if(!conta()||conta().uid!==uid)return false;
 const remoto=linha[0]?linha[0].dados:{},base=pega('rumo_base',null),primeira=!base||base.uid!==uid,novo={...remoto},igual={};let chegou=false;
 for(const k of chavesSync()){const L=localStorage.getItem(k),R=remoto[k]??null;
 /* depois da primeira vez: quem mudou desde a última sincronização vale; se os dois mudaram, vale este aparelho */
-const v=L===R?L:primeira?une(k,L,R):L===(base.dados[k]??null)?R:L;
+const B=primeira?null:base.dados[k]??null,v=L===R?L:primeira?une(k,L,R):L===B?R:k==='concursos_v1'&&R!==B?une3(B,L,R):L;
 if(v!==L){v===null?localStorage.removeItem(k):localStorage.setItem(k,v);chegou=true}
 if(v===null)delete novo[k];else{novo[k]=v;igual[k]=v}}
 const chaves=new Set([...Object.keys(novo),...Object.keys(remoto)]);

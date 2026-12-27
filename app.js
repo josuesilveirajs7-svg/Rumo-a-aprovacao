@@ -374,7 +374,7 @@ ${cartaoPendentes()}
 ${varios()?`<div class="card"><b>Como estudar</b>${opcoesModo(comPlano().filter(c=>c.id!==ativo().id).map(curto).join(' e '),mesclar())}</div>`:''}
 ${cartaoEncaixe(comPlano().filter(c=>mesclar()||c.id===ativo().id).map(paraEncaixe),meuTempo())}
 <details class="card"><summary>⏱️ Meu tempo total por dia</summary><p class="mu">Minutos somando todos os concursos.</p>${camposTempo(meuTempo())}<button class="opt on" id="salvatempo">Salvar e redistribuir</button></details>
-${atr?`<div class="card warn">${atr} bloco(s) ficaram para trás.<button class="opt on" id="reorg">Reorganizar a partir de hoje</button></div>`:''}
+${REORG?`<div class="card">🔄 ${REORG} bloco(s) que ficaram para trás foram passados para os próximos dias.</div>`:''}<button class="opt" id="reorg">🔄 Atualizar cronograma</button>
 ${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${(dias[k]||[]).map(linhaPlano).join('')+(rv[k]||[]).map(linhaRev).join('')}</div>${junto()?'':notaOutros(k)}`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
 ${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="renomeia">✏️ Mudar o nome do concurso</button><button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
 $('#renomeia').onclick=()=>{const b=$('#renomeia');if(FIXOS.some(f=>f.id===ativo().id)){b.textContent='Este concurso já vem com o nome oficial';return}
@@ -385,7 +385,7 @@ $('#home').insertAdjacentHTML('afterbegin',seletor());ligaSeletor(verPlano);liga
 ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});ligaRev(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
 if($('#mais'))$('#mais').onclick=()=>{const y=scrollY;verDias+=14;verPlano();scrollTo(0,y)};
 $('#home').querySelectorAll('[name=modo]').forEach(b=>b.onchange=()=>{guarda('junto_v1',+b.value);aplica();verDias=14;verPlano()});
-if($('#reorg'))$('#reorg').onclick=()=>{aplica();verPlano()};
+$('#reorg').onclick=()=>{aplica();verPlano();$('#reorg').textContent='✔ Cronograma atualizado'};
 $('#salvatempo').onclick=()=>{const h=lerTempo();if(!Object.values(h).some(v=>v>=30))return;guarda('tempo_v1',h);aplica();verPlano();scrollTo(0,0)};
 $('#apaga').onclick=()=>{if($('#apaga').dataset.c){const id=ativo().id;guarda('concursos_v1',FIXOS.some(f=>f.id===id)?salvos().map(x=>x.id===id?{...x,plano:null}:x):salvos().filter(x=>x.id!==id));aplica();verPlano()}else{$('#apaga').dataset.c=1;$('#apaga').textContent='Toque de novo para apagar o cronograma'}}}
 /* dá ao cronograma o nome do cargo e do município, e não o do arquivo */
@@ -565,7 +565,14 @@ const mesclar=()=>!!pega('junto_v1',1);
 function aplica(){const horas=meuTempo(),ps=comPlano().map(paraEncaixe),l=salvos();
 (mesclar()?[ps]:ps.map(p=>[p])).flatMap(g=>simula(g,horas).res).forEach(r=>{const c=l.find(x=>x.id===r.id);if(c&&c.plano)c.plano={...c.plano,horas,v:2,itens:r.itens,sobra:r.sobra}});guarda('concursos_v1',l)}
 /* quem já usava o app com dois cronogramas passa a dividir o mesmo tempo */
-function prepara(){if(!comPlano().length)return;if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());if(comPlano().some(c=>c.plano.v!==2))aplica()}
+/* o que não foi feito passa sozinho para os próximos dias; com conta, espera sincronizar para não passar por cima do outro aparelho */
+let REORG=0;
+const atrasados=()=>{const hj=chaveDia();return comPlano().filter(c=>!c.plano.prova||c.plano.prova>hj).reduce((a,c)=>a+c.plano.itens.filter(x=>!x.rev&&!x.feito&&x.data<hj).length,0)};
+function prepara(){if(!comPlano().length)return false;if(typeof temConta==='function'&&temConta()&&conta()&&!SINCOU&&navigator.onLine)return false;
+if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());const n=atrasados();if(!n&&comPlano().every(c=>c.plano.v===2))return false;aplica();if(n)REORG=n;return true}
+/* o dia virou com o app aberto, ou acabou de sincronizar */
+function atualizaAtraso(){if(prepara()&&!/^#(provas|concurso|conta)$/.test(location.hash)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!$('#home').hidden&&!rascunho)rota()}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualizaAtraso()});
 /* marcar um bloco vale para todos os cronogramas que têm o mesmo conteúdo */
 function marcaBloco(id,i,v){const l=salvos(),alvo=l.find(x=>x.id===id).plano.itens[i];alvo.feito=v;if(alvo.t&&alvo.tipo==='Teoria e mapa')anotaAula(alvo.t,v);
 if(!alvo.rev){const k=chaveBloco(alvo),hj=chaveDia();l.forEach(c=>{if(!c.plano||c.id===id)return;let achou=false;
@@ -798,7 +805,7 @@ const temConta=()=>location.hostname.endsWith('.github.io')||location.hostname==
 /* só as chaves deste app: outros apps do mesmo endereço ficam intocados */
 const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','junto_v1','revisoes_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
 const conta=()=>pega('rumo_conta',null);
-let SINC=null,AVISO='';
+let SINC=null,AVISO='',SINCOU=false;
 function avisa(t){AVISO=t;const e=$('#sinc');if(e)e.textContent=t}
 async function pede(caminho,op={}){const r=await fetch(SUPA_URL+caminho,{...op,headers:{apikey:SUPA_K,'Content-Type':'application/json',...op.headers}});
 if(!r.ok){const e=new Error('http '+r.status);e.status=r.status;throw e}const t=await r.text();return t?JSON.parse(t):null}
@@ -822,6 +829,12 @@ const mapa=a=>new Map(a.map(x=>[x.id,x])),mb=mapa(b),ml=mapa(l),mr=mapa(r),out=[
 for(const id of new Set([...ml.keys(),...mr.keys()])){const x=ml.get(id),y=mr.get(id),o=mb.get(id),ig=(p,q)=>JSON.stringify(p)===JSON.stringify(q);
 if(x&&y)out.push(o&&ig(x,o)?y:x);else{const z=x||y;if(!o||!ig(z,o))out.push(z)}}
 return JSON.stringify(out)}
+/* o mesmo cronograma mudou nos dois lados: o que foi marcado como feito no outro aparelho continua feito */
+function juntaFeitos(B,v,R){const b=ler(B,[])||[],l=ler(v,[])||[],r=ler(R,[])||[];
+l.forEach(c=>{const o=r.find(x=>x.id===c.id),ant=b.find(x=>x.id===c.id);if(!c.plano||!o||!o.plano)return;
+const antes=new Set(((ant&&ant.plano&&ant.plano.itens)||[]).filter(x=>x.feito&&!x.rev).map(chaveBloco)),s=c.plano.sobra||[];
+o.plano.itens.filter(x=>x.feito&&!x.rev&&!antes.has(chaveBloco(x))).forEach(x=>{const k=chaveBloco(x),meu=c.plano.itens.find(y=>!y.rev&&chaveBloco(y)===k);
+if(meu)meu.feito=true;else{c.plano.itens.push({...x});const j=s.findIndex(y=>chaveBloco(y)===k);if(j>=0)s.splice(j,1)}})});return JSON.stringify(l)}
 const mudouAqui=()=>{const c=conta(),base=pega('rumo_base',null);if(!c)return false;if(!base||base.uid!==c.uid)return true;return chavesSync().some(k=>localStorage.getItem(k)!==(base.dados[k]??null))};
 function sincroniza(){if(!temConta()||!conta())return Promise.resolve(false);return SINC||(SINC=faz_sinc().finally(()=>SINC=null))}
 async function faz_sinc(){const uid=conta().uid;try{avisa('Sincronizando...');
@@ -830,12 +843,12 @@ if(!conta()||conta().uid!==uid)return false;
 const remoto=linha[0]?linha[0].dados:{},base=pega('rumo_base',null),primeira=!base||base.uid!==uid,novo={...remoto},igual={};let chegou=false;
 for(const k of chavesSync()){const L=localStorage.getItem(k),R=remoto[k]??null;
 /* depois da primeira vez: quem mudou desde a última sincronização vale; se os dois mudaram, vale este aparelho */
-const B=primeira?null:base.dados[k]??null,v=L===R?L:primeira?une(k,L,R):L===B?R:k==='concursos_v1'&&R!==B?une3(B,L,R):k==='revisoes_v1'&&R!==B?uneRev(L,R):L;
+const B=primeira?null:base.dados[k]??null,v=L===R?L:primeira?une(k,L,R):L===B?R:k==='concursos_v1'&&R!==B?juntaFeitos(B,une3(B,L,R),R):k==='revisoes_v1'&&R!==B?uneRev(L,R):L;
 if(v!==L){v===null?localStorage.removeItem(k):localStorage.setItem(k,v);chegou=true}
 if(v===null)delete novo[k];else{novo[k]=v;igual[k]=v}}
 const chaves=new Set([...Object.keys(novo),...Object.keys(remoto)]);
 if([...chaves].some(k=>novo[k]!==remoto[k]))await pede('/rest/v1/rumo_progresso?on_conflict=user_id',{method:'POST',headers:{...h,Prefer:'resolution=merge-duplicates,return=minimal'},body:JSON.stringify({user_id:uid,dados:novo,atualizado_em:new Date().toISOString()})});
-guarda('rumo_base',{uid,dados:igual});
+guarda('rumo_base',{uid,dados:igual});SINCOU=true;setTimeout(()=>{if(typeof atualizaAtraso==='function')atualizaAtraso()},0);
 if(typeof sincRevTela==='function')sincRevTela();
 avisa('Sincronizado às '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'}));
 /* redesenha a tela com o que chegou, sem interromper quem está digitando ou fazendo simulado */

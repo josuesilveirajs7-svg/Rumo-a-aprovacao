@@ -949,19 +949,37 @@ async function lePdfRev(arq){await carregaPdf();
 const doc=await pdfjsLib.getDocument({data:new Uint8Array(await arq.arrayBuffer()),isEvalSupported:false}).promise,pags=[];
 for(let i=1;i<=doc.numPages;i++){const pg=await doc.getPage(i),alto=pg.view[3],c=await pg.getTextContent(),linhas=[];
 c.items.forEach(x=>{if(!x.str.trim())return;const y=x.transform[5],h=Math.abs(x.transform[3])||x.height||10;let l=linhas.find(l=>Math.abs(l.y-y)<h*.5);if(!l)linhas.push(l={y,h:0,p:[],borda:y>alto*.93||y<alto*.07});l.h=Math.max(l.h,h);l.p.push({x:x.transform[4],w:x.width,s:x.str})});
-linhas.sort((a,b)=>b.y-a.y);linhas.forEach(l=>{l.p.sort((a,b)=>a.x-b.x);let fim=null,s='';l.p.forEach(p=>{if(fim!==null&&p.x-fim>l.h*.18&&!s.endsWith(' '))s+=' ';s+=p.s;fim=p.x+p.w});l.s=s.replace(/\s+/g,' ').trim()});pags.push(linhas)}
+linhas.sort((a,b)=>b.y-a.y);linhas.forEach(l=>{l.p.sort((a,b)=>a.x-b.x);let fim=null,s='';l.p.forEach(p=>{if(fim!==null&&p.x-fim>l.h*.18&&!s.endsWith(' '))s+=' ';s+=p.s;fim=p.x+p.w});l.s=s.replace(/\s+/g,' ').trim();
+const cel=[];let f=null;l.p.forEach(p=>{if(f===null||p.x-f>l.h*1.4)cel.push({x:p.x,s:p.s});else{const c=cel[cel.length-1];c.s+=(p.x-f>l.h*.18?' ':'')+p.s}f=p.x+p.w});
+cel.forEach(c=>c.s=c.s.replace(/\s+/g,' ').trim());if(cel.length>1&&(cel[0].s.length<=3&&!/[A-Za-zÀ-ÿ]{2}/.test(cel[0].s)))cel.splice(0,2,{x:cel[0].x,s:cel[0].s+' '+cel[1].s});l.cel=cel});pags.push(linhas)}
 const chave=s=>s.replace(/\d+/g,'#'),vezes={};pags.forEach(p=>new Set(p.map(l=>chave(l.s))).forEach(k=>vezes[k]=(vezes[k]||0)+1));
 const todas=pags.flatMap(p=>p.filter(l=>!(l.borda&&pags.length>2&&vezes[chave(l.s)]>pags.length*.6)&&!/\d{3}\.?\d{3}\.?\d{3}-\d{2}|\S+@\S+\.\w+/.test(l.s)&&!/^(p[áa]gina\s*)?\d+(\s*(de|\/)\s*\d+)?$/i.test(l.s)));
 const alt=todas.map(l=>Math.round(l.h)).sort((a,b)=>a-b)[Math.floor(todas.length/2)]||10,out=[];let ant=null;
-todas.forEach(l=>{const marca=/^[•▪◦‣●■□➢➤✓✔\uf0b7\uf0a7\uf0d8\-–*]\s+/.test(l.s)||/^[•▪◦‣●■□➢➤✓✔\uf0b7\uf0a7\uf0d8]/.test(l.s);
+let tab=null;
+const coluna=x=>tab.x.reduce((m,v,i)=>Math.abs(v-x)<Math.abs(tab.x[m]-x)?i:m,0);
+todas.forEach((l,i)=>{const prox=todas[i+1];
+if(tab){const gap=ant.y-l.y,cabe=l.cel.every(c=>Math.abs(tab.x[coluna(c.x)]-c.x)<l.h*5);
+if(cabe&&gap>0&&gap<l.h*3.5&&l.h<=alt*1.12&&(l.cel.length>1||coluna(l.cel[0].x)>0||gap<l.h*1.35)){const nova=gap>=l.h*1.35&&coluna(l.cel[0].x)===0||!tab.r.length;const linha=nova?tab.x.map(()=>''):tab.r[tab.r.length-1];
+l.cel.forEach(c=>{const j=coluna(c.x);linha[j]=(linha[j]+' '+c.s).trim()});if(nova)tab.r.push(linha);ant=l;return}tab=null}
+if(l.cel.length>1&&prox&&prox.cel.length>1&&l.y>prox.y){tab={t:'tab',s:'',x:l.cel.map(c=>c.x),r:[l.cel.map(c=>c.s)]};out.push(tab);ant=l;return}
+const marca=/^[•▪◦‣●■□➢➤✓✔\uf0b7\uf0a7\uf0d8\-–*]\s+/.test(l.s)||/^[•▪◦‣●■□➢➤✓✔\uf0b7\uf0a7\uf0d8]/.test(l.s);
 const titulo=l.s.length<110&&!marca&&(l.h>alt*1.12||(l.s===l.s.toUpperCase()&&/[A-ZÀ-Ú]{4}/.test(l.s)&&l.s.length<70));
 const s=marca?l.s.replace(/^[^\wÀ-ÿ("“]+/,''):l.s,u=out[out.length-1];
-const segue=u&&!marca&&!titulo&&u.t!=='h'&&!/^(\d+[.)]|[a-z]\))\s/.test(s)&&ant&&ant.y-l.y>0&&ant.y-l.y<l.h*1.9&&!/[.:!?;]$/.test(u.s);
-const virou=u&&!marca&&!titulo&&u.t!=='h'&&ant&&ant.y<l.y&&!/[.:!?;]$/.test(u.s)&&/^[a-zà-ÿ]/.test(s);
+const segue=u&&!marca&&!titulo&&u.t!=='h'&&u.t!=='tab'&&!/^(\d+[.)]|[a-z]\))\s/.test(s)&&ant&&ant.y-l.y>0&&ant.y-l.y<l.h*1.9&&!/[.:!?;]$/.test(u.s);
+const virou=u&&!marca&&!titulo&&u.t!=='h'&&u.t!=='tab'&&ant&&ant.y<l.y&&!/[.:!?;]$/.test(u.s)&&/^[a-zà-ÿ]/.test(s);
 if(segue||virou)u.s=/[a-zà-ÿ]-$/.test(u.s)&&/^[a-zà-ÿ]/.test(s)?u.s.slice(0,-1)+s:u.s+' '+s;
 else if(u&&titulo&&u.t==='h'&&ant&&Math.abs(ant.h-l.h)<1&&ant.y-l.y<l.h*1.6&&ant.y>l.y)u.s+=' '+s;
 else if(s)out.push({t:titulo?'h':marca?'li':'p',s});ant=l});
+out.forEach(b=>{if(b.t==='tab'){b.s=b.r.map(r=>r.join(' ')).join(' ');delete b.x}});
 return out}
+/* tela de leitura: um cartão por assunto, termos em destaque e tabela em fichas */
+const seta=s=>escH(s.replace(/->/g,'→'));
+function blocoRev(b){if(b.t==='tab'){const [cab,...linhas]=b.r;return linhas.map(r=>`<div class="ficha"><b>${seta(r[0]||cab[0])}</b>${r.slice(1).map((v,i)=>v?`<p><small>${seta(cab[i+1]||'')}</small>${seta(v)}</p>`:'').join('')}</div>`).join('')}
+const m=b.s.match(/^([^:.;]{2,48}):\s+(.+)$/);if(m)return`<div class="termo"><b>${seta(m[1])}</b><p>${seta(m[2])}</p></div>`;
+if(/:$/.test(b.s)&&b.s.length<60)return`<h4>${seta(b.s.slice(0,-1))}</h4>`;
+return`<p class="${b.t==='li'?'li':''}">${seta(b.s)}</p>`}
+function textoRev(blocos){const sec=[];blocos.forEach(b=>{const u=sec[sec.length-1];if(b.t==='h'){if(u&&!u.c.length)u.sub.push(b.s);else sec.push({tit:b.s,sub:[],c:[]})}else{if(!u)sec.push({tit:'',sub:[],c:[b]});else u.c.push(b)}});
+return sec.map((x,i)=>`<section class="bloco c${i%4}">${x.tit?`<h3>${seta(x.tit)}</h3>`:''}${x.sub.map(t=>`<h4>${seta(t)}</h4>`).join('')}${x.c.map(blocoRev).join('')}</section>`).join('')}
 /* sincroniza as revisões na conta da pessoa (tabela rumo_revisoes, cada um só enxerga as suas) */
 const donoRev=()=>temConta()&&conta()?conta().uid:null;
 const minhas=r=>!r.dono||r.dono===donoRev();
@@ -981,8 +999,8 @@ return mudou}
 const sincRevTela=()=>sincRev().then(m=>{if(m&&!$('#gran').hidden)mostraGran(true)}).catch(()=>{const a=$('#avrev');if(a&&!a.textContent)a.textContent='Ainda não sincronizou. Tento de novo quando houver internet.'});
 async function mostraGran(semSinc){const t=pega('ultimo_v1',0),el=$('#gran');
 let l=[];try{l=(await opRev('readonly',s=>s.index('t').getAll(t))).filter(r=>minhas(r)&&!r.apagado)}catch(e){el.innerHTML='<p class="mu">Este navegador não deixou guardar arquivos. Abra o app fora da aba anônima.</p>';return}
-el.innerHTML=`<label class="solta"><span>📄</span><b>Adicionar PDF de revisão do Gran</b><small>Pode adicionar um por aula. ${donoRev()?'Vai também para os outros aparelhos da sua conta.':'Entre na sua conta para ver nos outros aparelhos.'}</small><input type="file" id="arqrev" accept=".pdf,application/pdf" multiple hidden></label><p class="mu" id="avrev"></p>`+
-l.map((r,i)=>`<details class="card rev" ${l.length===1?'open':''}><summary>${escH(r.nome)}</summary>${r.blocos.map(b=>b.t==='h'?`<h3>${escH(b.s)}</h3>`:b.t==='li'?`<p class="li">${escH(b.s)}</p>`:`<p>${escH(b.s)}</p>`).join('')}<button class="opt" data-tira="${r.id}">🗑️ Apagar esta revisão</button></details>`).join('');
+el.innerHTML=(l.length?`<label class="opt mais">＋ Adicionar outro PDF<input type="file" id="arqrev" accept=".pdf,application/pdf" multiple hidden></label>`:`<label class="solta"><span>📄</span><b>Adicionar PDF de revisão do Gran</b><small>Pode adicionar um por aula. ${donoRev()?'Vai também para os outros aparelhos da sua conta.':'Entre na sua conta para ver nos outros aparelhos.'}</small><input type="file" id="arqrev" accept=".pdf,application/pdf" multiple hidden></label>`)+`<p class="mu" id="avrev"></p>`+
+l.map((r,i)=>`<details class="rev" ${i===0?'open':''}><summary>📄 ${escH(r.nome)}</summary>${textoRev(r.blocos)}<button class="opt" data-tira="${r.id}">🗑️ Apagar esta revisão</button></details>`).join('');
 $('#arqrev').onchange=async e=>{const av=$('#avrev'),ruins=[];for(const f of e.target.files){av.textContent='Lendo '+f.name+'...';
 try{const blocos=await lePdfRev(f);if(blocos.reduce((a,b)=>a+b.s.length,0)<80){ruins.push(f.name+' (é imagem, sem texto)');continue}
 await opRev('readwrite',s=>s.add({uid:crypto.randomUUID(),dono:donoRev(),t,nome:f.name.replace(/\.pdf$/i,''),blocos}))}catch(x){ruins.push(f.name)}}

@@ -329,7 +329,7 @@ function anotaAula(t,v){const r=lerRev();if(v){if(!r[t])r[t]={em:chaveDia(),ok:{
 function completaRev(){const r=lerRev(),hj=chaveDia();let mudou=false;comPlano().forEach(c=>c.plano.itens.forEach(x=>{if(x.t&&x.feito&&x.tipo==='Teoria e mapa'&&!r[x.t]){r[x.t]={em:x.data<hj?x.data:hj,ok:{}};mudou=true}}));if(mudou)guarda('revisoes_v1',r)}
 /* o que aparece no cronograma, por dia; atrasadas do mesmo assunto viram uma só, em Hoje */
 function revisoesPorDia(){completaRev();const r=lerRev(),hj=chaveDia(),dias={},l=topicosDoEdital(),fim=planosVistos().map(c=>c.plano.prova||'').sort().pop();
-const poe=(k,o)=>(dias[k]=dias[k]||[]).push(o);
+const F=folgas(),poe=(k,o)=>{while(!o.feita&&F.has(k))k=somaDias(k,1);(dias[k]=dias[k]||[]).push(o)};
 l.forEach(a=>{const v=r[a.t];if(!v)return;const vencidas=PRAZOS.filter(n=>!v.ok[n]&&somaDias(v.em,n)<=hj);
 PRAZOS.forEach(n=>{const q=somaDias(v.em,n);if(v.ok[n]){if(v.ok[n]>=hj)poe(v.ok[n],{a,n,q,feita:true});return}
 if(vencidas.includes(n)){if(n===vencidas[vencidas.length-1])poe(hj,{a,n,q})}else if(!fim||q<fim)poe(q,{a,n,q})})});return dias}
@@ -338,6 +338,21 @@ function marcaRev(t,n,v){const r=lerRev(),x=r[t];if(!x)return;if(v)PRAZOS.filter
 function ligaRev(redesenha){$('#home').querySelectorAll('[data-rv]').forEach(c=>c.onchange=()=>{marcaRev(+c.dataset.rv,+c.dataset.n7,c.checked);redesenha()});
 $('#home').querySelectorAll('[data-abre]').forEach(d=>d.onclick=()=>{const n=+d.dataset.abre;history.pushState(null,'','#t'+n);abrir(n);aba('rev')})}
 const resumoRev=t=>{const v=lerRev()[t];return v?`<small>Revisões: ${PRAZOS.map(n=>`${n}d ${v.ok[n]?'✔':br(somaDias(v.em,n))}`).join(' · ')}</small>`:''};
+/* calendário: dias em que não vai estudar; o cronograma é redistribuído na hora */
+let mesCal='',calAberto=false;
+function marcaFolga(k,v){const hj=chaveDia(),F=folgas();v?F.add(k):F.delete(k);guarda('folgas_v1',[...F].filter(d=>d>=hj).sort());aplica()}
+function calendario(){const hj=chaveDia(),F=folgas(),m=mesCal||hj.slice(0,7),[a,n]=m.split('-').map(Number),ini=new Date(a,n-1,1).getDay(),tot=new Date(a,n,0).getDate();
+const nome=dataDe(m+'-01').toLocaleDateString('pt-BR',{month:'long',year:'numeric'});
+let g=['D','S','T','Q','Q','S','S'].map(x=>`<small>${x}</small>`).join('')+'<span></span>'.repeat(ini);
+for(let d=1;d<=tot;d++){const k=m+'-'+String(d).padStart(2,'0');g+=`<button type="button" data-folga="${k}" class="${F.has(k)?'folga':''}${k===hj?' hoje':''}" ${k<hj?'disabled':''} aria-pressed="${F.has(k)}">${d}</button>`}
+return`<button class="opt" data-folgahoje>${F.has(hj)?'↩️ Voltar a estudar hoje':'🛌 Hoje não vou estudar'}</button>
+<details class="card" id="cal" ${calAberto?'open':''}><summary>🗓️ Dias sem aula${F.size?` (${[...F].filter(d=>d>=hj).length})`:''}</summary><p class="mu">Toque no dia em que não vai estudar. Toque de novo para desfazer.</p>
+<div class="lin"><button type="button" class="pl" data-mes="-1" ${m<=hj.slice(0,7)?'disabled':''}>‹</button><b>${nome}</b><button type="button" class="pl" data-mes="1">›</button></div><div class="cal">${g}</div></details>`}
+function ligaCalendario(redesenha){const q=s=>$('#home').querySelectorAll(s);
+if($('#cal'))$('#cal').ontoggle=e=>calAberto=e.target.open;
+q('[data-folga]').forEach(b=>b.onclick=()=>{calAberto=true;marcaFolga(b.dataset.folga,!b.classList.contains('folga'));redesenha()});
+q('[data-folgahoje]').forEach(b=>b.onclick=()=>{marcaFolga(chaveDia(),!folgas().has(chaveDia()));redesenha()});
+q('[data-mes]').forEach(b=>b.onclick=()=>{const [a,n]=(mesCal||chaveDia().slice(0,7)).split('-').map(Number),d=new Date(a,n-1+ +b.dataset.mes,1);mesCal=chaveDia(d).slice(0,7);calAberto=true;redesenha()})}
 function cartaoPendentes(){const l=topicosDoEdital().filter(x=>x.aula&&x.falta);if(!l.length)return'';
 return`<h2>📝 Aula vista, questões para fazer (${l.length})</h2><div class="card lista">${l.map(x=>`<div class="topico"><div data-n="${x.t}"><b>${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b><small>${escH(nomeDisc(x.d))}</small>${selo(x.t)}</div></div>`).join('')}</div>`}
 function verAndamento(){completaRev();const l=topicosDoEdital(),vistos=planosVistos(),soma=k=>l.reduce((a,x)=>a+x[k],0),aulas=l.filter(x=>x.aula).length,fim=l.filter(x=>x.fim).length,f=soma('f'),n=soma('n');
@@ -362,7 +377,7 @@ function ligaPlano(redesenha){liga();$('#home').querySelectorAll('[data-ok]').fo
 function resumoHoje(){prepara();const p=crono();if(!p&&ativo())return`<button class="chamada" data-h="plano"><b>Monte seu cronograma</b><span>Organize os dias até a prova deste concurso →</span></button>`;if(!p)return`<button class="chamada" data-h="plano"><b>Tem um edital?</b><span>Envie e receba seu cronograma de estudos pronto →</span></button>`;
 const hj=chaveDia(),t=itensTela(),l=t.filter(o=>o.x.data===hj),atr=t.filter(o=>!o.x.rev&&!o.x.feito&&o.x.data<hj).length;
 const rv=revisoesPorDia()[hj]||[];
-return cartaoPendentes()+`<h2>Hoje no seu cronograma</h2><div class="card lista">${l.length||rv.length?l.map(linhaPlano).join('')+rv.map(linhaRev).join(''):'<p class="mu">Hoje está livre.</p>'}</div>${junto()?'':notaOutros(hj)}${atr?`<button class="opt" data-h="plano">⚠️ ${atr} bloco(s) atrasado(s). Reorganizar</button>`:''}`}
+return cartaoPendentes()+`<h2>Hoje no seu cronograma</h2><div class="card lista">${l.length||rv.length?l.map(linhaPlano).join('')+rv.map(linhaRev).join(''):folgas().has(hj)?'<p class="mu">Hoje você marcou que não vai estudar.</p>':'<p class="mu">Hoje está livre.</p>'}</div>${junto()?'':notaOutros(hj)}${atr?`<button class="opt" data-h="plano">⚠️ ${atr} bloco(s) atrasado(s). Reorganizar</button>`:''}`}
 function verPlano(){prepara();const p=crono();if(rascunho)return verConfere();if(!p){verEnvio();$('#home').insertAdjacentHTML('afterbegin',seletor()+(ativo()?'<button class="opt on" id="doconc">📅 Montar cronograma deste concurso</button><h2>Ou envie outro edital</h2>':''));ligaSeletor(verPlano);if($('#doconc'))$('#doconc').onclick=cronogramaDoConcurso;return}
 const hj=chaveDia(),t=itensTela(),uteis=t.map(o=>o.x).filter(x=>!x.rev),ok=uteis.filter(x=>x.feito).length,atr=uteis.filter(x=>!x.feito&&x.data<hj).length;
 const falta=p.prova?Math.round((dataDe(p.prova)-dataDe(hj))/864e5):null;
@@ -374,7 +389,7 @@ ${cartaoPendentes()}
 ${varios()?`<div class="card"><b>Como estudar</b>${opcoesModo(comPlano().filter(c=>c.id!==ativo().id).map(curto).join(' e '),mesclar())}</div>`:''}
 ${cartaoEncaixe(comPlano().filter(c=>mesclar()||c.id===ativo().id).map(paraEncaixe),meuTempo())}
 <details class="card"><summary>⏱️ Meu tempo total por dia</summary><p class="mu">Minutos somando todos os concursos.</p>${camposTempo(meuTempo())}<button class="opt on" id="salvatempo">Salvar e redistribuir</button></details>
-${REORG?`<div class="card">🔄 ${REORG} bloco(s) que ficaram para trás foram passados para os próximos dias.</div>`:''}<button class="opt" id="reorg">🔄 Atualizar cronograma</button>
+${REORG?`<div class="card">🔄 ${REORG} bloco(s) que ficaram para trás foram passados para os próximos dias.</div>`:''}<button class="opt" id="reorg">🔄 Atualizar cronograma</button>${calendario()}
 ${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${(dias[k]||[]).map(linhaPlano).join('')+(rv[k]||[]).map(linhaRev).join('')}</div>${junto()?'':notaOutros(k)}`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
 ${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="renomeia">✏️ Mudar o nome do concurso</button><button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
 $('#renomeia').onclick=()=>{const b=$('#renomeia');if(FIXOS.some(f=>f.id===ativo().id)){b.textContent='Este concurso já vem com o nome oficial';return}
@@ -382,7 +397,7 @@ b.insertAdjacentHTML('afterend',`<div class="card"><input type="text" id="novono
 $('#salvanome').onclick=()=>{renomeia($('#novonome').value.trim());verPlano();scrollTo(0,0)}};
 $('#outroed').onclick=()=>{verEnvio();scrollTo(0,0)};
 $('#home').insertAdjacentHTML('afterbegin',seletor());ligaSeletor(verPlano);ligaAbas();
-ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});ligaRev(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
+ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});ligaRev(()=>{const y=scrollY;verPlano();scrollTo(0,y)});ligaCalendario(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
 if($('#mais'))$('#mais').onclick=()=>{const y=scrollY;verDias+=14;verPlano();scrollTo(0,y)};
 $('#home').querySelectorAll('[name=modo]').forEach(b=>b.onchange=()=>{guarda('junto_v1',+b.value);aplica();verDias=14;verPlano()});
 $('#reorg').onclick=()=>{aplica();verPlano();$('#reorg').textContent='✔ Cronograma atualizado'};
@@ -515,7 +530,8 @@ const hm=min=>min<60?min+' min':Math.floor(min/60)+'h'+(min%60?String(min%60).pa
 const semData=({data,...r})=>r;
 const paraEncaixe=c=>({id:c.id,nome:c.plano.nome||c.nome,prova:c.plano.prova||'',feitos:c.plano.itens.filter(x=>x.feito),fila:c.plano.itens.filter(x=>!x.rev&&!x.feito).map(semData).concat(c.plano.sobra||[])});
 /* monta a agenda conjunta; modo 'junto' anda com todos ao mesmo tempo, 'urgente' faz primeiro a prova mais próxima */
-function agenda(ps,horas,modo,usadosHoje){const d=new Date();d.setHours(12,0,0,0);const marcado=new Map(),revs=[],d0=new Date(d),credito=new Map();
+const folgas=()=>new Set(pega('folgas_v1',[]));
+function agenda(ps,horas,modo,usadosHoje){const folga=folgas();const d=new Date();d.setHours(12,0,0,0);const marcado=new Map(),revs=[],d0=new Date(d),credito=new Map();
 const dist=p=>p.prova?Math.round((dataDe(p.prova)-d0)/864e5):0;
 const reta=p=>{const t=dist(p);return t>21?Math.min(14,Math.round(t*.12)):0};
 const ultima=Math.max(0,...ps.map(dist));
@@ -525,7 +541,7 @@ for(let j=0;j<maior;j++)ps.forEach(p=>{const x=p.meus[j];if(!x)return;const k=ch
 for(let n=0;n<730;n++,d.setDate(d.getDate()+1)){
 const k=chaveDia(d),abertos=ps.filter(p=>!p.prova||n<dist(p)),livre=c=>!marcado.has(c)&&donos.get(c).some(p=>abertos.includes(p)),resta=disc=>filas.get(disc).filter(livre);
 if(n>=ultima&&![...filas.keys()].some(x=>resta(x).length))break;
-let blocos=Math.floor((+horas[d.getDay()]||0)/30)-(n===0?usadosHoje:0);if(blocos<=0)continue;
+let blocos=Math.floor((+horas[d.getDay()]||0)/30)-(n===0?usadosHoje:0);if(blocos<=0||folga.has(k))continue;
 const naReta=abertos.filter(p=>p.prova&&n>=dist(p)-reta(p));
 if(naReta.length){const outros=abertos.some(p=>!naReta.includes(p)&&p.meus.some(x=>livre(chaveBloco(x))));let s=outros?Math.ceil(blocos/2):blocos;
 if(d.getDay()===0){revs.push({data:k,tipo:'Revisar o caderno de erros',rev:1});s--;blocos--}
@@ -567,12 +583,14 @@ function aplica(){const horas=meuTempo(),ps=comPlano().map(paraEncaixe),l=salvos
 /* quem já usava o app com dois cronogramas passa a dividir o mesmo tempo */
 /* o que não foi feito passa sozinho para os próximos dias; com conta, espera sincronizar para não passar por cima do outro aparelho */
 let REORG=0;
-const atrasados=()=>{const hj=chaveDia();return comPlano().filter(c=>!c.plano.prova||c.plano.prova>hj).reduce((a,c)=>a+c.plano.itens.filter(x=>!x.rev&&!x.feito&&x.data<hj).length,0)};
+const atrasados=()=>{const hj=chaveDia(),F=folgas();return comPlano().filter(c=>!c.plano.prova||c.plano.prova>hj).reduce((a,c)=>a+c.plano.itens.filter(x=>!x.feito&&(!x.rev&&x.data<hj||x.data>=hj&&F.has(x.data))).length,0)};
 function prepara(){if(!comPlano().length)return false;if(typeof temConta==='function'&&temConta()&&conta()&&!SINCOU&&navigator.onLine)return false;
 if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());const n=atrasados();if(!n&&comPlano().every(c=>c.plano.v===2))return false;aplica();if(n)REORG=n;return true}
 /* o dia virou com o app aberto, ou acabou de sincronizar */
 function atualizaAtraso(){if(prepara()&&!/^#(provas|concurso|conta)$/.test(location.hash)&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!$('#home').hidden&&!rascunho)rota()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)atualizaAtraso()});
+/* app aberto na virada da meia-noite */
+let DIA=chaveDia();setInterval(()=>{if(chaveDia()!==DIA){DIA=chaveDia();atualizaAtraso()}},60000);
 /* marcar um bloco vale para todos os cronogramas que têm o mesmo conteúdo */
 function marcaBloco(id,i,v){const l=salvos(),alvo=l.find(x=>x.id===id).plano.itens[i];alvo.feito=v;if(alvo.t&&alvo.tipo==='Teoria e mapa')anotaAula(alvo.t,v);
 if(!alvo.rev){const k=chaveBloco(alvo),hj=chaveDia();l.forEach(c=>{if(!c.plano||c.id===id)return;let achou=false;
@@ -803,7 +821,7 @@ if($('#salva'))$('#salva').onclick=()=>{apagaProva();verProvas();scrollTo(0,0)}}
 const SUPA_URL='https://tzbmbfhzgyjosjbfamew.supabase.co',SUPA_K='sb_publishable_H8ytP1ReaUT2Kp8wYzNgNQ_eejrAEj_';
 const temConta=()=>location.hostname.endsWith('.github.io')||location.hostname==='localhost';
 /* só as chaves deste app: outros apps do mesmo endereço ficam intocados */
-const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','junto_v1','revisoes_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
+const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','junto_v1','folgas_v1','revisoes_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
 const conta=()=>pega('rumo_conta',null);
 let SINC=null,AVISO='',SINCOU=false;
 function avisa(t){AVISO=t;const e=$('#sinc');if(e)e.textContent=t}
@@ -816,7 +834,7 @@ catch(e){if(e.status===400||e.status===401)e.entrar=true;throw e}guarda('rumo_co
 const ler=(t,vazio)=>{try{return JSON.parse(t)??vazio}catch(e){return vazio}};
 /* primeira vez num aparelho: junta o que está nele com o que está na conta, sem apagar nenhum dos lados */
 function une(k,L,R){if(L===null)return R;if(R===null)return L;const a=ler(L,null),b=ler(R,null);if(a===null)return R;if(b===null)return L;
-if(Array.isArray(a)&&Array.isArray(b)){const m=new Map();a.concat(b).forEach((x,i)=>m.set(x&&x.id!==undefined?x.id:'s'+i,x));return JSON.stringify([...m.values()])}
+if(Array.isArray(a)&&Array.isArray(b)){const m=new Map();a.concat(b).forEach((x,i)=>m.set(x&&x.id!==undefined?x.id:typeof x==='string'?x:'s'+i,x));return JSON.stringify([...m.values()])}
 if(k==='hist_v1'){const o={...a};for(const d in b)o[d]=o[d]?[Math.max(o[d][0],b[d][0]),Math.max(o[d][1],b[d][1])]:b[d];return JSON.stringify(o)}
 if(k==='prova_v1')return Object.keys(a.r||{}).length>Object.keys(b.r||{}).length?L:R;
 if(typeof a==='object'&&typeof b==='object'){const o={...a,...b};for(const s of['r','f','e'])if(a[s]||b[s])o[s]={...a[s],...b[s]};return JSON.stringify(o)}

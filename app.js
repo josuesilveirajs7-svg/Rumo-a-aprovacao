@@ -950,7 +950,7 @@ let disc=0;
 const acha=n=>{const d=DISC.findIndex(x=>x.ids.includes(n));return{d,i:DISC[d].ids.indexOf(n)}};
 function abrir(n){tela('aula');guarda('ultimo_v1',n);const t=TOPICOS[n];K=t.chave;S=le(K);Q=t.questoes;TEMA=t.temas;FL=t.flash;MAPA=t.mapa;
 const{d,i}=acha(n);disc=d;$('#tit').textContent=DISC[d].nomes[i];$('#sobre').textContent=DISC[d].nome+' · tópico '+(i+1);
-$('#teoria').innerHTML=t.teoria+'<h2>Aulas em vídeo (grátis)</h2><div class="card">'+t.videos.map(([nome,id])=>`<p><a href="https://www.youtube.com/watch?v=${id}" target="_blank" rel="noopener">▶ ${nome}</a></p>`).join('')+'</div>';
+$('#teoria').innerHTML=t.teoria+'<h2>Aulas e materiais (grátis)</h2><div class="card">'+t.videos.map(([nome,id])=>`<p><a href="${id.startsWith('http')?id:'https://www.youtube.com/watch?v='+id}" target="_blank" rel="noopener">▶ ${nome}</a></p>`).join('')+'</div>';
 arvore();sel('#fb_b','Todas as bancas',[...new Set(Q.map(q=>q.b))].sort().map(b=>[b,b]));sel('#fb_t','Todos os assuntos',Object.entries(TEMA).map(([k,v])=>[k,v[0]]));
 fi=0;verso=false;fila=FL.map((_,i)=>i).sort((a,b)=>(S.f[a]||0)-(S.f[b]||0));placar();monta('todas');flash();aba('teoria');scrollTo(0,0)}
 function rota(){const h=location.hash,m=h.match(/^#t(\d+)$/);if(m&&TOPICOS[m[1]])return abrir(+m[1]);

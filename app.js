@@ -16,7 +16,8 @@ const soma=k=>tops.reduce((a,t)=>a+t[k],0);return{i,nome:d.nome,tops,total:soma(
 
 if(location.hostname.endsWith('.github.io')&&'serviceWorker' in navigator){/* versão nova entra sozinha, sem precisar fechar e abrir duas vezes */
 if(navigator.serviceWorker.controller)navigator.serviceWorker.addEventListener('controllerchange',()=>location.reload(),{once:true});
-navigator.serviceWorker.register('sw.js').catch(()=>{})}
+navigator.serviceWorker.register('sw.js').then(r=>{/* o app que fica aberto no celular procura versão nova toda vez que você volta para ele */
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{})}
 const total=(N,k)=>N.reduce((a,d)=>a+d[k],0);
 function tela(qual,titulo,sobre,placarTxt){const aula=qual==='aula';$('#home').hidden=aula;$('#aula').hidden=!aula;
 document.querySelectorAll('#tabbar a').forEach(a=>a.classList.toggle('on',a.hash==='#'+(aula||qual==='disc'?'materias':qual)));

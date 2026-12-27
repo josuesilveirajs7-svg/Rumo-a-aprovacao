@@ -49,7 +49,7 @@ $('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado c
 <div class="card">${rosca(c,f-c,total(N,'total'))}</div>${prox}
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
 <h2>🎯 Estude mais isto</h2>${fr.length?fr.map(t=>linhaTop(t,pct(t.certas,t.feitas)+'%')).join(''):'<div class="card mu">Aparece quando um tópico tiver 5 respostas ou mais e menos de 80% de acerto.</div>'}
-${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);ligaSeletor(verInicio)}
+${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);ligaRev(verInicio);ligaSeletor(verInicio)}
 function verMaterias(){const N=pastas().filter(d=>d.tops.length);tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
 $('#home').innerHTML=seletor()+'<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${d.cor}" data-h="d${d.i}"><span>${d.ico}</span><b>${d.nome}</b><small>${d.tops.length} tópicos · ${d.feitas?pct(d.certas,d.feitas)+'% de acerto':'não começou'}</small><div class="barra"><i style="width:${d.certas/d.total*100}%;background:var(--ok)"></i><i style="width:${(d.feitas-d.certas)/d.total*100}%;background:var(--er)"></i></div></button>`).join('')+'</div>';liga();ligaSeletor(verMaterias)}
 function verDisc(i){disc=i;const d=pastas().find(p=>p.discs.includes(i));tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);
@@ -316,19 +316,37 @@ function topicosDoEdital(){const m=new Map();planosVistos().forEach(c=>c.plano.i
 let a=m.get(x.t);if(!a)m.set(x.t,a={t:x.t,d:x.d,blocos:{},de:new Set()});a.de.add(c.id);if(x.feito)a.blocos[x.tipo]=1}));
 return[...m.values()].map(a=>({...a,aula:!!a.blocos['Teoria e mapa'],fim:!!(a.blocos['Teoria e mapa']&&a.blocos['Questões']),...qtd(a.t)}))}
 /* marca (ou desmarca) os blocos do tópico em todos os cronogramas que têm o tópico */
-function marcaTopico(t,tipos,v){const l=salvos(),hj=chaveDia();l.forEach(c=>{if(!c.plano)return;const s=c.plano.sobra||[];
+function marcaTopico(t,tipos,v){if(tipos.includes('Teoria e mapa'))anotaAula(t,v);const l=salvos(),hj=chaveDia();l.forEach(c=>{if(!c.plano)return;const s=c.plano.sobra||[];
 tipos.forEach(tipo=>{let achou=false;c.plano.itens.forEach(x=>{if(x.t===t&&x.tipo===tipo){x.feito=v;achou=true}});
 const j=s.findIndex(x=>x.t===t&&x.tipo===tipo);if(v&&!achou&&j>=0){c.plano.itens.push({...s[j],data:hj,feito:true});s.splice(j,1)}})});guarda('concursos_v1',l)}
 /* aula já vista e questões ainda por fazer: fica à vista até zerar */
+/* revisões espaçadas: 7, 15 e 30 dias depois de marcar a aula */
+const PRAZOS=[7,15,30];
+const somaDias=(k,n)=>{const d=dataDe(k);d.setDate(d.getDate()+n);return chaveDia(d)};
+const lerRev=()=>pega('revisoes_v1',{});
+function anotaAula(t,v){const r=lerRev();if(v){if(!r[t])r[t]={em:chaveDia(),ok:{}}}else delete r[t];guarda('revisoes_v1',r)}
+/* aulas marcadas antes de existirem as revisões entram com a data do bloco */
+function completaRev(){const r=lerRev(),hj=chaveDia();let mudou=false;comPlano().forEach(c=>c.plano.itens.forEach(x=>{if(x.t&&x.feito&&x.tipo==='Teoria e mapa'&&!r[x.t]){r[x.t]={em:x.data<hj?x.data:hj,ok:{}};mudou=true}}));if(mudou)guarda('revisoes_v1',r)}
+/* o que aparece no cronograma, por dia; atrasadas do mesmo assunto viram uma só, em Hoje */
+function revisoesPorDia(){completaRev();const r=lerRev(),hj=chaveDia(),dias={},l=topicosDoEdital(),fim=planosVistos().map(c=>c.plano.prova||'').sort().pop();
+const poe=(k,o)=>(dias[k]=dias[k]||[]).push(o);
+l.forEach(a=>{const v=r[a.t];if(!v)return;const vencidas=PRAZOS.filter(n=>!v.ok[n]&&somaDias(v.em,n)<=hj);
+PRAZOS.forEach(n=>{const q=somaDias(v.em,n);if(v.ok[n]){if(v.ok[n]>=hj)poe(v.ok[n],{a,n,q,feita:true});return}
+if(vencidas.includes(n)){if(n===vencidas[vencidas.length-1])poe(hj,{a,n,q})}else if(!fim||q<fim)poe(q,{a,n,q})})});return dias}
+function linhaRev({a,n,q,feita}){const hj=chaveDia();return`<div class="item rv${feita?' feito':''}"><input type="checkbox" data-rv="${a.t}" data-n7="${n}" ${feita?'checked':''} ${!feita&&q>hj?'disabled':''} aria-label="Revisão feita"><div data-abre="${a.t}"><b>🔁 ${escH(DISC[a.d].nomes[DISC[a.d].ids.indexOf(a.t)])}</b><small>Revisão de ${n} dias · ${escH(nomeDisc(a.d))}${!feita&&q<hj?' · atrasada, era '+br(q):''}</small></div><em>revisão</em></div>`}
+function marcaRev(t,n,v){const r=lerRev(),x=r[t];if(!x)return;if(v)PRAZOS.filter(p=>p<=n&&!x.ok[p]&&somaDias(x.em,p)<=chaveDia()).forEach(p=>x.ok[p]=chaveDia());else delete x.ok[n];guarda('revisoes_v1',r)}
+function ligaRev(redesenha){$('#home').querySelectorAll('[data-rv]').forEach(c=>c.onchange=()=>{marcaRev(+c.dataset.rv,+c.dataset.n7,c.checked);redesenha()});
+$('#home').querySelectorAll('[data-abre]').forEach(d=>d.onclick=()=>{const n=+d.dataset.abre;history.pushState(null,'','#t'+n);abrir(n);aba('rev')})}
+const resumoRev=t=>{const v=lerRev()[t];return v?`<small>Revisões: ${PRAZOS.map(n=>`${n}d ${v.ok[n]?'✔':br(somaDias(v.em,n))}`).join(' · ')}</small>`:''};
 function cartaoPendentes(){const l=topicosDoEdital().filter(x=>x.aula&&x.falta);if(!l.length)return'';
 return`<h2>📝 Aula vista, questões para fazer (${l.length})</h2><div class="card lista">${l.map(x=>`<div class="topico"><div data-n="${x.t}"><b>${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b><small>${escH(nomeDisc(x.d))}</small>${selo(x.t)}</div></div>`).join('')}</div>`}
-function verAndamento(){const l=topicosDoEdital(),vistos=planosVistos(),soma=k=>l.reduce((a,x)=>a+x[k],0),aulas=l.filter(x=>x.aula).length,fim=l.filter(x=>x.fim).length,f=soma('f'),n=soma('n');
+function verAndamento(){completaRev();const l=topicosDoEdital(),vistos=planosVistos(),soma=k=>l.reduce((a,x)=>a+x[k],0),aulas=l.filter(x=>x.aula).length,fim=l.filter(x=>x.fim).length,f=soma('f'),n=soma('n');
 const barra=(rot,a,b)=>`<div class="lin"><b>${rot}</b><span>${a} de ${b}</span></div><div class="barra"><i style="width:${pct(a,b)}%;background:var(--ok)"></i></div>`;
 const passa=x=>filtroEd==='aula'?!x.aula:filtroEd==='questao'?x.falta>0:filtroEd==='aberto'?!x.fim:true;
 const grupos=new Map();l.slice().sort((a,b)=>a.d-b.d||DISC[a.d].ids.indexOf(a.t)-DISC[b.d].ids.indexOf(b.t)).forEach(x=>{const g=nomeDisc(x.d);(grupos.get(g)||grupos.set(g,[]).get(g)).push(x)});
 const ordem=[...grupos].sort((a,b)=>(a[0]==='Conhecimentos Específicos')-(b[0]==='Conhecimentos Específicos'));
 const dono=x=>vistos.length<2?'':x.de.size>1?'Comum aos dois':curto(vistos.find(c=>x.de.has(c.id)));
-const item=x=>`<div class="topico"><div data-n="${x.t}"><b>${x.fim&&!x.falta?'✅':x.aula||x.fim||x.f?'🟨':'⬜'} ${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b>${dono(x)?`<small>${escH(dono(x))}</small>`:''}${selo(x.t)}<div class="barra"><i style="width:${pct(x.f,x.n)}%;background:var(--ok)"></i></div></div>
+const item=x=>`<div class="topico"><div data-n="${x.t}"><b>${x.fim&&!x.falta?'✅':x.aula||x.fim||x.f?'🟨':'⬜'} ${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b>${dono(x)?`<small>${escH(dono(x))}</small>`:''}${selo(x.t)}${resumoRev(x.t)}<div class="barra"><i style="width:${pct(x.f,x.n)}%;background:var(--ok)"></i></div></div>
 <div class="marcas"><label><input type="checkbox" data-aula="${x.t}" ${x.aula?'checked':''}> Aula assistida</label><label><input type="checkbox" data-fim="${x.t}" ${x.fim?'checked':''}> Tópico concluído</label></div></div>`;
 $('#home').innerHTML=seletor()+abas()+`<div class="card">${barra('Aulas assistidas',aulas,l.length)}${barra('Tópicos concluídos',fim,l.length)}${barra('Questões respondidas',f,n)}</div>
 <div class="filtros">${[['todos','Todos'],['aula','Falta aula'],['questao','Faltam questões'],['aberto','Não concluídos']].map(([v,r])=>`<button class="pl${filtroEd===v?' on':''}" data-filtro="${v}">${r}</button>`).join('')}</div>`+
@@ -343,12 +361,13 @@ return`<div class="item${x.feito?' feito':''}"><input type="checkbox" data-ok="$
 function ligaPlano(redesenha){liga();$('#home').querySelectorAll('[data-ok]').forEach(c=>c.onchange=()=>{marcaBloco(c.dataset.c,+c.dataset.ok,c.checked);redesenha()})}
 function resumoHoje(){prepara();const p=crono();if(!p&&ativo())return`<button class="chamada" data-h="plano"><b>Monte seu cronograma</b><span>Organize os dias até a prova deste concurso →</span></button>`;if(!p)return`<button class="chamada" data-h="plano"><b>Tem um edital?</b><span>Envie e receba seu cronograma de estudos pronto →</span></button>`;
 const hj=chaveDia(),t=itensTela(),l=t.filter(o=>o.x.data===hj),atr=t.filter(o=>!o.x.rev&&!o.x.feito&&o.x.data<hj).length;
-return cartaoPendentes()+`<h2>Hoje no seu cronograma</h2><div class="card lista">${l.length?l.map(linhaPlano).join(''):'<p class="mu">Hoje está livre.</p>'}</div>${junto()?'':notaOutros(hj)}${atr?`<button class="opt" data-h="plano">⚠️ ${atr} bloco(s) atrasado(s). Reorganizar</button>`:''}`}
+const rv=revisoesPorDia()[hj]||[];
+return cartaoPendentes()+`<h2>Hoje no seu cronograma</h2><div class="card lista">${l.length||rv.length?l.map(linhaPlano).join('')+rv.map(linhaRev).join(''):'<p class="mu">Hoje está livre.</p>'}</div>${junto()?'':notaOutros(hj)}${atr?`<button class="opt" data-h="plano">⚠️ ${atr} bloco(s) atrasado(s). Reorganizar</button>`:''}`}
 function verPlano(){prepara();const p=crono();if(rascunho)return verConfere();if(!p){verEnvio();$('#home').insertAdjacentHTML('afterbegin',seletor()+(ativo()?'<button class="opt on" id="doconc">📅 Montar cronograma deste concurso</button><h2>Ou envie outro edital</h2>':''));ligaSeletor(verPlano);if($('#doconc'))$('#doconc').onclick=cronogramaDoConcurso;return}
 const hj=chaveDia(),t=itensTela(),uteis=t.map(o=>o.x).filter(x=>!x.rev),ok=uteis.filter(x=>x.feito).length,atr=uteis.filter(x=>!x.feito&&x.data<hj).length;
 const falta=p.prova?Math.round((dataDe(p.prova)-dataDe(hj))/864e5):null;
 tela('plano','Meu cronograma',junto()?comPlano().map(curto).join(' + '):p.nome,`<span class="pl">${falta===null?'sem data de prova':falta>0?'⏳ '+falta+' dias para a prova':'prova já passou'}</span><span class="pl ok">✔ ${ok} de ${uteis.length}</span>`);
-const dias={};t.forEach(o=>{if(o.x.data>=hj)(dias[o.x.data]=dias[o.x.data]||[]).push(o)});const ks=Object.keys(dias);
+const dias={};t.forEach(o=>{if(o.x.data>=hj)(dias[o.x.data]=dias[o.x.data]||[]).push(o)});const rv=revisoesPorDia(),ks=[...new Set(Object.keys(dias).concat(Object.keys(rv)))].sort();
 if(abaPlano==='andamento')return verAndamento();
 $('#home').innerHTML=abas()+`<div class="card"><div class="lin"><b>${junto()?'Editais cumpridos':'Edital cumprido'}</b><span>${pct(ok,uteis.length)}%</span></div><div class="barra"><i style="width:${pct(ok,uteis.length)}%;background:var(--ok)"></i></div></div>
 ${cartaoPendentes()}
@@ -356,14 +375,14 @@ ${varios()?`<div class="card"><b>Como estudar</b>${opcoesModo(comPlano().filter(
 ${cartaoEncaixe(comPlano().filter(c=>mesclar()||c.id===ativo().id).map(paraEncaixe),meuTempo())}
 <details class="card"><summary>⏱️ Meu tempo total por dia</summary><p class="mu">Minutos somando todos os concursos.</p>${camposTempo(meuTempo())}<button class="opt on" id="salvatempo">Salvar e redistribuir</button></details>
 ${atr?`<div class="card warn">${atr} bloco(s) ficaram para trás.<button class="opt on" id="reorg">Reorganizar a partir de hoje</button></div>`:''}
-${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${dias[k].map(linhaPlano).join('')}</div>${junto()?'':notaOutros(k)}`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
+${ks.slice(0,verDias).map(k=>`<h2>${k===hj?'Hoje':DIAS_S[dataDe(k).getDay()]} · ${br(k)}</h2><div class="card lista">${(dias[k]||[]).map(linhaPlano).join('')+(rv[k]||[]).map(linhaRev).join('')}</div>${junto()?'':notaOutros(k)}`).join('')||'<div class="card">Não há mais dias no cronograma.</div>'}
 ${ks.length>verDias?'<button class="opt" id="mais">Ver mais dias</button>':''}<button class="opt" id="renomeia">✏️ Mudar o nome do concurso</button><button class="opt" id="apaga">Apagar este cronograma</button><button class="opt" id="outroed">📄 Enviar outro edital</button>`;
 $('#renomeia').onclick=()=>{const b=$('#renomeia');if(FIXOS.some(f=>f.id===ativo().id)){b.textContent='Este concurso já vem com o nome oficial';return}
 b.insertAdjacentHTML('afterend',`<div class="card"><input type="text" id="novonome" value="${escH(ativo().nome)}" aria-label="Novo nome"><button class="opt on" id="salvanome">Salvar o nome</button></div>`);b.remove();
 $('#salvanome').onclick=()=>{renomeia($('#novonome').value.trim());verPlano();scrollTo(0,0)}};
 $('#outroed').onclick=()=>{verEnvio();scrollTo(0,0)};
 $('#home').insertAdjacentHTML('afterbegin',seletor());ligaSeletor(verPlano);ligaAbas();
-ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
+ligaPlano(()=>{const y=scrollY;verPlano();scrollTo(0,y)});ligaRev(()=>{const y=scrollY;verPlano();scrollTo(0,y)});
 if($('#mais'))$('#mais').onclick=()=>{const y=scrollY;verDias+=14;verPlano();scrollTo(0,y)};
 $('#home').querySelectorAll('[name=modo]').forEach(b=>b.onchange=()=>{guarda('junto_v1',+b.value);aplica();verDias=14;verPlano()});
 if($('#reorg'))$('#reorg').onclick=()=>{aplica();verPlano()};
@@ -548,7 +567,7 @@ function aplica(){const horas=meuTempo(),ps=comPlano().map(paraEncaixe),l=salvos
 /* quem já usava o app com dois cronogramas passa a dividir o mesmo tempo */
 function prepara(){if(!comPlano().length)return;if(!pega('tempo_v1',null))guarda('tempo_v1',meuTempo());if(comPlano().some(c=>c.plano.v!==2))aplica()}
 /* marcar um bloco vale para todos os cronogramas que têm o mesmo conteúdo */
-function marcaBloco(id,i,v){const l=salvos(),alvo=l.find(x=>x.id===id).plano.itens[i];alvo.feito=v;
+function marcaBloco(id,i,v){const l=salvos(),alvo=l.find(x=>x.id===id).plano.itens[i];alvo.feito=v;if(alvo.t&&alvo.tipo==='Teoria e mapa')anotaAula(alvo.t,v);
 if(!alvo.rev){const k=chaveBloco(alvo),hj=chaveDia();l.forEach(c=>{if(!c.plano||c.id===id)return;let achou=false;
 c.plano.itens.forEach(x=>{if(!x.rev&&chaveBloco(x)===k){x.feito=v;achou=true}});
 const s=c.plano.sobra||[],j=s.findIndex(x=>chaveBloco(x)===k);if(v&&!achou&&j>=0){c.plano.itens.push({...s[j],data:hj,feito:true});s.splice(j,1)}})}
@@ -777,7 +796,7 @@ if($('#salva'))$('#salva').onclick=()=>{apagaProva();verProvas();scrollTo(0,0)}}
 const SUPA_URL='https://tzbmbfhzgyjosjbfamew.supabase.co',SUPA_K='sb_publishable_H8ytP1ReaUT2Kp8wYzNgNQ_eejrAEj_';
 const temConta=()=>location.hostname.endsWith('.github.io')||location.hostname==='localhost';
 /* só as chaves deste app: outros apps do mesmo endereço ficam intocados */
-const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','junto_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
+const chavesSync=()=>['concursos_v1','ativo_v1','plano_v1','tempo_v1','junto_v1','revisoes_v1','hist_v1','meta_v1','ultimo_v1','fixo_v2','prova_v1','testes_v1',...Object.values(TOPICOS).map(t=>t.chave)];
 const conta=()=>pega('rumo_conta',null);
 let SINC=null,AVISO='';
 function avisa(t){AVISO=t;const e=$('#sinc');if(e)e.textContent=t}
@@ -796,6 +815,8 @@ if(k==='prova_v1')return Object.keys(a.r||{}).length>Object.keys(b.r||{}).length
 if(typeof a==='object'&&typeof b==='object'){const o={...a,...b};for(const s of['r','f','e'])if(a[s]||b[s])o[s]={...a[s],...b[s]};return JSON.stringify(o)}
 return R}
 /* lista de concursos alterada nos dois lados: junta por concurso, para um aparelho atrasado não apagar o que o outro criou */
+/* revisões marcadas em dois aparelhos: ficam as dos dois */
+function uneRev(L,R){const a=ler(L,{})||{},b=ler(R,{})||{},o={...b,...a};for(const t in o)if(a[t]&&b[t])o[t]={em:a[t].em<b[t].em?a[t].em:b[t].em,ok:{...b[t].ok,...a[t].ok}};return JSON.stringify(o)}
 function une3(B,L,R){const b=ler(B,[])||[],l=ler(L,null),r=ler(R,null);if(!Array.isArray(l))return R;if(!Array.isArray(r))return L;
 const mapa=a=>new Map(a.map(x=>[x.id,x])),mb=mapa(b),ml=mapa(l),mr=mapa(r),out=[];
 for(const id of new Set([...ml.keys(),...mr.keys()])){const x=ml.get(id),y=mr.get(id),o=mb.get(id),ig=(p,q)=>JSON.stringify(p)===JSON.stringify(q);
@@ -809,7 +830,7 @@ if(!conta()||conta().uid!==uid)return false;
 const remoto=linha[0]?linha[0].dados:{},base=pega('rumo_base',null),primeira=!base||base.uid!==uid,novo={...remoto},igual={};let chegou=false;
 for(const k of chavesSync()){const L=localStorage.getItem(k),R=remoto[k]??null;
 /* depois da primeira vez: quem mudou desde a última sincronização vale; se os dois mudaram, vale este aparelho */
-const B=primeira?null:base.dados[k]??null,v=L===R?L:primeira?une(k,L,R):L===B?R:k==='concursos_v1'&&R!==B?une3(B,L,R):L;
+const B=primeira?null:base.dados[k]??null,v=L===R?L:primeira?une(k,L,R):L===B?R:k==='concursos_v1'&&R!==B?une3(B,L,R):k==='revisoes_v1'&&R!==B?uneRev(L,R):L;
 if(v!==L){v===null?localStorage.removeItem(k):localStorage.setItem(k,v);chegou=true}
 if(v===null)delete novo[k];else{novo[k]=v;igual[k]=v}}
 const chaves=new Set([...Object.keys(novo),...Object.keys(remoto)]);

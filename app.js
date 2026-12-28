@@ -55,10 +55,12 @@ $('#home').innerHTML=`<button class="chamada" data-h="provas"><b>📝 Simulado c
 ${total(N,'hoje')?`<button class="opt on" data-h="erros">🔁 Revisar ${total(N,'hoje')} erro(s) de hoje</button>`:''}
 <h2>🎯 Estude mais isto</h2>${fr.length?fr.map(t=>linhaTop(t,pct(t.certas,t.feitas)+'%')).join(''):'<div class="card mu">Aparece quando um tópico tiver 5 respostas ou mais e menos de 80% de acerto.</div>'}
 ${prox?'':'<button class="opt on" data-h="materias">📚 Escolher uma matéria</button>'}`;ligaPlano(verInicio);ligaRev(verInicio);ligaSeletor(verInicio)}
-function verMaterias(){const N=pastas().filter(d=>d.tops.length);tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span>`);
-$('#home').innerHTML=seletor()+'<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${d.cor}" data-h="d${d.i}"><span>${d.ico}</span><b>${d.nome}</b><small>${d.tops.length} tópicos · ${d.feitas?pct(d.certas,d.feitas)+'% de acerto':'não começou'}</small><div class="barra"><i style="width:${d.certas/d.total*100}%;background:var(--ok)"></i><i style="width:${(d.feitas-d.certas)/d.total*100}%;background:var(--er)"></i></div></button>`).join('')+'</div>';liga();ligaSeletor(verMaterias)}
-function verDisc(i){disc=i;const d=pastas().find(p=>p.discs.includes(i));tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);
-$('#home').innerHTML='<button class="opt" data-h="materias">← Matérias</button>'+d.tops.map((t,j)=>`<button class="top" data-n="${t.id}"><b>${j+1}</b><span>${t.nome}<div class="barra"><i style="width:${t.certas/t.total*100}%;background:var(--ok)"></i><i style="width:${(t.feitas-t.certas)/t.total*100}%;background:var(--er)"></i></div><small class="mu">${t.feitas} de ${t.total} feitas · ${t.erros} no caderno de erros</small></span></button>`).join('');liga()}
+/* concluído = aula marcada no cronograma */
+const concluidos=()=>new Set(salvos().flatMap(c=>((c.plano||{}).itens||[]).filter(x=>x.t&&x.feito&&x.tipo==='Teoria e mapa').map(x=>x.t)));
+function verMaterias(){const N=pastas().filter(d=>d.tops.length),C=concluidos(),vistos=d=>d.tops.filter(t=>C.has(t.id)).length;tela('materias','Matérias','Rumo à Aprovação',`<span class="pl">${N.length} matérias</span><span class="pl">${N.reduce((a,d)=>a+d.tops.length,0)} tópicos</span><span class="pl ok">✔ ${N.reduce((a,d)=>a+vistos(d),0)} concluídos</span>`);
+$('#home').innerHTML=seletor()+'<div class="grade">'+N.map(d=>`<button class="dsc" style="--m:${d.cor}" data-h="d${d.i}"><span>${d.ico}</span><b>${d.nome}</b><small>${vistos(d)===d.tops.length?'✅ Matéria concluída':`${vistos(d)} de ${d.tops.length} concluídos`}${d.feitas?' · '+pct(d.certas,d.feitas)+'% de acerto':''}</small><div class="barra"><i style="width:${pct(vistos(d),d.tops.length)}%;background:var(--ok)"></i></div></button>`).join('')+'</div>';liga();ligaSeletor(verMaterias)}
+function verDisc(i){disc=i;const d=pastas().find(p=>p.discs.includes(i)),C=concluidos();tela('disc',d.nome,'Matéria',`<span class="pl ok">✔ ${d.certas}</span><span class="pl er">✘ ${d.feitas-d.certas}</span><span class="pl">${d.feitas} de ${d.total}</span>`);
+$('#home').innerHTML='<button class="opt" data-h="materias">← Matérias</button>'+d.tops.map((t,j)=>`<button class="top" data-n="${t.id}"><b>${C.has(t.id)?'✅':j+1}</b><span>${t.nome}${C.has(t.id)?'<br><small style="color:var(--ok)">Concluído</small>':''}<div class="barra"><i style="width:${t.certas/t.total*100}%;background:var(--ok)"></i><i style="width:${(t.feitas-t.certas)/t.total*100}%;background:var(--er)"></i></div><small class="mu">${t.feitas} de ${t.total} feitas · ${t.erros} no caderno de erros</small></span></button>`).join('');liga()}
 function verErros(){const N=numeros(),l=N.flatMap(d=>d.tops).filter(t=>t.erros).sort((a,b)=>b.hoje-a.hoje||b.erros-a.erros);
 tela('erros','Caderno de erros','Revisão',`<span class="pl er">${total(N,'erros')} no caderno</span><span class="pl">${total(N,'hoje')} para hoje</span>`);
 $('#home').innerHTML=seletor()+(l.length?'<p class="mu">Toque num tópico para abrir a revisão dele.</p>'+l.map(t=>`<button class="lin" data-rev="${t.id}"><span>${ICO[t.d]||'📗'} ${t.nome}<br><small class="mu">${nomeDisc(t.d)}${t.hoje?' · '+t.hoje+' para hoje':''}</small></span><b style="color:var(--er)">${t.erros}</b></button>`).join(''):'<div class="card">Nenhum erro guardado. Cada questão que você errar aparece aqui.</div>');ligaSeletor(verErros);
@@ -316,6 +318,7 @@ return[...m.values()].filter(o=>naAgenda(o.x)).sort((a,b)=>a.x.data<b.x.data?-1:
 const qtd=t=>{const f=Object.keys(pega(TOPICOS[t].chave,{}).r||{}).length,n=TOPICOS[t].questoes.length;return{f:Math.min(f,n),n,falta:Math.max(0,n-f)}};
 const selo=t=>{const q=qtd(t);return q.falta?`<small class="falta">⚠️ faltam ${q.falta} de ${q.n} questões</small>`:`<small class="tudo">✔ ${q.n} questões respondidas</small>`};
 let abaPlano='agenda',filtroEd='todos';
+const abertasEd=new Set();
 const abas=()=>`<div class="abas"><button class="opt${abaPlano==='agenda'?' on':''}" data-aba="agenda">📅 Agenda</button><button class="opt${abaPlano==='andamento'?' on':''}" data-aba="andamento">✅ Andamento do edital</button></div>`;
 function ligaAbas(){$('#home').querySelectorAll('[data-aba]').forEach(b=>b.onclick=()=>{abaPlano=b.dataset.aba;verPlano()})}
 const planosVistos=()=>junto()?comPlano():[ativo()];
@@ -367,15 +370,16 @@ return`<h2>📝 Aula vista, questões para fazer (${l.length})</h2><div class="c
 function verAndamento(){completaRev();const l=topicosDoEdital(),vistos=planosVistos(),soma=k=>l.reduce((a,x)=>a+x[k],0),fim=l.filter(x=>x.fim).length,f=soma('f'),n=soma('n');
 const barra=(rot,a,b)=>`<div class="lin"><b>${rot}</b><span>${a} de ${b}</span></div><div class="barra"><i style="width:${pct(a,b)}%;background:var(--ok)"></i></div>`;
 const passa=x=>filtroEd==='questao'?x.falta>0:filtroEd==='aberto'?!x.fim:true;
-const grupos=new Map();l.slice().sort((a,b)=>posTopico(a.t)-posTopico(b.t)).forEach(x=>{const g=nomeDisc(x.d);(grupos.get(g)||grupos.set(g,[]).get(g)).push(x)});
-const ordem=[...grupos].sort((a,b)=>(a[0]==='Conhecimentos Específicos')-(b[0]==='Conhecimentos Específicos'));
+const grupos=new Map();l.slice().sort((a,b)=>posTopico(a.t)-posTopico(b.t)).forEach(x=>{let g=nomeDisc(x.d);if(g==='Conhecimentos Específicos'&&vistos.length>1&&x.de.size===1)g+=' · '+curto(vistos.find(c=>x.de.has(c.id)));(grupos.get(g)||grupos.set(g,[]).get(g)).push(x)});
+const ordem=[...grupos].sort((a,b)=>a[0].startsWith('Conhecimentos Específicos')-b[0].startsWith('Conhecimentos Específicos'));
 const dono=x=>vistos.length<2?'':x.de.size>1?'Comum aos dois':curto(vistos.find(c=>x.de.has(c.id)));
 const item=x=>`<div class="topico"><div data-n="${x.t}"><b>${x.fim?'✅':x.f?'🟨':'⬜'} ${escH(DISC[x.d].nomes[DISC[x.d].ids.indexOf(x.t)])}</b>${dono(x)?`<small>${escH(dono(x))}</small>`:''}${selo(x.t)}${resumoRev(x.t)}<div class="barra"><i style="width:${pct(x.f,x.n)}%;background:var(--ok)"></i></div></div>
 <div class="marcas"><label><input type="checkbox" data-aula="${x.t}" ${x.aula?'checked':''}> Aula assistida</label></div></div>`;
 $('#home').innerHTML=seletor()+abas()+`<div class="card">${barra('Tópicos concluídos',fim,l.length)}${barra('Questões respondidas',f,n)}</div>
 <div class="filtros">${[['todos','Todos'],['questao','Faltam questões'],['aberto','Não concluídos']].map(([v,r])=>`<button class="pl${filtroEd===v?' on':''}" data-filtro="${v}">${r}</button>`).join('')}</div>`+
-(ordem.map(([g,t])=>{const v=t.filter(passa);return v.length?`<h2>${escH(g)} · ${t.filter(x=>x.fim).length} de ${t.length} concluídos</h2><div class="card lista">${v.map(item).join('')}</div>`:''}).join('')||'<div class="card">Nada pendente neste filtro.</div>');
+(ordem.map(([g,t])=>{const v=t.filter(passa);const k=t.filter(x=>x.fim).length;return v.length?`<details class="card pasta" data-g="${escH(g)}"${abertasEd.has(g)?' open':''}><summary>${k===t.length?'✅ ':''}${escH(g)}<small>${k} de ${t.length} concluídos</small><div class="barra"><i style="width:${pct(k,t.length)}%;background:var(--ok)"></i></div></summary><div class="lista">${v.map(item).join('')}</div></details>`:''}).join('')||'<div class="card">Nada pendente neste filtro.</div>');
 ligaSeletor(verPlano);ligaAbas();liga();
+$('#home').querySelectorAll('details.pasta').forEach(d=>d.ontoggle=()=>{d.open?abertasEd.add(d.dataset.g):abertasEd.delete(d.dataset.g)});
 const refaz=()=>{const y=scrollY;verPlano();scrollTo(0,y)};
 $('#home').querySelectorAll('[data-aula]').forEach(c=>c.onchange=()=>{marcaTopico(+c.dataset.aula,['Teoria e mapa'],c.checked);refaz()});
 $('#home').querySelectorAll('[data-filtro]').forEach(b=>b.onclick=()=>{filtroEd=b.dataset.filtro;refaz()})}

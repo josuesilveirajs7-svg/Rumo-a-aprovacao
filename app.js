@@ -497,16 +497,17 @@ const noConcurso=id=>{const c=ativo();return!c||c.topicos.includes(id)};
 const diasPara=k=>Math.round((dataDe(k)-dataDe(chaveDia()))/864e5);
 function seletor(){const c=ativo();return`<div class="card"><label class="mu">Concurso<select id="qual" style="width:100%;margin-top:4px">${concursos().map(x=>`<option value="${escH(x.id)}"${c&&c.id===x.id?' selected':''}>${escH(x.nome)}</option>`).join('')}<option value="todos"${c?'':' selected'}>Todos os assuntos do app</option></select></label></div>`}
 function ligaSeletor(redesenha){if($('#qual'))$('#qual').onchange=e=>{guarda('ativo_v1',e.target.value);rascunho=null;verDias=14;redesenha()}}
-const situacao=t=>!t.feitas?0:t.feitas>=t.total?2:1;
-function cartaoConcurso(){const c=ativo();if(!c)return'';const l=numeros().flatMap(d=>d.tops),ok=l.filter(t=>situacao(t)===2).length,ab=l.filter(t=>situacao(t)===1).length;
-const f=l.reduce((a,t)=>a+t.feitas,0),tt=l.reduce((a,t)=>a+t.total,0),d=c.prova?diasPara(c.prova):null;
-return`<div class="card"><div class="lin"><b>Seu progresso</b><span>${pct(f,tt)}%</span></div><div class="barra"><i style="width:${tt?f/tt*100:0}%;background:var(--ok)"></i></div>
+/* concluído = aula assistida; começado = já respondeu questão, mas não marcou a aula */
+const situacao=(t,C=concluidos())=>C.has(t.id)?2:t.feitas?1:0;
+function cartaoConcurso(){const c=ativo();if(!c)return'';const l=numeros().flatMap(d=>d.tops),C=concluidos(),ok=l.filter(t=>situacao(t,C)===2).length,ab=l.filter(t=>situacao(t,C)===1).length;
+const d=c.prova?diasPara(c.prova):null;
+return`<div class="card"><div class="lin"><b>Seu progresso</b><span>${pct(ok,l.length)}%</span></div><div class="barra"><i style="width:${pct(ok,l.length)}%;background:var(--ok)"></i></div>
 <p class="mu">${ok} tópico(s) concluído(s) · ${ab} começado(s) · ${l.length-ok-ab} sem começar${d===null?'':d>0?' · faltam '+d+' dias para a prova':''}</p>
 <button class="opt on" data-h="concurso">📋 O que já estudei e o que falta</button><button class="opt" data-envia>📤 Enviar meu cronograma para uma IA</button></div>`}
 function verConcurso(){const c=ativo();if(!c)return location.hash='inicio';const N=pastas().filter(d=>d.tops.length),l=N.flatMap(d=>d.tops);
-tela('inicio',c.nome,'Meu concurso',`<span class="pl ok">✔ ${l.filter(t=>situacao(t)===2).length} concluídos</span><span class="pl">${l.filter(t=>situacao(t)===1).length} começados</span><span class="pl">${l.filter(t=>!t.feitas).length} sem começar</span>`);
-const item=t=>`<button class="lin" data-n="${t.id}"><span>${['⬜','🟨','✅'][situacao(t)]} ${t.nome}<br><small class="mu">${t.feitas?t.feitas+' de '+t.total+' questões · '+pct(t.certas,t.feitas)+'% de acerto':'não comecei'}</small></span><b>▶</b></button>`;
-$('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button><p class="mu">✅ todas as questões respondidas · 🟨 comecei · ⬜ falta começar</p>`+
+tela('inicio',c.nome,'Meu concurso',`<span class="pl ok">✔ ${l.filter(t=>situacao(t)===2).length} concluídos</span><span class="pl">${l.filter(t=>situacao(t)===1).length} começados</span><span class="pl">${l.filter(t=>!situacao(t)).length} sem começar</span>`);
+const item=t=>`<button class="lin" data-n="${t.id}"><span>${['⬜','🟨','✅'][situacao(t)]} ${t.nome}<br><small class="mu">${t.feitas?t.feitas+' de '+t.total+' questões · '+pct(t.certas,t.feitas)+'% de acerto':situacao(t)===2?'aula assistida · faltam as questões':'não comecei'}</small></span><b>▶</b></button>`;
+$('#home').innerHTML=`<button class="opt" data-h="inicio">← Início</button><p class="mu">✅ aula assistida · 🟨 só fiz questões · ⬜ falta começar</p>`+
 N.map(d=>`<h2>${d.ico} ${d.nome}</h2><p class="mu">${d.feitas} de ${d.total} questões</p>${d.tops.map(item).join('')}`).join('')+
 (c.fora&&c.fora.length?`<h2>⚠️ Cai na prova e ainda não está no app</h2><div class="card warn">${c.fora.map(x=>`<p>${escH(x)}</p>`).join('')}</div>`:'');liga()}
 /* leva os tópicos do concurso para a tela de montar o cronograma */
@@ -524,7 +525,7 @@ if(atr.length)L.push('ATRASADOS:',...atr.map(o=>'- '+br2(o.x.data)+' · '+txt(o)
 L.push('PRÓXIMOS 14 DIAS:',...(prox.length?prox.map(o=>'- '+br2(o.x.data)+' · '+txt(o)):['- nada marcado']),'')}
 else L.push('Ainda não montei o cronograma deste concurso no app.','');
 L.push('PROGRESSO POR ASSUNTO (questões feitas e % de acerto):');
-pastas().filter(d=>d.tops.length).forEach(d=>{L.push('',d.nome.toUpperCase());d.tops.forEach(t=>L.push('- '+t.nome+': '+(t.feitas?t.feitas+' de '+t.total+', '+pct(t.certas,t.feitas)+'%':'não comecei')))});
+pastas().filter(d=>d.tops.length).forEach(d=>{L.push('',d.nome.toUpperCase());d.tops.forEach(t=>L.push('- '+t.nome+': '+(situacao(t)===2?'CONCLUÍDO (aula assistida) · ':'')+(t.feitas?t.feitas+' de '+t.total+', '+pct(t.certas,t.feitas)+'%':'não comecei')))});
 return L.join('\n')}
 document.addEventListener('click',async e=>{const b=e.target.closest('[data-envia]');if(!b)return;const t=textoResumo();
 if(navigator.share){try{await navigator.share({title:'Meu cronograma de estudo',text:t});return}catch(x){if(x.name==='AbortError')return}}

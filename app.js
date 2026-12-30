@@ -775,12 +775,14 @@ ${q.alt.map((a,i)=>{const l='ABCDE'[i];return`<button class="opt${p.r[q.n]===l?'
 <div class="navq"><button class="opt" id="ant">← Anterior</button><button class="opt" id="prox">Próxima →</button></div>
 <button class="opt" id="verpg" hidden>📄 Ver a página original</button><div id="pagina"></div>
 <button class="opt" id="excl">${fora?'↩ Voltar a contar esta questão':'🚫 Excluir esta questão'}</button>
-<button class="opt on" id="fim">Terminar e ver o resultado</button>`;
+<button class="opt on" id="fim">Terminar e ver o resultado</button>
+<button class="opt" id="zera">🔄 Zerar respostas e começar de novo</button>`;
 /* marcar não mexe na tela; trocar de questão leva ao começo dela */
 if(modo==='marcou')scrollTo(0,y);else if(modo==='trocou')$('#questao').scrollIntoView();
 pegaPdf(p.id).then(arq=>{const b=$('#verpg');if(!arq||!b)return;b.hidden=false;b.onclick=()=>mostraPagina(arq,q.pg||0,$('#pagina'));if(q.falha)b.click()});
 const vai=i=>{p.i=Math.max(0,Math.min(p.q.length-1,i));guarda('prova_v1',p);faz('trocou')};
 $('#home').querySelectorAll('[data-l]').forEach(b=>b.onclick=()=>{p.r[q.n]=b.dataset.l;guarda('prova_v1',p);faz('marcou')});
+$('#zera').onclick=()=>{const b=$('#zera');if(!b.dataset.c){b.dataset.c=1;b.textContent='Toque de novo: apaga respostas e traz de volta as excluídas';return}p.r={};p.x={};p.i=0;guarda('prova_v1',p);faz('trocou')};
 $('#excl').onclick=()=>{exclui(p,q.n);faz('marcou')};$('#sai').onclick=verProvas;$('#ant').onclick=()=>vai(p.i-1);$('#prox').onclick=()=>vai(p.i+1);
 $('#fim').onclick=()=>{const b=$('#fim');if(feitas<total&&!b.dataset.c){b.dataset.c=1;b.textContent=`Faltam ${total-feitas}. Toque de novo para terminar`;return}resultado()}}
 /* questões que ele excluiu (p.x) não entram em nenhuma conta */

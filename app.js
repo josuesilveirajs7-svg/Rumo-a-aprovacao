@@ -672,6 +672,14 @@ const q=l.p<2&&l.t.match(/^([A-Za-zÀ-ú][A-Za-zÀ-ú ,\-\/]{4,90}?)[\s.:|]+0*(\
 if(q&&RX_ASSUNTO.test(q[1])&&+q[3]>=+q[2]){faixas.push([q[1].trim(),+q[2],+q[3]]);fora.add(i)}});
 /* no lugar do título fica uma marca: a questão anterior termina ali */
 return{faixas,resto:ls.map((l,i)=>fora.has(i)?{t:'\u0001',p:l.p}:l)}}
+/* prova que junta tudo em "Conhecimentos Gerais": separa o bloco de Português e o de Matemática pelo conteúdo */
+const RX_PT=/\btexto\b|palavra|\bfrase|per[ií]odo|v[ií]rgula|acentu|concord|\bsujeito\b|\bverbo|substantiv|pronome|s[ií]laba|sin[ôo]nimo|ant[ôo]nimo|quadrinho|personagem|linguagem|ortograf|\bcrase\b|grafad|\blinhas? \d|trecho|\bautor/i;
+function bloco(qs,eh){let melhor=[],g=[];qs.forEach((q,i)=>{if(!eh(q))return;if(g.length&&i-g[g.length-1]>3){if(g.length>melhor.length)melhor=g;g=[]}g.push(i)});if(g.length>melhor.length)melhor=g;return melhor.length>=4?qs.slice(melhor[0],melhor[melhor.length-1]+1):[]}
+function separaGerais(qs){const ger=qs.filter(q=>/GERAIS|B[AÁ]SICOS/i.test(q.mat||''));if(ger.length<8)return false;
+const pt=q=>RX_PT.test(q.en+' '+q.alt.join(' '));
+const mt=q=>!pt(q)&&(q.alt.filter(a=>/^\s*(R\$\s*)?\d/.test(a)).length>=3||/\balgarismo\b|quantos? (é|são|pesa|custa|metros|litros)/i.test(q.en));
+const m=bloco(ger,mt),p=bloco(ger.filter(q=>!m.includes(q)),pt);
+p.forEach(q=>q.mat='PORTUGUÊS');m.forEach(q=>q.mat='MATEMÁTICA');return !!(p.length||m.length)}
 function lerProva(entrada){const todas=entrada.map(l=>typeof l==='string'?{t:l,p:0}:l).map(l=>({t:l.t.replace(/\bRASCUNHO\b[ \t]*/g,'').trim(),p:l.p})).filter(l=>l.t);
 const{faixas,resto}=faixasDe(todas),linhas=resto.map(l=>l.t),pags=resto.map(l=>l.p);const comPalavra=linhas.filter(l=>/^quest[aã]o\s*\d+/i.test(l)).length>=5;
 const temA=i=>linhas.slice(i,i+15).some(l=>/^\(?\s*a\s*\)/i.test(l));
@@ -703,6 +711,7 @@ const fim=Math.max(0,...faixas.map(f=>f[2]),...qs.map(q=>q.n)),falhas=[];
 if(saida.length>=3&&fim<=200&&fim-saida.length<=fim*.4){const nAlt=Math.max(4,...saida.map(q=>q.alt.length));
 for(let n=1;n<=fim;n++)if(!saida.some(q=>q.n===n)){const ant=saida.filter(q=>q.n<n).pop()||saida[0];falhas.push(n);saida.push({n,mat:'',ctx:'',en:'',alt:Array(nAlt).fill(''),pg:ant.pg,falha:true});saida.sort((a,b)=>a.n-b.n)}}
 saida.forEach(q=>{const f=faixas.find(f=>q.n>=f[1]&&q.n<=f[2]);if(f)q.mat=f[0].toUpperCase()});
+separaGerais(saida);
 return{questoes:saida,falhas,puladas:falhas.length}}
 
 /* aceita "1A 2B", "1-A", tabela (linha de números e linha de letras) ou só as letras em sequência */
@@ -757,7 +766,7 @@ onde.innerHTML=`<div class="navq" style="position:static;align-items:center"><bu
 onde.lastChild.appendChild(c);c.onclick=()=>c.style.width=c.style.width==='100%'?'220%':'100%';
 onde.querySelector('#pa').onclick=()=>{if(atual>0){atual--;desenha()}};onde.querySelector('#pp').onclick=()=>{if(atual<doc.numPages-1){atual++;desenha()}}};await desenha()}
 catch(e){onde.innerHTML='<p class="mu">Não consegui abrir a página.</p>'}}
-function faz(modo){const p=pega('prova_v1',null);if(!p)return verProvas();if(secoes(p.q))guarda('prova_v1',p);const q=p.q[p.i],feitas=respondidas(p),total=valem(p).length,fora=!!(p.x&&p.x[q.n]),y=scrollY,fim=p.q[p.q.length-1].n;
+function faz(modo){const p=pega('prova_v1',null);if(!p)return verProvas();const s1=secoes(p.q),s2=separaGerais(p.q);if(s1||s2)guarda('prova_v1',p);const q=p.q[p.i],feitas=respondidas(p),total=valem(p).length,fora=!!(p.x&&p.x[q.n]),y=scrollY,fim=p.q[p.q.length-1].n;
 tela('inicio',p.nome,'Simulado',`<span class="pl">Questão ${q.n} de ${fim}</span><span class="pl">${feitas} de ${total} respondidas</span>${total<p.q.length?`<span class="pl">${p.q.length-total} excluída(s)</span>`:''}`);
 $('#home').innerHTML=`<button class="opt" id="sai">← Sair (fica salvo)</button><div id="questao">${q.mat?`<p class="mu">${escH(q.mat)}</p>`:''}
 ${q.ctx?`<details class="card"><summary>📄 Texto de apoio</summary><p style="white-space:pre-line">${escH(q.ctx)}</p></details>`:''}
@@ -812,7 +821,7 @@ $('#home').innerHTML=`<button class="opt" data-h="desempenho">← Desempenho</bu
 <h2>Evolução</h2><div class="card">${h.slice(-10).map(x=>`<div class="lin"><span>${escH(x.nome)} <small class="mu">${br(x.data)}</small></span><b>${x.pc}%</b></div><div class="barra"><i style="width:${x.pc}%;background:var(--${cor(x.pc)})"></i></div>`).join('')}<p class="mu">${dif===null?'Com o segundo simulado dá para comparar.':dif>0?`Subiu ${dif} ponto(s) em relação ao anterior.`:dif<0?`Caiu ${-dif} ponto(s) em relação ao anterior.`:'Igual ao anterior.'}</p></div>
 <h2>Somando todos os simulados</h2>${quadro({ok,total:t,pc:pct(ok,t),mat:Object.values(m),ass:Object.values(a)})}
 <h2>Seus simulados</h2>${cartoesSim(h)}<button class="opt on" data-h="provas">📝 Fazer outro simulado</button>`;liga();ligaLista(verSimulados)}
-function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();if(secoes(p.q))guarda('prova_v1',p);const d=diagnostico(p),sai=p.q.filter(q=>p.x&&p.x[q.n]),val=valem(p).filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
+function resultado(){const p=pega('prova_v1',null);if(!p)return verProvas();const s1=secoes(p.q),s2=separaGerais(p.q);if(s1||s2)guarda('prova_v1',p);const d=diagnostico(p),sai=p.q.filter(q=>p.x&&p.x[q.n]),val=valem(p).filter(q=>p.g[q.n]&&'ABCDE'.includes(p.g[q.n]));
 /* o diagnóstico fica salvo sozinho; corrigir o gabarito atualiza o mesmo registro */
 const h=pega('testes_v1',[]).filter(x=>x.id!==p.id||!p.id);guarda('testes_v1',d.total?h.concat(d).slice(-30):h);
 tela('inicio','Diagnóstico',p.nome,d.total?`<span class="pl ok">✔ ${d.ok}</span><span class="pl er">✘ ${d.total-d.ok}</span>`:'');

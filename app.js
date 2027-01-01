@@ -652,6 +652,13 @@ else out+=' '+l;ant=l}
 return out}
 /* título de matéria ("... Questões de 13 a 15") que grudou no fim de uma alternativa: sai dali e vale para aquelas questões.
    Também tira a palavra RASCUNHO, que a coluna ao lado mistura no texto. Serve para provas já salvas. */
+const RX_SUB=/^\s*(L[íi]ngua Portuguesa|Portugu[êe]s|Matem[áa]tica|Racioc[íi]nio L[óo]gico(?:[- ]+Matem[áa]tico)?|(?:No[çc][õo]es de )?Inform[áa]tica|Atualidades|(?:Hist[óo]ria|Geografia)(?: e Geografia)? d[eoa] [A-ZÀ-Ú][A-Za-zÀ-ú ]{2,30}|Conhecimentos Gerais|Legisla[çc][ãa]o|Sa[úu]de P[úu]blica)\s*$/;
+const RX_CAPA=/\s*(CONCURSO P[ÚU]BLICO\b[^\n]{0,20}EDITAL|Ao receber este Caderno)[\s\S]*$/;
+const VERSAO_LEITOR=3;
+/* prova já salva e lida por um leitor antigo: relê o PDF guardado e troca os textos, sem mexer nas respostas */
+async function rele(p){if(p.v>=VERSAO_LEITOR)return false;const arq=await pegaPdf(p.id);if(!arq)return false;
+try{const novas=lerProva(await linhasPdf(arq)).questoes,m=new Map(novas.map(q=>[q.n,q]));if(novas.length<p.q.length)return false;p.q=p.q.map(q=>m.get(q.n)||q)}catch(e){return false}
+p.v=VERSAO_LEITOR;guarda('prova_v1',p);return true}
 const RX_SECAO=/\s*((?:(?:[A-ZÀ-Ú][A-ZÀ-Ú\/\-]*)[,;:]?\s+){1,30})[Qq](?:uest[õo]es|UEST[ÕO]ES)\s+(?:de\s+|DE\s+)?0*(\d{1,3})\s+(?:a|A|à|À|até|ATÉ)\s+0*(\d{1,3})\.?\s*$/;
 function secoes(qs){let mudou=false;const limpa=t=>{const n=String(t||'').replace(/\bRASCUNHO\b[ \t]*/g,'').trim();if(n!==(t||''))mudou=true;return n};
 const faixas=[];qs.forEach(q=>{q.en=limpa(q.en);q.ctx=limpa(q.ctx);q.alt=q.alt.map(a=>{a=limpa(a);const m=a.match(RX_SECAO);if(!m)return a;const t=m[1].replace(/\s+/g,' ').trim();if(t.length<6)return a;mudou=true;faixas.push([t,+m[2],+m[3]]);return a.slice(0,m.index).trim()})});
@@ -684,6 +691,8 @@ p.forEach(q=>q.mat='PORTUGUÊS');m.forEach(q=>q.mat='MATEMÁTICA');return !!(p.l
 const RX_FIG=/quadrinho|tirinha|charge|\bfigura\b(?! de linguagem)|gr[aá]fico (?:acima|abaixo|a seguir)|imagem (?:acima|abaixo|a seguir)/i;
 const RX_CAB=/\s*(?:Fonte:[\s\S]*?)?(?:Sobre|Observe|Analise|Leia|Considere|Com base n)[^.]{0,80}?(?:quadrinho|tirinha|charge|figura|imagem|gr[aá]fico|tabela)[\s\S]{0,80}?quest[õo]es\s+(?:de\s+)?0*(\d{1,3})\s+(?:a|à|até|e)\s+0*(\d{1,3})\.?\s*$/i;
 function figuras(qs){let mudou=false;
+/* capa de um segundo caderno que grudou na última alternativa */
+qs.forEach(q=>q.alt=q.alt.map(x=>{const y=String(x).replace(RX_CAPA,'');if(y&&y!==x){mudou=true;return y}return x}));
 /* provas já salvas: um "texto." que sobrou na linha foi lido como início de texto de apoio */
 qs.forEach((q,i)=>{if(q.ctx==='texto.'){const a=qs[i-1];if(a&&a.ctx!=='texto.'){a.alt[a.alt.length-1]+=' texto.'}mudou=true;q.tx=1}});qs.forEach(q=>{if(q.tx){q.ctx='';delete q.tx}});
 /* o texto de apoio vale só para o intervalo que ele anuncia */
@@ -706,12 +715,12 @@ const qs=[];let q=null,mat='',ctx=[],solto=[],lendoTexto=false;
 const fecha=()=>{if(q)qs.push(q);q=null};
 linhas.forEach((l,i)=>{
 if(l==='\u0001'){fecha();ctx=[];solto=[];lendoTexto=false;return}
-if(l.length<70&&l===l.toUpperCase()&&MATERIA.test(l)){fecha();mat=l;ctx=[];solto=[];lendoTexto=false;return}
+if(l.length<70&&(l===l.toUpperCase()&&MATERIA.test(l)||RX_SUB.test(l))){fecha();mat=l;ctx=[];solto=[];lendoTexto=false;return}
 const ult=q?q.n:qs.length?qs[qs.length-1].n:0,m=inicio(l,i,ult);
 /* as instruções da capa também são numeradas: quando a questão 1 de verdade chega, o que veio antes é descartado */
 if(m&&m.n===1&&ult&&!qs.some(x=>x.alt.length>=4)&&!(q&&q.alt.length>=4)){qs.length=0;q=null;if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:1,mat,ctx,pg:pags[i],en:m.resto?[m.resto]:[],alt:[]};return}
 if(m&&(ult?m.n>ult&&m.n<=ult+3:m.n<=3)&&!(q&&!comPalavra&&!q.alt.length&&m.n!==ult+1)){fecha();if(solto.length){ctx=solto;solto=[]}lendoTexto=false;q={n:m.n,mat,ctx,pg:pags[i],en:m.resto?[m.resto]:[],alt:[]};return}
-if(!lendoTexto&&/^(leia |texto(?=\s+(?:[IVX]+\b|\d)|\s*:|\s*$)|observe o texto|considere o texto|aten[cç][aã]o:? )/i.test(l)&&(!q||q.alt.length>=4)){fecha();lendoTexto=true;solto=[l];return}
+if(!lendoTexto&&/^[•■▪●◦*\-–\s]*(leia |texto(?=\s+(?:[IVX]+\b|\d)|\s*:|\s*$|\s+(?:para|referente|comum)\b[^.]{0,40}quest)|observe o texto|considere o texto|aten[cç][aã]o:? )/i.test(l)&&(!q||q.alt.length>=4)){fecha();lendoTexto=true;solto=[l];return}
 if(lendoTexto||!q){if(lendoTexto)solto.push(l);return}
 /* recomeçou na letra A sem o número ter sido visto: é outra questão grudada na última alternativa */
 if(q.alt.length>=4&&/^\(?\s*a\s*\)/i.test(l)){const u=q.alt[q.alt.length-1];let k=u.findIndex(x=>/[.?!”"]$/.test(x));if(k<0||k===u.length-1)k=0;
@@ -781,10 +790,11 @@ onde.innerHTML=`<div class="navq" style="position:static;align-items:center"><bu
 onde.lastChild.appendChild(c);c.onclick=()=>c.style.width=c.style.width==='100%'?'220%':'100%';
 onde.querySelector('#pa').onclick=()=>{if(atual>0){atual--;desenha()}};onde.querySelector('#pp').onclick=()=>{if(atual<doc.numPages-1){atual++;desenha()}}};await desenha()}
 catch(e){onde.innerHTML='<p class="mu">Não consegui abrir a página.</p>'}}
-function faz(modo){const p=pega('prova_v1',null);if(!p)return verProvas();const s1=secoes(p.q),s2=separaGerais(p.q),s3=figuras(p.q);if(s1||s2||s3)guarda('prova_v1',p);const q=p.q[p.i],feitas=respondidas(p),total=valem(p).length,fora=!!(p.x&&p.x[q.n]),y=scrollY,fim=p.q[p.q.length-1].n;
+function faz(modo){const p=pega('prova_v1',null);if(!p)return verProvas();
+if(!(p.v>=VERSAO_LEITOR))rele(p).then(ok=>{if(ok&&$('#questao'))faz(modo)});const s1=secoes(p.q),s2=separaGerais(p.q),s3=figuras(p.q);if(s1||s2||s3)guarda('prova_v1',p);const q=p.q[p.i],feitas=respondidas(p),total=valem(p).length,fora=!!(p.x&&p.x[q.n]),y=scrollY,fim=p.q[p.q.length-1].n;
 tela('inicio',p.nome,'Simulado',`<span class="pl">Questão ${q.n} de ${fim}</span><span class="pl">${feitas} de ${total} respondidas</span>${total<p.q.length?`<span class="pl">${p.q.length-total} excluída(s)</span>`:''}`);
 $('#home').innerHTML=`<button class="opt" id="sai">← Sair (fica salvo)</button><div id="questao">${q.mat?`<p class="mu">${escH(q.mat)}</p>`:''}
-${q.ctx?`<details class="card"><summary>📄 Texto de apoio</summary><p style="white-space:pre-line">${escH(q.ctx)}</p></details>`:''}
+${q.ctx?`<details open class="card"><summary>📄 Texto de apoio</summary><p style="white-space:pre-line">${escH(q.ctx)}</p></details>`:''}
 <div id="figura"></div>
 ${fora?'<div class="card warn">🚫 Questão excluída: não conta no resultado.</div>':''}<div class="card"><p style="white-space:pre-line"><b>${q.n}.</b> ${q.falha?'Não consegui separar o texto desta questão. Abra a página abaixo, leia e marque a letra.':escH(q.en)}</p></div>
 ${q.alt.map((a,i)=>{const l='ABCDE'[i];return`<button class="opt${p.r[q.n]===l?' on':''}" data-l="${l}">${p.r[q.n]===l?'● ':''}<b>${l})</b> ${q.falha?'(ver na página)':escH(a)}</button>`}).join('')}</div>
